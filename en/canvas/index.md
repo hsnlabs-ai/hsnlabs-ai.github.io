@@ -3,7 +3,7 @@ title: "The Agentic Canvas™ · hsnlabs"
 description: "Solution design board by hsnlabs to structure business problems, human governance, and financial return before coding or piloting AI agents."
 url: "https://hsnlabs.ai/en/canvas/"
 locale: "en"
-updatedAt: "2026-11-14T13:04:38Z"
+updatedAt: "2026-11-26T14:30:26Z"
 ---
 
 # The Agentic Canvas™ · hsnlabs
@@ -34,7 +34,7 @@ The agent never runs raw SQL against production databases. It interacts exclusiv
 
 Replaces vague productivity promises with auditable Dual Bleed math across operational hours and idle software licenses, establishing an objective Day-5 acceptance gate to unlock production rollout.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

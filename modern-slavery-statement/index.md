@@ -3,7 +3,7 @@ title: "Declaração de Conformidade e Ética · hsnlabs"
 description: "Declaração de Conformidade e Ética da hsnlabs nos termos da Seção 54 do UK Modern Slavery Act 2015 e dos padrões internacionais de integridade na cadeia de suprimentos."
 url: "https://hsnlabs.ai/modern-slavery-statement/"
 locale: "pt-BR"
-updatedAt: "2026-11-14T13:04:38Z"
+updatedAt: "2026-11-26T14:30:26Z"
 ---
 
 # Declaração de Conformidade e Ética · hsnlabs
@@ -20,7 +20,7 @@ This statement is published pursuant to Section 54 of the UK Modern Slavery Act 
 
 ## 2. Business Architecture and Reach
 
-hsnlabs is an engineering lab with over five years of shipping AI products and resilient agent architectures in production. Operating from our headquarters in São Paulo, Brazil, with international client engagements throughout the Americas and Europe, we guide enterprises from architecture blueprinting to production-grade deployment.
+hsnlabs is an Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents. Operating from our headquarters in São Paulo, Brazil, with international client engagements throughout the Americas and Europe, we guide enterprises from architecture blueprinting to production-grade deployment.
 
 Our corporate base is situated at Rua Paz Leme, Pinheiros, São Paulo, SP, Brazil, operating under strict adherence to national labor standards and international human rights principles.
 
@@ -84,7 +84,7 @@ São Paulo, Brazil
 
 February 2026
 
-Laboratório de engenharia com mais de cinco anos implementando produtos de IA e arquiteturas agenticas resilientes em produção.
+Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

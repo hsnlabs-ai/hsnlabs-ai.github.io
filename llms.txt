@@ -58,7 +58,7 @@
 
 ## Ecosystem & Platform Alliances
 - [LangChain & LangGraph Architecture (PT-BR)](https://hsnlabs.ai/langchain/): Orquestração StateGraph, LangSmith evals e runtimes soberanos em VPC.
-- [LangChain & LangGraph Architecture (EN)](https://hsnlabs.ai/en/langchain/): Independent Agentic AI architecture with LangChain and LangGraph in production since 2022.
+- [LangChain & LangGraph Architecture (EN)](https://hsnlabs.ai/en/langchain/): Independent Agentic AI architecture with LangChain and LangGraph in production since 2023.
 - [Snowflake AI Data Cloud Architecture (PT-BR)](https://hsnlabs.ai/snowflake/): Máquinas de estado determinísticas e ontologias executáveis sobre Snowflake AI Data Cloud.
 - [Snowflake AI Data Cloud Architecture (EN)](https://hsnlabs.ai/en/snowflake/): Operationalizing deterministic LangGraph state machines over the Snowflake AI Data Cloud.
 - [Databricks Lakehouse Architecture (PT-BR)](https://hsnlabs.ai/databricks/): Agentes autônomos sobre Databricks Data Intelligence Platform, Delta Lake e Unity Catalog.

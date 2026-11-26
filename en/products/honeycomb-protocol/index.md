@@ -3,7 +3,7 @@ title: "Honeycomb Protocol · Stigmergic Agent Coordination & Atomic Idempotency
 description: "Open stigmergic coordination protocol for long-horizon autonomous AI swarms featuring dynamic capability handshakes, typed graph envelopes, and SQLite WAL pre-inference atomic idempotency by hsnlabs."
 url: "https://hsnlabs.ai/en/products/honeycomb-protocol/"
 locale: "en"
-updatedAt: "2026-11-14T13:04:38Z"
+updatedAt: "2026-11-26T14:30:26Z"
 ---
 
 # Honeycomb Protocol · Stigmergic Agent Coordination & Atomic Idempotency · hsnlabs
@@ -90,7 +90,7 @@ Eliminate redundant frontier LLM calls before they happen using sub-millisecond 
 
 The complete Python reference library·including Pydantic v2 HoneycombEnvelope contracts, SQLite WAL atomic idempotency gate, tactical ReflexBus, pytest verification suite, and technical whitepaper·is available under the MIT License on GitHub.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

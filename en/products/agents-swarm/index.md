@@ -3,7 +3,7 @@ title: "Agents Swarm · Agent Observability & Diagnosis · hsnlabs"
 description: "Biomimetic hive of synthetic consumers for external observability, simulation-based vulnerability diagnosis, and pre-production dataset refinement on WhatsApp and the Web."
 url: "https://hsnlabs.ai/en/products/agents-swarm/"
 locale: "en"
-updatedAt: "2026-11-14T13:04:38Z"
+updatedAt: "2026-11-26T14:30:26Z"
 ---
 
 # Agents Swarm · Agent Observability & Diagnosis · hsnlabs
@@ -82,7 +82,7 @@ Certifying legal automation under judicial mandates and protecting collective de
 
 Full source code (v1.6.3), including the FastAPI backend, SQLite WAL Honeycomb ledger, local 384D embedding engine, Garak & Bertimbau PT-BR security suites, standalone honeycomb-protocol and swarm-self-healing packages, React spatial UI, and 50 automated test suites, is available on GitHub.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

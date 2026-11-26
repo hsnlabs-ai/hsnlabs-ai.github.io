@@ -3,7 +3,7 @@ title: "Agents Swarm · Observabilidade e Diagnóstico de Agentes · hsnlabs"
 description: "Colmeia biomimética de clientes sintéticos para observabilidade externa, diagnóstico de brechas em simulações e atualização de datasets antes da produção."
 url: "https://hsnlabs.ai/produtos/agents-swarm/"
 locale: "pt-BR"
-updatedAt: "2026-11-14T13:04:38Z"
+updatedAt: "2026-11-26T14:30:26Z"
 ---
 
 # Agents Swarm · Observabilidade e Diagnóstico de Agentes · hsnlabs
@@ -82,7 +82,7 @@ Homologação de sistemas jurídicos sob a Resolução CNJ 615 e proteção de p
 
 O código-fonte completo na versão 1.6.3, incluindo backend em FastAPI, banco Honeycomb em SQLite WAL, motor de embeddings locais de 384 dimensões, baterias Garak e Bertimbau, pacotes standalone honeycomb-protocol e swarm-self-healing, interface espacial em React e as 50 baterias de testes automatizados, está disponível no GitHub.
 
-Laboratório de engenharia com mais de cinco anos implementando produtos de IA e arquiteturas agenticas resilientes em produção.
+Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

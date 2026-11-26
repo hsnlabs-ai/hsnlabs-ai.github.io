@@ -1,18 +1,18 @@
 ---
-title: "LangChain & LangGraph · Em Produção desde 2022 · hsnlabs"
-description: "Arquitetura independente de Agentic AI com LangChain & LangGraph desde 2022. Desenhamos máquinas de estado determinísticas e suítes LangSmith para sistemas de missão crítica."
+title: "LangChain & LangGraph · Em Produção desde 2023 · hsnlabs"
+description: "Arquitetura independente de Agentic AI com LangChain & LangGraph desde 2023. Desenhamos máquinas de estado determinísticas e suítes LangSmith para sistemas de missão crítica."
 url: "https://hsnlabs.ai/langchain/"
 locale: "pt-BR"
-updatedAt: "2026-11-14T13:04:38Z"
+updatedAt: "2026-11-26T14:30:26Z"
 ---
 
-# LangChain & LangGraph · Em Produção desde 2022 · hsnlabs
+# LangChain & LangGraph · Em Produção desde 2023 · hsnlabs
 
-> Arquitetura independente de Agentic AI com LangChain & LangGraph desde 2022. Desenhamos máquinas de estado determinísticas e suítes LangSmith para sistemas de missão crítica.
+> Arquitetura independente de Agentic AI com LangChain & LangGraph desde 2023. Desenhamos máquinas de estado determinísticas e suítes LangSmith para sistemas de missão crítica.
 
 # LangChain & LangGraph Do modelo de linguagem à inteligência real.
 
-Construindo sistemas de agentes de missão crítica em produção desde 2022. Conectamos modelos aos seus dados e ferramentas corporativas com controle determinístico de execução.
+Construindo sistemas de agentes de missão crítica em produção desde 2023. Conectamos modelos aos seus dados e ferramentas corporativas com controle determinístico de execução.
 
 ## Os benefícios da LangChain
 
@@ -66,7 +66,7 @@ Sem apresentações teóricas de slides, entregamos software funcional com códi
 
 Trabalhamos diretamente com CTOs, VPs de Engenharia e equipes de produto para auditar fluxos existentes, eliminar pontos de falha e colocar agentes em operação sobre sistemas corporativos legados.
 
-Laboratório de engenharia com mais de cinco anos implementando produtos de IA e arquiteturas agenticas resilientes em produção.
+Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

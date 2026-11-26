@@ -3,7 +3,7 @@ title: "Agentic Bootcamp™ · hsnlabs"
 description: "We embed senior engineering leadership with your team to build AI agents that survive production. 100% credited toward production rollout for qualified accounts."
 url: "https://hsnlabs.ai/en/bootcamp/"
 locale: "en"
-updatedAt: "2026-11-14T13:04:38Z"
+updatedAt: "2026-11-26T14:30:26Z"
 ---
 
 # Agentic Bootcamp™ · hsnlabs
@@ -38,7 +38,7 @@ Staging credentials or read replicas ready before day one. No need for data lake
 
 Submit your information to request a technical intake call. We review your systems and confirm qualification details within 24 hours.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

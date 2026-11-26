@@ -1,18 +1,18 @@
 ---
-title: "LangChain & LangGraph · In Production Since 2022 · hsnlabs"
-description: "Independent Agentic AI architecture with LangChain & LangGraph since 2022. Architecting deterministic state machines and LangSmith observability for mission-critical systems."
+title: "LangChain & LangGraph · In Production Since 2023 · hsnlabs"
+description: "Independent Agentic AI architecture with LangChain & LangGraph since 2023. Architecting deterministic state machines and LangSmith observability for mission-critical systems."
 url: "https://hsnlabs.ai/en/langchain/"
 locale: "en"
-updatedAt: "2026-11-14T13:04:38Z"
+updatedAt: "2026-11-26T14:30:26Z"
 ---
 
-# LangChain & LangGraph · In Production Since 2022 · hsnlabs
+# LangChain & LangGraph · In Production Since 2023 · hsnlabs
 
-> Independent Agentic AI architecture with LangChain & LangGraph since 2022. Architecting deterministic state machines and LangSmith observability for mission-critical systems.
+> Independent Agentic AI architecture with LangChain & LangGraph since 2023. Architecting deterministic state machines and LangSmith observability for mission-critical systems.
 
 # LangChain & LangGraph From language model to real intelligence.
 
-Building mission-critical agent applications in production since 2022. Connecting frontier models to your enterprise data and tools with deterministic execution control.
+Building mission-critical agent applications in production since 2023. Connecting frontier models to your enterprise data and tools with deterministic execution control.
 
 ## The benefits of LangChain
 
@@ -66,7 +66,7 @@ No theoretical slide decks. We deliver working software and audited code that yo
 
 We advise CTOs, VPs of Engineering, and technical leaders on designing, auditing, and hardening agent architectures. From initial feasibility audits to complete code handover to your internal team, we deliver deterministic software that you fully own.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

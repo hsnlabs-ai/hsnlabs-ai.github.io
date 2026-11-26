@@ -3,7 +3,7 @@ title: "Swarm Self-Healing · Deterministic Homeostasis & Failover for AI Swarms
 description: "Deterministic homeostasis, sub-5s hot failover, preventive heat cooldown, 3-tier proxy affinity, and resource circuit breakers for autonomous AI swarms by hsnlabs."
 url: "https://hsnlabs.ai/en/products/swarm-self-healing/"
 locale: "en"
-updatedAt: "2026-11-14T13:04:38Z"
+updatedAt: "2026-11-26T14:30:26Z"
 ---
 
 # Swarm Self-Healing · Deterministic Homeostasis & Failover for AI Swarms · hsnlabs
@@ -72,7 +72,7 @@ Validated by an isolated pytest suite proving sub-5-second failover promotion, h
 
 The complete SSH-SPEC-0001 specification, hexagonal port definitions, and pure-Python reference package with full pytest verification are available under the MIT License.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

@@ -34,7 +34,7 @@ O agente nunca executa consultas livres no banco bruto. Ele interage exclusivame
 
 Substitui promessas vagas de ganho de tempo pela conta auditável de horas operacionais somadas a licenças legadas, firmando um contrato objetivo de desempenho no quinto dia para destravar a entrada em produção.
 
-Laboratório de engenharia com mais de cinco anos implementando produtos de IA e arquiteturas agenticas resilientes em produção.
+Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

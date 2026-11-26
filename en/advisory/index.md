@@ -3,7 +3,7 @@ title: "Agentic AI Advisory · hsnlabs"
 description: "Agentic AI advisory for C-levels facing autonomous disruption. Modernize operating models, defend unit margins, and deploy production guardrails and system boundaries."
 url: "https://hsnlabs.ai/en/advisory/"
 locale: "en"
-updatedAt: "2026-11-16T11:31:06Z"
+updatedAt: "2026-11-26T14:30:26Z"
 ---
 
 # Agentic AI Advisory · hsnlabs
@@ -58,7 +58,7 @@ Establishing strict operational boundaries. We design escalation protocols, huma
 
 Talk to our strategy team about your AI roadmap and organizational transformation needs.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

@@ -1,14 +1,14 @@
 ---
 title: "Agentic AI Adoption | hsnlabs"
-description: "We structure and execute your agentic product roadmap. We implement autonomous agents over legacy systems, starting with our Agentic Bootcamp™ backed by $5,000 in cloud credits, AI tokens, and tooling."
+description: "We structure and execute your AI agent roadmap. We implement autonomous agents over legacy systems, starting with our Agentic Bootcamp™ backed by $5,000 in cloud credits, AI tokens, and tooling."
 url: "https://hsnlabs.ai/en/"
 locale: "en"
-updatedAt: "2026-11-14T13:04:38Z"
+updatedAt: "2026-11-26T14:30:26Z"
 ---
 
 # Agentic AI Adoption | hsnlabs
 
-> We structure and execute your agentic product roadmap. We implement autonomous agents over legacy systems, starting with our Agentic Bootcamp™ backed by $5,000 in cloud credits, AI tokens, and tooling.
+> We structure and execute your AI agent roadmap. We implement autonomous agents over legacy systems, starting with our Agentic Bootcamp™ backed by $5,000 in cloud credits, AI tokens, and tooling.
 
 # Agentic AI Adoption.
 
@@ -16,7 +16,7 @@ Headless Agents: Back-office agents for data and internal automation.
 
 Surface Agents: Front-office voice and text agents for end customers.
 
-We structure and execute your agentic product roadmap. We implement autonomous agents over legacy systems, starting with our Agentic Bootcamp™ backed by $5,000 in cloud credits, AI tokens, and tooling.
+We structure and execute your AI agent roadmap. We implement autonomous agents over legacy systems, starting with our Agentic Bootcamp™ backed by $5,000 in cloud credits, AI tokens, and tooling.
 
 ## How to escape the enterprise PoC graveyard.
 
@@ -82,7 +82,7 @@ Real costs, failure modes, and verified production patterns in agentic architect
 
 Talk to our architecture team to see if your systems are ready for production-grade autonomous agents.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

@@ -3,7 +3,7 @@ title: "Agent Analyzer · Topological Mapper & LangGraph Reverse Engineering · 
 description: "Single-probe black-box conversational agent topology mapper for WhatsApp and LangGraph StateGraph reconstruction by hsnlabs."
 url: "https://hsnlabs.ai/en/products/agent-analyzer/"
 locale: "en"
-updatedAt: "2026-11-14T13:04:38Z"
+updatedAt: "2026-11-26T14:30:26Z"
 ---
 
 # Agent Analyzer · Topological Mapper & LangGraph Reverse Engineering · hsnlabs
@@ -98,7 +98,7 @@ Extracting undocumented legacy chatbot flows and automatically exporting clean, 
 
 Full source code, including the FastAPI backend, 5-table SQLite WAL store, 6-wave protocol runner, React 19 Blueprint Studio, and 4 deterministic exporters, is available on GitHub under the MIT License.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

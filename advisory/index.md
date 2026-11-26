@@ -3,7 +3,7 @@ title: "Conselho Executivo de IA & Advisory · hsnlabs"
 description: "Conselho executivo de IA e advisory para C-levels e founders enfrentando a disrupção autônoma. Transição de arquitetura, defesa de margem e Agentic AI em produção com Hugo Nascimento."
 url: "https://hsnlabs.ai/advisory/"
 locale: "pt-BR"
-updatedAt: "2026-11-16T11:31:06Z"
+updatedAt: "2026-11-26T14:30:26Z"
 ---
 
 # Conselho Executivo de IA & Advisory · hsnlabs
@@ -16,7 +16,7 @@ Um assento executivo dedicado para founders e C-levels estruturarem times, desen
 
 ## Hugo Nascimento.
 
-Empresário, consultor e diretor de tecnologia e produto atuando como CPTO, Hugo Nascimento é pioneiro na implementação de sistemas agenticos em produção para grandes contas e referência na aplicação dessas arquiteturas desde 2022.
+Empresário, consultor e CPTO na Eva e na hsnlabs, Hugo Nascimento soma dez anos no mercado B2B e lança agentes em produção desde 2023, acumulando mais de 1 milhão de interações entre humanos e agentes no dia a dia.
 
 Especialista com experiência prática em produção com LangChain e LangGraph, atua diretamente no conselho de empresas em crescimento e grandes operações para traduzir a disrupção da IA em decisões seguras de arquitetura, formação de times e blindagem de margem.
 
@@ -24,7 +24,7 @@ Especialista com experiência prática em produção com LangChain e LangGraph, 
 
 - LangChain & LangGraph com experiência prática em produção corporativa
 
-- +5 anos implementando agentes e modelos em larga escala
+- Desde 2023 lançando agentes em produção com mais de 1 milhão de interações
 
 - Especialista em governança, limites operacionais e arquitetura híbrida
 
@@ -76,7 +76,7 @@ Vou revisar pessoalmente cada aplicação. Busco founders e executivos de empres
 
 Obrigado pelo envio. Hugo Nascimento revisará os dados da sua empresa pessoalmente e retornará pelo seu e-mail corporativo em até 48 horas.
 
-Laboratório de engenharia com mais de cinco anos implementando produtos de IA e arquiteturas agenticas resilientes em produção.
+Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

@@ -1,14 +1,14 @@
 ---
 title: "Adoção de Agentic AI | hsnlabs"
-description: "Estruturamos e executamos o seu roadmap de produtos agênticos. Implementamos agentes autônomos sobre sistemas legados, começando pelo nosso Agentic Bootcamp™ com cerca de US$ 5.000 em nuvem, tokens de IA e ferramentas."
+description: "Estruturamos e executamos o seu roadmap de agentes de IA. Implementamos agentes autônomos sobre sistemas legados, começando pelo nosso Agentic Bootcamp™ com cerca de US$ 5.000 em nuvem, tokens de IA e ferramentas."
 url: "https://hsnlabs.ai/"
 locale: "pt-BR"
-updatedAt: "2026-11-14T13:04:38Z"
+updatedAt: "2026-11-26T14:30:26Z"
 ---
 
 # Adoção de Agentic AI | hsnlabs
 
-> Estruturamos e executamos o seu roadmap de produtos agênticos. Implementamos agentes autônomos sobre sistemas legados, começando pelo nosso Agentic Bootcamp™ com cerca de US$ 5.000 em nuvem, tokens de IA e ferramentas.
+> Estruturamos e executamos o seu roadmap de agentes de IA. Implementamos agentes autônomos sobre sistemas legados, começando pelo nosso Agentic Bootcamp™ com cerca de US$ 5.000 em nuvem, tokens de IA e ferramentas.
 
 # Adoção de Agentic AI.
 
@@ -16,7 +16,7 @@ Headless Agents: Agentes de backoffice, dados e automação interna.
 
 Surface Agents: Agentes de frontoffice em voz e texto com o cliente.
 
-Estruturamos e executamos o seu roadmap de produtos agênticos. Implementamos agentes autônomos sobre sistemas legados, começando pelo nosso Agentic Bootcamp™ com cerca de US$ 5.000 em nuvem, tokens de IA e ferramentas.
+Estruturamos e executamos o seu roadmap de agentes de IA. Implementamos agentes autônomos sobre sistemas legados, começando pelo nosso Agentic Bootcamp™ com cerca de US$ 5.000 em nuvem, tokens de IA e ferramentas.
 
 ## Como escapar do cemitério de PoCs.
 
@@ -82,7 +82,7 @@ O que custa, o que dá errado e o que funciona em arquiteturas agenticas, com da
 
 Converse com nossa equipe de arquitetura para validar o nível de maturidade dos seus sistemas para agentes de produção.
 
-Laboratório de engenharia com mais de cinco anos implementando produtos de IA e arquiteturas agenticas resilientes em produção.
+Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

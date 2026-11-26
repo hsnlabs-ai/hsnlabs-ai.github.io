@@ -39,7 +39,7 @@ Open MIT architecture framework for structuring and certifying enterprise agenti
 
 ## Ecosystem & Platform Alliances
 - LangChain & LangGraph Architecture: https://hsnlabs.ai/langchain/ | https://hsnlabs.ai/en/langchain/
-Independent Agentic AI architecture with LangChain and LangGraph in production since 2022, featuring stateful StateGraph orchestration, LangSmith evaluation suites, and sovereign VPC runtimes.
+Independent Agentic AI architecture with LangChain and LangGraph in production since 2023, featuring stateful StateGraph orchestration, LangSmith evaluation suites, and sovereign VPC runtimes.
 - Snowflake AI Data Cloud Architecture: https://hsnlabs.ai/snowflake/ | https://hsnlabs.ai/en/snowflake/
 Operationalizing deterministic LangGraph state machines and executable business ontologies directly over the Snowflake AI Data Cloud with zero-copy governance and row-level security.
 - Braintrust Evals & CI/CD: https://hsnlabs.ai/braintrust/ | https://hsnlabs.ai/en/braintrust/
@@ -144,7 +144,7 @@ O que custa, o que dá errado e o que funciona em arquiteturas agenticas, com da
 
 Converse com nossa equipe de arquitetura para validar a prontidão dos seus sistemas para agentes de produção.
 
-Laboratório de engenharia com mais de cinco anos implementando produtos de IA e arquiteturas agenticas resilientes em produção.
+Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
@@ -260,7 +260,7 @@ Real inference economics, failure post-mortems, and governance specs, backed by 
 
 Talk to our architecture team to see if your systems are ready for production deep agents.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
@@ -332,7 +332,7 @@ Credenciais de homologação ou réplicas de leitura liberadas antes do primeiro
 
 Envie seus dados para solicitar uma chamada técnica. Analisamos seus sistemas e confirmamos os detalhes de qualificação em até 24 horas.
 
-Laboratório de engenharia com mais de cinco anos implementando produtos de IA e arquiteturas agenticas resilientes em produção.
+Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
@@ -404,7 +404,7 @@ Staging credentials or read replicas ready before day one. No massive data lakes
 
 Submit your information to request a technical intake call. We review your systems and confirm qualification details within 24 hours.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
@@ -454,7 +454,7 @@ Um assento executivo dedicado para founders e C-levels estruturarem times, desen
 
 ## Hugo Nascimento.
 
-Empresário, consultor e diretor de tecnologia e produto atuando como CPTO, Hugo Nascimento é pioneiro na implementação de sistemas agenticos em produção para grandes contas e referência na aplicação dessas arquiteturas desde 2022.
+Empresário, consultor e diretor de tecnologia e produto atuando como CPTO, Hugo Nascimento é pioneiro na implementação de sistemas agenticos em produção para grandes contas e referência na aplicação dessas arquiteturas desde 2023.
 
 Especialista com experiência prática em produção com LangChain e LangGraph, atua diretamente no conselho de empresas em crescimento e grandes operações para traduzir a disrupção da IA em decisões seguras de arquitetura, formação de times e blindagem de margem.
 
@@ -462,7 +462,7 @@ Especialista com experiência prática em produção com LangChain e LangGraph, 
 
 - LangChain & LangGraph com experiência prática em produção corporativa
 
-- +5 anos implementando agentes e modelos em larga escala
+- Desde 2023 lançando agentes em produção com mais de 1 milhão de interações
 
 - Especialista em governança, limites operacionais e arquitetura híbrida
 
@@ -514,7 +514,7 @@ Vou revisar pessoalmente cada aplicação. Busco founders e executivos de empres
 
 Obrigado pelo envio. Hugo Nascimento revisará os dados da sua empresa pessoalmente e retornará pelo seu e-mail corporativo em até 48 horas.
 
-Laboratório de engenharia com mais de cinco anos implementando produtos de IA e arquiteturas agenticas resilientes em produção.
+Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
@@ -606,7 +606,7 @@ Establishing strict operational boundaries. We design escalation protocols, huma
 
 Talk to our strategy team about your AI roadmap and organizational transformation needs.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
@@ -722,7 +722,7 @@ Um roadmap corporativo ativo implantando agentes autônomos em fluxos críticos 
 
 Converse diretamente com nossa equipe de engenharia para revisar sistemas, avaliar restrições de perímetro e agendar a implantação.
 
-Laboratório de engenharia com mais de cinco anos implementando produtos de IA e arquiteturas agenticas resilientes em produção.
+Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
@@ -838,7 +838,7 @@ An active enterprise roadmap deploying autonomous agents on core company workflo
 
 Talk directly with our engineering team to review systems, evaluate perimeter constraints, and schedule deployment.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
@@ -871,20 +871,20 @@ We use cookies to analyze telemetry and evaluate system performance under LGPD a
 # SECTION: LangChain & LangGraph (PT-BR) (langchain/index.md)
 
 ---
-title: "LangChain & LangGraph · Em Produção desde 2022 · hsnlabs"
-description: "Arquitetura independente de Agentic AI com LangChain & LangGraph desde 2022. Desenhamos máquinas de estado determinísticas e suítes LangSmith para sistemas de missão crítica."
+title: "LangChain & LangGraph · Em Produção desde 2023 · hsnlabs"
+description: "Arquitetura independente de Agentic AI com LangChain & LangGraph desde 2023. Desenhamos máquinas de estado determinísticas e suítes LangSmith para sistemas de missão crítica."
 url: "https://hsnlabs.ai/langchain/"
 locale: "pt-BR"
 updatedAt: "2026-10-18T12:28:14Z"
 ---
 
-# LangChain & LangGraph · Em Produção desde 2022 · hsnlabs
+# LangChain & LangGraph · Em Produção desde 2023 · hsnlabs
 
-> Arquitetura independente de Agentic AI com LangChain & LangGraph desde 2022. Desenhamos máquinas de estado determinísticas e suítes LangSmith para sistemas de missão crítica.
+> Arquitetura independente de Agentic AI com LangChain & LangGraph desde 2023. Desenhamos máquinas de estado determinísticas e suítes LangSmith para sistemas de missão crítica.
 
 # LangChain & LangGraph Do modelo de linguagem à inteligência real.
 
-Construindo sistemas de agentes de missão crítica em produção desde 2022. Conectamos modelos aos seus dados e ferramentas corporativas com controle determinístico de execução.
+Construindo sistemas de agentes de missão crítica em produção desde 2023. Conectamos modelos aos seus dados e ferramentas corporativas com controle determinístico de execução.
 
 ## Os benefícios da LangChain
 
@@ -938,7 +938,7 @@ Sem apresentações teóricas de slides, entregamos software funcional com códi
 
 Trabalhamos diretamente com CTOs, VPs de Engenharia e equipes de produto para auditar fluxos existentes, eliminar pontos de falha e colocar agentes em operação sobre sistemas corporativos legados.
 
-Laboratório de engenharia com mais de cinco anos implementando produtos de IA e arquiteturas agenticas resilientes em produção.
+Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
@@ -969,20 +969,20 @@ Notas de campo de arquitetura e playbooks no seu e-mail corporativo.
 # SECTION: LangChain & LangGraph (EN) (en/langchain/index.md)
 
 ---
-title: "LangChain & LangGraph · In Production Since 2022 · hsnlabs"
-description: "Independent Agentic AI architecture with LangChain & LangGraph since 2022. Architecting deterministic state machines and LangSmith observability for mission-critical systems."
+title: "LangChain & LangGraph · In Production Since 2023 · hsnlabs"
+description: "Independent Agentic AI architecture with LangChain & LangGraph since 2023. Architecting deterministic state machines and LangSmith observability for mission-critical systems."
 url: "https://hsnlabs.ai/en/langchain/"
 locale: "en"
 updatedAt: "2026-10-18T12:28:14Z"
 ---
 
-# LangChain & LangGraph · In Production Since 2022 · hsnlabs
+# LangChain & LangGraph · In Production Since 2023 · hsnlabs
 
-> Independent Agentic AI architecture with LangChain & LangGraph since 2022. Architecting deterministic state machines and LangSmith observability for mission-critical systems.
+> Independent Agentic AI architecture with LangChain & LangGraph since 2023. Architecting deterministic state machines and LangSmith observability for mission-critical systems.
 
 # LangChain & LangGraph From language model to real intelligence.
 
-Building mission-critical agent applications in production since 2022. Connecting frontier models to your enterprise data and tools with deterministic execution control.
+Building mission-critical agent applications in production since 2023. Connecting frontier models to your enterprise data and tools with deterministic execution control.
 
 ## The benefits of LangChain
 
@@ -1036,7 +1036,7 @@ No theoretical slide decks. We deliver working software and audited code that yo
 
 We advise CTOs, VPs of Engineering, and technical leaders on designing, auditing, and hardening agent architectures. From initial feasibility audits to complete code handover to your internal team, we deliver deterministic software that you fully own.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
@@ -1134,7 +1134,7 @@ Sem apresentações teóricas de slides, entregamos software funcional com códi
 
 Trabalhamos diretamente com CTOs, VPs de Engenharia e equipes de produto para auditar fluxos existentes, eliminar pontos de falha e colocar agentes em operação sobre sistemas corporativos legados.
 
-Laboratório de engenharia com mais de cinco anos implementando produtos de IA e arquiteturas agenticas resilientes em produção.
+Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
@@ -1232,7 +1232,7 @@ No theoretical slide decks. We deliver working software and audited code that yo
 
 We advise CTOs, VPs of Engineering, and technical leaders on designing, auditing, and hardening agent architectures. From initial feasibility audits to complete code handover to your internal team, we deliver deterministic software that you fully own.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
@@ -1330,7 +1330,7 @@ Sem apresentações teóricas de slides, entregamos software funcional com códi
 
 Trabalhamos diretamente com CTOs, VPs de Engenharia e equipes de produto para auditar fluxos existentes, eliminar pontos de falha e colocar agentes em operação sobre sistemas corporativos legados.
 
-Laboratório de engenharia com mais de cinco anos implementando produtos de IA e arquiteturas agenticas resilientes em produção.
+Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
@@ -1428,7 +1428,7 @@ No theoretical slide decks. We deliver working software and audited code that yo
 
 We advise CTOs, VPs of Engineering, and technical leaders on designing, auditing, and hardening agent architectures. From initial feasibility audits to complete code handover to your internal team, we deliver deterministic software that you fully own.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
@@ -1494,7 +1494,7 @@ O agente nunca executa consultas livres no banco bruto. Ele interage exclusivame
 
 Substitui promessas vagas de ganho de tempo pela conta auditável de horas operacionais somadas a licenças legadas, firmando um contrato objetivo de desempenho no quinto dia para destravar a entrada em produção.
 
-Laboratório de engenharia com mais de cinco anos implementando produtos de IA e arquiteturas agenticas resilientes em produção.
+Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
@@ -1559,7 +1559,7 @@ The agent never runs raw SQL against production databases. It interacts exclusiv
 
 Replaces vague productivity promises with auditable Dual Bleed math across operational hours and idle software licenses, establishing an objective Day-5 acceptance gate to unlock production rollout.
 
-An engineering lab with over five years of shipping AI products and resilient agent architectures in production.
+Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

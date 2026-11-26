@@ -3,7 +3,7 @@ title: "Agent Analyzer · Mapeador Topológico e Engenharia Reversa LangGraph ·
 description: "Mapeador topológico em caixa-preta via sonda única para reconstrução de máquinas de estado LangGraph StateGraph no WhatsApp pela hsnlabs."
 url: "https://hsnlabs.ai/produtos/agent-analyzer/"
 locale: "pt-BR"
-updatedAt: "2026-11-14T13:04:38Z"
+updatedAt: "2026-11-26T14:30:26Z"
 ---
 
 # Agent Analyzer · Mapeador Topológico e Engenharia Reversa LangGraph · hsnlabs
@@ -98,7 +98,7 @@ Extração estruturada de assistentes legados sem documentação técnica com ex
 
 Todo o código, incluindo o servidor em FastAPI, banco SQLite WAL em cinco tabelas, executor do protocolo de seis ondas, estúdio em React 19 e os quatro exportadores determinísticos, está disponível sob a licença MIT no GitHub.
 
-Laboratório de engenharia com mais de cinco anos implementando produtos de IA e arquiteturas agenticas resilientes em produção.
+Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
