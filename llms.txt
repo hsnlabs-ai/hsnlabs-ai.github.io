@@ -9,6 +9,8 @@
 - [Markdown Mirror (EN)](https://hsnlabs.ai/en/index.md): Machine-readable Markdown overview in English.
 
 ## Entry Engagement: Agentic Bootcamp™
+- [Free Agentic AI Assessment (PT-BR)](https://hsnlabs.ai/assessment/): Diagnóstico técnico gratuito em 48 horas úteis como etapa prévia de qualificação para o Agentic Bootcamp™.
+- [Free Agentic AI Assessment (EN)](https://hsnlabs.ai/en/assessment/): Free 48-hour technical readiness diagnosis as preparation step before the Agentic Bootcamp™.
 - [Agentic Bootcamp™ (PT-BR)](https://hsnlabs.ai/bootcamp/): Validamos a arquitetura nos seus sistemas e entregamos o Business Case antes de escalar, com US$ 5.000 em créditos de nuvem, tokens de IA e ferramentas.
 - [Agentic Bootcamp™ (EN)](https://hsnlabs.ai/en/bootcamp/): We embed senior engineering leadership inside your operation to validate data access, map executable business ontologies, deploy a sandbox prototype on LangGraph, and deliver an audited production Business Case.
 - [Bootcamp Markdown Mirror (PT-BR)](https://hsnlabs.ai/bootcamp/index.md): Machine-readable specification of the Agentic Bootcamp in Portuguese.

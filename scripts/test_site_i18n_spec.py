@@ -8,6 +8,7 @@ SITE_DIR = Path("/Users/hugosoares/site_hsn_labs")
 PAGES = [
     {"id": "home", "pt": SITE_DIR / "index.html", "en": SITE_DIR / "en" / "index.html", "path_pt": "/", "path_en": "/en/"},
     {"id": "bootcamp", "pt": SITE_DIR / "bootcamp" / "index.html", "en": SITE_DIR / "en" / "bootcamp" / "index.html", "path_pt": "/bootcamp/", "path_en": "/en/bootcamp/"},
+    {"id": "assessment", "pt": SITE_DIR / "assessment" / "index.html", "en": SITE_DIR / "en" / "assessment" / "index.html", "path_pt": "/assessment/", "path_en": "/en/assessment/"},
     {"id": "advisory", "pt": SITE_DIR / "advisory" / "index.html", "en": SITE_DIR / "en" / "advisory" / "index.html", "path_pt": "/advisory/", "path_en": "/en/advisory/"},
     {"id": "portfolio", "pt": SITE_DIR / "portfolio" / "index.html", "en": SITE_DIR / "en" / "portfolio" / "index.html", "path_pt": "/portfolio/", "path_en": "/en/portfolio/"},
     {"id": "agents_swarm", "pt": SITE_DIR / "produtos" / "agents-swarm" / "index.html", "en": SITE_DIR / "en" / "products" / "agents-swarm" / "index.html", "path_pt": "/produtos/agents-swarm/", "path_en": "/en/products/agents-swarm/"},
@@ -239,6 +240,7 @@ def test_gate_s9_footer_consistency():
     en_pages = [
         SITE_DIR / "en" / "index.html",
         SITE_DIR / "en" / "bootcamp" / "index.html",
+        SITE_DIR / "en" / "assessment" / "index.html",
         SITE_DIR / "en" / "advisory" / "index.html",
         SITE_DIR / "en" / "portfolio" / "index.html",
         SITE_DIR / "en" / "products" / "agents-swarm" / "index.html",
@@ -260,6 +262,7 @@ def test_gate_s9_footer_consistency():
     pt_pages = [
         SITE_DIR / "index.html",
         SITE_DIR / "bootcamp" / "index.html",
+        SITE_DIR / "assessment" / "index.html",
         SITE_DIR / "advisory" / "index.html",
         SITE_DIR / "portfolio" / "index.html",
         SITE_DIR / "produtos" / "agents-swarm" / "index.html",

@@ -17,6 +17,7 @@ FOOTER_PT = (SITE_DIR / "components" / "footer_pt.html").read_text(encoding="utf
 EN_PAGES = [
     SITE_DIR / "en" / "index.html",
     SITE_DIR / "en" / "bootcamp" / "index.html",
+    SITE_DIR / "en" / "assessment" / "index.html",
     SITE_DIR / "en" / "advisory" / "index.html",
     SITE_DIR / "en" / "portfolio" / "index.html",
     SITE_DIR / "en" / "products" / "agents-swarm" / "index.html",
@@ -38,6 +39,7 @@ EN_PAGES = [
 PT_PAGES = [
     SITE_DIR / "index.html",
     SITE_DIR / "bootcamp" / "index.html",
+    SITE_DIR / "assessment" / "index.html",
     SITE_DIR / "advisory" / "index.html",
     SITE_DIR / "portfolio" / "index.html",
     SITE_DIR / "produtos" / "agents-swarm" / "index.html",

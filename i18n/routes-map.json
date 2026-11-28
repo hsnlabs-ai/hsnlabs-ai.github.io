@@ -19,6 +19,15 @@
       "description_pt": "Alocamos Engenheiros Forward Deployed seniores junto à sua equipe para construir agentes de IA que operam em produção. Cem por cento creditado para o contrato de implantação em contas qualificadas."
     },
     {
+      "id": "site_assessment",
+      "en_path": "/en/assessment/",
+      "pt_path": "/assessment/",
+      "title_en": "Free Agentic AI Assessment · hsnlabs",
+      "title_pt": "Assessment Gratuito de Agentic AI · hsnlabs",
+      "description_en": "We evaluate your legacy systems, business rules, and AI agent security within 48 business hours. Free and non-binding preparation step before the Agentic Bootcamp™.",
+      "description_pt": "Avaliamos seus sistemas legados, regras de negócio e segurança para agentes de IA em até 48 horas úteis. Sem custo e sem compromisso, como etapa preparatória antes do Agentic Bootcamp™."
+    },
+    {
       "id": "site_advisory",
       "en_path": "/en/advisory/",
       "pt_path": "/advisory/",
