@@ -62,12 +62,12 @@
       --gradient-lavender: rgba(200, 184, 224, 0.18);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
-    html { scroll-behavior: smooth; overflow-x: hidden; width: 100%; }
+    html { scroll-behavior: smooth; overflow-x: clip; width: 100%; }
     body {
       background-color: var(--canvas); color: var(--body);
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       min-height: 100vh; line-height: 1.6; letter-spacing: 0.16px;
-      overflow-x: hidden; width: 100%; max-width: 100vw; position: relative;
+      overflow-x: clip; width: 100%; max-width: 100vw; position: relative;
     }
     .atmosphere-bg {
       position: absolute; top: 0; left: 0; right: 0; width: 100%; max-width: 100%;
@@ -661,15 +661,38 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
         });
         data._subject = 'Novo Assessment Gratuito hsnlabs: ' + (data.company || data.name || 'Site');
         data._captcha = 'false';
-        fetch('https://formsubmit.co/ajax/35dfb0126e4a367c94779f22869251db', {
-          method: 'POST',
-          headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
-          body: JSON.stringify(data)
-        }).finally(function() {
+        var done = false;
+        var backupSent = false;
+        function sendBackup() {
+          if (backupSent) return;
+          backupSent = true;
+          var fd = new FormData();
+          Object.keys(data).forEach(function(k) { fd.append(k, data[k]); });
+          fetch('https://formsubmit.co/35dfb0126e4a367c94779f22869251db', {
+            method: 'POST', mode: 'no-cors', keepalive: true, body: fd
+          }).catch(function() {});
+        }
+        function completeUI() {
+          if (done) return;
+          done = true;
           if (typeof gtag === 'function') gtag('event', 'generate_lead', { event_category: 'assessment', event_label: data.format || 'form' });
           if (typeof fbq === 'function') fbq('track', 'Lead', { content_name: 'Assessment Gratuito Agentic AI' });
           form.style.display = 'none';
           okBox.style.display = 'block';
+        }
+        var timer = setTimeout(function() { sendBackup(); completeUI(); }, 2200);
+        fetch('https://formsubmit.co/ajax/35dfb0126e4a367c94779f22869251db', {
+          method: 'POST',
+          keepalive: true,
+          headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+          body: JSON.stringify(data)
+        }).then(function(res) {
+          if (!res || !res.ok) sendBackup();
+        }).catch(function() {
+          sendBackup();
+        }).finally(function() {
+          clearTimeout(timer);
+          completeUI();
         });
       });
     })();
