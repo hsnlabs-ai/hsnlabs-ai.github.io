@@ -3,7 +3,7 @@ title: "Agents Swarm · Governança de Superfície para Agentic AI · hsnlabs"
 description: "Governança de superfície para agentes de IA expostos ao cliente no WhatsApp e na Web, com auditoria caixa-preta, índice de 342 canais brasileiros e trilha de responsabilidade por CPF."
 url: "https://hsnlabs.ai/agents-swarm/"
 locale: "pt-BR"
-updatedAt: "2026-12-01T18:41:55Z"
+updatedAt: "2026-12-01T18:47:41Z"
 ---
 
 # Agents Swarm · Governança de Superfície para Agentic AI · hsnlabs
