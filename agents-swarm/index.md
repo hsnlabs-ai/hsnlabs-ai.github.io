@@ -3,7 +3,7 @@ title: "Agents Swarm · Governança de Superfície para Agentic AI · hsnlabs"
 description: "Governança de superfície para agentes de IA expostos ao cliente no WhatsApp e na Web, com auditoria caixa-preta, índice de 342 canais brasileiros e trilha de responsabilidade por CPF."
 url: "https://hsnlabs.ai/agents-swarm/"
 locale: "pt-BR"
-updatedAt: "2026-12-01T18:58:04Z"
+updatedAt: "2026-12-01T19:10:46Z"
 ---
 
 # Agents Swarm · Governança de Superfície para Agentic AI · hsnlabs
@@ -68,7 +68,7 @@ Canal com 9M de conversas e R$ 100M em vendas. O diagnóstico gerou 20 mil impre
 
 342 agentes mapeados em 9 verticais provam mercado endereçável nacional rumo a milhares de operações expostas na ponta.
 
-Telefones E.164 e payloads de teste ficam ocultos. Os 20 homologados mostram função do agente, arquitetura inferida e exposição na borda. Apenas a Lu do Magalu detalha falhas públicas; relatórios aprofundados das outras empresas exigem autorização formal.
+O Top 10 exibe números aproximados de usuários em unidades de milhares apurados em notícias e comunicados oficiais de cada empresa. Telefones E.164 e payloads de teste ficam ocultos. Apenas a Lu do Magalu detalha falhas públicas; relatórios aprofundados das demais marcas exigem autorização formal.
 
 ## Responsabilidade nominal por CPF
 

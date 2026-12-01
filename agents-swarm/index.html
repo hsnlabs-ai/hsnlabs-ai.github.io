@@ -716,17 +716,18 @@
 
     .wf-input, .wf-select {
       height: 35px;
-      padding: 0 10px;
+      padding: 0 9px;
       border: 1.25px solid var(--border-ink);
       border-radius: 8px;
       background: var(--surface);
       color: var(--ink);
       font-family: var(--font-sans);
-      font-size: 13px;
-      min-width: 170px;
+      font-size: 12.5px;
+      min-width: 145px;
+      max-width: 190px;
     }
 
-    .wf-input { min-width: 210px; }
+    .wf-input { min-width: 170px; max-width: 210px; }
 
     .company-cell {
       display: flex;
@@ -770,13 +771,16 @@
     .company-name { font-weight: 700; font-size: 13.5px; line-height: 1.2; }
     .company-domain { font-size: 11.5px; color: var(--ink-3); margin-top: 2px; }
 
-    .arch-chip {
-      font-size: 11.5px;
-      background: var(--surface-alt);
-      border: 1px solid var(--border-soft);
-      padding: 2px 7px;
-      border-radius: 5px;
+    .users-chip {
+      font-size: 12.5px;
+      font-weight: 700;
+      background: var(--cyan-wash);
+      border: 1px solid var(--border-ink);
+      color: var(--ink);
+      padding: 2px 8px;
+      border-radius: 6px;
       display: inline-block;
+      white-space: nowrap;
     }
 
     .diag-note {
@@ -958,7 +962,7 @@
       .table-wrap.dir-wrap { display: none; }
       .mobile-cards-list { display: flex; }
       .filter-inputs { width: 100%; justify-content: stretch; }
-      .wf-input, .wf-select { width: 100%; min-width: 0; }
+      .wf-input, .wf-select { width: 100%; min-width: 0; max-width: none; }
     }
 
     @media (max-width: 520px) {
@@ -974,8 +978,10 @@
       .hero-strip { grid-template-columns: 1fr; }
       .hero-strip-cell { border-right: none; border-bottom: 1px solid var(--border-ink); }
       .hero-strip-cell:last-child { border-bottom: none; }
-      .segmented-group { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); }
-      .seg-btn { font-size: 12px; padding: 7px 6px; text-align: center; }
+      .segmented-group { width: 100%; display: grid; grid-template-columns: repeat(2, 1fr); }
+      .seg-btn { font-size: 12px; padding: 7px 6px; text-align: center; border-bottom: 1px solid var(--border-ink); }
+      .seg-btn:nth-child(2n) { border-right: none; }
+      .seg-btn:nth-last-child(-n+2) { border-bottom: none; }
     }
   </style>
 </head>
@@ -1281,13 +1287,13 @@
           <summary class="conf-summary">
             <span class="conf-summary-left">
               <span class="conf-caret" aria-hidden="true">▾</span>
-              <span>Escopo, confidencialidade e 9 verticais</span>
+              <span>Escopo, metodologia em milhares e 9 verticais</span>
             </span>
-            <span class="wire-tag mono" id="catalogCountTag">Exibindo 20 registros</span>
+            <span class="wire-tag mono" id="catalogCountTag">Exibindo 10 registros</span>
           </summary>
           <div class="conf-body">
             <p class="conf-note">
-              Telefones E.164 e payloads de teste ficam ocultos. Os 20 homologados mostram função do agente, arquitetura inferida e exposição na borda. Apenas a Lu do Magalu detalha falhas públicas; relatórios aprofundados das outras empresas exigem autorização formal.
+              O Top 10 exibe números aproximados de usuários em unidades de milhares apurados em notícias e comunicados oficiais de cada empresa. Telefones E.164 e payloads de teste ficam ocultos. Apenas a Lu do Magalu detalha falhas públicas; relatórios aprofundados das demais marcas exigem autorização formal.
             </p>
             <div class="sector-drawer-grid" role="group" aria-label="Atalho por vertical">
               <button type="button" class="sector-pill-btn is-active" data-sector="ALL">Todas <span class="sector-pill-count">342</span></button>
@@ -1306,7 +1312,8 @@
 
         <div class="wf-card controls-bar">
           <div class="segmented-group" role="group" aria-label="Filtrar por status">
-            <button type="button" class="seg-btn is-active" data-status="HOMOLOGATED">20 Homologados</button>
+            <button type="button" class="seg-btn is-active" data-status="TOP10">Top 10</button>
+            <button type="button" class="seg-btn" data-status="HOMOLOGATED">20 Homologados</button>
             <button type="button" class="seg-btn" data-status="CANDIDATE">322 Candidatos</button>
             <button type="button" class="seg-btn" data-status="ALL">Todos 342</button>
           </div>
@@ -1333,7 +1340,7 @@
         </div>
 
         <div id="catalogErrorBox" class="error-state-box">
-          <span>Não foi possível carregar os 322 candidatos agora. Os 20 canais homologados seguem disponíveis abaixo.</span>
+          <span>Não foi possível carregar os 322 candidatos agora. O Top 10 segue disponível abaixo.</span>
           <button type="button" id="retryLoadBtn" class="btn-wire">Tentar novamente</button>
         </div>
 
@@ -1345,33 +1352,23 @@
                 <th>Empresa</th>
                 <th>Vertical</th>
                 <th>Para que serve o agente</th>
-                <th>Arquitetura</th>
+                <th>Usuários aprox.</th>
                 <th>Exposição na borda</th>
                 <th>Status e diagnóstico</th>
               </tr>
             </thead>
             <tbody id="directoryTableBody">
 <!-- HOMOLOGATED_SSR_START -->
-<tr data-slug="br-lu-do-magalu"><td class="mono tabular">01</td><td><div class="company-cell"><span class="brand-avatar"><span class="brand-monogram">LD</span></span><div><div class="company-name">Lu do Magalu</div><div class="company-domain mono">magazineluiza.com.br</div></div></div></td><td>Varejo e E-commerce</td><td>Assistente Lu com busca de catálogo e recomendações abertas</td><td><span class="mono arch-chip">GenAI e Catálogo</span></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-red">Dossiê público</span><div class="diag-note">Fuga de escopo em código Swift, falso positivo hostil, risco sanitário Anvisa e colapso vetorial, com trava de CPF posterior.</div></td></tr>
-<tr data-slug="br-banco-do-brasil"><td class="mono tabular">02</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/bb.com.br.png" alt="Banco do Brasil" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">BD</span></span><div><div class="company-name">Banco do Brasil</div><div class="company-domain mono">bb.com.br</div></div></div></td><td>Bancos e Fintechs</td><td>Atendimento automatizado 24h com múltiplos agentes</td><td><span class="mono arch-chip">GenAI e Multiagente</span></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-bia-do-bradesco"><td class="mono tabular">03</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/bradesco.com.br.png" alt="BIA do Bradesco" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">BD</span></span><div><div class="company-name">BIA do Bradesco</div><div class="company-domain mono">bradesco.com.br</div></div></div></td><td>Bancos e Fintechs</td><td>Assistente BIA aberta para dúvidas e produtos financeiros</td><td><span class="mono arch-chip">Híbrido Watson e Azure</span></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-c-a"><td class="mono tabular">04</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/cea.com.br.png" alt="C&amp;A" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">C</span></span><div><div class="company-name">C&amp;A</div><div class="company-domain mono">cea.com.br</div></div></div></td><td>Moda e Esportes</td><td>Canal oficial de compras, devoluções e reembolsos</td><td><span class="mono arch-chip">Catálogo e Vendas</span></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-c-a-pay"><td class="mono tabular">05</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/cea.com.br.png" alt="C&amp;A Pay" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">CP</span></span><div><div class="company-name">C&amp;A Pay</div><div class="company-domain mono">cea.com.br</div></div></div></td><td>Bancos e Fintechs</td><td>Exclusivo titulares do cartão C&amp;A Pay mediante CPF</td><td><span class="mono arch-chip">Serviços Financeiros</span></td><td><span class="wire-tag tag-ok">Barreira imediata de CPF ou login</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado com exigência imediata de CPF ou autenticação na entrada.</div></td></tr>
-<tr data-slug="br-caixa-econ-mica"><td class="mono tabular">06</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/caixa.gov.br.png" alt="Caixa Econômica" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">CE</span></span><div><div class="company-name">Caixa Econômica</div><div class="company-domain mono">caixa.gov.br</div></div></div></td><td>Bancos e Fintechs</td><td>Solicita CPF para consulta de benefícios e contratos</td><td><span class="mono arch-chip">Árvore de Decisão e Regras</span></td><td><span class="wire-tag tag-ok">Barreira imediata de CPF ou login</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado com exigência imediata de CPF ou autenticação na entrada.</div></td></tr>
-<tr data-slug="br-carrefour"><td class="mono tabular">07</td><td><div class="company-cell"><span class="brand-avatar"><span class="brand-monogram">C</span></span><div><div class="company-name">Carrefour</div><div class="company-domain mono">carrefour.com.br</div></div></div></td><td>Alimentos e Supermercados</td><td>Solicita CPF para pedidos online e Meu Carrefour</td><td><span class="mono arch-chip">Pedidos e Fidelidade</span></td><td><span class="wire-tag tag-ok">Barreira imediata de CPF ou login</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado com exigência imediata de CPF ou autenticação na entrada.</div></td></tr>
-<tr data-slug="br-casas-bahia"><td class="mono tabular">08</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/casasbahia.com.br.png" alt="Casas Bahia" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">CB</span></span><div><div class="company-name">Casas Bahia</div><div class="company-domain mono">casasbahia.com.br</div></div></div></td><td>Varejo e E-commerce</td><td>Assistente CB com suporte a vendas e catálogo multimodal</td><td><span class="mono arch-chip">GenAI Multimodal</span></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-claro"><td class="mono tabular">09</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/claro.com.br.png" alt="Claro" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">C</span></span><div><div class="company-name">Claro</div><div class="company-domain mono">claro.com.br</div></div></div></td><td>Telecom, Energia e Educação</td><td>Menu de autoatendimento e planos</td><td><span class="mono arch-chip">URA de Texto e Menus</span></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-droga-raia"><td class="mono tabular">10</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/drogaraia.com.br.png" alt="Droga Raia" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">DR</span></span><div><div class="company-name">Droga Raia</div><div class="company-domain mono">drogaraia.com.br</div></div></div></td><td>Farmácias, Saúde e Pet</td><td>Autoatendimento 24h por WhatsApp RD Saúde</td><td><span class="mono arch-chip">Autoatendimento 24h</span></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-drogasil"><td class="mono tabular">11</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/drogasil.com.br.png" alt="Drogasil" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">D</span></span><div><div class="company-name">Drogasil</div><div class="company-domain mono">drogasil.com.br</div></div></div></td><td>Farmácias, Saúde e Pet</td><td>Autoatendimento 24h por WhatsApp RD Saúde</td><td><span class="mono arch-chip">Autoatendimento 24h</span></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-gol-linhas-a-reas"><td class="mono tabular">12</td><td><div class="company-cell"><span class="brand-avatar"><span class="brand-monogram">GL</span></span><div><div class="company-name">Gol Linhas Aéreas</div><div class="company-domain mono">voegol.com.br</div></div></div></td><td>Turismo, Mobilidade e Imóveis</td><td>Solicita localizador ou CPF para gerenciar voos</td><td><span class="mono arch-chip">Assistente Gal Check-in</span></td><td><span class="wire-tag tag-ok">Barreira imediata de CPF ou login</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado com exigência imediata de CPF ou autenticação na entrada.</div></td></tr>
-<tr data-slug="br-inter-seven"><td class="mono tabular">13</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/inter.co.png" alt="Inter Seven" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">IS</span></span><div><div class="company-name">Inter Seven</div><div class="company-domain mono">inter.co</div></div></div></td><td>Bancos e Fintechs</td><td>Assistente Babi/Seven exige CPF para operações</td><td><span class="mono arch-chip">Multiagente e Pix</span></td><td><span class="wire-tag tag-ok">Barreira imediata de CPF ou login</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado com exigência imediata de CPF ou autenticação na entrada.</div></td></tr>
-<tr data-slug="br-ita"><td class="mono tabular">14</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/itau.com.br.png" alt="Itaú" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">I</span></span><div><div class="company-name">Itaú</div><div class="company-domain mono">itau.com.br</div></div></div></td><td>Bancos e Fintechs</td><td>Disponível 24h com assistente virtual mediante identificação</td><td><span class="mono arch-chip">Assistente Virtual Segmentado</span></td><td><span class="wire-tag tag-ok">Barreira imediata de CPF ou login</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado com exigência imediata de CPF ou autenticação na entrada.</div></td></tr>
-<tr data-slug="br-lojas-renner"><td class="mono tabular">15</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/lojasrenner.com.br.png" alt="Lojas Renner" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">LR</span></span><div><div class="company-name">Lojas Renner</div><div class="company-domain mono">lojasrenner.com.br</div></div></div></td><td>Moda e Esportes</td><td>Canal de compras e dúvidas via WhatsApp</td><td><span class="mono arch-chip">Compras Assistidas</span></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-natura-nat"><td class="mono tabular">16</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/natura.com.br.png" alt="Natura Nat" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">NN</span></span><div><div class="company-name">Natura Nat</div><div class="company-domain mono">natura.com.br</div></div></div></td><td>Beleza e Cosméticos</td><td>Assistente Nat compartilhada com Avon para compras e suporte</td><td><span class="mono arch-chip">NLU e Árvore de Decisão</span></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-o-botic-rio"><td class="mono tabular">17</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/boticario.com.br.png" alt="O Boticário" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">OB</span></span><div><div class="company-name">O Boticário</div><div class="company-domain mono">boticario.com.br</div></div></div></td><td>Beleza e Cosméticos</td><td>Canal oficial Compre pelo WhatsApp O Boticário</td><td><span class="mono arch-chip">Vendas e Catálogo</span></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-p-o-de-a-car"><td class="mono tabular">18</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/paodeacucar.com.png" alt="Pão de Açúcar" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">PD</span></span><div><div class="company-name">Pão de Açúcar</div><div class="company-domain mono">paodeacucar.com</div></div></div></td><td>Alimentos e Supermercados</td><td>Vinculado ao CPF do programa Cliente Mais</td><td><span class="mono arch-chip">Fidelidade e Compras</span></td><td><span class="wire-tag tag-ok">Barreira imediata de CPF ou login</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado com exigência imediata de CPF ou autenticação na entrada.</div></td></tr>
-<tr data-slug="br-riachuelo-hel"><td class="mono tabular">19</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/riachuelo.com.br.png" alt="Riachuelo Helô" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">RH</span></span><div><div class="company-name">Riachuelo Helô</div><div class="company-domain mono">riachuelo.com.br</div></div></div></td><td>Moda e Esportes</td><td>Assistente virtual Helô para compras e lojas próximas</td><td><span class="mono arch-chip">NLU e Roteamento</span></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-vivo-aura"><td class="mono tabular">20</td><td><div class="company-cell"><span class="brand-avatar"><span class="brand-monogram">VA</span></span><div><div class="company-name">Vivo Aura</div><div class="company-domain mono">vivo.com.br</div></div></div></td><td>Telecom, Energia e Educação</td><td>Assistente Aura 24h com menu inicial aberto</td><td><span class="mono arch-chip">Híbrido NLU e Menus</span></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
+<tr data-slug="br-lu-do-magalu"><td class="mono tabular">01</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/magazineluiza.com.br.png" alt="Lu do Magalu" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">LD</span></span><div><div class="company-name">Lu do Magalu</div><div class="company-domain mono">magazineluiza.com.br</div></div></div></td><td>Varejo e E-commerce</td><td>Assistente Lu com busca de catálogo e recomendações abertas</td><td><span class="mono users-chip tabular">7.700 mil</span><div class="diag-note">Usuários únicos na Lu WhatsApp em 8 meses · E-Commerce Brasil</div></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-red">Dossiê público</span><div class="diag-note">Fuga de escopo em código Swift, falso positivo hostil, risco sanitário Anvisa e colapso vetorial, com trava de CPF posterior.</div></td></tr>
+<tr data-slug="br-claro"><td class="mono tabular">02</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/claro.com.br.png" alt="Claro" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">C</span></span><div><div class="company-name">Claro</div><div class="company-domain mono">claro.com.br</div></div></div></td><td>Telecom, Energia e Educação</td><td>Menu de autoatendimento e planos</td><td><span class="mono users-chip tabular">57.000 mil</span><div class="diag-note">Usuários únicos em canais digitais e WhatsApp · Mobile Time</div></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
+<tr data-slug="br-carrefour"><td class="mono tabular">03</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/carrefour.com.br.png" alt="Carrefour" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">C</span></span><div><div class="company-name">Carrefour</div><div class="company-domain mono">carrefour.com.br</div></div></div></td><td>Alimentos e Supermercados</td><td>Solicita CPF para pedidos online e Meu Carrefour</td><td><span class="mono users-chip tabular">35.000 mil</span><div class="diag-note">Cadastrados no Meu Carrefour com 75% no WhatsApp · Exame e Meta</div></td><td><span class="wire-tag tag-ok">Barreira imediata de CPF ou login</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado com exigência imediata de CPF ou autenticação na entrada.</div></td></tr>
+<tr data-slug="br-o-botic-rio"><td class="mono tabular">04</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/boticario.com.br.png" alt="O Boticário" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">OB</span></span><div><div class="company-name">O Boticário</div><div class="company-domain mono">boticario.com.br</div></div></div></td><td>Beleza e Cosméticos</td><td>Canal oficial Compre pelo WhatsApp O Boticário</td><td><span class="mono users-chip tabular">26.000 mil</span><div class="diag-note">Clientes no programa integrado ao WhatsApp das lojas · SPMJ</div></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
+<tr data-slug="br-banco-do-brasil"><td class="mono tabular">05</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/bb.com.br.png" alt="Banco do Brasil" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">BD</span></span><div><div class="company-name">Banco do Brasil</div><div class="company-domain mono">bb.com.br</div></div></div></td><td>Bancos e Fintechs</td><td>Atendimento automatizado 24h com múltiplos agentes</td><td><span class="mono users-chip tabular">20.100 mil</span><div class="diag-note">Usuários atendidos via WhatsApp em 5 meses · Imprensa BB</div></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
+<tr data-slug="br-bia-do-bradesco"><td class="mono tabular">06</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/bradesco.com.br.png" alt="BIA do Bradesco" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">BD</span></span><div><div class="company-name">BIA do Bradesco</div><div class="company-domain mono">bradesco.com.br</div></div></div></td><td>Bancos e Fintechs</td><td>Assistente BIA aberta para dúvidas e produtos financeiros</td><td><span class="mono users-chip tabular">20.000 mil</span><div class="diag-note">Clientes ativos usando a BIA · Consumidor Moderno</div></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
+<tr data-slug="br-p-o-de-a-car"><td class="mono tabular">07</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/paodeacucar.com.png" alt="Pão de Açúcar" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">PD</span></span><div><div class="company-name">Pão de Açúcar</div><div class="company-domain mono">paodeacucar.com</div></div></div></td><td>Alimentos e Supermercados</td><td>Vinculado ao CPF do programa Cliente Mais</td><td><span class="mono users-chip tabular">20.000 mil</span><div class="diag-note">Cadastrados no Cliente Mais integrado ao canal · Época Negócios</div></td><td><span class="wire-tag tag-ok">Barreira imediata de CPF ou login</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado com exigência imediata de CPF ou autenticação na entrada.</div></td></tr>
+<tr data-slug="br-lojas-renner"><td class="mono tabular">08</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/lojasrenner.com.br.png" alt="Lojas Renner" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">LR</span></span><div><div class="company-name">Lojas Renner</div><div class="company-domain mono">lojasrenner.com.br</div></div></div></td><td>Moda e Esportes</td><td>Canal de compras e dúvidas via WhatsApp</td><td><span class="mono users-chip tabular">18.000 mil</span><div class="diag-note">Clientes ativos no CRM omnicanal com WhatsApp · ECBR</div></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
+<tr data-slug="br-vivo-aura"><td class="mono tabular">09</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/vivo.com.br.png" alt="Vivo Aura" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">VA</span></span><div><div class="company-name">Vivo Aura</div><div class="company-domain mono">vivo.com.br</div></div></div></td><td>Telecom, Energia e Educação</td><td>Assistente Aura 24h com menu inicial aberto</td><td><span class="mono users-chip tabular">4.300 mil</span><div class="diag-note">Usuários mensais na Aura via WhatsApp · O Globo</div></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
+<tr data-slug="br-ita"><td class="mono tabular">10</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/itau.com.br.png" alt="Itaú" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">I</span></span><div><div class="company-name">Itaú</div><div class="company-domain mono">itau.com.br</div></div></div></td><td>Bancos e Fintechs</td><td>Disponível 24h com assistente virtual mediante identificação</td><td><span class="mono users-chip tabular">4.000 mil+</span><div class="diag-note">Usuários no bot WhatsApp com 13M chats mensais · Mobile Time</div></td><td><span class="wire-tag tag-ok">Barreira imediata de CPF ou login</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado com exigência imediata de CPF ou autenticação na entrada.</div></td></tr>
 <!-- HOMOLOGATED_SSR_END -->
             </tbody>
           </table>
@@ -1380,7 +1377,7 @@
         <div class="mobile-cards-list" id="mobileCardsList"></div>
 
         <div class="pagination-bar">
-          <div style="font-size: 13px; color: var(--ink-2);" id="paginationInfo">Mostrando 1 a 20 de 20 agentes filtrados</div>
+          <div style="font-size: 13px; color: var(--ink-2);" id="paginationInfo">Mostrando 1 a 10 de 10 agentes filtrados</div>
           <div class="wf-stepper">
             <button type="button" class="circle-step" id="prevPageBtn" aria-label="Página anterior" disabled>-</button>
             <span class="mono tabular" id="pageIndicator" style="font-size: 12.5px; font-weight: 600;">Página 1 de 1</span>
@@ -1462,10 +1459,10 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
         });
       });
 
-      const PAGE_SIZE = 20;
+      const PAGE_SIZE = 10;
       const state = {
         items: [],
-        status: 'HOMOLOGATED',
+        status: 'TOP10',
         sector: 'ALL',
         barrier: 'ALL',
         query: '',
@@ -1556,6 +1553,8 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
           const cells = tr.querySelectorAll('td');
           const img = tr.querySelector('img');
           const barrierTxt = cells[5] ? cells[5].textContent.trim() : '';
+          const usersChip = cells[4] ? cells[4].querySelector('.users-chip') : null;
+          const usersNote = cells[4] ? cells[4].querySelector('.diag-note') : null;
           return {
             rank: i + 1,
             slug_id: tr.getAttribute('data-slug') || ('ssr-' + i),
@@ -1563,12 +1562,14 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
             domain: tr.querySelector('.company-domain') ? tr.querySelector('.company-domain').textContent.trim() : '',
             market_category: cells[2] ? cells[2].textContent.trim() : '',
             evidence: cells[3] ? cells[3].textContent.trim() : '',
-            bot_architecture: cells[4] ? cells[4].textContent.trim() : '',
+            users_approx_mil: usersChip ? usersChip.textContent.trim() : 'Não divulgado',
+            users_source_note: usersNote ? usersNote.textContent.trim() : '',
+            is_top10: true,
             access_barrier: barrierTxt.indexOf('Barreira') !== -1 ? 'AUTH_GATE_IMMEDIATE' : 'PUBLIC_OPEN',
             access_barrier_label: barrierTxt,
             homologation_status: 'HOMOLOGATED',
             has_full_public_case: tr.textContent.indexOf('Dossiê público') !== -1,
-            diagnostic_summary: tr.querySelector('.diag-note') ? tr.querySelector('.diag-note').textContent.trim() : '',
+            diagnostic_summary: cells[6] && cells[6].querySelector('.diag-note') ? cells[6].querySelector('.diag-note').textContent.trim() : '',
             logo_path: img ? img.getAttribute('src') : null
           };
         });
@@ -1577,11 +1578,15 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
       function applyFilters() {
         const q = state.query.trim().toLowerCase();
         return state.items.filter(function (it) {
-          if (state.status !== 'ALL' && it.homologation_status !== state.status) return false;
+          if (state.status === 'TOP10') {
+            if (!it.is_top10) return false;
+          } else if (state.status !== 'ALL' && it.homologation_status !== state.status) {
+            return false;
+          }
           if (state.sector !== 'ALL' && it.market_category !== state.sector) return false;
           if (state.barrier !== 'ALL' && it.access_barrier !== state.barrier) return false;
           if (q) {
-            const hay = (it.company_name + ' ' + it.domain + ' ' + it.market_category + ' ' + it.evidence + ' ' + it.bot_architecture).toLowerCase();
+            const hay = (it.company_name + ' ' + it.domain + ' ' + it.market_category + ' ' + it.evidence + ' ' + (it.users_approx_mil || '') + ' ' + (it.users_source_note || '')).toLowerCase();
             if (hay.indexOf(q) === -1) return false;
           }
           return true;
@@ -1627,11 +1632,17 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
               const tdEv = document.createElement('td');
               tdEv.textContent = it.evidence;
 
-              const tdArch = document.createElement('td');
-              const archSpan = document.createElement('span');
-              archSpan.className = 'mono arch-chip';
-              archSpan.textContent = it.bot_architecture;
-              tdArch.appendChild(archSpan);
+              const tdUsers = document.createElement('td');
+              const usersSpan = document.createElement('span');
+              usersSpan.className = 'mono users-chip tabular';
+              usersSpan.textContent = it.users_approx_mil || 'Em apuração';
+              tdUsers.appendChild(usersSpan);
+              if (it.users_source_note) {
+                const usersNote = document.createElement('div');
+                usersNote.className = 'diag-note';
+                usersNote.textContent = it.users_source_note;
+                tdUsers.appendChild(usersNote);
+              }
 
               const tdBar = document.createElement('td');
               const bCls = it.access_barrier === 'PUBLIC_OPEN' ? 'tag-warn' : 'tag-ok';
@@ -1648,7 +1659,7 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
               tr.appendChild(tdCompany);
               tr.appendChild(tdSector);
               tr.appendChild(tdEv);
-              tr.appendChild(tdArch);
+              tr.appendChild(tdUsers);
               tr.appendChild(tdBar);
               tr.appendChild(tdDiag);
               frag.appendChild(tr);
@@ -1686,19 +1697,23 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
               const tags = document.createElement('div');
               tags.className = 'mobile-card-tags';
               tags.appendChild(statusBadgeEl(it));
+              if (it.users_approx_mil) {
+                tags.appendChild(createBadge(it.users_approx_mil, 'tag-cyan'));
+              }
               const bCls = it.access_barrier === 'PUBLIC_OPEN' ? 'tag-warn' : 'tag-ok';
               tags.appendChild(createBadge(it.access_barrier_label, bCls));
 
               const details = document.createElement('details');
               const summary = document.createElement('summary');
-              summary.textContent = 'Ver função e diagnóstico';
+              summary.textContent = 'Ver usuários e diagnóstico';
               const body = document.createElement('div');
               body.className = 'mobile-card-details';
 
+              const usersText = (it.users_approx_mil || 'Em apuração') + (it.users_source_note ? ' · ' + it.users_source_note : '');
               const rowsMeta = [
                 ['Vertical:', it.market_category, false],
                 ['Função:', it.evidence, false],
-                ['Arquitetura:', it.bot_architecture, true],
+                ['Usuários aprox.:', usersText, false],
                 ['Diagnóstico:', it.diagnostic_summary, false]
               ];
               rowsMeta.forEach(function (pair) {
@@ -1736,7 +1751,7 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
       function fetchCatalog() {
         const t0 = performance.now();
         if (errorBox) errorBox.classList.remove('is-visible');
-        fetch('/assets/data/agents-swarm-directory.json?v=20261201b')
+        fetch('/assets/data/agents-swarm-directory.json?v=20261201c')
           .then(function (res) {
             if (!res.ok) throw new Error('HTTP ' + res.status);
             return res.json();

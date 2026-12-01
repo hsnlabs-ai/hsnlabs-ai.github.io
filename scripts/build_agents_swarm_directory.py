@@ -43,6 +43,38 @@ ARCH_NORMALIZATION = {
     "multiagente e catálogo": "Multiagente e Catálogo",
 }
 
+TOP10_RANKING_ORDER = {
+    "Lu do Magalu": 1,
+    "Claro": 2,
+    "Carrefour": 3,
+    "O Boticário": 4,
+    "Banco do Brasil": 5,
+    "BIA do Bradesco": 6,
+    "Pão de Açúcar": 7,
+    "Lojas Renner": 8,
+    "Vivo Aura": 9,
+    "Itaú": 10,
+}
+
+USERS_MIL_DATA = {
+    "Lu do Magalu": ("7.700 mil", "Usuários únicos na Lu WhatsApp em 8 meses · E-Commerce Brasil"),
+    "Claro": ("57.000 mil", "Usuários únicos em canais digitais e WhatsApp · Mobile Time"),
+    "Carrefour": ("35.000 mil", "Cadastrados no Meu Carrefour com 75% no WhatsApp · Exame e Meta"),
+    "O Boticário": ("26.000 mil", "Clientes no programa integrado ao WhatsApp das lojas · SPMJ"),
+    "Banco do Brasil": ("20.100 mil", "Usuários atendidos via WhatsApp em 5 meses · Imprensa BB"),
+    "BIA do Bradesco": ("20.000 mil", "Clientes ativos usando a BIA · Consumidor Moderno"),
+    "Pão de Açúcar": ("20.000 mil", "Cadastrados no Cliente Mais integrado ao canal · Época Negócios"),
+    "Lojas Renner": ("18.000 mil", "Clientes ativos no CRM omnicanal com WhatsApp · ECBR"),
+    "Vivo Aura": ("4.300 mil", "Usuários mensais na Aura via WhatsApp · O Globo"),
+    "Itaú": ("4.000 mil+", "Usuários no bot WhatsApp com 13M chats mensais · Mobile Time"),
+    "Inter Seven": ("9.000 mil", "Atendimentos anuais da Babi e 5M na Seven · Mobile Time"),
+    "Natura Nat": ("1.500 mil", "Consultoras no Brasil em canais digitais e Nat · Broadcast"),
+    "Gol Linhas Aéreas": ("895 mil+", "Consultas autônomas anuais da assistente Gal · Inbenta"),
+    "Droga Raia": ("51.700 mil", "Clientes ativos no ecossistema digital RD Saúde · Balanço RD"),
+    "Drogasil": ("51.700 mil", "Clientes ativos no ecossistema digital RD Saúde · Balanço RD"),
+    "Caixa Econômica": ("150.000 mil", "Downloads acumulados no Caixa Tem com WhatsApp · Caixa"),
+}
+
 # Known SHA-256 of Google's default 16x16 globe placeholder PNG if ever returned
 GOOGLE_GENERIC_GLOBE_HASHES: set[str] = set()
 
@@ -146,12 +178,12 @@ def build_directory(fetch_logos: bool = True) -> dict:
             candidate = LOGOS_DIR / f"{safe_name}.png"
             domain_logo_map[d] = f"/assets/images/agents-swarm/logos/{safe_name}.png" if candidate.exists() else None
 
-    # Sort homologated first (Lu do Magalu #1), then candidates alphabetically
+    # Sort Top 10 verified first (1..10), then remaining homologated alphabetically, then candidates
     def sort_key(item: dict):
         is_hom = str(item.get("homologation_status") or "").upper() == "HOMOLOGATED"
         name = clean_text(item.get("company_name") or item.get("brand_name") or "")
-        is_magalu = "magalu" in name.lower()
-        return (0 if is_hom else 1, 0 if is_magalu else 1, name.lower())
+        top10_pos = TOP10_RANKING_ORDER.get(name, 999) if is_hom else 999
+        return (0 if is_hom else 1, top10_pos, name.lower())
 
     sorted_raw = sorted(raw, key=sort_key)
     used_slugs: set[str] = set()
@@ -205,6 +237,16 @@ def build_directory(fetch_logos: bool = True) -> dict:
         sector_counts[market_cat] = sector_counts.get(market_cat, 0) + 1
         arch_counts[arch] = arch_counts.get(arch, 0) + 1
         slug_id = make_clean_slug(company, domain, used_slugs)
+        is_top10 = status == "HOMOLOGATED" and company in TOP10_RANKING_ORDER
+        users_info = USERS_MIL_DATA.get(company)
+        if users_info:
+            users_approx_mil, users_source_note = users_info
+        elif status == "HOMOLOGATED":
+            users_approx_mil = "Não divulgado"
+            users_source_note = "Operação ativa sem abertura pública por canal"
+        else:
+            users_approx_mil = "Em apuração"
+            users_source_note = "Levantamento previsto após homologação"
 
         items.append({
             "rank": idx,
@@ -215,6 +257,9 @@ def build_directory(fetch_logos: bool = True) -> dict:
             "sector": sector_short,
             "market_category": market_cat,
             "bot_architecture": arch,
+            "users_approx_mil": users_approx_mil,
+            "users_source_note": users_source_note,
+            "is_top10": is_top10,
             "access_barrier": barrier,
             "access_barrier_label": barrier_label,
             "homologation_status": status,
@@ -265,14 +310,14 @@ def verify_sanitized_payload(payload: dict) -> None:
 
 
 def render_ssr_homologated_html(payload: dict) -> str:
-    homologated = [x for x in payload["items"] if x["homologation_status"] == "HOMOLOGATED"]
+    top10 = [x for x in payload["items"] if x.get("is_top10")]
     rows = []
-    for item in homologated:
+    for item in top10:
         initials = "".join([w[0] for w in item["company_name"].split()[:2]]).upper() or "AG"
         if item["logo_path"]:
             logo_html = (
                 f'<span class="brand-avatar">'
-                f'<img src="{html.escape(item["logo_path"])}" alt="{html.escape(item["company_name"])}" width="28" height="28" loading="lazy" decoding="async" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\';">'
+                f'<img src="{html.escape(item["logo_path"])}" alt="{html.escape(item["company_name"])}" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\';">'
                 f'<span class="brand-monogram" style="display:none">{html.escape(initials)}</span>'
                 f'</span>'
             )
@@ -290,7 +335,7 @@ def render_ssr_homologated_html(payload: dict) -> str:
             f'<td><div class="company-cell">{logo_html}<div><div class="company-name">{html.escape(item["company_name"])}</div><div class="company-domain mono">{html.escape(item["domain"])}</div></div></div></td>'
             f'<td>{html.escape(item["market_category"])}</td>'
             f'<td>{html.escape(item["evidence"])}</td>'
-            f'<td><span class="mono arch-chip">{html.escape(item["bot_architecture"])}</span></td>'
+            f'<td><span class="mono users-chip tabular">{html.escape(item["users_approx_mil"])}</span><div class="diag-note">{html.escape(item["users_source_note"])}</div></td>'
             f'<td><span class="wire-tag {badge_cls}">{html.escape(item["access_barrier_label"])}</span></td>'
             f'<td>{case_badge}<div class="diag-note">{html.escape(item["diagnostic_summary"])}</div></td>'
             f'</tr>'
