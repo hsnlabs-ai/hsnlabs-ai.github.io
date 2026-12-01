@@ -3,7 +3,7 @@ title: "Adoção de Agentic AI | hsnlabs"
 description: "Estruturamos e executamos o seu roadmap de agentes de IA. Implementamos agentes autônomos sobre sistemas legados, começando pelo nosso Agentic Bootcamp™ com cerca de US$ 5.000 em nuvem, tokens de IA e ferramentas."
 url: "https://hsnlabs.ai/"
 locale: "pt-BR"
-updatedAt: "2026-11-26T14:30:26Z"
+updatedAt: "2026-12-01T19:27:17Z"
 ---
 
 # Adoção de Agentic AI | hsnlabs
