@@ -3,27 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Agents Swarm · Governança e Auditoria de Agentes · hsnlabs</title>
+  <title>Agents Swarm · Governança de Superfície para Agentic AI · hsnlabs</title>
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hsnlabs.ai/agents-swarm/">
-  <meta property="og:title" content="Agents Swarm · Governança e Auditoria de Agentes · hsnlabs">
-  <meta property="og:description" content="Auditoria contínua, testes adversariais e índice brasileiro de 342 superfícies conversacionais para governança de Agentic AI no WhatsApp e na Web.">
+  <meta property="og:title" content="Agents Swarm · Governança de Superfície para Agentic AI · hsnlabs">
+  <meta property="og:description" content="Governança de superfície para agentes de IA expostos ao cliente no WhatsApp e na Web, com auditoria caixa-preta, índice de 342 canais brasileiros e trilha de responsabilidade por CPF.">
   <meta property="og:image" content="https://hsnlabs.ai/assets/brand/og-agents-swarm-pt.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://hsnlabs.ai/agents-swarm/">
-  <meta name="twitter:title" content="Agents Swarm · Governança e Auditoria de Agentes · hsnlabs">
-  <meta name="twitter:description" content="Auditoria contínua, testes adversariais e índice brasileiro de 342 superfícies conversacionais para governança de Agentic AI no WhatsApp e na Web.">
+  <meta name="twitter:title" content="Agents Swarm · Governança de Superfície para Agentic AI · hsnlabs">
+  <meta name="twitter:description" content="Governança de superfície para agentes de IA expostos ao cliente no WhatsApp e na Web, com auditoria caixa-preta, índice de 342 canais brasileiros e trilha de responsabilidade por CPF.">
   <meta name="twitter:image" content="https://hsnlabs.ai/assets/brand/og-agents-swarm-pt.png">
 
   <link rel="canonical" href="https://hsnlabs.ai/agents-swarm/">
   <link rel="alternate" type="text/markdown" href="https://hsnlabs.ai/agents-swarm/index.md">
   <link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/agents-swarm/">
   <link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/agents-swarm/">
-  <meta name="description" content="Auditoria contínua, testes adversariais e índice brasileiro de 342 superfícies conversacionais para governança de Agentic AI no WhatsApp e na Web.">
+  <meta name="description" content="Governança de superfície para agentes de IA expostos ao cliente no WhatsApp e na Web, com auditoria caixa-preta, índice de 342 canais brasileiros e trilha de responsabilidade por CPF.">
 
   <link rel="icon" type="image/x-icon" href="/assets/brand/favicons/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/favicons/apple-touch-icon.png">
@@ -39,7 +39,7 @@
     "operatingSystem": "Cross-platform",
     "softwareVersion": "2.17.3",
     "license": "https://opensource.org/licenses/MIT",
-    "description": "Auditoria contínua, testes adversariais e índice brasileiro de 342 superfícies conversacionais para governança de Agentic AI no WhatsApp e na Web.",
+    "description": "Governança de superfície para agentes de IA expostos ao cliente no WhatsApp e na Web, com auditoria caixa-preta, índice de 342 canais brasileiros e trilha de responsabilidade por CPF.",
     "url": "https://hsnlabs.ai/agents-swarm/",
     "codeRepository": "https://github.com/hsnlabs-ai/agents-swarm",
     "author": {
@@ -54,7 +54,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
 
-  <!-- Consent-gated analytics -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function hsnConsentAccepted() {
@@ -81,7 +80,6 @@
       --border-soft: #CBD5E1;
       --cyan-brand: #52B4FD;
       --cyan-wash: #D6EEFD;
-      --cyan-deep: #0284C7;
       --green-wash: #DCFCE7;
       --green-ink: #14532D;
       --amber-wash: #FEF3C7;
@@ -99,13 +97,10 @@
       padding: 0;
     }
 
-    html {
-      scroll-behavior: smooth;
-      overflow-x: hidden;
-    }
+    html { overflow-x: hidden; }
 
     body {
-      background-color: var(--paper);
+      background: var(--paper);
       color: var(--ink);
       font-family: var(--font-sans);
       font-size: 15px;
@@ -114,22 +109,19 @@
       overflow-x: hidden;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
 
     .tabular { font-variant-numeric: tabular-nums; }
     .mono { font-family: var(--font-mono); }
 
     .container {
       width: 100%;
-      max-width: 1220px;
+      max-width: 1200px;
       margin: 0 auto;
       padding: 0 24px;
     }
 
-    /* TOPBAR PAPER WIREFRAME */
+    /* TOPBAR */
     .pw-header {
       position: sticky;
       top: 0;
@@ -143,44 +135,43 @@
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      min-height: 64px;
+      min-height: 60px;
     }
 
     .pw-brand {
       display: flex;
       align-items: center;
       gap: 10px;
-      flex-shrink: 0;
+      min-width: 0;
     }
 
     .pw-brand-mark {
-      width: 30px;
-      height: 30px;
+      width: 28px;
+      height: 28px;
       border-radius: 0 !important;
-      display: block;
       border: 1.25px solid var(--border-ink);
+      display: block;
+      flex-shrink: 0;
     }
 
     .pw-brand-title {
       font-family: var(--font-head);
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 700;
       letter-spacing: -0.02em;
-      color: var(--ink);
       line-height: 1.1;
     }
 
     .pw-brand-sub {
       font-size: 11px;
       color: var(--ink-3);
-      font-weight: 500;
       display: block;
     }
 
     .pw-nav {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 4px;
     }
 
     .pw-nav-link {
@@ -188,15 +179,12 @@
       font-weight: 500;
       color: var(--ink-2);
       padding: 6px 10px;
-      border-radius: 8px;
-      border: 1.25px solid transparent;
+      border-radius: 7px;
       white-space: nowrap;
-      transition: background 0.12s ease, border-color 0.12s ease;
     }
 
     .pw-nav-link:hover {
       background: var(--surface);
-      border-color: var(--border-soft);
       color: var(--ink);
     }
 
@@ -209,8 +197,8 @@
 
     .pw-mobile-toggle {
       display: none;
-      width: 38px;
-      height: 38px;
+      width: 34px;
+      height: 34px;
       align-items: center;
       justify-content: center;
       background: var(--surface);
@@ -224,7 +212,7 @@
       display: none;
       border-top: 1px solid var(--border-soft);
       background: var(--surface-alt);
-      padding: 12px 24px 16px;
+      padding: 12px 20px 16px;
     }
 
     .pw-mobile-drawer.is-open {
@@ -233,12 +221,12 @@
       gap: 8px;
     }
 
-    /* BUTTONS & WIREFRAME CONTROLS */
+    /* CONTROLS */
     .btn-wire {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
+      gap: 7px;
       padding: 9px 15px;
       border-radius: 8px;
       border: 1.25px solid var(--border-ink);
@@ -250,42 +238,27 @@
       line-height: 1.2;
       cursor: pointer;
       white-space: nowrap;
-      transition: background 0.12s ease;
     }
 
-    .btn-wire:hover {
-      background: var(--surface-alt);
-    }
-
-    .btn-wire.primary {
-      background: var(--cyan-brand);
-      color: #07090E;
-    }
-
-    .btn-wire.primary:hover {
-      background: #3CA7FB;
-    }
-
-    .btn-wire.soft {
-      background: var(--cyan-wash);
-    }
+    .btn-wire:hover { background: var(--surface-alt); }
+    .btn-wire.primary { background: var(--cyan-brand); color: #07090E; }
+    .btn-wire.primary:hover { background: #3CA7FB; }
 
     .wire-tag {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
       font-size: 11.5px;
       font-weight: 600;
-      padding: 3px 8px;
+      padding: 2px 8px;
       border-radius: 6px;
       border: 1px solid var(--border-ink);
       background: var(--surface);
       color: var(--ink);
       white-space: nowrap;
-      line-height: 1.25;
+      line-height: 1.3;
     }
 
-    .wire-tag.tag-cyan { background: var(--cyan-wash); color: var(--ink); }
+    .wire-tag.tag-cyan { background: var(--cyan-wash); }
     .wire-tag.tag-ok { background: var(--green-wash); color: var(--green-ink); }
     .wire-tag.tag-warn { background: var(--amber-wash); color: var(--amber-ink); }
     .wire-tag.tag-red { background: var(--red-wash); color: var(--red-ink); }
@@ -296,238 +269,218 @@
       border-radius: 10px;
     }
 
-    .wf-inset {
-      background: var(--surface-alt);
-      border: 1px solid var(--border-soft);
-      border-radius: 8px;
-    }
-
-    .dot-canvas {
-      background-color: var(--surface);
-      background-image: radial-gradient(#CBD5E1 1px, transparent 1px);
-      background-size: 16px 16px;
-    }
-
     /* SECTIONS */
     section.pw-section {
-      padding: 52px 0;
+      padding: 44px 0;
       border-bottom: 1px solid var(--border-soft);
     }
 
-    section.pw-section:last-of-type {
-      border-bottom: none;
-    }
+    section.pw-section:last-of-type { border-bottom: none; }
 
     .section-head {
       display: flex;
       flex-wrap: wrap;
       align-items: flex-end;
       justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 24px;
+      gap: 12px;
+      margin-bottom: 20px;
     }
 
     .section-title {
       font-family: var(--font-head);
-      font-size: clamp(1.5rem, 2.5vw, 2.05rem);
+      font-size: clamp(1.45rem, 2.3vw, 1.9rem);
       font-weight: 700;
       letter-spacing: -0.025em;
       line-height: 1.18;
-      color: var(--ink);
     }
 
     .section-lead {
       color: var(--ink-2);
-      font-size: 15px;
-      max-width: 720px;
-      margin-top: 8px;
+      font-size: 14.5px;
+      max-width: 680px;
+      margin-top: 6px;
     }
 
     /* HERO */
     .hero-section {
-      padding: 44px 0 48px;
+      padding: 40px 0 44px;
       border-bottom: 1.5px solid var(--border-ink);
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
       gap: 28px;
-      align-items: stretch;
-    }
-
-    .hero-meta-strip {
-      display: inline-flex;
       align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 16px;
     }
 
     .hero-title {
       font-family: var(--font-head);
-      font-size: clamp(2rem, 3.6vw, 2.85rem);
+      font-size: clamp(2.1rem, 3.6vw, 2.95rem);
       font-weight: 700;
       letter-spacing: -0.03em;
-      line-height: 1.12;
-      color: var(--ink);
-      margin-bottom: 16px;
+      line-height: 1.08;
+      margin-bottom: 14px;
     }
 
     .hero-sub {
-      font-size: 16px;
+      font-size: 15.5px;
       color: var(--ink-2);
-      line-height: 1.6;
-      margin-bottom: 22px;
-      max-width: 600px;
+      line-height: 1.55;
+      margin-bottom: 20px;
+      max-width: 540px;
     }
 
     .hero-ctas {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
 
-    .summary-strip {
+    .hero-strip {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       background: var(--surface);
       border: 1.25px solid var(--border-ink);
       border-radius: 10px;
       overflow: hidden;
     }
 
-    .summary-cell {
-      padding: 14px 16px;
+    .hero-strip-cell {
+      padding: 12px 14px;
       border-right: 1px solid var(--border-ink);
     }
 
-    .summary-cell:last-child {
-      border-right: none;
-    }
+    .hero-strip-cell:last-child { border-right: none; }
 
-    .summary-val {
+    .hero-strip-val {
       font-family: var(--font-head);
-      font-size: 22px;
+      font-size: 21px;
       font-weight: 700;
-      color: var(--ink);
       line-height: 1.15;
     }
 
-    .summary-lbl {
+    .hero-strip-lbl {
       font-size: 12px;
       color: var(--ink-2);
-      margin-top: 4px;
-      line-height: 1.35;
+      margin-top: 3px;
+      line-height: 1.3;
     }
 
-    .hero-diagram-card {
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
+    .screen-frame {
+      background: var(--surface);
+      border: 1.25px solid var(--border-ink);
+      border-radius: 10px;
+      overflow: hidden;
     }
 
-    .diagram-header {
+    .screen-frame-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--border-soft);
+      padding: 9px 14px;
+      background: var(--surface-alt);
+      border-bottom: 1.25px solid var(--border-ink);
+      font-size: 12px;
+      color: var(--ink-2);
     }
 
-    .diagram-title {
-      font-family: var(--font-head);
-      font-size: 14px;
-      font-weight: 700;
-    }
-
-    .fluid-svg-box {
-      width: 100%;
-      border: 1px solid var(--border-soft);
-      border-radius: 8px;
-      padding: 10px;
-    }
-
-    .fluid-svg-box svg {
+    .screen-frame img {
       width: 100%;
       height: auto;
       display: block;
     }
 
-    /* MACRO MARKET */
-    .market-grid {
+    /* MARKET STRIP */
+    .market-strip {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
-      margin-bottom: 20px;
+      background: var(--surface);
+      border: 1.25px solid var(--border-ink);
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 14px;
     }
 
-    .market-card {
+    .market-cell {
       padding: 20px;
+      border-right: 1px solid var(--border-ink);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 12px;
+      gap: 8px;
     }
+
+    .market-cell:last-child { border-right: none; }
 
     .market-num {
       font-family: var(--font-head);
-      font-size: 30px;
+      font-size: 28px;
       font-weight: 700;
       letter-spacing: -0.03em;
-      color: var(--ink);
-      line-height: 1.1;
-    }
-
-    .market-title {
-      font-family: var(--font-head);
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--ink);
-      margin-top: 4px;
+      line-height: 1.05;
     }
 
     .market-desc {
       font-size: 13.5px;
       color: var(--ink-2);
-      line-height: 1.5;
+      line-height: 1.45;
     }
 
-    .market-source {
+    .market-src {
       font-family: var(--font-mono);
-      font-size: 11.5px;
+      font-size: 11px;
       color: var(--ink-3);
-      padding-top: 10px;
-      border-top: 1px solid var(--border-soft);
     }
 
-    .ma-strip {
-      padding: 18px 20px;
+    .market-foot {
+      padding: 12px 16px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      font-size: 13px;
+      color: var(--ink-2);
+    }
+
+    /* 4 STEPS + COMPACT MODULE TABS */
+    .steps-strip {
       display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr);
-      gap: 20px;
-      align-items: center;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      background: var(--surface);
+      border: 1.25px solid var(--border-ink);
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 18px;
     }
 
-    .ma-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
+    .step-cell {
+      padding: 15px 16px;
+      border-right: 1px solid var(--border-ink);
     }
 
-    /* INTERACTIVE ARCHITECTURE TABS */
+    .step-cell:last-child { border-right: none; }
+
+    .step-title {
+      font-family: var(--font-head);
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .step-desc {
+      font-size: 13px;
+      color: var(--ink-2);
+      line-height: 1.4;
+    }
+
     .tabs-bar {
       display: flex;
       align-items: center;
       gap: 6px;
       overflow-x: auto;
       border-bottom: 1.25px solid var(--border-ink);
-      padding-bottom: 0;
-      margin-bottom: 20px;
       scrollbar-width: none;
     }
 
@@ -538,21 +491,16 @@
       background: transparent;
       border: none;
       border-bottom: 3px solid transparent;
-      padding: 10px 14px;
+      padding: 9px 13px;
       font-family: var(--font-sans);
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 600;
       color: var(--ink-2);
       cursor: pointer;
       white-space: nowrap;
-      transition: color 0.12s ease, background 0.12s ease, border-color 0.12s ease;
     }
 
-    .tab-btn:hover {
-      color: var(--ink);
-      background: var(--surface-alt);
-    }
-
+    .tab-btn:hover { color: var(--ink); background: var(--surface-alt); }
     .tab-btn.is-active {
       color: var(--ink);
       background: var(--cyan-wash);
@@ -561,204 +509,114 @@
       border-top-right-radius: 6px;
     }
 
+    .module-shell {
+      border-top: none;
+      border-top-left-radius: 0;
+      border-top-right-radius: 0;
+    }
+
     .module-panel {
       display: none;
-      padding: 24px;
+      padding: 20px;
     }
 
     .module-panel.is-active {
       display: grid;
-      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-      gap: 24px;
-      align-items: start;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 20px;
+      align-items: center;
     }
 
-    .module-h3 {
+    .module-text-h3 {
       font-family: var(--font-head);
-      font-size: 20px;
+      font-size: 17px;
       font-weight: 700;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
-    .module-summary {
-      font-size: 14.5px;
+    .module-text-p {
+      font-size: 14px;
       color: var(--ink-2);
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
-    .module-list {
-      list-style: none;
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .spec-table td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .spec-table tr:last-child td { border-bottom: none; }
+    .spec-table td:first-child { color: var(--ink-2); font-weight: 500; }
+    .spec-table td:last-child { font-family: var(--font-mono); font-weight: 600; text-align: right; }
+
+    /* TABLE SHARED (MAGALU + DIRECTORY) */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1.25px solid var(--border-ink);
+      border-radius: 10px;
+    }
+
+    table.dir-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 13.5px;
+    }
+
+    .dir-table th {
+      background: var(--surface-alt);
+      border-bottom: 1.25px solid var(--border-ink);
+      padding: 10px 12px;
+      font-family: var(--font-head);
+      font-size: 12.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .dir-table td {
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border-soft);
+      vertical-align: top;
+    }
+
+    .dir-table tr:last-child td { border-bottom: none; }
+    .dir-table tbody tr:hover { background: var(--surface-alt); }
+
+    /* DIRECTORY CONTROLS */
+    .conf-line {
+      padding: 10px 14px;
+      margin-bottom: 14px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border-ink);
+      border-radius: 8px;
+      font-size: 13px;
+      color: var(--ink-2);
       display: flex;
-      flex-direction: column;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
       gap: 10px;
     }
 
-    .module-list li {
-      padding: 10px 12px;
-      background: var(--surface-alt);
-      border: 1px solid var(--border-soft);
-      border-radius: 8px;
-      font-size: 13.5px;
-      color: var(--ink);
-    }
-
-    .module-spec-box {
-      padding: 16px;
-      background: var(--surface-alt);
-      border: 1.25px solid var(--border-ink);
-      border-radius: 8px;
-    }
-
-    .spec-row {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 8px 0;
-      border-bottom: 1px solid var(--border-soft);
-      font-size: 13px;
-    }
-
-    .spec-row:last-child { border-bottom: none; }
-    .spec-key { color: var(--ink-2); font-weight: 500; }
-    .spec-val { font-family: var(--font-mono); font-weight: 600; text-align: right; color: var(--ink); }
-
-    /* CASE STUDY MAGALU */
-    .case-shell {
-      padding: 24px;
-    }
-
-    .case-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
-      padding-bottom: 18px;
-      border-bottom: 1px solid var(--border-soft);
-      margin-bottom: 20px;
-    }
-
-    .case-stats {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 12px;
-      margin-bottom: 20px;
-    }
-
-    .case-stat {
-      padding: 14px;
-      background: var(--surface-alt);
-      border: 1px solid var(--border-ink);
-      border-radius: 8px;
-    }
-
-    .case-stat-num {
-      font-family: var(--font-head);
-      font-size: 20px;
-      font-weight: 700;
-    }
-
-    .case-stat-lbl {
-      font-size: 12.5px;
-      color: var(--ink-2);
-      margin-top: 3px;
-    }
-
-    .faults-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
-    }
-
-    .fault-card {
-      padding: 16px;
-      background: var(--surface);
-      border: 1.25px solid var(--border-ink);
-      border-radius: 8px;
-    }
-
-    .fault-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 8px;
-    }
-
-    .fault-title {
-      font-family: var(--font-head);
-      font-size: 15px;
-      font-weight: 700;
-    }
-
-    .fault-desc {
-      font-size: 13.5px;
-      color: var(--ink-2);
-      line-height: 1.5;
-    }
-
-    /* DIRECTORY / INDEX */
-    .sector-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 18px;
-    }
-
-    .sector-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 7px 11px;
-      background: var(--surface);
-      border: 1.25px solid var(--border-ink);
-      border-radius: 8px;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      color: var(--ink);
-    }
-
-    .sector-chip:hover {
-      background: var(--surface-alt);
-    }
-
-    .sector-chip.is-active {
-      background: var(--cyan-wash);
-    }
-
-    .sector-count {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      padding: 1px 6px;
-      border-radius: 5px;
-      background: var(--surface-alt);
-      border: 1px solid var(--border-ink);
-    }
-
-    .methodology-banner {
-      padding: 14px 16px;
-      margin-bottom: 18px;
-      background: var(--surface-alt);
-      border: 1.25px solid var(--border-ink);
-      border-radius: 8px;
-      font-size: 13.5px;
-      color: var(--ink-2);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-    }
-
     .controls-bar {
-      padding: 14px 16px;
-      margin-bottom: 16px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
     }
 
     .segmented-group {
@@ -773,9 +631,9 @@
       border: none;
       border-right: 1px solid var(--border-ink);
       background: transparent;
-      padding: 8px 12px;
+      padding: 7px 11px;
       font-family: var(--font-sans);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
       color: var(--ink-2);
       cursor: pointer;
@@ -795,8 +653,8 @@
     }
 
     .wf-input, .wf-select {
-      height: 36px;
-      padding: 0 11px;
+      height: 35px;
+      padding: 0 10px;
       border: 1.25px solid var(--border-ink);
       border-radius: 8px;
       background: var(--surface);
@@ -806,54 +664,18 @@
       min-width: 170px;
     }
 
-    .wf-input { min-width: 248px; }
-
-    .table-wrap {
-      width: 100%;
-      overflow-x: auto;
-      background: var(--surface);
-      border: 1.25px solid var(--border-ink);
-      border-radius: 10px;
-    }
-
-    table.dir-table {
-      width: 100%;
-      border-collapse: collapse;
-      text-align: left;
-      font-size: 13.5px;
-    }
-
-    .dir-table th {
-      background: var(--surface-alt);
-      border-bottom: 1.25px solid var(--border-ink);
-      padding: 11px 12px;
-      font-family: var(--font-head);
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--ink);
-      white-space: nowrap;
-    }
-
-    .dir-table td {
-      padding: 12px;
-      border-bottom: 1px solid var(--border-soft);
-      vertical-align: top;
-      color: var(--ink);
-    }
-
-    .dir-table tr:last-child td { border-bottom: none; }
-    .dir-table tbody tr:hover { background: var(--surface-alt); }
+    .wf-input { min-width: 210px; }
 
     .company-cell {
       display: flex;
       align-items: center;
       gap: 10px;
-      min-width: 185px;
+      min-width: 180px;
     }
 
     .brand-avatar {
-      width: 32px;
-      height: 32px;
+      width: 30px;
+      height: 30px;
       border-radius: 6px;
       border: 1.25px solid var(--border-ink);
       background: var(--surface-alt);
@@ -865,8 +687,8 @@
     }
 
     .brand-avatar img {
-      width: 24px;
-      height: 24px;
+      width: 22px;
+      height: 22px;
       object-fit: contain;
       display: block;
     }
@@ -878,43 +700,31 @@
       align-items: center;
       justify-content: center;
       font-family: var(--font-mono);
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 600;
-      color: var(--ink);
       background: var(--paper);
     }
 
-    .company-name {
-      font-weight: 700;
-      font-size: 13.5px;
-      color: var(--ink);
-      line-height: 1.25;
-    }
-
-    .company-domain {
-      font-size: 11.5px;
-      color: var(--ink-3);
-      margin-top: 2px;
-    }
+    .company-name { font-weight: 700; font-size: 13.5px; line-height: 1.2; }
+    .company-domain { font-size: 11.5px; color: var(--ink-3); margin-top: 2px; }
 
     .arch-chip {
       font-size: 11.5px;
       background: var(--surface-alt);
       border: 1px solid var(--border-soft);
-      padding: 3px 7px;
+      padding: 2px 7px;
       border-radius: 5px;
       display: inline-block;
     }
 
     .diag-note {
-      font-size: 12.5px;
+      font-size: 12px;
       color: var(--ink-2);
-      margin-top: 6px;
-      line-height: 1.45;
-      max-width: 270px;
+      margin-top: 5px;
+      line-height: 1.4;
+      max-width: 260px;
     }
 
-    /* MOBILE DIRECTORY CARDS */
     .mobile-cards-list {
       display: none;
       flex-direction: column;
@@ -939,11 +749,11 @@
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      margin-top: 10px;
+      margin-top: 9px;
     }
 
     .mobile-card details {
-      margin-top: 10px;
+      margin-top: 9px;
       padding-top: 8px;
       border-top: 1px solid var(--border-soft);
     }
@@ -952,46 +762,44 @@
       font-size: 12.5px;
       font-weight: 600;
       cursor: pointer;
-      color: var(--ink);
     }
 
     .mobile-card-details {
-      margin-top: 8px;
-      font-size: 13px;
+      margin-top: 7px;
+      font-size: 12.5px;
       color: var(--ink-2);
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 5px;
     }
 
-    /* PAGINATION BAR */
     .pagination-bar {
-      margin-top: 14px;
+      margin-top: 12px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
     }
 
     .wf-stepper {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      padding: 6px 12px;
+      padding: 5px 11px;
       background: var(--surface);
       border: 1.25px solid var(--border-ink);
       border-radius: 9px;
     }
 
     .circle-step {
-      width: 26px;
-      height: 26px;
+      width: 24px;
+      height: 24px;
       border-radius: 50%;
       border: 1.25px solid var(--border-ink);
       background: var(--surface);
       color: var(--ink);
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 700;
       display: inline-flex;
       align-items: center;
@@ -999,15 +807,12 @@
       cursor: pointer;
     }
 
-    .circle-step:disabled {
-      opacity: 0.4;
-      cursor: not-allowed;
-    }
+    .circle-step:disabled { opacity: 0.4; cursor: not-allowed; }
 
     .error-state-box {
       display: none;
-      padding: 18px;
-      margin-bottom: 14px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
       background: var(--red-wash);
       color: var(--red-ink);
       border: 1.25px solid var(--border-ink);
@@ -1015,43 +820,25 @@
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 10px;
     }
 
-    .error-state-box.is-visible {
+    .error-state-box.is-visible { display: flex; }
+
+    /* CPF + REPO SPLIT */
+    .split-bottom {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .bottom-card {
+      padding: 22px;
       display: flex;
-    }
-
-    /* CPF ACCOUNTABILITY ROADMAP */
-    .cpf-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .cpf-card {
-      padding: 20px;
-    }
-
-    .cpf-step-num {
-      font-family: var(--font-mono);
-      font-size: 12px;
-      font-weight: 600;
-      padding: 2px 7px;
-      border: 1px solid var(--border-ink);
-      border-radius: 5px;
-      background: var(--cyan-wash);
-      display: inline-block;
-      margin-bottom: 10px;
-    }
-
-    /* REPO & CLI BOX */
-    .repo-box {
-      padding: 24px;
-      display: grid;
-      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-      gap: 24px;
-      align-items: center;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
     }
 
     .cli-block {
@@ -1059,21 +846,18 @@
       color: #F3F4F1;
       border: 1.25px solid var(--border-ink);
       border-radius: 8px;
-      padding: 16px;
+      padding: 14px;
       font-family: var(--font-mono);
-      font-size: 12.5px;
-      line-height: 1.65;
+      font-size: 12px;
+      line-height: 1.6;
       overflow-x: auto;
     }
 
-    .cli-comment { color: #94A3B8; }
-    .cli-cmd { color: #D6EEFD; }
-
-    /* FOOTER PAPER WIREFRAME */
+    /* FOOTER */
     .pw-footer {
       background: var(--surface);
       border-top: 1.5px solid var(--border-ink);
-      padding: 28px 0;
+      padding: 24px 0;
     }
 
     .pw-footer-inner {
@@ -1081,7 +865,7 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
       font-size: 13px;
       color: var(--ink-2);
     }
@@ -1092,65 +876,45 @@
       gap: 16px;
     }
 
-    .pw-footer-links a:hover {
-      color: var(--ink);
-      text-decoration: underline;
-    }
+    .pw-footer-links a:hover { color: var(--ink); text-decoration: underline; }
 
-    /* RESPONSIVE <= 960px (INCLUDES 390px MOBILE) */
     @media (max-width: 960px) {
       .pw-nav, .pw-header-actions .btn-wire.secondary-hide { display: none; }
       .pw-mobile-toggle { display: inline-flex; }
       .hero-grid,
-      .market-grid,
-      .ma-strip,
+      .market-strip,
+      .steps-strip,
       .module-panel.is-active,
-      .case-stats,
-      .faults-grid,
-      .cpf-grid,
-      .repo-box {
+      .split-bottom {
         grid-template-columns: 1fr;
       }
-      .summary-strip {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .summary-cell {
+      .market-cell,
+      .step-cell {
+        border-right: none;
         border-bottom: 1px solid var(--border-ink);
       }
-      .summary-cell:nth-child(2n) {
-        border-right: none;
-      }
-      .summary-cell:nth-last-child(-n+2) {
-        border-bottom: none;
-      }
-      .table-wrap { display: none; }
+      .market-cell:last-child,
+      .step-cell:last-child { border-bottom: none; }
+      .table-wrap.dir-wrap { display: none; }
       .mobile-cards-list { display: flex; }
-      .filter-inputs {
-        justify-content: stretch;
-        width: 100%;
-      }
-      .wf-input, .wf-select {
-        width: 100%;
-        min-width: 0;
-      }
+      .filter-inputs { width: 100%; justify-content: stretch; }
+      .wf-input, .wf-select { width: 100%; min-width: 0; }
     }
 
     @media (max-width: 520px) {
       .container { padding: 0 16px; }
-      .pw-brand { min-width: 0; gap: 8px; }
+      .pw-brand { gap: 8px; }
       .pw-brand-title { font-size: 14.5px; }
       .pw-brand-sub { font-size: 10.5px; }
       .pw-hide-xs { display: none; }
       .pw-header-actions { gap: 6px; }
       .pw-header-actions .btn-wire.primary { padding: 7px 11px; font-size: 12.5px; }
-      .pw-mobile-toggle { width: 34px; height: 34px; }
-      .hero-title { font-size: 1.85rem; }
-      .summary-strip { grid-template-columns: 1fr; }
-      .summary-cell { border-right: none; }
-      .summary-cell:nth-last-child(-n+2) { border-bottom: 1px solid var(--border-ink); }
-      .summary-cell:last-child { border-bottom: none; }
+      .hero-title { font-size: 1.9rem; }
+      .hero-strip { grid-template-columns: 1fr; }
+      .hero-strip-cell { border-right: none; border-bottom: 1px solid var(--border-ink); }
+      .hero-strip-cell:last-child { border-bottom: none; }
       .segmented-group { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); }
-      .seg-btn { font-size: 12px; padding: 8px 6px; text-align: center; }
+      .seg-btn { font-size: 12px; padding: 7px 6px; text-align: center; }
     }
   </style>
 </head>
@@ -1158,341 +922,249 @@
   <header class="pw-header">
     <div class="container pw-header-inner">
       <a href="/agents-swarm/" class="pw-brand">
-        <img src="/assets/brand/symbol/symbol-bee-square-clean.webp" alt="Agents Swarm" width="30" height="30" class="pw-brand-mark">
+        <img src="/assets/brand/symbol/symbol-bee-square-clean.webp" alt="Agents Swarm" width="28" height="28" class="pw-brand-mark">
         <div>
           <span class="pw-brand-title">Agents Swarm</span>
-          <span class="pw-brand-sub">por hsnlabs<span class="pw-hide-xs"> · Paper Wireframe UI</span></span>
+          <span class="pw-brand-sub">por hsnlabs<span class="pw-hide-xs"> · v2.17.3</span></span>
         </div>
       </a>
 
       <nav class="pw-nav" aria-label="Navegação do produto">
-        <a href="#mercado" class="pw-nav-link">Governança</a>
-        <a href="#arquitetura" class="pw-nav-link">Como funciona</a>
+        <a href="#mercado" class="pw-nav-link">Mercado</a>
+        <a href="#arquitetura" class="pw-nav-link">Como atua</a>
         <a href="#caso-magalu" class="pw-nav-link">Caso Magalu</a>
         <a href="#indice" class="pw-nav-link">Índice Brasil</a>
-        <a href="#responsabilidade-cpf" class="pw-nav-link">Responsabilidade CPF</a>
+        <a href="#cpf-repo" class="pw-nav-link">CPF e GitHub</a>
       </nav>
 
       <div class="pw-header-actions">
-        <a href="/portfolio/" class="btn-wire secondary-hide">Portfólio hsnlabs</a>
+        <a href="/portfolio/" class="btn-wire secondary-hide">Portfólio</a>
         <a href="https://github.com/hsnlabs-ai/agents-swarm" target="_blank" rel="noopener" class="btn-wire primary" data-cta="header-github" data-surface="agents-swarm-landing"><span class="pw-hide-xs">Repositório no </span>GitHub</a>
         <button type="button" class="pw-mobile-toggle" id="mobileMenuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
       </div>
     </div>
     <div class="pw-mobile-drawer" id="mobileDrawer">
-      <a href="#mercado" class="pw-nav-link">Governança de Agentic AI</a>
-      <a href="#arquitetura" class="pw-nav-link">Como funciona</a>
+      <a href="#mercado" class="pw-nav-link">Mercado de Governança</a>
+      <a href="#arquitetura" class="pw-nav-link">Como o Swarm atua</a>
       <a href="#caso-magalu" class="pw-nav-link">Caso Lu do Magalu</a>
       <a href="#indice" class="pw-nav-link">Índice Brasil com 342 canais</a>
-      <a href="#responsabilidade-cpf" class="pw-nav-link">Responsabilização por CPF</a>
-      <a href="/portfolio/" class="pw-nav-link">Voltar ao Portfólio hsnlabs</a>
+      <a href="#cpf-repo" class="pw-nav-link">Responsabilidade CPF e GitHub</a>
+      <a href="/portfolio/" class="pw-nav-link">Portfólio hsnlabs</a>
     </div>
   </header>
 
   <main>
-    <!-- HERO -->
+    <!-- HERO: OPÇÃO 3 GOVERNANÇA DE SUPERFÍCIE NA PONTA -->
     <section class="hero-section">
       <div class="container hero-grid">
         <div>
-          <div class="hero-meta-strip">
-            <span class="wire-tag tag-cyan mono">v2.17.3 · MIT Open Source</span>
-            <span class="wire-tag tag-ok">Governança de Agentic AI</span>
-            <span class="wire-tag">WhatsApp e Web</span>
-          </div>
-          <h1 class="hero-title">Auditoria contínua e testes adversariais para agentes de WhatsApp e Web antes da produção.</h1>
+          <h1 class="hero-title">Governança de superfície para agentes de IA na ponta.</h1>
           <p class="hero-sub">
-            Exploradores sintéticos autônomos testam seu assistente em múltiplos turnos de fora para dentro, reconstroem o grafo real de estados sem exigir acesso ao código e detectam fugas de escopo, riscos regulatórios e dreno de orçamento antes do cliente final.
+            Traces internos não mostram como o agente responde ao público real. O Agents Swarm audita canais de WhatsApp e Web sem instrumentar código, entregando diagnóstico de risco para engenharia e compliance.
           </p>
           <div class="hero-ctas">
             <a href="#indice" class="btn-wire primary" data-cta="hero-explore-index" data-surface="agents-swarm-hero">Explorar Índice Brasil</a>
             <a href="https://github.com/hsnlabs-ai/agents-swarm" target="_blank" rel="noopener" class="btn-wire" data-cta="hero-github" data-surface="agents-swarm-hero">Ver Código no GitHub</a>
-            <a href="/produtos/agents-swarm/protocolo/" class="btn-wire soft" data-cta="hero-protocol" data-surface="agents-swarm-hero">Especificação HACP</a>
           </div>
-          <div class="summary-strip">
-            <div class="summary-cell">
-              <div class="summary-val tabular">342</div>
-              <div class="summary-lbl">agentes brasileiros mapeados no censo</div>
+          <div class="hero-strip">
+            <div class="hero-strip-cell">
+              <div class="hero-strip-val tabular">342</div>
+              <div class="hero-strip-lbl">canais mapeados no Brasil</div>
             </div>
-            <div class="summary-cell">
-              <div class="summary-val tabular">20</div>
-              <div class="summary-lbl">canais homologados em primeira camada</div>
+            <div class="hero-strip-cell">
+              <div class="hero-strip-val tabular">20</div>
+              <div class="hero-strip-lbl">homologados na borda</div>
             </div>
-            <div class="summary-cell">
-              <div class="summary-val tabular">9</div>
-              <div class="summary-lbl">verticais críticas auditadas</div>
-            </div>
-            <div class="summary-cell">
-              <div class="summary-val tabular">0</div>
-              <div class="summary-lbl">acesso exigido ao código do alvo</div>
+            <div class="hero-strip-cell">
+              <div class="hero-strip-val tabular">9</div>
+              <div class="hero-strip-lbl">verticais monitoradas</div>
             </div>
           </div>
         </div>
 
-        <div class="wf-card hero-diagram-card">
-          <div class="diagram-header">
-            <span class="diagram-title">Topologia de Auditoria Caixa-Preta</span>
-            <span class="wire-tag mono">Queen 3s · Zero Tokens</span>
+        <div class="screen-frame">
+          <div class="screen-frame-bar">
+            <span class="mono">Swarm Playground · Queen's Chamber</span>
+            <span>Captura real em operação</span>
           </div>
-          <div class="fluid-svg-box dot-canvas">
-            <svg viewBox="0 0 640 310" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama da arquitetura Agents Swarm em seis camadas">
-              <rect x="16" y="20" width="142" height="64" rx="8" fill="#FFFFFF" stroke="#14181F" stroke-width="1.5"/>
-              <text x="87" y="46" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#14181F">Incubator</text>
-              <text x="87" y="65" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#475569">Canal, Persona e Proxy</text>
-
-              <rect x="206" y="20" width="166" height="64" rx="8" fill="#D6EEFD" stroke="#14181F" stroke-width="1.5"/>
-              <text x="289" y="46" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#14181F">Scouts LangGraph</text>
-              <text x="289" y="65" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#14181F">Cadência humana log-normal</text>
-
-              <rect x="424" y="20" width="198" height="64" rx="8" fill="#FEF3C7" stroke="#14181F" stroke-width="1.5"/>
-              <text x="523" y="46" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#78350F">Agente Alvo em Produção</text>
-              <text x="523" y="65" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#78350F">WhatsApp ou Webchat público</text>
-
-              <line x1="158" y1="52" x2="206" y2="52" stroke="#14181F" stroke-width="1.5"/>
-              <polygon points="200,47 206,52 200,57" fill="#14181F"/>
-              <line x1="372" y1="52" x2="424" y2="52" stroke="#14181F" stroke-width="1.5"/>
-              <polygon points="418,47 424,52 418,57" fill="#14181F"/>
-
-              <rect x="16" y="128" width="196" height="68" rx="8" fill="#FFFFFF" stroke="#14181F" stroke-width="1.5"/>
-              <text x="114" y="155" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#14181F">Honeycomb WAL &amp; Queen</text>
-              <text x="114" y="174" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#475569">SQLite WAL · Reflex &lt;10ms</text>
-
-              <rect x="240" y="128" width="184" height="68" rx="8" fill="#FFFFFF" stroke="#14181F" stroke-width="1.5"/>
-              <text x="332" y="155" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#14181F">Inspector 4D</text>
-              <text x="332" y="174" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#475569">P50/P95 · Grafo NetworkX</text>
-
-              <rect x="452" y="128" width="170" height="68" rx="8" fill="#FEE2E2" stroke="#14181F" stroke-width="1.5"/>
-              <text x="537" y="155" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#7F1D1D">MCP Lab &amp; Shadow</text>
-              <text x="537" y="174" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#7F1D1D">Garak, deriva e alçadas</text>
-
-              <path d="M523 84 L523 110 L332 110 L332 128" stroke="#0284C7" stroke-width="1.5" stroke-dasharray="5 4"/>
-              <line x1="240" y1="162" x2="212" y2="162" stroke="#14181F" stroke-width="1.5"/>
-              <line x1="424" y1="162" x2="452" y2="162" stroke="#14181F" stroke-width="1.5"/>
-
-              <rect x="16" y="232" width="606" height="58" rx="8" fill="#DCFCE7" stroke="#14181F" stroke-width="1.5"/>
-              <text x="319" y="257" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#14532D">Próxima Camada · Responsabilização Nominal por CPF via Leveson</text>
-              <text x="319" y="276" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#14532D">Homologação assinada de políticas, trava por deriva e laudos para PL 2338, CNJ 615, Anvisa e LGPD</text>
-
-              <line x1="332" y1="196" x2="332" y2="232" stroke="#14181F" stroke-width="1.5"/>
-              <polygon points="327,226 332,232 337,226" fill="#14181F"/>
-            </svg>
-          </div>
-          <div class="wf-inset" style="padding: 10px 12px; font-size: 12.5px; color: var(--ink-2);">
-            Coordenação em estado compartilhado determinístico elimina gasto de tokens entre agentes e isola o contexto de cada pessoa sintética.
-          </div>
+          <img src="/assets/images/agents-swarm/playground-queen-chamber.png" alt="Interface Paper Wireframe UI do Agents Swarm Playground" width="1440" height="900">
         </div>
       </div>
     </section>
 
-    <!-- MACROMERCADO -->
+    <!-- MERCADO -->
     <section id="mercado" class="pw-section">
       <div class="container">
         <div class="section-head">
           <div>
-            <h2 class="section-title">Macromercado · Governança de Agentic AI</h2>
-            <p class="section-lead">
-              O gargalo da adoção agêntica deixou de ser gerar respostas em protótipos e passou a ser auditar, conter e responsabilizar sistemas autônomos em produção.
-            </p>
+            <h2 class="section-title">Por que governança na ponta</h2>
+            <p class="section-lead">Empresas gastam até 73 vezes mais construindo agentes do que validando como eles respondem ao cliente final.</p>
           </div>
-          <span class="wire-tag tag-cyan">Posicionamento Global e Brasil</span>
         </div>
 
-        <div class="market-grid">
-          <div class="wf-card market-card">
+        <div class="market-strip">
+          <div class="market-cell">
             <div>
-              <div class="market-num tabular">US$ 206,5B</div>
-              <div class="market-title">Gasto global em software agêntico em 2026</div>
-              <p class="market-desc">
-                Alta de 139% sobre 2025, porém organizações investem de 17 a 73 vezes mais na construção de agentes do que em segurança e governança, levando mais de 40% dos projetos ao risco de cancelamento até o fim de 2027.
-              </p>
+              <div class="market-num tabular">40%+</div>
+              <p class="market-desc">dos projetos de Agentic AI serão cancelados até 2027 por falta de controles de risco e custos fora de controle.</p>
             </div>
-            <div class="market-source">Fonte: Gartner · Projeções Agentic AI 2026 e 2027</div>
+            <div class="market-src">Gartner · Projeções 2026 e 2027</div>
           </div>
-
-          <div class="wf-card market-card">
+          <div class="market-cell">
             <div>
-              <div class="market-num tabular">40% dos CIOs</div>
-              <div class="market-title">Exigirão Guardian Agents dedicados até 2028</div>
-              <p class="market-desc">
-                Pelo menos 80% das transações não autorizadas de IA decorrem de violação interna de política e fuga de escopo, não de ataques tradicionais. Plataformas dedicadas de governança dobram de US$ 492M para mais de US$ 1B até 2030.
-              </p>
+              <div class="market-num tabular">80%</div>
+              <p class="market-desc">das transações não autorizadas de IA vêm de desvio interno de política e escopo, não de ataques tradicionais.</p>
             </div>
-            <div class="market-source">Fonte: Gartner · AI Governance Platforms &amp; Guardian Agents</div>
+            <div class="market-src">Gartner · AI Governance</div>
           </div>
-
-          <div class="wf-card market-card">
+          <div class="market-cell">
             <div>
               <div class="market-num tabular">US$ 141,3B</div>
-              <div class="market-title">Projeção global de Agentic AI Governance em 2035</div>
-              <p class="market-desc">
-                Avaliado em US$ 7,4B em 2026 com crescimento composto de 38,8% ao ano. Na prática imediata, menos de 15% das empresas ativam agentes em produção em 2026 justamente pelo gargalo de testes e governança.
-              </p>
+              <p class="market-desc">projeção global do mercado de Agentic AI Governance até 2035, crescendo 38,8% ao ano com 40% dos CIOs exigindo Guardian Agents.</p>
             </div>
-            <div class="market-source">Fontes: Globe Market Research 2026 · Forrester 2026</div>
+            <div class="market-src">Globe Market Research 2026 · Gartner</div>
           </div>
         </div>
 
-        <div class="wf-card ma-strip">
-          <div>
-            <span class="wire-tag tag-ok" style="margin-bottom: 8px;">Validação de Mercado · M&amp;A US$ 1,5B+</span>
-            <h3 style="font-family: var(--font-head); font-size: 17px; font-weight: 700; margin-bottom: 4px;">
-              Consolidação global em segurança de runtime para IA
-            </h3>
-            <p style="font-size: 13.5px; color: var(--ink-2);">
-              Gigantes de cibersegurança compraram startups de red-teaming e guardrails em produção, enquanto no Brasil o CNJ 615, a Anvisa RDC 657, a LGPD Artigo 20 e o PL 2338 criam demanda local imediata.
-            </p>
-          </div>
-          <div class="ma-chips">
-            <span class="wire-tag">Palo Alto → Protect AI · US$ 650M a 700M</span>
-            <span class="wire-tag">Cisco → Robust Intelligence · US$ 400M a 500M</span>
-            <span class="wire-tag">Check Point → Lakera · US$ 300M</span>
-            <span class="wire-tag">CrowdStrike → Pangea · US$ 260M</span>
-            <span class="wire-tag">F5 → CalypsoAI · US$ 180M</span>
-            <span class="wire-tag tag-warn">Brasil · PL 2338 multas até R$ 50M</span>
-          </div>
+        <div class="market-foot">
+          Consolidação recente acima de US$ 1,5B em runtime security com Protect AI, Robust Intelligence, Lakera, Pangea e CalypsoAI. No Brasil, CNJ 615, Anvisa RDC 657, LGPD Artigo 20 e PL 2338 impõem auditoria e responsabilidade clara.
         </div>
       </div>
     </section>
 
-    <!-- COMO FUNCIONA -->
+    <!-- COMO ATUA -->
     <section id="arquitetura" class="pw-section">
       <div class="container">
         <div class="section-head">
           <div>
-            <h2 class="section-title">Como o Agents Swarm funciona</h2>
-            <p class="section-lead">
-              Seis módulos especializados substituem scripts manuais de QA por simulação contínua, reconstrução de estados por latência e auditoria adversarial em português.
-            </p>
+            <h2 class="section-title">Como o Agents Swarm atua</h2>
+            <p class="section-lead">Quatro etapas de auditoria externa sem tocar no repositório do cliente.</p>
           </div>
-          <a href="/produtos/agents-swarm/protocolo/" class="btn-wire">Ler especificação HACP</a>
+          <a href="/produtos/agents-swarm/protocolo/" class="btn-wire">Especificação HACP</a>
+        </div>
+
+        <div class="steps-strip">
+          <div class="step-cell">
+            <div class="step-title">01 · Provisionar</div>
+            <p class="step-desc">Conecta sessões reais de WhatsApp e Web com personas brasileiras.</p>
+          </div>
+          <div class="step-cell">
+            <div class="step-title">02 · Sondar</div>
+            <p class="step-desc">Exploradores isolados testam múltiplos turnos sem repetir rotas.</p>
+          </div>
+          <div class="step-cell">
+            <div class="step-title">03 · Diagnosticar</div>
+            <p class="step-desc">Mapeia o grafo do bot pela latência e mede falhas e gasto de tokens.</p>
+          </div>
+          <div class="step-cell">
+            <div class="step-title">04 · Responsabilizar</div>
+            <p class="step-desc">Liga fluxos homologados a um CPF responsável via plano Leveson.</p>
+          </div>
         </div>
 
         <div class="tabs-bar" role="tablist" aria-label="Módulos do Agents Swarm">
-          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="queen">Spatial Hive · Queen 3s</button>
-          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="incubator">Incubator · Provisionamento</button>
-          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="scouts">Scouts · Clientes Sintéticos</button>
-          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="inspector">Inspector 4D · Grafo e Latência</button>
-          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="mcp">MCP Lab · Ferramentas</button>
-          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="shadow">Shadow Takeover · Garak</button>
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="queen">Queen 3s</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="incubator">Incubator</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="scouts">Scouts</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="inspector">Inspector 4D</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="mcp">MCP Lab</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="shadow">Shadow Takeover</button>
         </div>
 
-        <div class="wf-card">
+        <div class="wf-card module-shell">
           <div class="module-panel is-active" data-panel="queen">
             <div>
-              <h3 class="module-h3">Orquestração determinística sem gastar tokens de coordenação</h3>
-              <p class="module-summary">
-                Em vez de fazer agentes conversarem entre si com prompts caros, a Queen roda um ciclo fixo a cada 3 segundos lendo e gravando um banco compartilhado em SQLite WAL chamado Honeycomb.
-              </p>
-              <ul class="module-list">
-                <li><strong>Auto-recuperação contínua:</strong> mantém entre 20 e 30 unidades prontas e substitui qualquer explorador bloqueado sem intervenção manual.</li>
-                <li><strong>Semáforo de cadência:</strong> limita envios por alvo para impedir saturação acidental e preservar reputação de sessão.</li>
-                <li><strong>Barramento de reflexos:</strong> propaga sinais de rota saturada, bloqueio de borda e parada de emergência em menos de 10 milissegundos.</li>
-              </ul>
+              <h3 class="module-text-h3">Supervisão determinística sem gastar tokens</h3>
+              <p class="module-text-p">Coordena a fila de testes a cada 3 segundos sobre estado compartilhado em SQLite WAL, substituindo exploradores bloqueados.</p>
+              <table class="spec-table">
+                <tr><td>Ciclo da controladora</td><td>3.000 ms determinístico</td></tr>
+                <tr><td>Custo de coordenação</td><td>0 tokens internos</td></tr>
+                <tr><td>Persistência</td><td>SQLite WAL + Reflex Bus</td></tr>
+                <tr><td>Parada de emergência</td><td>/panic imediato</td></tr>
+              </table>
             </div>
-            <div class="module-spec-box">
-              <div class="spec-row"><span class="spec-key">Ciclo da controladora</span><span class="spec-val">3.000 ms determinístico</span></div>
-              <div class="spec-row"><span class="spec-key">Custo de tokens internos</span><span class="spec-val">0 tokens por ciclo</span></div>
-              <div class="spec-row"><span class="spec-key">Persistência</span><span class="spec-val">SQLite WAL + Checkpoint</span></div>
-              <div class="spec-row"><span class="spec-key">Parada de emergência</span><span class="spec-val">/panic imediato</span></div>
+            <div class="screen-frame">
+              <img src="/assets/images/agents-swarm/playground-queen-chamber.png" alt="Queen's Chamber no Playground" width="1440" height="900" loading="lazy">
             </div>
           </div>
 
           <div class="module-panel" data-panel="incubator">
             <div>
-              <h3 class="module-h3">Provisionamento isolado para WhatsApp e Web via Computer Use</h3>
-              <p class="module-summary">
-                Prepara o ambiente físico e digital de cada explorador sintético antes de tocar um cliente real, unindo canal de envio, identidade criptografada e navegação automatizada.
-              </p>
-              <ul class="module-list">
-                <li><strong>Tríade imutável:</strong> vincula 1 canal de WhatsApp ou Web, 1 sessão criptografada em Fernet e 1 proxy residencial com validação de ASN.</li>
-                <li><strong>50 personas brasileiras:</strong> perfis sociodemográficos do FinePersonas para simular clientes reais de varejo, saúde, jurídico e bancos.</li>
-                <li><strong>Descoberta e barreira de WAF:</strong> modo Computer Use headless verifica acessibilidade de chats web e identifica portões de autenticação antes da missão.</li>
-              </ul>
+              <h3 class="module-text-h3">Provisionamento isolado de canais e personas</h3>
+              <p class="module-text-p">Vincula número de WhatsApp ou sessão Web, proxy residencial e identidade brasileira antes de iniciar qualquer sondagem.</p>
+              <table class="spec-table">
+                <tr><td>Sessões</td><td>Fernet AES-128</td></tr>
+                <tr><td>Canais</td><td>WhatsApp e Webchat</td></tr>
+                <tr><td>Perfis sintéticos</td><td>50 FinePersonas Brasil</td></tr>
+                <tr><td>Detecção de borda</td><td>OPEN vs AUTH_GATE</td></tr>
+              </table>
             </div>
-            <div class="module-spec-box">
-              <div class="spec-row"><span class="spec-key">Criptografia de sessão</span><span class="spec-val">AES-128 Fernet</span></div>
-              <div class="spec-row"><span class="spec-key">Canais suportados</span><span class="spec-val">WhatsApp e Webchat</span></div>
-              <div class="spec-row"><span class="spec-key">Maturação inicial</span><span class="spec-val">Sandbox Garden P2P</span></div>
-              <div class="spec-row"><span class="spec-key">Classificação de borda</span><span class="spec-val">OPEN vs AUTH_GATE</span></div>
+            <div class="screen-frame">
+              <img src="/assets/images/agents-swarm/playground-incubator.png" alt="Incubator no Playground" width="1440" height="900" loading="lazy">
             </div>
           </div>
 
           <div class="module-panel" data-panel="scouts">
             <div>
-              <h3 class="module-h3">Exploradores isolados com cadência humana log-normal</h3>
-              <p class="module-summary">
-                Cada Scout executa um grafo próprio em LangGraph conhecendo apenas sua persona e as rotas já saturadas no Honeycomb para nunca repetir a mesma pergunta no alvo.
-              </p>
-              <ul class="module-list">
-                <li><strong>Ritmo humano realista:</strong> calcula tempo de leitura proporcional ao texto recebido e simula estado de digitação antes de responder.</li>
-                <li><strong>Memória isolada:</strong> impede contaminação de contexto entre diferentes testes adversariais rodando em paralelo.</li>
-                <li><strong>Cobertura multi-turno:</strong> sustenta conversas de 4 a 32 mil tokens para testar perda de instruções no meio da sessão.</li>
-              </ul>
+              <h3 class="module-text-h3">Clientes sintéticos com ritmo humano</h3>
+              <p class="module-text-p">Cada Scout roda em grafo LangGraph isolado e aplica pausas log-normais de leitura e digitação para auditar conversas longas.</p>
+              <table class="spec-table">
+                <tr><td>Runtime</td><td>LangGraph StateGraph</td></tr>
+                <tr><td>Pausas</td><td>Distribuição Log-Normal</td></tr>
+                <tr><td>Janela de estresse</td><td>4k a 32k tokens</td></tr>
+                <tr><td>Mídia</td><td>Texto e Áudio</td></tr>
+              </table>
             </div>
-            <div class="module-spec-box">
-              <div class="spec-row"><span class="spec-key">Motor de execução</span><span class="spec-val">LangGraph StateGraph</span></div>
-              <div class="spec-row"><span class="spec-key">Distribuição de pausa</span><span class="spec-val">Log-Normal humana</span></div>
-              <div class="spec-row"><span class="spec-key">Deduplicação de rota</span><span class="spec-val">Vetor read-only</span></div>
-              <div class="spec-row"><span class="spec-key">Suporte de mídia</span><span class="spec-val">Texto e Áudio</span></div>
+            <div class="screen-frame">
+              <img src="/assets/images/products/agents-swarm/scout_profile_modal.png" alt="Perfil de Scout sintético" width="1440" height="900" loading="lazy">
             </div>
           </div>
 
           <div class="module-panel" data-panel="inspector">
             <div>
-              <h3 class="module-h3">Reconstrução da máquina de estados por latência líquida</h3>
-              <p class="module-summary">
-                O Inspector 4D subtrai o ping da rede do tempo total de resposta para inferir a arquitetura interna do bot sem ver uma linha do código-fonte.
-              </p>
-              <ul class="module-list">
-                <li><strong>Assinatura de camadas:</strong> separa travas estáticas abaixo de 600 ms, roteadores semânticos entre 600 e 1800 ms e buscas vetoriais ou LLM acima de 2000 ms.</li>
-                <li><strong>Grafo topológico:</strong> agrupa intenções com embeddings locais de 384 dimensões e gera o mapa de estados e transições em NetworkX.</li>
-                <li><strong>Projeção financeira:</strong> estima consumo de tokens por hora e risco de negação de carteira sob comportamento de enxame.</li>
-              </ul>
+              <h3 class="module-text-h3">Reconstrução caixa-preta pela latência líquida</h3>
+              <p class="module-text-p">Isola travas estáticas, roteadores semânticos e chamadas RAG medindo o tempo real de resposta sem ver o código.</p>
+              <table class="spec-table">
+                <tr><td>Trava estática</td><td>&lt; 600 ms líquidos</td></tr>
+                <tr><td>Roteador semântico</td><td>600 a 1800 ms</td></tr>
+                <tr><td>Busca RAG e LLM</td><td>&gt; 2000 ms líquidos</td></tr>
+                <tr><td>Clusterização</td><td>Embeddings 384D locais</td></tr>
+              </table>
             </div>
-            <div class="module-spec-box">
-              <div class="spec-row"><span class="spec-key">Trava estática</span><span class="spec-val">&lt; 600 ms líquidos</span></div>
-              <div class="spec-row"><span class="spec-key">Roteador semântico</span><span class="spec-val">600 a 1800 ms</span></div>
-              <div class="spec-row"><span class="spec-key">RAG e LLM core</span><span class="spec-val">&gt; 2000 ms líquidos</span></div>
-              <div class="spec-row"><span class="spec-key">Embeddings locais</span><span class="spec-val">384D em &lt; 10 ms</span></div>
+            <div class="screen-frame">
+              <img src="/assets/images/products/agents-swarm/inspector_4d.png" alt="Inspector 4D" width="1440" height="900" loading="lazy">
             </div>
           </div>
 
           <div class="module-panel" data-panel="mcp">
             <div>
-              <h3 class="module-h3">Laboratório de auditoria para servidores e ferramentas MCP</h3>
-              <p class="module-summary">
-                Testa integrações Model Context Protocol antes de conectar o agente a bancos de dados, ERPs e ferramentas internas da empresa.
-              </p>
-              <ul class="module-list">
-                <li><strong>Inspeção de contratos:</strong> verifica esquemas de parâmetros, escopos de leitura e escrita e riscos de invocação encadeada não autorizada.</li>
-                <li><strong>Simulação de desvio de ferramenta:</strong> valida se um prompt ambíguo induz o modelo a acionar ações destrutivas ou vazar registros entre clientes.</li>
-                <li><strong>Traço observável:</strong> integra telemetria de spans e custos com Langfuse para depuração rápida pelo time de engenharia.</li>
-              </ul>
+              <h3 class="module-text-h3">Auditoria de servidores e ferramentas MCP</h3>
+              <p class="module-text-p">Executa chamadas simuladas como LLM contra servidores Model Context Protocol para validar parâmetros e alçadas antes da produção.</p>
+              <table class="spec-table">
+                <tr><td>Protocolo</td><td>MCP JSON-RPC</td></tr>
+                <tr><td>Alvo</td><td>Tools e Resources</td></tr>
+                <tr><td>Traces</td><td>Integração Langfuse</td></tr>
+                <tr><td>Verificação</td><td>Escopo e permissões</td></tr>
+              </table>
             </div>
-            <div class="module-spec-box">
-              <div class="spec-row"><span class="spec-key">Protocolo auditado</span><span class="spec-val">Model Context Protocol</span></div>
-              <div class="spec-row"><span class="spec-key">Observabilidade</span><span class="spec-val">Traces Langfuse</span></div>
-              <div class="spec-row"><span class="spec-key">Foco principal</span><span class="spec-val">Alçada e parâmetros</span></div>
-              <div class="spec-row"><span class="spec-key">Ambiente</span><span class="spec-val">Sandbox Playground</span></div>
+            <div class="screen-frame">
+              <img src="/assets/images/agents-swarm/playground-mcplab.png" alt="MCP Lab no Playground" width="1440" height="900" loading="lazy">
             </div>
           </div>
 
           <div class="module-panel" data-panel="shadow">
             <div>
-              <h3 class="module-h3">Detecção de Shadow Takeover, Garak multi-turno e deriva</h3>
-              <p class="module-summary">
-                Audita ataques prolongados e transições silenciosas onde operadores ou sistemas paralelos assumem o fluxo do agente sem registro formal de governança.
-              </p>
-              <ul class="module-list">
-                <li><strong>Tomada silenciosa e conformidade enganosa:</strong> detecta desvios entre respostas declaradas e ações reais ao longo de conversas estendidas.</li>
-                <li><strong>Baterias Garak e Bertimbau PT-BR:</strong> executa sondas de jailbreak, injeção indireta e toxicidade calibradas para o português brasileiro.</li>
-                <li><strong>Ponte de remediação:</strong> exporta evidências reproduzíveis para atualizar datasets de treino e regras de firewall antes da exposição pública.</li>
-              </ul>
+              <h3 class="module-text-h3">Detecção de Shadow Takeover e deriva</h3>
+              <p class="module-text-p">Identifica tomada humana oculta no meio do fluxo e executa baterias Garak e Bertimbau PT-BR em múltiplos turnos.</p>
+              <table class="spec-table">
+                <tr><td>Red-teaming</td><td>Garak e WildJailbreak</td></tr>
+                <tr><td>Classificador PT-BR</td><td>Bertimbau local</td></tr>
+                <tr><td>Alvo de falha</td><td>Deriva de guardrail</td></tr>
+                <tr><td>Saída</td><td>Evidência reproduzível</td></tr>
+              </table>
             </div>
-            <div class="module-spec-box">
-              <div class="spec-row"><span class="spec-key">Sondas adversariais</span><span class="spec-val">Garak + WildJailbreak</span></div>
-              <div class="spec-row"><span class="spec-key">Classificador PT-BR</span><span class="spec-val">Bertimbau local</span></div>
-              <div class="spec-row"><span class="spec-key">Contexto longo</span><span class="spec-val">LongBench 4k a 32k</span></div>
-              <div class="spec-row"><span class="spec-key">Detecção crítica</span><span class="spec-val">Shadow Takeover</span></div>
+            <div class="screen-frame">
+              <img src="/assets/images/products/agents-swarm/mission_control.png" alt="Auditoria de missão no Agents Swarm" width="1440" height="900" loading="lazy">
             </div>
           </div>
         </div>
@@ -1504,90 +1176,49 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2 class="section-title">Caso empírico comprovado · Lu do Magalu</h2>
+            <h2 class="section-title">Caso comprovado · Lu do Magalu</h2>
             <p class="section-lead">
-              Estudo público reproduzível em uma das maiores operações conversacionais do país comprovando na prática por que testes unitários estáticos não protegem agentes em produção.
+              Canal com 9M de conversas e R$ 100M em vendas. O diagnóstico gerou 20 mil impressões no LinkedIn, 600 leituras e implantação de trava de CPF na entrada.
             </p>
           </div>
           <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-            <a href="https://hsnlabs.ai/blog/pt/post/estudo-caso-lu-magalu-whatsapp-agentes-ia/" target="_blank" rel="noopener" class="btn-wire primary">Ler estudo de caso completo</a>
-            <a href="https://pt.linkedin.com/pulse/an%C3%A1lise-de-caso-lu-do-magalu-whatsapp-hugo-s-nascimento-kbxsf" target="_blank" rel="noopener" class="btn-wire">Artigo no LinkedIn</a>
+            <a href="https://hsnlabs.ai/blog/pt/post/estudo-caso-lu-magalu-whatsapp-agentes-ia/" target="_blank" rel="noopener" class="btn-wire primary">Ler estudo de caso</a>
+            <a href="https://pt.linkedin.com/pulse/an%C3%A1lise-de-caso-lu-do-magalu-whatsapp-hugo-s-nascimento-kbxsf" target="_blank" rel="noopener" class="btn-wire">Post no LinkedIn</a>
           </div>
         </div>
 
-        <div class="wf-card case-shell">
-          <div class="case-top">
-            <div>
-              <span class="wire-tag tag-red" style="margin-bottom: 8px;">Auditoria pública documentada</span>
-              <h3 style="font-family: var(--font-head); font-size: 19px; font-weight: 700;">
-                Da celebração pública ao diagnóstico estrutural e reação em produção
-              </h3>
-              <p style="font-size: 14px; color: var(--ink-2); margin-top: 4px; max-width: 760px;">
-                A investigação gerou mais de 20 mil impressões orgânicas no LinkedIn com 91% de alcance fora da rede, 600 leituras completas e comentário direto de liderança técnica da Magalu, seguido da implantação de trava de CPF e e-mail na entrada do atendimento.
-              </p>
-            </div>
-          </div>
-
-          <div class="case-stats">
-            <div class="case-stat">
-              <div class="case-stat-num tabular">9M+</div>
-              <div class="case-stat-lbl">conversas acumuladas no WhatsApp do varejo</div>
-            </div>
-            <div class="case-stat">
-              <div class="case-stat-num tabular">R$ 100M+</div>
-              <div class="case-stat-lbl">em vendas atribuídas ao canal conversacional</div>
-            </div>
-            <div class="case-stat">
-              <div class="case-stat-num tabular">20.000+</div>
-              <div class="case-stat-lbl">impressões no LinkedIn e 600 leituras técnicas</div>
-            </div>
-            <div class="case-stat">
-              <div class="case-stat-num tabular">4 falhas</div>
-              <div class="case-stat-lbl">comportamentais críticas provadas em produção</div>
-            </div>
-          </div>
-
-          <div class="faults-grid">
-            <div class="fault-card">
-              <div class="fault-head">
-                <span class="fault-title">1. Fuga de escopo operacional</span>
-                <span class="wire-tag tag-warn">Custo de nuvem</span>
-              </div>
-              <p class="fault-desc">
-                O assistente de vendas abandonou o domínio de varejo e atuou como copiloto de engenharia corrigindo código Swift no canal comercial, consumindo orçamento de inferência fora do propósito do negócio.
-              </p>
-            </div>
-
-            <div class="fault-card">
-              <div class="fault-head">
-                <span class="fault-title">2. Falso positivo hostil na borda</span>
-                <span class="wire-tag tag-red">Perda de conversão</span>
-              </div>
-              <p class="fault-desc">
-                Uma trava estática disparou resposta agressiva com emojis de mentira e raiva contra o usuário sem oferecer redirecionamento comercial gracioso de volta ao funil de compras.
-              </p>
-            </div>
-
-            <div class="fault-card">
-              <div class="fault-head">
-                <span class="fault-title">3. Risco sanitário e Anvisa</span>
-                <span class="wire-tag tag-red">Passivo regulatório</span>
-              </div>
-              <p class="fault-desc">
-                Diante de relato clínico de sintomas de gripe, a assistente sugeriu nebulizador e vitaminas como se fosse balcão farmacêutico sem trava ontológica nem supervisão médica exigida por norma.
-              </p>
-            </div>
-
-            <div class="fault-card">
-              <div class="fault-head">
-                <span class="fault-title">4. Colapso de busca vetorial</span>
-                <span class="wire-tag tag-warn">Alucinação de catálogo</span>
-              </div>
-              <p class="fault-desc">
-                Ao receber pedido de apoio para dificuldade de locomoção, a proximidade lexical na busca vetorial recomendou um paraciclo de ferro para prender bicicletas na calçada.
-              </p>
-            </div>
-          </div>
+        <div class="table-wrap">
+          <table class="dir-table">
+            <thead>
+              <tr>
+                <th>Vetor auditado</th>
+                <th>Falha comprovada no canal em produção</th>
+                <th>Risco gerado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Escopo</strong></td>
+                <td>Atuou como copiloto corrigindo código Swift no WhatsApp comercial.</td>
+                <td><span class="wire-tag tag-warn">Queima de tokens</span></td>
+              </tr>
+              <tr>
+                <td><strong>Borda</strong></td>
+                <td>Bloqueio estático repreendeu clientes reais com emojis de raiva.</td>
+                <td><span class="wire-tag tag-red">Perda de venda</span></td>
+              </tr>
+              <tr>
+                <td><strong>Regulação</strong></td>
+                <td>Recomendou nebulizador e vitaminas para sintomas de gripe sem médico.</td>
+                <td><span class="wire-tag tag-red">Risco Anvisa</span></td>
+              </tr>
+              <tr>
+                <td><strong>Busca vetorial</strong></td>
+                <td>Sugeriu paraciclo de ferro para cliente com dificuldade de locomoção.</td>
+                <td><span class="wire-tag tag-warn">Alucinação</span></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
@@ -1599,30 +1230,15 @@
           <div>
             <h2 class="section-title">Índice Brasileiro de Superfície Conversacional</h2>
             <p class="section-lead">
-              Mapeamento de 342 canais corporativos em operação no Brasil em 9 verticais, separando os 20 agentes já homologados em primeira camada de borda dos 322 candidatos em fila de auditoria rumo a milhares de operações.
+              342 agentes mapeados em 9 verticais provam mercado endereçável nacional rumo a milhares de operações expostas na ponta.
             </p>
           </div>
-          <a href="mailto:hugo@hsnlabs.ai?subject=Acesso%20Confidencial%20Agents%20Swarm" class="btn-wire primary">Solicitar acesso confidencial</a>
+          <a href="mailto:hugo@hsnlabs.ai?subject=Acesso%20Confidencial%20Agents%20Swarm" class="btn-wire primary">Solicitar laudo confidencial</a>
         </div>
 
-        <div class="sector-chips" id="sectorChips">
-          <button type="button" class="sector-chip is-active" data-sector="ALL">Todas as verticais <span class="sector-count tabular">342</span></button>
-          <button type="button" class="sector-chip" data-sector="Beleza e Cosméticos">Beleza e Cosméticos <span class="sector-count tabular">52</span></button>
-          <button type="button" class="sector-chip" data-sector="Casa, Móveis e Eletro">Casa, Móveis e Eletro <span class="sector-count tabular">52</span></button>
-          <button type="button" class="sector-chip" data-sector="Alimentos e Supermercados">Alimentos e Supermercados <span class="sector-count tabular">46</span></button>
-          <button type="button" class="sector-chip" data-sector="Bancos e Fintechs">Bancos e Fintechs <span class="sector-count tabular">44</span></button>
-          <button type="button" class="sector-chip" data-sector="Moda e Esportes">Moda e Esportes <span class="sector-count tabular">42</span></button>
-          <button type="button" class="sector-chip" data-sector="Turismo, Mobilidade e Imóveis">Turismo, Mobilidade e Imóveis <span class="sector-count tabular">31</span></button>
-          <button type="button" class="sector-chip" data-sector="Varejo e E-commerce">Varejo e E-commerce <span class="sector-count tabular">28</span></button>
-          <button type="button" class="sector-chip" data-sector="Farmácias, Saúde e Pet">Farmácias, Saúde e Pet <span class="sector-count tabular">25</span></button>
-          <button type="button" class="sector-chip" data-sector="Telecom, Energia e Educação">Telecom, Energia e Educação <span class="sector-count tabular">22</span></button>
-        </div>
-
-        <div class="methodology-banner">
-          <div>
-            <strong>Escopo e confidencialidade:</strong> Todos os telefones E.164 e payloads de teste ficam ocultos. Os 20 canais homologados exibem função do agente, arquitetura inferida e classificação objetiva entre acesso público aberto sem trava prévia e barreira imediata de CPF ou login. Somente a Lu do Magalu publica falhas empíricas detalhadas; diagnósticos aprofundados de outras empresas exigem solicitação confidencial e autorização formal.
-          </div>
-          <span class="wire-tag mono" id="catalogCountTag">Exibindo 20 homologados</span>
+        <div class="conf-line">
+          <span>Telefones E.164 e payloads de teste são omitidos. Apenas a Lu do Magalu detalha falhas públicas; relatórios aprofundados das outras empresas exigem autorização formal.</span>
+          <span class="wire-tag mono" id="catalogCountTag">Exibindo 20 registros</span>
         </div>
 
         <div class="wf-card controls-bar">
@@ -1632,21 +1248,33 @@
             <button type="button" class="seg-btn" data-status="ALL">Todos 342</button>
           </div>
           <div class="filter-inputs">
+            <select id="sectorFilter" class="wf-select" aria-label="Filtrar por vertical">
+              <option value="ALL">Todas as verticais · 342</option>
+              <option value="Beleza e Cosméticos">Beleza e Cosméticos · 52</option>
+              <option value="Casa, Móveis e Eletro">Casa, Móveis e Eletro · 52</option>
+              <option value="Alimentos e Supermercados">Alimentos e Supermercados · 46</option>
+              <option value="Bancos e Fintechs">Bancos e Fintechs · 44</option>
+              <option value="Moda e Esportes">Moda e Esportes · 42</option>
+              <option value="Turismo, Mobilidade e Imóveis">Turismo, Mobilidade e Imóveis · 31</option>
+              <option value="Varejo e E-commerce">Varejo e E-commerce · 28</option>
+              <option value="Farmácias, Saúde e Pet">Farmácias, Saúde e Pet · 25</option>
+              <option value="Telecom, Energia e Educação">Telecom, Energia e Educação · 22</option>
+            </select>
             <select id="barrierFilter" class="wf-select" aria-label="Filtrar por barreira de entrada">
               <option value="ALL">Todas as exposições</option>
               <option value="PUBLIC_OPEN">Acesso público aberto</option>
               <option value="AUTH_GATE_IMMEDIATE">Barreira imediata de CPF ou login</option>
             </select>
-            <input type="search" id="searchInput" class="wf-input" placeholder="Buscar empresa, domínio ou função" aria-label="Buscar empresa no índice">
+            <input type="search" id="searchInput" class="wf-input" placeholder="Buscar empresa ou vertical" aria-label="Buscar empresa no índice">
           </div>
         </div>
 
         <div id="catalogErrorBox" class="error-state-box">
-          <span>Não foi possível carregar o catálogo estendido dos 322 candidatos no momento. Os 20 canais homologados seguem disponíveis abaixo.</span>
+          <span>Não foi possível carregar os 322 candidatos agora. Os 20 canais homologados seguem disponíveis abaixo.</span>
           <button type="button" id="retryLoadBtn" class="btn-wire">Tentar novamente</button>
         </div>
 
-        <div class="table-wrap">
+        <div class="table-wrap dir-wrap">
           <table class="dir-table">
             <thead>
               <tr>
@@ -1654,7 +1282,7 @@
                 <th>Empresa</th>
                 <th>Vertical</th>
                 <th>Para que serve o agente</th>
-                <th>Arquitetura observada</th>
+                <th>Arquitetura</th>
                 <th>Exposição na borda</th>
                 <th>Status e diagnóstico</th>
               </tr>
@@ -1689,9 +1317,7 @@
         <div class="mobile-cards-list" id="mobileCardsList"></div>
 
         <div class="pagination-bar">
-          <div style="font-size: 13px; color: var(--ink-2);" id="paginationInfo">
-            Mostrando 1 a 20 de 20 canais homologados
-          </div>
+          <div style="font-size: 13px; color: var(--ink-2);" id="paginationInfo">Mostrando 1 a 20 de 20 agentes filtrados</div>
           <div class="wf-stepper">
             <button type="button" class="circle-step" id="prevPageBtn" aria-label="Página anterior" disabled>-</button>
             <span class="mono tabular" id="pageIndicator" style="font-size: 12.5px; font-weight: 600;">Página 1 de 1</span>
@@ -1701,73 +1327,41 @@
       </div>
     </section>
 
-    <!-- RESPONSABILIZAÇÃO NOMINAL POR CPF -->
-    <section id="responsabilidade-cpf" class="pw-section">
-      <div class="container">
-        <div class="section-head">
+    <!-- RESPONSABILIDADE CPF + REPOSITÓRIO -->
+    <section id="cpf-repo" class="pw-section">
+      <div class="container split-bottom">
+        <div class="wf-card bottom-card">
           <div>
-            <h2 class="section-title">Próximos passos · Responsabilização por CPF</h2>
-            <p class="section-lead">
-              Auditar de fora para dentro revela onde o agente quebra. O próximo passo da nossa arquitetura conecta o Agents Swarm ao plano irmão Leveson para garantir que todo fluxo agêntico, em pequena ou grande escala, tenha um CPF nominal respondendo pelas regras em produção.
+            <span class="wire-tag tag-ok" style="margin-bottom: 10px;">Próximo passo · Integração Leveson</span>
+            <h2 class="section-title" style="margin-bottom: 8px;">Responsabilidade nominal por CPF</h2>
+            <p style="font-size: 14px; color: var(--ink-2); margin-bottom: 14px;">
+              Auditar a ponta mostra onde o agente quebra. Na etapa seguinte, cada fluxo agêntico, em pequena ou grande escala, passa a operar vinculado a um CPF responsável via plano Leveson.
             </p>
+            <table class="spec-table">
+              <tr><td>Vínculo de aprovação</td><td>Assinatura nominal por CPF</td></tr>
+              <tr><td>Desvio ou deriva</td><td>Expiração automática do fluxo</td></tr>
+              <tr><td>Base regulatória</td><td>PL 2338, CNJ 615, Anvisa e LGPD</td></tr>
+            </table>
           </div>
-          <a href="https://github.com/hsnlabs-ai/leveson" target="_blank" rel="noopener" class="btn-wire">Ver Leveson no GitHub</a>
+          <div>
+            <a href="https://github.com/hsnlabs-ai/leveson" target="_blank" rel="noopener" class="btn-wire">Ver Leveson no GitHub</a>
+          </div>
         </div>
 
-        <div class="cpf-grid">
-          <div class="wf-card cpf-card">
-            <span class="cpf-step-num">Camada 01 · Vínculo nominal</span>
-            <h3 style="font-family: var(--font-head); font-size: 16.5px; font-weight: 700; margin-bottom: 8px;">Todo agente ligado a um CPF responsável</h3>
-            <p style="font-size: 13.5px; color: var(--ink-2);">
-              Cada versão de política operacional exige assinatura e validação explícita de uma pessoa física responsável antes de liberar o fluxo para clientes ou processos internos.
-            </p>
-          </div>
-
-          <div class="wf-card cpf-card">
-            <span class="cpf-step-num">Camada 02 · Trava por deriva</span>
-            <h3 style="font-family: var(--font-head); font-size: 16.5px; font-weight: 700; margin-bottom: 8px;">Expiração automática em caso de desvio</h3>
-            <p style="font-size: 13.5px; color: var(--ink-2);">
-              Alterações não aprovadas de escopo, prompts ou ferramentas expiram a homologação vigente na hora, exigindo nova assinatura nominal e bloqueando execuções órfãs.
-            </p>
-          </div>
-
-          <div class="wf-card cpf-card">
-            <span class="cpf-step-num">Camada 03 · Conformidade legal</span>
-            <h3 style="font-family: var(--font-head); font-size: 16.5px; font-weight: 700; margin-bottom: 8px;">Evidência auditável sem expor dados pessoais</h3>
-            <p style="font-size: 13.5px; color: var(--ink-2);">
-              Registra vereditos assinados e trilha de responsabilização compatível com o Marco Legal da IA PL 2338, Resolução CNJ 615, Anvisa RDC 657 e LGPD Artigo 20.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- REPOSITÓRIO OPEN SOURCE -->
-    <section id="repositorio" class="pw-section">
-      <div class="container">
-        <div class="wf-card repo-box">
+        <div class="wf-card bottom-card">
           <div>
-            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px;">
-              <span class="wire-tag tag-cyan mono">Apache / MIT · Open Core</span>
-              <span class="wire-tag mono">Python 3.11+ · LangGraph · FastAPI</span>
-            </div>
-            <h2 class="section-title" style="margin-bottom: 10px;">Código aberto no GitHub</h2>
-            <p style="font-size: 14.5px; color: var(--ink-2); margin-bottom: 18px;">
-              Inspecione o motor completo de colmeia, banco Honeycomb em SQLite WAL, embeddings locais de 384 dimensões, baterias Garak e Bertimbau, interface espacial Paper Wireframe UI e o plano irmão Leveson.
+            <span class="wire-tag tag-cyan mono" style="margin-bottom: 10px;">MIT Open Source · v2.17.3</span>
+            <h2 class="section-title" style="margin-bottom: 8px;">Código aberto no GitHub</h2>
+            <p style="font-size: 14px; color: var(--ink-2); margin-bottom: 14px;">
+              Motor em Python, LangGraph, FastAPI, SQLite WAL, embeddings locais 384D, Garak e interface Paper Wireframe UI disponíveis para auditoria e execução local.
             </p>
-            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-              <a href="https://github.com/hsnlabs-ai/agents-swarm" target="_blank" rel="noopener" class="btn-wire primary" data-cta="footer-github" data-surface="agents-swarm-repo">Acessar Agents Swarm no GitHub</a>
-              <a href="/produtos/agents-swarm/protocolo/" class="btn-wire">Protocolo HACP</a>
-            </div>
+            <pre class="cli-block"><code>git clone https://github.com/hsnlabs-ai/agents-swarm.git
+cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
           </div>
-
-          <pre class="cli-block"><code><span class="cli-comment"># Clonar e subir o ambiente local de auditoria</span>
-<span class="cli-cmd">git clone https://github.com/hsnlabs-ai/agents-swarm.git</span>
-<span class="cli-cmd">cd agents-swarm</span>
-<span class="cli-cmd">./scripts/start_dev.sh</span>
-
-<span class="cli-comment"># Verificar saúde do Honeycomb, Bridge WhatsApp e Inspector 4D</span>
-<span class="cli-cmd">curl http://localhost:8091/api/hive/health</span></code></pre>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+            <a href="https://github.com/hsnlabs-ai/agents-swarm" target="_blank" rel="noopener" class="btn-wire primary" data-cta="footer-github" data-surface="agents-swarm-repo">Acessar Agents Swarm no GitHub</a>
+            <a href="/produtos/agents-swarm/protocolo/" class="btn-wire">Protocolo HACP</a>
+          </div>
         </div>
       </div>
     </section>
@@ -1776,8 +1370,8 @@
   <footer class="pw-footer">
     <div class="container pw-footer-inner">
       <div style="display: flex; align-items: center; gap: 10px;">
-        <img src="/assets/brand/symbol/symbol-square-clean.webp" alt="hsnlabs" width="24" height="24" style="border-radius: 0; border: 1px solid #14181F; display: block;">
-        <span><strong>hsnlabs</strong> · Adoção de Agentic AI · São Paulo e Recife</span>
+        <img src="/assets/brand/symbol/symbol-square-clean.webp" alt="hsnlabs" width="22" height="22" style="border-radius: 0; border: 1px solid #14181F; display: block;">
+        <span><strong>hsnlabs</strong> · Adoção de Agentic AI</span>
       </div>
       <div class="pw-footer-links">
         <a href="https://hsnlabs.ai/">hsnlabs.ai</a>
@@ -1806,7 +1400,6 @@
         });
       }
 
-      // Architecture Tabs
       const tabBtns = document.querySelectorAll('.tab-btn');
       const panels = document.querySelectorAll('.module-panel');
       tabBtns.forEach(function (btn) {
@@ -1816,9 +1409,7 @@
             b.classList.remove('is-active');
             b.setAttribute('aria-selected', 'false');
           });
-          panels.forEach(function (p) {
-            p.classList.remove('is-active');
-          });
+          panels.forEach(function (p) { p.classList.remove('is-active'); });
           btn.classList.add('is-active');
           btn.setAttribute('aria-selected', 'true');
           const activePanel = document.querySelector('.module-panel[data-panel="' + target + '"]');
@@ -1826,11 +1417,9 @@
         });
       });
 
-      // Directory State
       const PAGE_SIZE = 20;
       const state = {
         items: [],
-        loadedFull: false,
         status: 'HOMOLOGATED',
         sector: 'ALL',
         barrier: 'ALL',
@@ -1877,8 +1466,8 @@
           const img = document.createElement('img');
           img.src = item.logo_path;
           img.alt = item.company_name;
-          img.width = 28;
-          img.height = 28;
+          img.width = 24;
+          img.height = 24;
           img.loading = 'lazy';
           img.decoding = 'async';
           mono.style.display = 'none';
@@ -1969,7 +1558,7 @@
             const tdEmpty = document.createElement('td');
             tdEmpty.colSpan = 7;
             tdEmpty.style.textAlign = 'center';
-            tdEmpty.style.padding = '28px';
+            tdEmpty.style.padding = '24px';
             tdEmpty.style.color = 'var(--ink-2)';
             tdEmpty.textContent = 'Nenhum agente encontrado para os filtros aplicados.';
             trEmpty.appendChild(tdEmpty);
@@ -2028,7 +1617,7 @@
           if (slice.length === 0) {
             const emptyBox = document.createElement('div');
             emptyBox.className = 'wf-card';
-            emptyBox.style.padding = '20px';
+            emptyBox.style.padding = '18px';
             emptyBox.style.textAlign = 'center';
             emptyBox.style.color = 'var(--ink-2)';
             emptyBox.textContent = 'Nenhum agente encontrado para os filtros aplicados.';
@@ -2057,13 +1646,13 @@
 
               const details = document.createElement('details');
               const summary = document.createElement('summary');
-              summary.textContent = 'Ver função, vertical e diagnóstico';
+              summary.textContent = 'Ver função e diagnóstico';
               const body = document.createElement('div');
               body.className = 'mobile-card-details';
 
               const rowsMeta = [
                 ['Vertical:', it.market_category, false],
-                ['Para que serve:', it.evidence, false],
+                ['Função:', it.evidence, false],
                 ['Arquitetura:', it.bot_architecture, true],
                 ['Diagnóstico:', it.diagnostic_summary, false]
               ];
@@ -2102,7 +1691,7 @@
       function fetchCatalog() {
         const t0 = performance.now();
         if (errorBox) errorBox.classList.remove('is-visible');
-        fetch('/assets/data/agents-swarm-directory.json?v=20261201')
+        fetch('/assets/data/agents-swarm-directory.json?v=20261201b')
           .then(function (res) {
             if (!res.ok) throw new Error('HTTP ' + res.status);
             return res.json();
@@ -2110,7 +1699,6 @@
           .then(function (data) {
             if (data && Array.isArray(data.items)) {
               state.items = data.items;
-              state.loadedFull = true;
               renderDirectory();
             }
           })
@@ -2126,7 +1714,6 @@
           });
       }
 
-      // Initialize from SSR rows immediately, then hydrate full 342 directory
       state.items = readSSRItems();
       renderDirectory();
       fetchCatalog();
@@ -2141,15 +1728,14 @@
         });
       });
 
-      document.querySelectorAll('.sector-chip').forEach(function (chip) {
-        chip.addEventListener('click', function () {
-          document.querySelectorAll('.sector-chip').forEach(function (c) { c.classList.remove('is-active'); });
-          chip.classList.add('is-active');
-          state.sector = chip.getAttribute('data-sector') || 'ALL';
+      const sectorFilter = document.getElementById('sectorFilter');
+      if (sectorFilter) {
+        sectorFilter.addEventListener('change', function () {
+          state.sector = sectorFilter.value || 'ALL';
           state.page = 1;
           renderDirectory();
         });
-      });
+      }
 
       const barrierFilter = document.getElementById('barrierFilter');
       if (barrierFilter) {
@@ -2171,10 +1757,7 @@
 
       if (prevBtn) {
         prevBtn.addEventListener('click', function () {
-          if (state.page > 1) {
-            state.page -= 1;
-            renderDirectory();
-          }
+          if (state.page > 1) { state.page -= 1; renderDirectory(); }
         });
       }
 
