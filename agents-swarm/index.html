@@ -168,57 +168,11 @@
       display: block;
     }
 
-    .pw-nav {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .pw-nav-link {
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--ink-2);
-      padding: 6px 10px;
-      border-radius: 7px;
-      white-space: nowrap;
-    }
-
-    .pw-nav-link:hover {
-      background: var(--surface);
-      color: var(--ink);
-    }
-
     .pw-header-actions {
       display: flex;
       align-items: center;
       gap: 8px;
       flex-shrink: 0;
-    }
-
-    .pw-mobile-toggle {
-      display: none;
-      width: 34px;
-      height: 34px;
-      align-items: center;
-      justify-content: center;
-      background: var(--surface);
-      border: 1.25px solid var(--border-ink);
-      border-radius: 8px;
-      cursor: pointer;
-      color: var(--ink);
-    }
-
-    .pw-mobile-drawer {
-      display: none;
-      border-top: 1px solid var(--border-soft);
-      background: var(--surface-alt);
-      padding: 12px 20px 16px;
-    }
-
-    .pw-mobile-drawer.is-open {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
     }
 
     /* CONTROLS */
@@ -373,18 +327,6 @@
       border: 1.25px solid var(--border-ink);
       border-radius: 10px;
       overflow: hidden;
-    }
-
-    .screen-frame-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 9px 14px;
-      background: var(--surface-alt);
-      border-bottom: 1.25px solid var(--border-ink);
-      font-size: 12px;
-      color: var(--ink-2);
     }
 
     .screen-frame img {
@@ -959,8 +901,6 @@
     .pw-footer-links a:hover { color: var(--ink); text-decoration: underline; }
 
     @media (max-width: 960px) {
-      .pw-nav, .pw-header-actions .btn-wire.secondary-hide { display: none; }
-      .pw-mobile-toggle { display: inline-flex; }
       .hero-grid,
       .market-strip,
       .steps-strip,
@@ -987,6 +927,7 @@
       .pw-brand-title { font-size: 14.5px; }
       .pw-brand-sub { font-size: 10.5px; }
       .pw-hide-xs { display: none; }
+      .pw-header-actions .btn-wire.secondary-hide { display: none; }
       .pw-header-actions { gap: 6px; }
       .pw-header-actions .btn-wire.primary { padding: 7px 11px; font-size: 12.5px; }
       .hero-title { font-size: 1.9rem; }
@@ -1009,27 +950,10 @@
         </div>
       </a>
 
-      <nav class="pw-nav" aria-label="Navegação do produto">
-        <a href="#mercado" class="pw-nav-link">Mercado</a>
-        <a href="#arquitetura" class="pw-nav-link">Como atua</a>
-        <a href="#caso-magalu" class="pw-nav-link">Caso Magalu</a>
-        <a href="#indice" class="pw-nav-link">Índice Brasil</a>
-        <a href="#cpf-repo" class="pw-nav-link">CPF e GitHub</a>
-      </nav>
-
       <div class="pw-header-actions">
         <a href="/portfolio/" class="btn-wire secondary-hide">Portfólio</a>
         <a href="https://github.com/hsnlabs-ai/agents-swarm" target="_blank" rel="noopener" class="btn-wire primary" data-cta="header-github" data-surface="agents-swarm-landing"><span class="pw-hide-xs">Repositório no </span>GitHub</a>
-        <button type="button" class="pw-mobile-toggle" id="mobileMenuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
       </div>
-    </div>
-    <div class="pw-mobile-drawer" id="mobileDrawer">
-      <a href="#mercado" class="pw-nav-link">Mercado de Governança</a>
-      <a href="#arquitetura" class="pw-nav-link">Como o Swarm atua</a>
-      <a href="#caso-magalu" class="pw-nav-link">Caso Lu do Magalu</a>
-      <a href="#indice" class="pw-nav-link">Índice Brasil com 342 canais</a>
-      <a href="#cpf-repo" class="pw-nav-link">Responsabilidade CPF e GitHub</a>
-      <a href="/portfolio/" class="pw-nav-link">Portfólio hsnlabs</a>
     </div>
   </header>
 
@@ -1063,10 +987,6 @@
         </div>
 
         <div class="screen-frame">
-          <div class="screen-frame-bar">
-            <span class="mono">Swarm Playground · Queen's Chamber</span>
-            <span>Captura real em operação</span>
-          </div>
           <img src="/assets/images/agents-swarm/playground-queen-chamber.png" alt="Interface Paper Wireframe UI do Agents Swarm Playground" width="1440" height="900">
         </div>
       </div>
@@ -1120,7 +1040,6 @@
             <h2 class="section-title">Como o Agents Swarm atua</h2>
             <p class="section-lead">Quatro etapas de auditoria externa sem tocar no repositório do cliente.</p>
           </div>
-          <a href="/produtos/agents-swarm/protocolo/" class="btn-wire">Especificação HACP</a>
         </div>
 
         <div class="steps-strip">
@@ -1462,7 +1381,6 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
           </div>
           <div style="display: flex; flex-wrap: wrap; gap: 10px;">
             <a href="https://github.com/hsnlabs-ai/agents-swarm" target="_blank" rel="noopener" class="btn-wire primary" data-cta="footer-github" data-surface="agents-swarm-repo">Acessar Agents Swarm no GitHub</a>
-            <a href="/produtos/agents-swarm/protocolo/" class="btn-wire">Protocolo HACP</a>
           </div>
         </div>
       </div>
@@ -1478,30 +1396,13 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
       <div class="pw-footer-links">
         <a href="https://hsnlabs.ai/">hsnlabs.ai</a>
         <a href="/portfolio/">Portfólio</a>
-        <a href="/produtos/agents-swarm/protocolo/">Protocolo HACP</a>
         <a href="https://github.com/hsnlabs-ai/agents-swarm" target="_blank" rel="noopener">GitHub</a>
-        <a href="mailto:hugo@hsnlabs.ai">hugo@hsnlabs.ai</a>
       </div>
     </div>
   </footer>
 
   <script>
     (function () {
-      const mobileBtn = document.getElementById('mobileMenuBtn');
-      const mobileDrawer = document.getElementById('mobileDrawer');
-      if (mobileBtn && mobileDrawer) {
-        mobileBtn.addEventListener('click', function () {
-          const open = mobileDrawer.classList.toggle('is-open');
-          mobileBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        });
-        mobileDrawer.querySelectorAll('a').forEach(function (a) {
-          a.addEventListener('click', function () {
-            mobileDrawer.classList.remove('is-open');
-            mobileBtn.setAttribute('aria-expanded', 'false');
-          });
-        });
-      }
-
       const tabBtns = document.querySelectorAll('.tab-btn');
       const panels = document.querySelectorAll('.module-panel');
       tabBtns.forEach(function (btn) {
