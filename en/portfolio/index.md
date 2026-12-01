@@ -3,7 +3,7 @@ title: "Portfolio · Systems in Production · hsnlabs"
 description: "hsnlabs production portfolio. Explore our enterprise platform Eva People alongside open-source systems Agents Swarm, Agent Analyzer, Honeycomb Protocol, Stigmergy Mesh, and Swarm Self-Healing."
 url: "https://hsnlabs.ai/en/portfolio/"
 locale: "en"
-updatedAt: "2026-12-01T19:27:17Z"
+updatedAt: "2026-12-01T19:41:24Z"
 ---
 
 # Portfolio · Systems in Production · hsnlabs

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Dynamic Open Graph Image Generator for hsnlabs (hsnlabs.ai)
-Generates clean, minimal editorial 1200x630 Open Graph cards in English (og-image.png) and Portuguese (og-image-pt.png),
-using only the official emblem and single-line Cormorant Garamond 300 headline without header or CTA bloat.
+Generates clean, minimal Paper Wireframe UI 1200x630 Open Graph cards in English (og-image.png) and Portuguese (og-image-pt.png),
+using the 0px official emblem framed in 1.5px #14181F and single-line Plus Jakarta Sans 700 headline on #F3F4F1 matte paper.
 """
 
 import base64
@@ -23,7 +23,7 @@ TEMP_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def get_embedded_font_css() -> Path:
-    css_path = TEMP_DIR / "embedded_fonts.css"
+    css_path = TEMP_DIR / "embedded_paper_fonts.css"
     if css_path.exists() and css_path.stat().st_size > 10000:
         return css_path
 
@@ -35,7 +35,7 @@ def get_embedded_font_css() -> Path:
     }
     css_url = (
         "https://fonts.googleapis.com/css2?"
-        "family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap"
+        "family=Plus+Jakarta+Sans:wght@600;700&family=Inter:wght@400;500;600&display=swap"
     )
     req = urllib.request.Request(css_url, headers=headers)
     css_text = urllib.request.urlopen(req).read().decode("utf-8")
@@ -96,7 +96,7 @@ def build_og_template(data: dict) -> str:
   body {{
     width: 1200px;
     height: 630px;
-    background-color: #f5f5f5;
+    background-color: #F3F4F1;
     position: relative;
     overflow: hidden;
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -105,74 +105,31 @@ def build_og_template(data: dict) -> str:
     align-items: center;
     justify-content: center;
     text-align: center;
+    padding: 36px;
   }}
 
-  .atmosphere-bg {{
-    position: absolute;
-    inset: 0;
+  .paper-sheet {{
     width: 100%;
     height: 100%;
-    pointer-events: none;
-    z-index: 0;
-    overflow: hidden;
-  }}
-
-  .orb {{
-    position: absolute;
-    border-radius: 50%;
-    filter: blur(90px);
-  }}
-
-  .orb-cyan {{
-    width: 580px;
-    height: 580px;
-    background: rgba(82, 180, 253, 0.30);
-    top: -120px;
-    left: 8%;
-  }}
-
-  .orb-peach {{
-    width: 480px;
-    height: 480px;
-    background: rgba(244, 197, 168, 0.22);
-    top: -40px;
-    right: -60px;
-  }}
-
-  .orb-emerald {{
-    width: 460px;
-    height: 460px;
-    background: rgba(167, 229, 211, 0.25);
-    bottom: -140px;
-    left: -40px;
-  }}
-
-  .orb-lavender {{
-    width: 440px;
-    height: 440px;
-    background: rgba(200, 184, 224, 0.18);
-    bottom: -80px;
-    right: 12%;
-  }}
-
-  .hero-center {{
-    position: relative;
-    z-index: 2;
+    background-color: #FFFFFF;
+    background-image: radial-gradient(#CBD5E1 1.15px, transparent 1.15px);
+    background-size: 20px 20px;
+    border: 1.5px solid #14181F;
+    border-radius: 10px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    text-align: center;
-    padding: 0 72px;
+    padding: 0 64px;
   }}
 
   .brand-symbol-box {{
     width: 108px;
     height: 108px;
     border-radius: 0;
-    margin: 0 auto 38px auto;
+    margin: 0 auto 34px auto;
     background: #52B4FD;
-    box-shadow: 0 14px 36px rgba(82, 180, 253, 0.32), 0 2px 8px rgba(0, 0, 0, 0.04);
+    border: 1.5px solid #14181F;
     position: relative;
     overflow: hidden;
   }}
@@ -188,30 +145,23 @@ def build_og_template(data: dict) -> str:
   }}
 
   .display-hero {{
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: 82px;
-    font-weight: 300;
-    letter-spacing: -0.025em;
-    line-height: 1.06;
-    color: #07090e;
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    font-size: 68px;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.08;
+    color: #14181F;
     white-space: nowrap;
   }}
 
   .display-hero .accent {{
     color: #0284c7;
-    font-weight: 300;
+    font-weight: 700;
   }}
 </style>
 </head>
 <body>
-  <div class="atmosphere-bg">
-    <div class="orb orb-cyan"></div>
-    <div class="orb orb-peach"></div>
-    <div class="orb orb-emerald"></div>
-    <div class="orb orb-lavender"></div>
-  </div>
-
-  <div class="hero-center">
+  <div class="paper-sheet">
     <div class="brand-symbol-box">
       <img src="{carp_path}" alt="hsnlabs" class="symbol-carp">
     </div>
@@ -238,7 +188,7 @@ def render_card(html_source: Path, lang: str, output_path: Path):
         "--disable-gpu",
         f"--screenshot={output_path}",
         "--window-size=1200,630",
-        "--default-background-color=f5f5f5",
+        "--default-background-color=F3F4F1",
         "--hide-scrollbars",
         f"file://{temp_html}",
     ]

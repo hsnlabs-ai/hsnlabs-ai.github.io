@@ -7,7 +7,7 @@
   <title>The Agentic Canvas™ — hsnlabs</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500;600&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       /* hsnlabs Editorial Design Tokens */
@@ -32,7 +32,7 @@
       --postit-green: #dcfce7;
       --postit-green-border: #bbf7d0;
 
-      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       --font-hand: 'Nanum Pen Script', 'Caveat', 'Segoe Script', cursive, sans-serif;
     }
@@ -524,6 +524,71 @@
         grid-row: auto !important;
       }
     }
+  
+    /* === PAPER WIREFRAME UI BOARD LAYER === */
+    :root {
+      --bg-page: #F3F4F1;
+      --ink: #14181F;
+      --border-outer: #14181F;
+      --border-phase: #14181F;
+      --border-grid: #CBD5E1;
+      --border-subtle: #CBD5E1;
+      --muted: #526071;
+    }
+    body {
+      background: #F3F4F1 !important;
+      color: #14181F !important;
+    }
+    .poster-board, .canvas-sheet {
+      border: 1.5px solid #14181F !important;
+      border-radius: 10px !important;
+      box-shadow: none !important;
+      overflow: hidden;
+    }
+    .board-header {
+      background: #FFFFFF !important;
+      border-bottom: 1.5px solid #14181F !important;
+    }
+    .board-header h1 {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif !important;
+      letter-spacing: -0.02em;
+    }
+    .segmented-pill, .zoom-pill, .seg-btn, .action-btn, .btn, .btn-primary, .btn-outline, .btn-tool, .btn-approve, .btn-modal {
+      border-radius: 8px !important;
+      box-shadow: none !important;
+    }
+    .segmented-pill, .zoom-pill {
+      background: #F3F4F1 !important;
+      border: 1.25px solid #14181F !important;
+    }
+    .seg-btn.active {
+      background: #D6EEFD !important;
+      color: #07090E !important;
+    }
+    .action-btn.primary, .btn-primary {
+      background: #52B4FD !important;
+      color: #07090E !important;
+      border: 1.25px solid #14181F !important;
+    }
+    .action-btn, .btn-outline {
+      border: 1.25px solid #14181F !important;
+      background: #FFFFFF !important;
+      color: #14181F !important;
+    }
+    .action-btn:hover, .btn-outline:hover {
+      background: #D6EEFD !important;
+    }
+    .email-modal-card, .modal-card, .c-box {
+      border-radius: 10px !important;
+      border: 1.5px solid #14181F !important;
+      box-shadow: none !important;
+    }
+    .postit-card {
+      border-radius: 8px !important;
+      box-shadow: none !important;
+    }
+    /* === END PAPER WIREFRAME UI BOARD LAYER === */
+
   </style>
 </head>
 <body>

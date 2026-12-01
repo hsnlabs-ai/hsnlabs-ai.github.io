@@ -36,12 +36,12 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
 
   <style>
     :root {
     /* Typography Tokens */
-    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
 
     /* Canonical Type Scale */
@@ -202,7 +202,7 @@
       content: '';
       position: absolute;
       inset: 0;
-      background-image: url('/assets/textures/paper_crumpled_clean.jpg');
+      background-image: none;
       background-size: cover;
       background-position: center;
       pointer-events: none;
@@ -360,8 +360,8 @@
 
     /* FOOTER */
     .site-footer {
-      background: var(--canvas);
-      border-top: 1px solid var(--hairline);
+      background: var(--canvas, #F3F4F1);
+      border-top: 1.5px solid #14181F;
       padding: 64px 0 36px 0;
       position: relative;
       z-index: 2;
@@ -378,7 +378,7 @@
     .footer-subscribe-linkedin {
       margin-top: 16px;
       padding-top: 16px;
-      border-top: 1px solid var(--hairline);
+      border-top: 1px solid var(--hairline, #CBD5E1);
     }
 
     .footer-li-header {
@@ -389,12 +389,18 @@
       flex-wrap: wrap;
     }
 
+    .footer-li-btn:hover {
+      background: #D6EEFD !important;
+      color: #07090E !important;
+    }
+
     .footer-col-title {
+      font-family: var(--font-display, 'Plus Jakarta Sans', sans-serif);
       font-size: 0.74rem;
-      font-weight: 600;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.09em;
-      color: var(--ink);
+      letter-spacing: 0.07em;
+      color: var(--ink, #14181F);
       margin-bottom: 16px;
       white-space: nowrap;
     }
@@ -423,7 +429,7 @@
     }
 
     .footer-bottom {
-      border-top: 1px solid var(--hairline);
+      border-top: 1px solid var(--hairline, #CBD5E1);
       padding-top: 24px;
       display: flex;
       justify-content: space-between;
@@ -444,7 +450,7 @@
     .footer-bottom-sep {
       width: 1px;
       height: 14px;
-      background: var(--hairline-strong);
+      background: var(--hairline, #CBD5E1);
       flex-shrink: 0;
     }
 
@@ -480,16 +486,16 @@
       justify-content: center;
       width: 34px;
       height: 34px;
-      border-radius: 0;
-      border: 1px solid transparent;
+      border-radius: 8px;
+      border: 1.25px solid transparent;
       transition: color 0.15s ease, background 0.15s ease, border-color 0.15s ease;
       flex-shrink: 0;
     }
 
     .footer-social-icon:hover {
-      color: var(--ink);
-      background: var(--surface-card);
-      border-color: var(--hairline-strong);
+      color: #07090E;
+      background: #D6EEFD;
+      border-color: #14181F;
     }
 
     @media (max-width: 1140px) {
@@ -758,7 +764,7 @@
       content: '';
       position: absolute;
       inset: 0;
-      background-image: url('/assets/textures/paper_crumpled_clean.jpg');
+      background-image: none;
       background-size: cover;
       background-position: center;
       mix-blend-mode: multiply;
@@ -811,7 +817,7 @@
       content: '';
       position: absolute;
       inset: 0;
-      background-image: url('/assets/textures/paper_crumpled_clean.jpg');
+      background-image: none;
       background-size: cover;
       mix-blend-mode: multiply;
       opacity: 0.3;
@@ -887,7 +893,304 @@
       .header-github-link { display: none; }
       .header-actions .btn { padding: 8px 16px; font-size: 0.85rem; }
     }
-</style>
+
+    /* === PAPER WIREFRAME UI UNIFIED LAYER === */
+    :root {
+      --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-head: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      --canvas: #F3F4F1;
+      --canvas-soft: #F8F9F6;
+      --surface-card: #FFFFFF;
+      --surface-strong: #F0EFEA;
+      --ink: #14181F;
+      --primary: #14181F;
+      --primary-active: #07090E;
+      --body: #475569;
+      --muted: #526071;
+      --hairline: #CBD5E1;
+      --hairline-strong: #14181F;
+      --cyan: #52B4FD;
+      --cyan-text: #0284c7;
+      --paper-selection: #D6EEFD;
+    }
+
+    body {
+      background-color: #F3F4F1 !important;
+      background-image: none !important;
+      color: #475569;
+    }
+
+    .atmosphere-bg, .orb {
+      display: none !important;
+    }
+
+    .header-nav {
+      background: #F3F4F1 !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      border-bottom: 1.5px solid #14181F !important;
+      box-shadow: none !important;
+    }
+
+    h1, h2, h3,
+    .display-hero, .display-section, .section-title, .card-title,
+    .note-heading, .reality-heading, .editorial-title, .newsletter-title,
+    .scoping-heading, .form-card-title, .bridge-title, .spec-block-title,
+    .policy-title, .statement-h2, .error-title {
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+      letter-spacing: -0.025em;
+      font-weight: 700;
+    }
+
+    .reality-stat-number, .post-it-badge .content, .adlc-col-num,
+    .spec-card-num, .error-code, .blueprint-val, .step-num, .metric-val,
+    code, pre {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace !important;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .brand-symbol-box, .guarantee-sq {
+      border-radius: 0 !important;
+      border: 1.5px solid #14181F !important;
+      box-shadow: none !important;
+    }
+    .brand-symbol-box:hover {
+      transform: scale(1.03);
+      box-shadow: none !important;
+    }
+
+    .gh-repo-badge, .eva-wordmark-badge, .founder-avatar-box,
+    .editorial-byline-avatar, .newsletter-author-avatar, .exec-photo-box,
+    .authority-portrait-box, .field-thumb-box, .arch-badge {
+      border-radius: 6px !important;
+      border: 1.25px solid #14181F !important;
+      box-shadow: none !important;
+    }
+
+    .stack-item {
+      border-radius: 6px !important;
+      background: #F8F9F6 !important;
+      border: 1px solid #CBD5E1 !important;
+      box-shadow: none !important;
+    }
+    .stack-item:hover {
+      background: #D6EEFD !important;
+      border-color: #14181F !important;
+      color: #07090E !important;
+      transform: none !important;
+      box-shadow: none !important;
+    }
+
+    .btn, .btn-primary, .btn-outline, .post-it-badge, .filter-btn,
+    .nav-dropdown-toggle, .nav-dropdown-item, .form-input, .form-select,
+    .form-textarea, .newsletter-input, .blueprint-btn, .blueprint-controls,
+    .blueprint-hint, .arch-btn, .cookie-btn-accept, .cookie-btn-decline {
+      border-radius: 8px !important;
+      box-shadow: none !important;
+    }
+
+    .btn-primary {
+      background: #52B4FD !important;
+      color: #07090E !important;
+      border: 1.25px solid #14181F !important;
+      font-weight: 600 !important;
+    }
+    .btn-primary:hover {
+      background: #3FA5F3 !important;
+      color: #07090E !important;
+      border-color: #14181F !important;
+      transform: none !important;
+      box-shadow: none !important;
+    }
+
+    .btn-outline, .filter-btn, .nav-dropdown-toggle {
+      background: #FFFFFF !important;
+      color: #14181F !important;
+      border: 1.25px solid #14181F !important;
+      font-weight: 600 !important;
+    }
+    .btn-outline:hover, .filter-btn:hover, .filter-btn.active,
+    .nav-dropdown:hover .nav-dropdown-toggle, .nav-dropdown-item:hover {
+      background: #D6EEFD !important;
+      color: #07090E !important;
+      border-color: #14181F !important;
+      transform: none !important;
+      box-shadow: none !important;
+    }
+
+    .post-it-badge {
+      background: #52B4FD !important;
+      color: #07090E !important;
+      border: 1.25px solid #14181F !important;
+      transform: none !important;
+      box-shadow: none !important;
+    }
+
+    .form-input, .form-select, .form-textarea, .newsletter-input {
+      background: #FFFFFF !important;
+      border: 1.25px solid #14181F !important;
+      color: #14181F !important;
+    }
+    .form-input:focus, .form-select:focus, .form-textarea:focus, .newsletter-input:focus {
+      border-color: #14181F !important;
+      background: #F4FAFF !important;
+      box-shadow: 0 0 0 2px #D6EEFD !important;
+    }
+
+    .card, .origami-note, .editorial-card, .hero-founder-callout,
+    .scoping-card, .reality-banner, .newsletter-strip, .paper-card,
+    .form-card, .bridge-banner, .exec-scoping-card, .criteria-card,
+    .timeline-card, .project-card, .app-card, .authority-card,
+    .spec-card, .arch-box, .policy-card, .statement-card, .error-card,
+    .cookie-banner, .form-success-msg, .form-success-box,
+    .nav-dropdown-menu, .blueprint-viewport, .blueprint-mobile-preview {
+      border-radius: 10px !important;
+      border: 1.25px solid #14181F !important;
+      background: #FFFFFF !important;
+      box-shadow: none !important;
+    }
+
+    .form-card, .bridge-banner {
+      border-top: 3px solid #14181F !important;
+    }
+
+    .card:hover, .editorial-card:hover, .criteria-card:hover,
+    .project-card:hover, .spec-card:hover, .timeline-card:hover {
+      background: #F4FAFF !important;
+      border-color: #14181F !important;
+      transform: none !important;
+      box-shadow: none !important;
+    }
+
+    .card::before, .btn::before, .origami-note::before, .origami-note::after,
+    .editorial-card::before, .hero-founder-callout::before, .scoping-card::before,
+    .reality-banner::before, .newsletter-strip::before, .paper-card::before,
+    .exec-scoping-card::before, .nav-dropdown-toggle::before, .nav-dropdown-menu::before,
+    .post-it-badge::before {
+      display: none !important;
+      content: none !important;
+    }
+
+    .flank-note-left, .flank-note-right {
+      transform: none !important;
+    }
+
+    .blueprint-viewport, .blueprint-mobile-preview {
+      background-color: #FFFFFF !important;
+      background-image: radial-gradient(#CBD5E1 1.15px, transparent 1.15px) !important;
+      background-size: 18px 18px !important;
+    }
+
+    .blueprint-controls, .blueprint-hint {
+      background: #FFFFFF !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      border: 1.25px solid #14181F !important;
+      box-shadow: none !important;
+    }
+
+    .portfolio-strip, .section-alt, .section-editorial {
+      background: #F8F9F6 !important;
+      border-top: 1.25px solid #14181F !important;
+      border-bottom: 1.25px solid #14181F !important;
+    }
+
+    .section-reality {
+      background: #F3F4F1 !important;
+      border-bottom: 1.25px solid #14181F !important;
+    }
+
+    .reality-divider {
+      width: 1.25px !important;
+      background: #14181F !important;
+    }
+
+    .reality-stat-number {
+      color: #07090E !important;
+    }
+
+    .editorial-card-media {
+      border-bottom: 1.25px solid #14181F !important;
+    }
+
+    .adlc-columns-grid, .stack-grid, .editorial-byline, .newsletter-author-anchor,
+    .blueprint-card-footer, .reality-stat-row-divider, .founder-cred-group,
+    .founder-cred-item:not(:last-child), .adlc-col:not(:last-child)::after {
+      border-color: #CBD5E1 !important;
+    }
+
+    @media (max-width: 920px) {
+      .reality-divider {
+        width: 100% !important;
+        height: 1.25px !important;
+      }
+      .founder-cred-group {
+        background: #F8F9F6 !important;
+        border: 1.25px solid #14181F !important;
+        border-radius: 8px !important;
+      }
+    }
+
+    .header-github-link {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 7px !important;
+      padding: 6px 12px !important;
+      border: 1.25px solid #14181F !important;
+      border-radius: 8px !important;
+      background: #FFFFFF !important;
+      color: #14181F !important;
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace !important;
+      font-size: 0.79rem !important;
+      font-weight: 600 !important;
+      line-height: 1.2 !important;
+      text-decoration: none !important;
+      white-space: nowrap !important;
+    }
+    .header-github-link:hover {
+      background: #D6EEFD !important;
+      color: #07090E !important;
+      opacity: 1 !important;
+    }
+
+    .field-proof-grid figure {
+      border: 1.25px solid #14181F !important;
+      border-radius: 10px !important;
+      background: #FFFFFF !important;
+      box-shadow: none !important;
+    }
+    .field-proof-grid figure > div {
+      border: 1px solid #CBD5E1 !important;
+      border-radius: 6px !important;
+      overflow: hidden !important;
+    }
+
+    .card:hover .post-it-badge,
+    .hsn-cascade-item.is-visible .post-it-badge {
+      transform: none !important;
+      box-shadow: none !important;
+      opacity: 1 !important;
+      animation: none !important;
+    }
+
+    .hsn-stat-bar-track {
+      height: 8px !important;
+      background: #F3F4F1 !important;
+      border: 1px solid #14181F !important;
+      border-radius: 4px !important;
+    }
+    .hsn-stat-bar-fill {
+      background: #52B4FD !important;
+    }
+    .hsn-stat-bar-fill::before,
+    .hsn-stat-bar-fill::after {
+      display: none !important;
+    }
+    /* === END PAPER WIREFRAME UI UNIFIED LAYER === */
+
+  </style>
   <!-- Google Consent Mode v2 and Google Analytics 4 (G-GMK24ECXMF) -->
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -1118,8 +1421,8 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
             <p style="font-size: 0.82rem; color: var(--muted); margin: 0 0 10px 0; line-height: 1.45;">Architecture field notes &amp; playbooks sent to your corporate inbox.</p>
             <form class="footer-newsletter-form" onsubmit="event.preventDefault(); const f=this; const b=f.querySelector('button'); const inp=f.querySelector('input'); b.disabled=true; b.innerText='Joining...'; fetch('https://formsubmit.co/ajax/35dfb0126e4a367c94779f22869251db', {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body:JSON.stringify({email:inp.value, type:'newsletter', _subject:'Novo Assinante Newsletter hsnlabs', _captcha:'false'})}).finally(function() { b.innerText='Subscribed'; inp.value=''; setTimeout(function() { b.disabled=false; b.innerText='Send'; }, 4000); });">
               <div style="display: flex; gap: 8px;">
-                <input type="email" name="email" placeholder="name@company.com" required style="background: var(--surface-card); border: 1px solid var(--hairline-strong); padding: 9px 12px; font-size: 0.84rem; color: var(--ink); border-radius: 0; outline: none; flex: 1; min-width: 0; font-family: 'Inter', sans-serif;">
-                <button type="submit" class="btn btn-primary" style="padding: 9px 18px; font-size: 0.84rem; border-radius: 0; cursor: pointer; white-space: nowrap; flex-shrink: 0;">Send</button>
+                <input type="email" name="email" placeholder="your.email@company.com" required style="background: #ffffff; border: 1.25px solid #14181F; padding: 9px 12px; font-size: 0.84rem; color: #14181F; border-radius: 8px; outline: none; flex: 1; min-width: 0; font-family: 'Inter', sans-serif;">
+                <button type="submit" class="btn btn-primary" style="padding: 9px 18px; font-size: 0.84rem; border-radius: 8px; border: 1.25px solid #14181F; background: #52B4FD; color: #07090E; cursor: pointer; white-space: nowrap; flex-shrink: 0;">Subscribe</button>
               </div>
             </form>
           </div>
@@ -1127,7 +1430,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
           <div class="footer-subscribe-linkedin">
             <div class="footer-li-header">
               <div style="display: flex; gap: 10px; align-items: center; min-width: 155px; flex: 1 1 auto;">
-                <img src="/assets/brand/newsletter/agentes-x-gente.png" alt="[Agentes] x [a Gente]" width="36" height="36" style="width: 36px; height: 36px; border: 1px solid var(--hairline-strong); flex-shrink: 0; display: block; border-radius: 0;" loading="lazy" decoding="async">
+                <img src="/assets/brand/newsletter/agentes-x-gente.png" alt="[Agentes] x [a Gente]" width="36" height="36" style="width: 36px; height: 36px; border: 1.25px solid #14181F; flex-shrink: 0; display: block; border-radius: 6px;" loading="lazy" decoding="async">
                 <div style="min-width: 0;">
                   <div style="font-size: 0.85rem; font-weight: 600; color: var(--ink); line-height: 1.2; white-space: nowrap;">[Agentes] x [a Gente]</div>
                   <div style="font-size: 0.76rem; color: var(--muted); margin-top: 2px; display: flex; align-items: center; gap: 4px; white-space: nowrap;">
@@ -1136,7 +1439,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
                   </div>
                 </div>
               </div>
-              <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872" target="_blank" rel="noopener" aria-label="Subscribe to [Agentes] x [a Gente] on LinkedIn" style="background: #ffffff; border: 1px solid var(--hairline-strong); color: var(--ink); padding: 6px 11px; font-size: 0.78rem; font-weight: 500; border-radius: 0; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0; white-space: nowrap; transition: all 0.15s ease; box-shadow: 0 1px 2px rgba(0,0,0,0.03);">
+              <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872" target="_blank" rel="noopener" aria-label="Subscribe to [Agentes] x [a Gente] on LinkedIn" class="footer-li-btn" style="background: #ffffff; border: 1.25px solid #14181F; color: #14181F; padding: 6px 11px; font-size: 0.78rem; font-weight: 600; border-radius: 8px; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0; white-space: nowrap; transition: background-color 0.15s ease;">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="#0A66C2" style="flex-shrink: 0;" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
                 <span>LinkedIn</span>
               </a>

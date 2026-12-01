@@ -2,55 +2,57 @@
   "theme": {
     "extend": {
       "colors": {
-        "primary": "#07090e",
-        "secondary": "#52b4fd",
-        "tertiary": "#10b981",
-        "neutral": "#ffffff",
-        "canvas": "#f5f5f5",
+        "primary": "#14181f",
+        "primary-action": "#52b4fd",
+        "on-primary-action": "#07090e",
+        "selection": "#d6eefd",
+        "canvas": "#f3f4f1",
+        "canvas-soft": "#f8f9f6",
         "surface": "#ffffff",
-        "surface-hover": "#f0efed",
-        "border": "#e2e8f0",
+        "surface-hover": "#ebf5fd",
+        "border": "#14181f",
+        "border-soft": "#cbd5e1",
         "text-secondary": "#475569",
-        "text-muted": "#64748b",
-        "cyan-deep": "#135ba1"
+        "text-muted": "#526071",
+        "cyan-text": "#0284c7"
       },
       "fontFamily": {
         "display": [
-          "Cormorant Garamond, Georgia, serif"
+          "Plus Jakarta Sans, Inter, sans-serif"
         ],
         "h1": [
-          "Cormorant Garamond, Georgia, serif"
+          "Plus Jakarta Sans, Inter, sans-serif"
         ],
         "h2": [
-          "Inter, sans-serif"
+          "Plus Jakarta Sans, Inter, sans-serif"
         ],
         "body": [
           "Inter, sans-serif"
         ],
-        "caption": [
-          "Inter, sans-serif"
+        "mono": [
+          "JetBrains Mono, ui-monospace, monospace"
         ]
       },
       "fontSize": {
         "display": [
-          "clamp(2.4rem, 5vw, 4.5rem)",
+          "clamp(2.2rem, 4.1vw, 4.1rem)",
           {
-            "letterSpacing": "-0.02em",
-            "fontWeight": "300"
+            "letterSpacing": "-0.03em",
+            "fontWeight": "700"
           }
         ],
         "h1": [
           "2.25rem",
           {
-            "letterSpacing": "-0.02em",
-            "fontWeight": "300"
+            "letterSpacing": "-0.025em",
+            "fontWeight": "700"
           }
         ],
         "h2": [
           "1.5rem",
           {
-            "letterSpacing": "-0.01em",
-            "fontWeight": "500"
+            "letterSpacing": "-0.02em",
+            "fontWeight": "700"
           }
         ],
         "body": [
@@ -67,10 +69,10 @@
         ]
       },
       "borderRadius": {
-        "sm": "0px",
-        "md": "0px",
-        "lg": "0px",
-        "full": "0px"
+        "brand": "0px",
+        "tag": "6px",
+        "control": "8px",
+        "panel": "10px"
       },
       "spacing": {
         "xs": "4px",

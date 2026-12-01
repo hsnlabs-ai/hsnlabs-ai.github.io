@@ -3,7 +3,7 @@ title: "Braintrust Evals & CI/CD · Agent Architecture · hsnlabs"
 description: "Eliminate stochastic prompt failures in production with Braintrust continuous evaluation suites, CI/CD regression gates, and trace observability."
 url: "https://hsnlabs.ai/en/braintrust/"
 locale: "en"
-updatedAt: "2026-11-26T14:30:26Z"
+updatedAt: "2026-12-01T19:41:24Z"
 ---
 
 # Braintrust Evals & CI/CD · Agent Architecture · hsnlabs

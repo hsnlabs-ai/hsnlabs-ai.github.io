@@ -60,8 +60,8 @@ PT_PAGES = [
 
 CANONICAL_FOOTER_CSS = """    /* FOOTER */
     .site-footer {
-      background: var(--canvas);
-      border-top: 1px solid var(--hairline);
+      background: var(--canvas, #F3F4F1);
+      border-top: 1.5px solid #14181F;
       padding: 64px 0 36px 0;
       position: relative;
       z-index: 2;
@@ -78,7 +78,7 @@ CANONICAL_FOOTER_CSS = """    /* FOOTER */
     .footer-subscribe-linkedin {
       margin-top: 16px;
       padding-top: 16px;
-      border-top: 1px solid var(--hairline);
+      border-top: 1px solid var(--hairline, #CBD5E1);
     }
 
     .footer-li-header {
@@ -89,12 +89,18 @@ CANONICAL_FOOTER_CSS = """    /* FOOTER */
       flex-wrap: wrap;
     }
 
+    .footer-li-btn:hover {
+      background: #D6EEFD !important;
+      color: #07090E !important;
+    }
+
     .footer-col-title {
+      font-family: var(--font-display, 'Plus Jakarta Sans', sans-serif);
       font-size: 0.74rem;
-      font-weight: 600;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.09em;
-      color: var(--ink);
+      letter-spacing: 0.07em;
+      color: var(--ink, #14181F);
       margin-bottom: 16px;
       white-space: nowrap;
     }
@@ -123,7 +129,7 @@ CANONICAL_FOOTER_CSS = """    /* FOOTER */
     }
 
     .footer-bottom {
-      border-top: 1px solid var(--hairline);
+      border-top: 1px solid var(--hairline, #CBD5E1);
       padding-top: 24px;
       display: flex;
       justify-content: space-between;
@@ -144,7 +150,7 @@ CANONICAL_FOOTER_CSS = """    /* FOOTER */
     .footer-bottom-sep {
       width: 1px;
       height: 14px;
-      background: var(--hairline-strong);
+      background: var(--hairline, #CBD5E1);
       flex-shrink: 0;
     }
 
@@ -180,16 +186,16 @@ CANONICAL_FOOTER_CSS = """    /* FOOTER */
       justify-content: center;
       width: 34px;
       height: 34px;
-      border-radius: 0;
-      border: 1px solid transparent;
+      border-radius: 8px;
+      border: 1.25px solid transparent;
       transition: color 0.15s ease, background 0.15s ease, border-color 0.15s ease;
       flex-shrink: 0;
     }
 
     .footer-social-icon:hover {
-      color: var(--ink);
-      background: var(--surface-card);
-      border-color: var(--hairline-strong);
+      color: #07090E;
+      background: #D6EEFD;
+      border-color: #14181F;
     }
 
     @media (max-width: 1140px) {

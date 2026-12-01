@@ -3,7 +3,7 @@ title: "Enterprise MCP Servers · hsnlabs"
 description: "We build private, secure Model Context Protocol servers inside your enterprise infrastructure. Connect autonomous agents to core ERPs and databases under zero-trust governance."
 url: "https://hsnlabs.ai/en/mcp/"
 locale: "en"
-updatedAt: "2026-11-26T14:30:26Z"
+updatedAt: "2026-12-01T19:41:24Z"
 ---
 
 # Enterprise MCP Servers · hsnlabs

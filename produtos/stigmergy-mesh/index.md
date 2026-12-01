@@ -3,7 +3,7 @@ title: "Stigmergy Mesh · Coordenação Estigmérgica Biomimética e Memória Im
 description: "Biblioteca Python sem processos em segundo plano para coordenação indireta de múltiplos agentes, decaimento exponencial contínuo de feromônios, roteamento probabilístico de Boltzmann, quórum imunológico anti-Sybil e impressão digital estrutural de antígenos sobre SQLite WAL e Redis Lua pela hsnlabs."
 url: "https://hsnlabs.ai/produtos/stigmergy-mesh/"
 locale: "pt-BR"
-updatedAt: "2026-11-26T14:30:26Z"
+updatedAt: "2026-12-01T19:41:24Z"
 ---
 
 # Stigmergy Mesh · Coordenação Estigmérgica Biomimética e Memória Imunológica · hsnlabs
