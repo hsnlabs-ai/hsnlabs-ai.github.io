@@ -26,6 +26,13 @@ PAGES = [
     {"id": "compliance", "pt": SITE_DIR / "modern-slavery-statement" / "index.html", "en": SITE_DIR / "en" / "modern-slavery-statement" / "index.html", "path_pt": "/modern-slavery-statement/", "path_en": "/en/modern-slavery-statement/"},
 ]
 
+PT_ONLY_PRODUCT_PAGES = [
+    {"id": "agents_swarm_landing", "pt": SITE_DIR / "agents-swarm" / "index.html", "path_pt": "/agents-swarm/"},
+]
+
+def _all_pt_entries():
+    return list(PAGES) + list(PT_ONLY_PRODUCT_PAGES)
+
 def test_gate_s1_structural_integrity():
     print("--- Gate S1: Integridade Estrutural ---")
     for item in PAGES:
@@ -37,11 +44,17 @@ def test_gate_s1_structural_integrity():
         assert '<html lang="pt-BR">' in pt_content, f"ERRO: Atributo lang incorreto em {item['pt']}"
         assert 'href=\\"' not in pt_content and 'src=\\"' not in pt_content, f"ERRO: Atributos com aspas escapadas em {item['pt']}"
         assert 'href=\\"' not in en_content and 'src=\\"' not in en_content, f"ERRO: Atributos com aspas escapadas em {item['en']}"
-    print(f"PASS: Gate S1 Integridade Estrutural validada nas {len(PAGES)} rotas PT")
+    for item in PT_ONLY_PRODUCT_PAGES:
+        assert item["pt"].exists(), f"ERRO: Pagina PT-only ausente: {item['pt']}"
+        pt_content = item["pt"].read_text(encoding="utf-8")
+        assert len(pt_content) > 500, f"ERRO: Pagina PT-only truncada: {item['pt']}"
+        assert '<html lang="pt-BR">' in pt_content, f"ERRO: Atributo lang incorreto em {item['pt']}"
+        assert 'href=\\"' not in pt_content and 'src=\\"' not in pt_content, f"ERRO: Atributos com aspas escapadas em {item['pt']}"
+    print(f"PASS: Gate S1 Integridade Estrutural validada nas {len(PAGES) + len(PT_ONLY_PRODUCT_PAGES)} rotas PT")
 
 def test_gate_s2_zero_parentheses():
     print("--- Gate S2: Politica Zero Parenteses ---")
-    for item in PAGES:
+    for item in _all_pt_entries():
         pt_file = item["pt"]
         content = pt_file.read_text(encoding="utf-8")
         body_no_script = re.sub(r'<script.*?</script>', '', content, flags=re.DOTALL | re.IGNORECASE)
@@ -103,7 +116,7 @@ def test_gate_s4_language_isolation():
 
 def test_gate_s5_asset_resolution():
     print("--- Gate S5: Resolucao de Assets ---")
-    for item in PAGES:
+    for item in _all_pt_entries():
         pt_content = item["pt"].read_text(encoding="utf-8")
         assets = re.findall(r'(?:src|href)="/(assets/[^"\'\s>]+)"', pt_content)
         for asset_rel in assets:
@@ -118,7 +131,7 @@ def test_gate_s6_forms_and_buttons():
         '>Request Call<', '>Request Consultation<', '>Send Message<', '>Request Technical Scoping<',
         'placeholder="Your Name"', 'placeholder="Company Inc"'
     ]
-    for item in PAGES:
+    for item in _all_pt_entries():
         pt_content = item["pt"].read_text(encoding="utf-8")
         for bad in forbidden_en_strings:
             assert bad not in pt_content, f"ERRO: String em ingles remanescente em {item['pt']}: {bad}"
@@ -157,8 +170,8 @@ def test_gate_s7_metadata_localization():
             assert og_img and tw_img and og_img.group(1) == tw_img.group(1), f"ERRO: og:image != twitter:image em {file_path}"
 
             expected_og_pt = {
-                
                 "agents_swarm": "og-agents-swarm-pt.png",
+                "agents_swarm_landing": "og-agents-swarm-pt.png",
                 "agent_analyzer": "og-agent-analyzer-pt.png",
                 "honeycomb_protocol": "og-honeycomb-protocol-pt.png",
                 "stigmergy_mesh": "og-stigmergy-mesh-pt.png",
@@ -180,6 +193,21 @@ def test_gate_s7_metadata_localization():
                     assert bad not in desc.group(1), f"ERRO: Meta description em ingles em {file_path}: {desc.group(1)}"
             else:
                 assert og_img.group(1).endswith(expected_og_en), f"ERRO: Pagina EN {file_path} nao aponta para {expected_og_en} (atual: {og_img.group(1)})"
+    for item in PT_ONLY_PRODUCT_PAGES:
+        file_path = item["pt"]
+        content = file_path.read_text(encoding="utf-8")
+        desc = re.search(r'<meta\s+name="description"\s+content="([^"]*)"', content)
+        og_desc = re.search(r'<meta\s+property="og:description"\s+content="([^"]*)"', content)
+        tw_desc = re.search(r'<meta\s+name="twitter:description"\s+content="([^"]*)"', content)
+        og_url = re.search(r'<meta\s+property="og:url"\s+content="([^"]*)"', content)
+        tw_url = re.search(r'<meta\s+name="twitter:url"\s+content="([^"]*)"', content)
+        og_img = re.search(r'<meta\s+property="og:image"\s+content="([^"]*)"', content)
+        tw_img = re.search(r'<meta\s+name="twitter:image"\s+content="([^"]*)"', content)
+        assert desc and og_desc and tw_desc, f"ERRO: Meta description/OG/Twitter ausente em {file_path}"
+        assert desc.group(1) == og_desc.group(1) == tw_desc.group(1), f"ERRO: Divergencia description em {file_path}"
+        expected_url = f"https://hsnlabs.ai{item['path_pt']}"
+        assert og_url and og_url.group(1) == expected_url and tw_url and tw_url.group(1) == expected_url, f"ERRO: og:url/twitter:url invalido em {file_path}"
+        assert og_img and tw_img and og_img.group(1) == tw_img.group(1) and og_img.group(1).endswith("og-agents-swarm-pt.png"), f"ERRO: og:image invalida em {file_path}"
     print("PASS: Gate S7 Metadados Open Graph, Twitter e Meta Description 100% sincronizados e localizados")
 
 def test_gate_s8_portuguese_accentuation():
@@ -206,7 +234,7 @@ def test_gate_s8_portuguese_accentuation():
     ]
     pattern = re.compile('|'.join(unaccented_forbidden), re.IGNORECASE)
     
-    for item in PAGES:
+    for item in _all_pt_entries():
         pt_content = item["pt"].read_text(encoding="utf-8")
         clean = re.sub(r'<script.*?</script>', '', pt_content, flags=re.DOTALL | re.IGNORECASE)
         clean = re.sub(r'<style.*?</style>', '', clean, flags=re.DOTALL | re.IGNORECASE)
@@ -225,7 +253,7 @@ def test_gate_s8_portuguese_accentuation():
                 continue
             m = pattern.search(s_clean)
             assert not m, f"ERRO: Palavra sem acentuacao encontrada em {item['pt']}: '{m.group(0)}' no trecho '{s_clean}'"
-    print("PASS: Gate S8 Acentuacao Grafica Obrigatoria validada em todas as 9 rotas PT")
+    print(f"PASS: Gate S8 Acentuacao Grafica Obrigatoria validada em todas as {len(_all_pt_entries())} rotas PT")
 
 def test_gate_s9_footer_consistency():
     print("--- Gate S9: Paridade Estrita de Rodape (Footer Invariant) ---")
@@ -365,6 +393,20 @@ def test_gate_s12_origami_hero_notes():
         assert 'stroke="#526071"' not in content, f"ERRO [{label}]: Seta cinza remanescente encontrada (todas devem ser #0284c7)"
     print("PASS: Gate S12 Notas Origami e Setas Exemplo 01 validadas em PT e EN")
 
+def test_gate_s13_pii_sanitization():
+    print("--- Gate S13: Sanitizacao de Dados Publicos Agents Swarm ---")
+    targets = [
+        SITE_DIR / "agents-swarm" / "index.html",
+        SITE_DIR / "assets" / "data" / "agents-swarm-directory.json",
+    ]
+    for fp in targets:
+        assert fp.exists(), f"ERRO: Arquivo obrigatorio ausente: {fp}"
+        raw = fp.read_text(encoding="utf-8")
+        for bad_key in ["whatsapp_e164", "phone_e164", "validation_metadata_json", "discovery_vector", "wa.me/"]:
+            assert bad_key not in raw, f"ERRO: Chave ou vetor sensivel vazado em {fp}: {bad_key}"
+        assert not re.search(r'"55\d{8,}"', raw), f"ERRO: Numero E.164 brasileiro encontrado em {fp}"
+    print("PASS: Gate S13 Sanitizacao de Dados Publicos validada")
+
 if __name__ == "__main__":
     print("=== INICIANDO EXECUCAO DA SUITE SITE I18N ===")
     test_gate_s1_structural_integrity()
@@ -379,4 +421,5 @@ if __name__ == "__main__":
     test_gate_s10_language_leak_detection()
     test_gate_s11_section_parity()
     test_gate_s12_origami_hero_notes()
-    print("=== TODAS AS 12 ASSERCOES DO SITE I18N PASSARAM COM SUCESSO ===")
+    test_gate_s13_pii_sanitization()
+    print("=== TODAS AS 13 ASSERCOES DO SITE PASSARAM COM SUCESSO ===")

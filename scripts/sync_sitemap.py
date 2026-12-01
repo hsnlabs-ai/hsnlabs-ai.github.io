@@ -142,6 +142,21 @@ for page in routes.get("site_pages", []):
         }
     add_url_block(en_url, pt_url, priority=prio, changefreq=freq, image_info=img, pt_image_info=pt_img)
 
+# Standalone PT-BR Product Surface (Paper Wireframe UI)
+lines.append('  <url>')
+lines.append('    <loc>https://hsnlabs.ai/agents-swarm/</loc>')
+lines.append(f'    <lastmod>{today}</lastmod>')
+lines.append('    <changefreq>weekly</changefreq>')
+lines.append('    <priority>0.95</priority>')
+lines.append('    <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/agents-swarm/" />')
+lines.append('    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/agents-swarm/" />')
+lines.append('    <image:image>')
+lines.append('      <image:loc>https://hsnlabs.ai/assets/brand/og-agents-swarm-pt.png</image:loc>')
+lines.append('      <image:title>Agents Swarm · Governança e Auditoria de Agentes · hsnlabs</image:title>')
+lines.append('      <image:caption>Auditoria contínua, testes adversariais e índice brasileiro de 342 superfícies conversacionais.</image:caption>')
+lines.append('    </image:image>')
+lines.append('  </url>')
+
 # Standalone EN whitepaper
 lines.append('  <url>')
 lines.append('    <loc>https://hsnlabs.ai/en/products/honeycomb-protocol/whitepaper/</loc>')

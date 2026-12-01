@@ -32,6 +32,7 @@ PAGES = [
     ("en/advisory/index.html", "en/advisory/index.md", "https://hsnlabs.ai/en/advisory/", "en"),
     ("portfolio/index.html", "portfolio/index.md", "https://hsnlabs.ai/portfolio/", "pt-BR"),
     ("en/portfolio/index.html", "en/portfolio/index.md", "https://hsnlabs.ai/en/portfolio/", "en"),
+    ("agents-swarm/index.html", "agents-swarm/index.md", "https://hsnlabs.ai/agents-swarm/", "pt-BR"),
     ("produtos/agents-swarm/index.html", "produtos/agents-swarm/index.md", "https://hsnlabs.ai/produtos/agents-swarm/", "pt-BR"),
     ("en/products/agents-swarm/index.html", "en/products/agents-swarm/index.md", "https://hsnlabs.ai/en/products/agents-swarm/", "en"),
     ("produtos/agent-analyzer/index.html", "produtos/agent-analyzer/index.md", "https://hsnlabs.ai/produtos/agent-analyzer/", "pt-BR"),
@@ -181,8 +182,8 @@ def process_page(rel_html, rel_md, canonical_url, locale):
 
     content = html_path.read_text(encoding="utf-8")
 
-    # 1. Inject Apollo Tracker if not present
-    if "initApollo" not in content and "tracker.iife.js" not in content:
+    # 1. Inject Apollo Tracker if not present (skip if consent-gated analytics already configured)
+    if "initApollo" not in content and "tracker.iife.js" not in content and "hsnConsentAccepted" not in content:
         if "</head>" in content:
             content = content.replace("</head>", f"{APOLLO_SCRIPT}</head>", 1)
             print(f"[APOLLO INJECTED] {rel_html}")
