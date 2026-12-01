@@ -594,19 +594,99 @@
     .dir-table tbody tr:hover { background: var(--surface-alt); }
 
     /* DIRECTORY CONTROLS */
-    .conf-line {
-      padding: 10px 14px;
-      margin-bottom: 14px;
+    .conf-drawer {
+      margin-bottom: 12px;
       background: var(--surface-alt);
-      border: 1px solid var(--border-ink);
-      border-radius: 8px;
-      font-size: 13px;
-      color: var(--ink-2);
+      overflow: hidden;
+    }
+
+    .conf-summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 10px 14px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      user-select: none;
+    }
+
+    .conf-summary::-webkit-details-marker { display: none; }
+    .conf-summary:hover { background: var(--surface); }
+
+    .conf-summary-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .conf-caret {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      border: 1px solid var(--border-ink);
+      border-radius: 5px;
+      background: var(--surface);
+      font-size: 11px;
+      line-height: 1;
+      transition: transform 0.15s ease;
+    }
+
+    .conf-drawer[open] .conf-caret {
+      transform: rotate(180deg);
+      background: var(--cyan-wash);
+    }
+
+    .conf-body {
+      padding: 12px 14px 14px;
+      border-top: 1px solid var(--border-soft);
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .conf-note {
+      font-size: 13px;
+      color: var(--ink-2);
+      line-height: 1.45;
+    }
+
+    .sector-drawer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .sector-pill-btn {
+      appearance: none;
+      border: 1px solid var(--border-ink);
+      border-radius: 7px;
+      background: var(--surface-alt);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .sector-pill-btn:hover { background: var(--surface); }
+    .sector-pill-btn.is-active { background: var(--cyan-wash); }
+
+    .sector-pill-count {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-2);
     }
 
     .controls-bar {
@@ -1236,10 +1316,32 @@
           <a href="mailto:hugo@hsnlabs.ai?subject=Acesso%20Confidencial%20Agents%20Swarm" class="btn-wire primary">Solicitar laudo confidencial</a>
         </div>
 
-        <div class="conf-line">
-          <span>Telefones E.164 e payloads de teste são omitidos. Apenas a Lu do Magalu detalha falhas públicas; relatórios aprofundados das outras empresas exigem autorização formal.</span>
-          <span class="wire-tag mono" id="catalogCountTag">Exibindo 20 registros</span>
-        </div>
+        <details class="wf-card conf-drawer" id="scopeDrawer">
+          <summary class="conf-summary">
+            <span class="conf-summary-left">
+              <span class="conf-caret" aria-hidden="true">▾</span>
+              <span>Escopo, confidencialidade e 9 verticais</span>
+            </span>
+            <span class="wire-tag mono" id="catalogCountTag">Exibindo 20 registros</span>
+          </summary>
+          <div class="conf-body">
+            <p class="conf-note">
+              Telefones E.164 e payloads de teste ficam ocultos. Os 20 homologados mostram função do agente, arquitetura inferida e exposição na borda. Apenas a Lu do Magalu detalha falhas públicas; relatórios aprofundados das outras empresas exigem autorização formal.
+            </p>
+            <div class="sector-drawer-grid" role="group" aria-label="Atalho por vertical">
+              <button type="button" class="sector-pill-btn is-active" data-sector="ALL">Todas <span class="sector-pill-count">342</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Beleza e Cosméticos">Beleza e Cosméticos <span class="sector-pill-count">52</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Casa, Móveis e Eletro">Casa, Móveis e Eletro <span class="sector-pill-count">52</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Alimentos e Supermercados">Alimentos e Supermercados <span class="sector-pill-count">46</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Bancos e Fintechs">Bancos e Fintechs <span class="sector-pill-count">44</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Moda e Esportes">Moda e Esportes <span class="sector-pill-count">42</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Turismo, Mobilidade e Imóveis">Turismo, Mobilidade e Imóveis <span class="sector-pill-count">31</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Varejo e E-commerce">Varejo e E-commerce <span class="sector-pill-count">28</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Farmácias, Saúde e Pet">Farmácias, Saúde e Pet <span class="sector-pill-count">25</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Telecom, Energia e Educação">Telecom, Energia e Educação <span class="sector-pill-count">22</span></button>
+            </div>
+          </div>
+        </details>
 
         <div class="wf-card controls-bar">
           <div class="segmented-group" role="group" aria-label="Filtrar por status">
@@ -1729,13 +1831,31 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
       });
 
       const sectorFilter = document.getElementById('sectorFilter');
+      const sectorBtns = document.querySelectorAll('.sector-pill-btn');
+      function syncSectorControls(val) {
+        if (sectorFilter) sectorFilter.value = val;
+        sectorBtns.forEach(function (b) {
+          b.classList.toggle('is-active', (b.getAttribute('data-sector') || 'ALL') === val);
+        });
+      }
+
       if (sectorFilter) {
         sectorFilter.addEventListener('change', function () {
           state.sector = sectorFilter.value || 'ALL';
           state.page = 1;
+          syncSectorControls(state.sector);
           renderDirectory();
         });
       }
+
+      sectorBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.sector = btn.getAttribute('data-sector') || 'ALL';
+          state.page = 1;
+          syncSectorControls(state.sector);
+          renderDirectory();
+        });
+      });
 
       const barrierFilter = document.getElementById('barrierFilter');
       if (barrierFilter) {
