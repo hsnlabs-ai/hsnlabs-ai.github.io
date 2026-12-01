@@ -3,7 +3,7 @@ title: "Honeycomb Protocol · Stigmergic Agent Coordination & Atomic Idempotency
 description: "Open stigmergic coordination protocol for long-horizon autonomous AI swarms featuring dynamic capability handshakes, typed graph envelopes, and SQLite WAL pre-inference atomic idempotency by hsnlabs."
 url: "https://hsnlabs.ai/en/products/honeycomb-protocol/"
 locale: "en"
-updatedAt: "2026-12-01T19:41:24Z"
+updatedAt: "2026-12-01T20:10:19Z"
 ---
 
 # Honeycomb Protocol · Stigmergic Agent Coordination & Atomic Idempotency · hsnlabs

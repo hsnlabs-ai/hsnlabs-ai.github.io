@@ -408,6 +408,38 @@ def test_gate_s13_pii_sanitization():
         assert not re.search(r'"55\d{8,}"', raw), f"ERRO: Numero E.164 brasileiro encontrado em {fp}"
     print("PASS: Gate S13 Sanitizacao de Dados Publicos validada")
 
+def test_gate_s14_paper_wireframe_invariant():
+    print("--- Gate S14: Contrato Visual Paper Wireframe UI (Zero 0px/Shadow/Cormorant Drift) ---")
+    target_files = [
+        SITE_DIR / "index.html",
+        SITE_DIR / "en" / "index.html",
+        SITE_DIR / "portfolio" / "index.html",
+        SITE_DIR / "en" / "portfolio" / "index.html",
+        SITE_DIR / "bootcamp" / "index.html",
+        SITE_DIR / "advisory" / "index.html",
+        SITE_DIR / "canvas" / "index.html",
+        SITE_DIR / "produtos" / "agent-analyzer" / "index.html",
+    ]
+    for fp in target_files:
+        raw = fp.read_text(encoding="utf-8")
+        assert "Cormorant+Garamond" not in raw, f"ERRO: Fonte legada Cormorant+Garamond encontrada em {fp}"
+        assert "paper_crumpled_clean.jpg" not in raw, f"ERRO: Textura legada paper_crumpled_clean encontrada em {fp}"
+        assert "Plus Jakarta Sans" in raw, f"ERRO: Tipografia Plus Jakarta Sans ausente em {fp}"
+        assert "#14181F" in raw and "#F3F4F1" in raw, f"ERRO: Tokens Paper Wireframe UI ausentes em {fp}"
+        for m in re.finditer(r'<[^>]+style="([^"]*)"[^>]*>', raw):
+            st = m.group(1)
+            tag_snippet = m.group(0)
+            if "box-shadow:" in st:
+                raise AssertionError(f"ERRO: inline box-shadow proibido encontrado em {fp}: {tag_snippet[:120]}")
+            if re.search(r'border-radius:\s*0(?:\s*;|\s*"|$)', st):
+                if "symbol-square-clean" not in tag_snippet and "brand-symbol-box" not in tag_snippet:
+                    raise AssertionError(f"ERRO: inline border-radius: 0 fora da marca em {fp}: {tag_snippet[:120]}")
+    for pf in [SITE_DIR / "portfolio" / "index.html", SITE_DIR / "en" / "portfolio" / "index.html"]:
+        praw = pf.read_text(encoding="utf-8")
+        assert ".project-filter-btn" in praw and "border-radius: 8px !important" in praw, f"ERRO: Botoes de filtro sem arredondamento 8px em {pf}"
+        assert ".product-catalog-card" in praw and "border-radius: 10px !important" in praw, f"ERRO: Cartoes de portfolio sem 10px em {pf}"
+    print("PASS: Gate S14 Contrato Paper Wireframe UI validado sem regressoes")
+
 if __name__ == "__main__":
     print("=== INICIANDO EXECUCAO DA SUITE SITE I18N ===")
     test_gate_s1_structural_integrity()
@@ -423,4 +455,5 @@ if __name__ == "__main__":
     test_gate_s11_section_parity()
     test_gate_s12_origami_hero_notes()
     test_gate_s13_pii_sanitization()
-    print("=== TODAS AS 13 ASSERCOES DO SITE PASSARAM COM SUCESSO ===")
+    test_gate_s14_paper_wireframe_invariant()
+    print("=== TODAS AS 14 ASSERCOES DO SITE PASSARAM COM SUCESSO ===")

@@ -1654,6 +1654,63 @@
     .hsn-stat-bar-fill::after {
       display: none !important;
     }
+
+    .project-filter-btn, .pill-btn {
+      border-radius: 8px !important;
+      border: 1.25px solid #14181F !important;
+      background: #FFFFFF !important;
+      color: #14181F !important;
+      font-weight: 600 !important;
+      box-shadow: none !important;
+    }
+    .project-filter-btn:hover, .pill-btn:hover {
+      background: #D6EEFD !important;
+      color: #07090E !important;
+      border-color: #14181F !important;
+    }
+    .project-filter-btn.active, .pill-btn.active {
+      background: #52B4FD !important;
+      color: #07090E !important;
+      border-color: #14181F !important;
+    }
+
+    .product-catalog-card, .product-hero-frame, .product-frame-card,
+    .field-figure, .canvas-bootcamp-bridge, .info-card, .bottom-card {
+      border-radius: 10px !important;
+      border: 1.25px solid #14181F !important;
+      background: #FFFFFF !important;
+      box-shadow: none !important;
+    }
+    .field-figure:hover {
+      background: #F4FAFF !important;
+      border-color: #14181F !important;
+      transform: none !important;
+      box-shadow: none !important;
+    }
+    .field-thumb-box {
+      border-radius: 8px !important;
+      border: 1px solid #CBD5E1 !important;
+      overflow: hidden !important;
+    }
+
+    .product-catalog-card a img,
+    .product-hero-frame img, .product-hero-frame video,
+    .product-frame-card img, .product-frame-card video {
+      border-radius: 8px !important;
+      border: 1.25px solid #14181F !important;
+      box-shadow: none !important;
+    }
+
+    .license-badge, .version-badge, .date-badge, .project-index-link, .advisory-cred-badge {
+      border-radius: 8px !important;
+      border: 1.25px solid #14181F !important;
+      box-shadow: none !important;
+    }
+
+    .hero-strip, .meta-table, .spec-table, .table-wrap {
+      border-radius: 10px !important;
+      border-color: #14181F !important;
+    }
     /* === END PAPER WIREFRAME UI UNIFIED LAYER === */
 
   </style>
@@ -1770,7 +1827,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
 
       <!-- FIELD DOCUMENTARY STRIP (OPTIONS 19, 08, 01) -->
       <div class="field-proof-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; margin: 44px auto 0 auto; max-width: 960px;">
-        <figure style="margin: 0; padding: 12px; background: var(--surface-card); border: 1px solid var(--hairline); text-align: left; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+        <figure style="margin: 0; padding: 12px; background: var(--surface-card); border: 1px solid var(--hairline); text-align: left; display: flex; flex-direction: column; gap: 10px; ">
           <div style="aspect-ratio: 16 / 10; overflow: hidden; border: 1px solid var(--hairline); background: #eae8e4;">
             <img src="/assets/images/field/opcao_19_hugo_briefing_arquitetura_sala_slide.jpg" alt="Executive agentic architecture briefing" width="1200" height="800" style="width: 100%; height: 100%; object-fit: cover; display: block;" loading="lazy" decoding="async">
           </div>
@@ -1780,7 +1837,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
           </figcaption>
         </figure>
 
-        <figure style="margin: 0; padding: 12px; background: var(--surface-card); border: 1px solid var(--hairline); text-align: left; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+        <figure style="margin: 0; padding: 12px; background: var(--surface-card); border: 1px solid var(--hairline); text-align: left; display: flex; flex-direction: column; gap: 10px; ">
           <div style="aspect-ratio: 16 / 10; overflow: hidden; border: 1px solid var(--hairline); background: #eae8e4;">
             <img src="/assets/images/field/opcao_08_hugo_mentoria_mesa_tablet_horizontal.jpg" alt="Hands-on workbench mentoring during the Agentic Bootcamp™" width="1200" height="800" style="width: 100%; height: 100%; object-fit: cover; display: block;" loading="lazy" decoding="async">
           </div>
@@ -1790,7 +1847,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
           </figcaption>
         </figure>
 
-        <figure style="margin: 0; padding: 12px; background: var(--surface-card); border: 1px solid var(--hairline); text-align: left; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+        <figure style="margin: 0; padding: 12px; background: var(--surface-card); border: 1px solid var(--hairline); text-align: left; display: flex; flex-direction: column; gap: 10px; ">
           <div style="aspect-ratio: 16 / 10; overflow: hidden; border: 1px solid var(--hairline); background: #eae8e4;">
             <img src="/assets/images/field/opcao_01_over_the_shoulder_laptop_skill.jpg" alt="Over-the-shoulder view configuring SKILL.md and agent specs" width="1200" height="800" style="width: 100%; height: 100%; object-fit: cover; display: block;" loading="lazy" decoding="async">
           </div>

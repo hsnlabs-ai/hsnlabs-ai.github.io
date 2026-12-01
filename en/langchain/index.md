@@ -3,7 +3,7 @@ title: "LangChain & LangGraph · In Production Since 2023 · hsnlabs"
 description: "Independent Agentic AI architecture with LangChain & LangGraph since 2023. Architecting deterministic state machines and LangSmith observability for mission-critical systems."
 url: "https://hsnlabs.ai/en/langchain/"
 locale: "en"
-updatedAt: "2026-12-01T19:41:24Z"
+updatedAt: "2026-12-01T20:10:19Z"
 ---
 
 # LangChain & LangGraph · In Production Since 2023 · hsnlabs
