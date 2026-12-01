@@ -66,7 +66,6 @@
       max-width: 1580px;
       background: var(--bg-canvas);
       border: 2px solid var(--border-outer);
-      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
       display: flex;
       flex-direction: column;
     }
@@ -150,7 +149,6 @@
       background: #ffffff;
       color: var(--ink);
       font-weight: 600;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
     }
 
     /*
@@ -386,7 +384,6 @@
       line-height: 1.4;
       padding: 7px 9px;
       border-radius: 3px;
-      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.28);
       z-index: 100;
       pointer-events: none;
       white-space: normal;
@@ -486,10 +483,6 @@
       
       /* Gradiente físico de folha de post-it com leve sombra de elevação na parte de baixo */
       background-image: linear-gradient(160deg, rgba(255,255,255,0.45) 0%, rgba(255,255,255,0) 45%, rgba(0,0,0,0.03) 100%);
-      box-shadow: 
-        0 1px 2px rgba(15, 23, 42, 0.08),
-        0 4px 9px rgba(15, 23, 42, 0.07),
-        inset 0 1px 0 rgba(255, 255, 255, 0.65);
 
       /* Sem borda escura pesada — apenas um vínculo sutil translúcido da mesma família */
       border: 1px solid rgba(15, 23, 42, 0.05);
@@ -560,9 +553,6 @@
 
     .paper-postit:hover {
       transform: scale(1.07) rotate(0deg) !important;
-      box-shadow: 
-        0 6px 14px rgba(15, 23, 42, 0.14),
-        0 12px 24px rgba(15, 23, 42, 0.10);
       z-index: 50;
     }
 
@@ -636,7 +626,6 @@
       border-color: var(--ink);
       color: var(--ink);
       transform: scale(1.04);
-      box-shadow: 0 4px 10px rgba(15, 23, 42, 0.08);
     }
 
     .add-tile-icon {
@@ -697,7 +686,6 @@
     .action-btn:hover {
       background: #ffffff;
       color: var(--ink);
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
     }
 
     /* Toast de Notificação */
@@ -711,7 +699,6 @@
       font-size: 11.5px;
       font-weight: 500;
       border-radius: 3px;
-      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.22);
       opacity: 0;
       pointer-events: none;
       transform: translateY(8px);
@@ -791,8 +778,6 @@
       width: 100vw;
       height: 100vh;
       background: rgba(15, 23, 42, 0.45);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
       z-index: 9999;
       display: none;
       align-items: center;
@@ -809,7 +794,6 @@
       background: #ffffff;
       border: 1px solid #e2e8f0;
       border-radius: 4px;
-      box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.22), 0 0 1px 1px rgba(15, 23, 42, 0.05);
       width: 100%;
       max-width: 490px;
       padding: 34px 32px 28px;
@@ -905,7 +889,6 @@
 
     .modal-input-group input[type="email"]:focus {
       border-color: #0284c7;
-      box-shadow: 0 0 0 2px rgba(82, 180, 253, 0.25);
     }
 
     .modal-input-group button[type="submit"] {
@@ -987,7 +970,6 @@
         max-width: 100% !important;
         width: 100% !important;
         zoom: 1 !important;
-        box-shadow: none !important;
         border: 2px solid #0f172a !important;
       }
       .header-controls,
@@ -1026,7 +1008,6 @@
     .poster-board, .canvas-sheet {
       border: 1.5px solid #14181F !important;
       border-radius: 10px !important;
-      box-shadow: none !important;
       overflow: hidden;
     }
     .board-header {
@@ -1039,7 +1020,6 @@
     }
     .segmented-pill, .zoom-pill, .seg-btn, .action-btn, .btn, .btn-primary, .btn-outline, .btn-tool, .btn-approve, .btn-modal {
       border-radius: 8px !important;
-      box-shadow: none !important;
     }
     .segmented-pill, .zoom-pill {
       background: #F3F4F1 !important;
@@ -1065,11 +1045,9 @@
     .email-modal-card, .modal-card, .c-box {
       border-radius: 10px !important;
       border: 1.5px solid #14181F !important;
-      box-shadow: none !important;
     }
     .postit-card {
       border-radius: 8px !important;
-      box-shadow: none !important;
     }
     /* === END PAPER WIREFRAME UI BOARD LAYER === */
 

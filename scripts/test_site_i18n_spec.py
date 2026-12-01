@@ -418,7 +418,14 @@ def test_gate_s14_paper_wireframe_invariant():
         SITE_DIR / "bootcamp" / "index.html",
         SITE_DIR / "advisory" / "index.html",
         SITE_DIR / "canvas" / "index.html",
+        SITE_DIR / "agents-swarm" / "index.html",
+        SITE_DIR / "produtos" / "agents-swarm" / "index.html",
         SITE_DIR / "produtos" / "agent-analyzer" / "index.html",
+        SITE_DIR / "produtos" / "honeycomb-protocol" / "index.html",
+        SITE_DIR / "produtos" / "stigmergy-mesh" / "index.html",
+        SITE_DIR / "produtos" / "swarm-self-healing" / "index.html",
+        SITE_DIR / "en" / "products" / "agents-swarm" / "index.html",
+        SITE_DIR / "en" / "products" / "agent-analyzer" / "index.html",
     ]
     for fp in target_files:
         raw = fp.read_text(encoding="utf-8")
@@ -426,6 +433,8 @@ def test_gate_s14_paper_wireframe_invariant():
         assert "paper_crumpled_clean.jpg" not in raw, f"ERRO: Textura legada paper_crumpled_clean encontrada em {fp}"
         assert "Plus Jakarta Sans" in raw, f"ERRO: Tipografia Plus Jakarta Sans ausente em {fp}"
         assert "#14181F" in raw and "#F3F4F1" in raw, f"ERRO: Tokens Paper Wireframe UI ausentes em {fp}"
+        assert not re.search(r'backdrop-filter:\s*blur\(', raw), f"ERRO: backdrop-filter blur proibido encontrado em {fp}"
+        assert not re.search(r'box-shadow:\s*(?!none\b)[^;\n}]+', raw), f"ERRO: box-shadow diferente de none encontrado em {fp}"
         for m in re.finditer(r'<[^>]+style="([^"]*)"[^>]*>', raw):
             st = m.group(1)
             tag_snippet = m.group(0)
