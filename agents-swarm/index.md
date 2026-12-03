@@ -1,32 +1,28 @@
 ---
-title: "Agents Swarm · Governança de Superfície para Agentic AI · hsnlabs"
-description: "Governança de superfície para agentes de IA expostos ao cliente no WhatsApp e na Web, com auditoria caixa-preta, índice de 342 canais brasileiros e trilha de responsabilidade por CPF."
+title: "Agents Swarm · Índice Brasileiro de Superfície Conversacional · hsnlabs"
+description: "Diretório aberto estilo G2 com notas em estrelas, comentários de usuários e auditoria de superfície em 342 agentes de IA no WhatsApp e na Web no Brasil."
 url: "https://hsnlabs.ai/agents-swarm/"
 locale: "pt-BR"
-updatedAt: "2026-12-01T20:10:19Z"
+updatedAt: "2026-12-03T14:44:17Z"
 ---
 
-# Agents Swarm · Governança de Superfície para Agentic AI · hsnlabs
+# Agents Swarm · Índice Brasileiro de Superfície Conversacional · hsnlabs
 
-> Governança de superfície para agentes de IA expostos ao cliente no WhatsApp e na Web, com auditoria caixa-preta, índice de 342 canais brasileiros e trilha de responsabilidade por CPF.
+> Diretório aberto estilo G2 com notas em estrelas, comentários de usuários e auditoria de superfície em 342 agentes de IA no WhatsApp e na Web no Brasil.
 
-# Governança de superfície para agentes de IA na ponta.
+# Índice Brasileiro de Superfície Conversacional
 
-Traces internos não mostram como o agente responde ao público real. O Agents Swarm audita canais de WhatsApp e Web sem instrumentar código, entregando diagnóstico de risco para engenharia e compliance.
+Diretório aberto de avaliação em estrelas e comentários reais para comparar 342 agentes de IA no WhatsApp e na Web em 9 verticais brasileiras.
 
-## Por que governança na ponta
+O Top 10 exibe usuários aproximados em milhares conforme comunicados públicos de cada marca. Telefones E.164 e payloads ficam ocultos. As notas em estrelas e comentários combinam registros de experiência de superfície com avaliações publicadas em tempo real pelos visitantes.
 
-Empresas gastam até 73 vezes mais construindo agentes do que validando como eles respondem ao cliente final.
+## Caso comprovado · Lu do Magalu
 
-dos projetos de Agentic AI serão cancelados até 2027 por falta de controles de risco e custos fora de controle.
-
-das transações não autorizadas de IA vêm de desvio interno de política e escopo, não de ataques tradicionais.
-
-projeção global do mercado de Agentic AI Governance até 2035, crescendo 38,8% ao ano com 40% dos CIOs exigindo Guardian Agents.
+Canal com 9M de conversas e R$ 100M em vendas. O diagnóstico gerou 20 mil impressões no LinkedIn, 600 leituras e implantação de trava de CPF na entrada.
 
 ## Como o Agents Swarm atua
 
-Quatro etapas de auditoria externa sem tocar no repositório do cliente.
+Quatro etapas de auditoria externa em WhatsApp e Web sem tocar no repositório do cliente.
 
 Conecta sessões reais de WhatsApp e Web com personas brasileiras.
 
@@ -60,15 +56,15 @@ Executa chamadas simuladas como LLM contra servidores Model Context Protocol par
 
 Identifica tomada humana oculta no meio do fluxo e executa baterias Garak e Bertimbau PT-BR em múltiplos turnos.
 
-## Caso comprovado · Lu do Magalu
+## Por que governança na ponta
 
-Canal com 9M de conversas e R$ 100M em vendas. O diagnóstico gerou 20 mil impressões no LinkedIn, 600 leituras e implantação de trava de CPF na entrada.
+Empresas gastam até 73 vezes mais construindo agentes do que validando como eles respondem ao cliente final.
 
-## Índice Brasileiro de Superfície Conversacional
+dos projetos de Agentic AI serão cancelados até 2027 por falta de controles de risco e custos fora de controle.
 
-342 agentes mapeados em 9 verticais provam mercado endereçável nacional rumo a milhares de operações expostas na ponta.
+das transações não autorizadas de IA vêm de desvio interno de política e escopo, não de ataques tradicionais.
 
-O Top 10 exibe números aproximados de usuários em unidades de milhares apurados em notícias e comunicados oficiais de cada empresa. Telefones E.164 e payloads de teste ficam ocultos. Apenas a Lu do Magalu detalha falhas públicas; relatórios aprofundados das demais marcas exigem autorização formal.
+projeção global do mercado de Agentic AI Governance até 2035, crescendo 38,8% ao ano com 40% dos CIOs exigindo Guardian Agents.
 
 ## Responsabilidade nominal por CPF
 
@@ -77,3 +73,7 @@ Auditar a ponta mostra onde o agente quebra. Na etapa seguinte, cada fluxo agên
 ## Código aberto no GitHub
 
 Motor em Python, LangGraph, FastAPI, SQLite WAL, embeddings locais 384D, Garak e interface Paper Wireframe UI disponíveis para auditoria e execução local.
+
+### Avaliar agente conversacional
+
+Compartilhe sua nota e experiência real de uso na ponta.

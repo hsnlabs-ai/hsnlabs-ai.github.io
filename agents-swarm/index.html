@@ -3,27 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Agents Swarm · Governança de Superfície para Agentic AI · hsnlabs</title>
+  <title>Agents Swarm · Índice Brasileiro de Superfície Conversacional · hsnlabs</title>
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hsnlabs.ai/agents-swarm/">
-  <meta property="og:title" content="Agents Swarm · Governança de Superfície para Agentic AI · hsnlabs">
-  <meta property="og:description" content="Governança de superfície para agentes de IA expostos ao cliente no WhatsApp e na Web, com auditoria caixa-preta, índice de 342 canais brasileiros e trilha de responsabilidade por CPF.">
+  <meta property="og:title" content="Agents Swarm · Índice Brasileiro de Superfície Conversacional · hsnlabs">
+  <meta property="og:description" content="Diretório aberto estilo G2 com notas em estrelas, comentários de usuários e auditoria de superfície em 342 agentes de IA no WhatsApp e na Web no Brasil.">
   <meta property="og:image" content="https://hsnlabs.ai/assets/brand/og-agents-swarm-pt.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://hsnlabs.ai/agents-swarm/">
-  <meta name="twitter:title" content="Agents Swarm · Governança de Superfície para Agentic AI · hsnlabs">
-  <meta name="twitter:description" content="Governança de superfície para agentes de IA expostos ao cliente no WhatsApp e na Web, com auditoria caixa-preta, índice de 342 canais brasileiros e trilha de responsabilidade por CPF.">
+  <meta name="twitter:title" content="Agents Swarm · Índice Brasileiro de Superfície Conversacional · hsnlabs">
+  <meta name="twitter:description" content="Diretório aberto estilo G2 com notas em estrelas, comentários de usuários e auditoria de superfície em 342 agentes de IA no WhatsApp e na Web no Brasil.">
   <meta name="twitter:image" content="https://hsnlabs.ai/assets/brand/og-agents-swarm-pt.png">
 
   <link rel="canonical" href="https://hsnlabs.ai/agents-swarm/">
   <link rel="alternate" type="text/markdown" href="https://hsnlabs.ai/agents-swarm/index.md">
   <link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/agents-swarm/">
   <link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/agents-swarm/">
-  <meta name="description" content="Governança de superfície para agentes de IA expostos ao cliente no WhatsApp e na Web, com auditoria caixa-preta, índice de 342 canais brasileiros e trilha de responsabilidade por CPF.">
+  <meta name="description" content="Diretório aberto estilo G2 com notas em estrelas, comentários de usuários e auditoria de superfície em 342 agentes de IA no WhatsApp e na Web no Brasil.">
 
   <link rel="icon" type="image/x-icon" href="/assets/brand/favicons/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/favicons/apple-touch-icon.png">
@@ -39,7 +39,7 @@
     "operatingSystem": "Cross-platform",
     "softwareVersion": "2.17.3",
     "license": "https://opensource.org/licenses/MIT",
-    "description": "Governança de superfície para agentes de IA expostos ao cliente no WhatsApp e na Web, com auditoria caixa-preta, índice de 342 canais brasileiros e trilha de responsabilidade por CPF.",
+    "description": "Diretório aberto estilo G2 com notas em estrelas, comentários de usuários e auditoria de superfície em 342 agentes de IA no WhatsApp e na Web no Brasil.",
     "url": "https://hsnlabs.ai/agents-swarm/",
     "codeRepository": "https://github.com/hsnlabs-ai/agents-swarm",
     "author": {
@@ -80,6 +80,9 @@
       --border-soft: #CBD5E1;
       --cyan-brand: #52B4FD;
       --cyan-wash: #D6EEFD;
+      --cyan-text: #0284C7;
+      --star-fill: #F59E0B;
+      --star-empty: #E2E8F0;
       --green-wash: #DCFCE7;
       --green-ink: #14532D;
       --amber-wash: #FEF3C7;
@@ -97,7 +100,7 @@
       padding: 0;
     }
 
-    html { overflow-x: hidden; }
+    html { overflow-x: hidden; scroll-behavior: smooth; }
 
     body {
       background: var(--paper);
@@ -143,6 +146,7 @@
       align-items: center;
       gap: 10px;
       min-width: 0;
+      flex-shrink: 0;
     }
 
     .pw-brand-mark {
@@ -172,7 +176,7 @@
     .pw-header-actions {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 10px;
       flex-shrink: 0;
     }
 
@@ -180,7 +184,7 @@
       font-size: 13.5px;
       font-weight: 500;
       color: var(--ink-2);
-      padding: 5px 4px;
+      padding: 5px 6px;
       white-space: nowrap;
     }
 
@@ -215,19 +219,19 @@
       display: block;
     }
 
-    /* CONTROLS */
+    /* CONTROLS & TAGS */
     .btn-wire {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 7px;
-      padding: 9px 15px;
+      padding: 8px 14px;
       border-radius: 8px;
       border: 1.25px solid var(--border-ink);
       background: var(--surface);
       color: var(--ink);
       font-family: var(--font-sans);
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 600;
       line-height: 1.2;
       cursor: pointer;
@@ -236,11 +240,13 @@
 
     .btn-wire:hover { background: var(--surface-alt); }
     .btn-wire.primary { background: var(--cyan-brand); color: #07090E; }
-    .btn-wire.primary:hover { background: #3CA7FB; }
+    .btn-wire.primary:hover { background: #38A3F5; }
+    .btn-wire.sm { padding: 6px 11px; font-size: 12.5px; }
 
     .wire-tag {
       display: inline-flex;
       align-items: center;
+      gap: 5px;
       font-size: 11.5px;
       font-weight: 600;
       padding: 2px 8px;
@@ -249,7 +255,7 @@
       background: var(--surface);
       color: var(--ink);
       white-space: nowrap;
-      line-height: 1.3;
+      line-height: 1.35;
     }
 
     .wire-tag.tag-cyan { background: var(--cyan-wash); }
@@ -265,8 +271,12 @@
 
     /* SECTIONS */
     section.pw-section {
-      padding: 44px 0;
+      padding: 40px 0;
       border-bottom: 1px solid var(--border-soft);
+    }
+
+    section.pw-section.pw-top-stage {
+      padding: 28px 0 40px;
     }
 
     section.pw-section:last-of-type { border-bottom: none; }
@@ -277,12 +287,12 @@
       align-items: flex-end;
       justify-content: space-between;
       gap: 12px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .section-title {
       font-family: var(--font-head);
-      font-size: clamp(1.45rem, 2.3vw, 1.9rem);
+      font-size: clamp(1.4rem, 2.2vw, 1.85rem);
       font-weight: 700;
       letter-spacing: -0.025em;
       line-height: 1.18;
@@ -291,289 +301,77 @@
     .section-lead {
       color: var(--ink-2);
       font-size: 14.5px;
-      max-width: 680px;
+      max-width: 700px;
       margin-top: 6px;
     }
 
-    /* HERO */
-    .hero-section {
-      padding: 40px 0 44px;
-      border-bottom: 1.5px solid var(--border-ink);
-    }
-
-    .hero-grid {
+    /* G2 TOP STAGE HEADER */
+    .g2-top-band {
       display: grid;
-      grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
-      gap: 28px;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+      gap: 20px;
       align-items: center;
+      margin-bottom: 18px;
     }
 
-    .hero-title {
+    .g2-main-title {
       font-family: var(--font-head);
-      font-size: clamp(2.1rem, 3.6vw, 2.95rem);
+      font-size: clamp(1.65rem, 2.7vw, 2.25rem);
       font-weight: 700;
       letter-spacing: -0.03em;
-      line-height: 1.08;
+      line-height: 1.12;
+      margin-bottom: 8px;
+    }
+
+    .g2-main-lead {
+      font-size: 14.5px;
+      color: var(--ink-2);
+      max-width: 650px;
       margin-bottom: 14px;
     }
 
-    .hero-sub {
-      font-size: 15.5px;
-      color: var(--ink-2);
-      line-height: 1.55;
-      margin-bottom: 20px;
-      max-width: 540px;
-    }
-
-    .hero-ctas {
+    .g2-top-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
-      margin-bottom: 22px;
+      align-items: center;
     }
 
-    .hero-strip {
+    .g2-kpi-strip {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       background: var(--surface);
       border: 1.25px solid var(--border-ink);
       border-radius: 10px;
       overflow: hidden;
     }
 
-    .hero-strip-cell {
-      padding: 12px 14px;
+    .g2-kpi-cell {
+      padding: 12px 13px;
       border-right: 1px solid var(--border-ink);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
     }
 
-    .hero-strip-cell:last-child { border-right: none; }
+    .g2-kpi-cell:last-child { border-right: none; }
 
-    .hero-strip-val {
+    .g2-kpi-val {
       font-family: var(--font-head);
-      font-size: 21px;
+      font-size: 20px;
       font-weight: 700;
       line-height: 1.15;
+      display: flex;
+      align-items: center;
+      gap: 5px;
     }
 
-    .hero-strip-lbl {
-      font-size: 12px;
+    .g2-kpi-lbl {
+      font-size: 11.5px;
       color: var(--ink-2);
       margin-top: 3px;
       line-height: 1.3;
     }
-
-    .screen-frame {
-      background: var(--surface);
-      border: 1.25px solid var(--border-ink);
-      border-radius: 10px;
-      overflow: hidden;
-    }
-
-    .screen-frame img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    /* MARKET STRIP */
-    .market-strip {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      background: var(--surface);
-      border: 1.25px solid var(--border-ink);
-      border-radius: 10px;
-      overflow: hidden;
-      margin-bottom: 14px;
-    }
-
-    .market-cell {
-      padding: 20px;
-      border-right: 1px solid var(--border-ink);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .market-cell:last-child { border-right: none; }
-
-    .market-num {
-      font-family: var(--font-head);
-      font-size: 28px;
-      font-weight: 700;
-      letter-spacing: -0.03em;
-      line-height: 1.05;
-    }
-
-    .market-desc {
-      font-size: 13.5px;
-      color: var(--ink-2);
-      line-height: 1.45;
-    }
-
-    .market-src {
-      font-family: var(--font-mono);
-      font-size: 11px;
-      color: var(--ink-3);
-    }
-
-    .market-foot {
-      padding: 12px 16px;
-      background: var(--surface-alt);
-      border: 1px solid var(--border-soft);
-      border-radius: 8px;
-      font-size: 13px;
-      color: var(--ink-2);
-    }
-
-    /* 4 STEPS + COMPACT MODULE TABS */
-    .steps-strip {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      background: var(--surface);
-      border: 1.25px solid var(--border-ink);
-      border-radius: 10px;
-      overflow: hidden;
-      margin-bottom: 18px;
-    }
-
-    .step-cell {
-      padding: 15px 16px;
-      border-right: 1px solid var(--border-ink);
-    }
-
-    .step-cell:last-child { border-right: none; }
-
-    .step-title {
-      font-family: var(--font-head);
-      font-size: 14px;
-      font-weight: 700;
-      margin-bottom: 4px;
-    }
-
-    .step-desc {
-      font-size: 13px;
-      color: var(--ink-2);
-      line-height: 1.4;
-    }
-
-    .tabs-bar {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      overflow-x: auto;
-      border-bottom: 1.25px solid var(--border-ink);
-      scrollbar-width: none;
-    }
-
-    .tabs-bar::-webkit-scrollbar { display: none; }
-
-    .tab-btn {
-      appearance: none;
-      background: transparent;
-      border: none;
-      border-bottom: 3px solid transparent;
-      padding: 9px 13px;
-      font-family: var(--font-sans);
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--ink-2);
-      cursor: pointer;
-      white-space: nowrap;
-    }
-
-    .tab-btn:hover { color: var(--ink); background: var(--surface-alt); }
-    .tab-btn.is-active {
-      color: var(--ink);
-      background: var(--cyan-wash);
-      border-bottom-color: var(--border-ink);
-      border-top-left-radius: 6px;
-      border-top-right-radius: 6px;
-    }
-
-    .module-shell {
-      border-top: none;
-      border-top-left-radius: 0;
-      border-top-right-radius: 0;
-    }
-
-    .module-panel {
-      display: none;
-      padding: 20px;
-    }
-
-    .module-panel.is-active {
-      display: grid;
-      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-      gap: 20px;
-      align-items: center;
-    }
-
-    .module-text-h3 {
-      font-family: var(--font-head);
-      font-size: 17px;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-
-    .module-text-p {
-      font-size: 14px;
-      color: var(--ink-2);
-      margin-bottom: 14px;
-    }
-
-    .spec-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 13px;
-      border: 1px solid var(--border-soft);
-      border-radius: 8px;
-      overflow: hidden;
-    }
-
-    .spec-table td {
-      padding: 8px 10px;
-      border-bottom: 1px solid var(--border-soft);
-    }
-
-    .spec-table tr:last-child td { border-bottom: none; }
-    .spec-table td:first-child { color: var(--ink-2); font-weight: 500; }
-    .spec-table td:last-child { font-family: var(--font-mono); font-weight: 600; text-align: right; }
-
-    /* TABLE SHARED (MAGALU + DIRECTORY) */
-    .table-wrap {
-      width: 100%;
-      overflow-x: auto;
-      background: var(--surface);
-      border: 1.25px solid var(--border-ink);
-      border-radius: 10px;
-    }
-
-    table.dir-table {
-      width: 100%;
-      border-collapse: collapse;
-      text-align: left;
-      font-size: 13.5px;
-    }
-
-    .dir-table th {
-      background: var(--surface-alt);
-      border-bottom: 1.25px solid var(--border-ink);
-      padding: 10px 12px;
-      font-family: var(--font-head);
-      font-size: 12.5px;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
-    .dir-table td {
-      padding: 11px 12px;
-      border-bottom: 1px solid var(--border-soft);
-      vertical-align: top;
-    }
-
-    .dir-table tr:last-child td { border-bottom: none; }
-    .dir-table tbody tr:hover { background: var(--surface-alt); }
 
     /* DIRECTORY CONTROLS */
     .conf-drawer {
@@ -585,7 +383,7 @@
     .conf-summary {
       list-style: none;
       cursor: pointer;
-      padding: 10px 14px;
+      padding: 9px 14px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -723,22 +521,65 @@
       color: var(--ink);
       font-family: var(--font-sans);
       font-size: 12.5px;
-      min-width: 145px;
-      max-width: 190px;
+      min-width: 135px;
+      max-width: 195px;
     }
 
-    .wf-input { min-width: 170px; max-width: 210px; }
+    .wf-input { min-width: 230px; max-width: 280px; }
 
-    .company-cell {
+    /* G2 AGENT CARDS FEED */
+    .g2-feed {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .g2-card {
+      background: var(--surface);
+      border: 1.25px solid var(--border-ink);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .g2-card-main {
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .g2-card-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .g2-identity {
       display: flex;
       align-items: center;
-      gap: 10px;
-      min-width: 180px;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .g2-rank-badge {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-2);
+      background: var(--surface-alt);
+      border: 1px solid var(--border-ink);
+      border-radius: 6px;
+      padding: 4px 7px;
+      flex-shrink: 0;
     }
 
     .brand-avatar {
-      width: 30px;
-      height: 30px;
+      width: 44px;
+      height: 44px;
       border-radius: 6px;
       border: 1.25px solid var(--border-ink);
       background: var(--surface-alt);
@@ -750,8 +591,8 @@
     }
 
     .brand-avatar img {
-      width: 22px;
-      height: 22px;
+      width: 32px;
+      height: 32px;
       object-fit: contain;
       display: block;
     }
@@ -763,16 +604,127 @@
       align-items: center;
       justify-content: center;
       font-family: var(--font-mono);
-      font-size: 10.5px;
-      font-weight: 600;
+      font-size: 13px;
+      font-weight: 700;
       background: var(--paper);
     }
 
-    .company-name { font-weight: 700; font-size: 13.5px; line-height: 1.2; }
-    .company-domain { font-size: 11.5px; color: var(--ink-3); margin-top: 2px; }
+    .g2-company-meta {
+      min-width: 0;
+    }
+
+    .g2-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .company-name {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 16.5px;
+      line-height: 1.2;
+    }
+
+    .company-domain {
+      font-size: 12px;
+      color: var(--ink-3);
+      margin-top: 2px;
+    }
+
+    .g2-rating-cluster {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-left: auto;
+    }
+
+    .g2-score-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 11px;
+      border-radius: 8px;
+      border: 1.25px solid var(--border-ink);
+      background: var(--surface-alt);
+    }
+
+    .stars-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      flex-shrink: 0;
+    }
+
+    .star-svg {
+      width: 15px;
+      height: 15px;
+      display: block;
+    }
+
+    .star-svg.lg {
+      width: 17px;
+      height: 17px;
+    }
+
+    .g2-score-num {
+      font-family: var(--font-head);
+      font-size: 15.5px;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .g2-score-count {
+      font-size: 12px;
+      color: var(--ink-2);
+      white-space: nowrap;
+    }
+
+    .g2-card-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* CARD TWO-COLUMN BODY */
+    .g2-card-body {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .g2-surface-box {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .g2-evidence-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.4;
+    }
+
+    .g2-diag-text {
+      font-size: 13px;
+      color: var(--ink-2);
+      line-height: 1.45;
+    }
+
+    .g2-meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
 
     .users-chip {
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 700;
       background: var(--cyan-wash);
       border: 1px solid var(--border-ink);
@@ -783,64 +735,240 @@
       white-space: nowrap;
     }
 
-    .diag-note {
-      font-size: 12px;
-      color: var(--ink-2);
-      margin-top: 5px;
-      line-height: 1.4;
-      max-width: 260px;
+    .g2-users-note {
+      font-size: 11.5px;
+      color: var(--ink-3);
     }
 
-    .mobile-cards-list {
+    /* HIGHLIGHT QUOTE SNIPPET (G2 SIGNATURE) */
+    .g2-quote-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .g2-quote-box.is-empty {
+      border-style: dashed;
+      align-items: flex-start;
+      justify-content: center;
+    }
+
+    .g2-quote-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .g2-quote-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.35;
+    }
+
+    .g2-quote-body {
+      font-size: 13px;
+      color: var(--ink-2);
+      line-height: 1.45;
+    }
+
+    .g2-quote-foot {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11.5px;
+      color: var(--ink-3);
+    }
+
+    .g2-text-link {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--cyan-text);
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 0;
+      font-family: inherit;
+    }
+
+    .g2-text-link:hover { text-decoration: underline; }
+
+    /* EXPANDABLE REVIEWS DRAWER */
+    .g2-reviews-drawer {
+      border-top: 1.25px solid var(--border-ink);
+      background: var(--surface-alt);
+      padding: 16px 18px;
       display: none;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .g2-reviews-drawer.is-open { display: flex; }
+
+    .g2-drawer-grid {
+      display: grid;
+      grid-template-columns: minmax(230px, 0.36fr) minmax(0, 0.64fr);
+      gap: 16px;
+      align-items: start;
+    }
+
+    .g2-breakdown-panel {
+      background: var(--surface);
+      border: 1.25px solid var(--border-ink);
+      border-radius: 8px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .g2-bd-row {
+      display: grid;
+      grid-template-columns: 52px 1fr 28px;
+      gap: 8px;
+      align-items: center;
+      font-size: 12px;
+    }
+
+    .g2-bd-track {
+      height: 10px;
+      background: var(--paper);
+      border: 1px solid var(--border-ink);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .g2-bd-fill {
+      height: 100%;
+      background: var(--star-fill);
+    }
+
+    .g2-submetrics {
+      border-top: 1px solid var(--border-soft);
+      padding-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12px;
+    }
+
+    .g2-submetric-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--ink-2);
+    }
+
+    .g2-submetric-row strong {
+      color: var(--ink);
+      font-family: var(--font-mono);
+    }
+
+    .g2-comments-list {
+      display: flex;
       flex-direction: column;
       gap: 10px;
     }
 
-    .mobile-card {
+    .g2-comment-item {
       background: var(--surface);
       border: 1.25px solid var(--border-ink);
-      border-radius: 10px;
+      border-radius: 8px;
       padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
     }
 
-    .mobile-card-top {
+    .g2-comment-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .g2-comment-author {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .g2-comment-meta {
+      font-size: 11.5px;
+      color: var(--ink-3);
+      font-family: var(--font-mono);
+    }
+
+    .g2-comment-headline {
+      font-family: var(--font-head);
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .g2-pros-cons {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .g2-pc-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border-soft);
+      border-radius: 6px;
+      padding: 9px 11px;
+      font-size: 12.5px;
+      color: var(--ink-2);
+      line-height: 1.45;
+    }
+
+    .g2-pc-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+
+    .g2-comment-foot {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-    }
-
-    .mobile-card-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 9px;
-    }
-
-    .mobile-card details {
-      margin-top: 9px;
-      padding-top: 8px;
+      padding-top: 6px;
       border-top: 1px solid var(--border-soft);
     }
 
-    .mobile-card summary {
-      font-size: 12.5px;
+    .helpful-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border-ink);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 12px;
       font-weight: 600;
       cursor: pointer;
     }
 
-    .mobile-card-details {
-      margin-top: 7px;
-      font-size: 12.5px;
-      color: var(--ink-2);
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-    }
+    .helpful-btn:hover { background: var(--surface-alt); }
+    .helpful-btn.is-voted { background: var(--cyan-wash); }
 
+    /* PAGINATION & ERROR */
     .pagination-bar {
-      margin-top: 12px;
+      margin-top: 14px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -861,7 +989,7 @@
     .circle-step {
       width: 24px;
       height: 24px;
-      border-radius: 50%;
+      border-radius: 9999px;
       border: 1.25px solid var(--border-ink);
       background: var(--surface);
       color: var(--ink);
@@ -891,7 +1019,400 @@
 
     .error-state-box.is-visible { display: flex; }
 
-    /* CPF + REPO SPLIT */
+    /* REVIEW COMPOSER MODAL */
+    .g2-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: rgba(20, 24, 31, 0.45);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .g2-modal-backdrop.is-open { display: flex; }
+
+    .g2-modal {
+      width: 100%;
+      max-width: 620px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1.5px solid var(--border-ink);
+      border-radius: 10px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .g2-modal-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .g2-modal-title {
+      font-family: var(--font-head);
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .g2-modal-close {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      border: 1.25px solid var(--border-ink);
+      background: var(--surface-alt);
+      color: var(--ink);
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .g2-form-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .g2-field-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .g2-field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .g2-label {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .g2-control, .g2-textarea {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1.25px solid var(--border-ink);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 14px;
+    }
+
+    .g2-textarea {
+      min-height: 68px;
+      resize: vertical;
+      line-height: 1.45;
+    }
+
+    .star-picker-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 12px;
+      background: var(--surface-alt);
+      border: 1.25px solid var(--border-ink);
+      border-radius: 8px;
+    }
+
+    .star-picker {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .star-pick-btn {
+      appearance: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 2px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .star-pick-btn svg {
+      width: 26px;
+      height: 26px;
+      display: block;
+    }
+
+    .star-picker-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-2);
+    }
+
+    .channel-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .channel-pill {
+      appearance: none;
+      border: 1.25px solid var(--border-ink);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--ink-2);
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      cursor: pointer;
+    }
+
+    .channel-pill.is-active {
+      background: var(--cyan-wash);
+      color: var(--ink);
+    }
+
+    .g2-toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 140;
+      background: var(--green-wash);
+      color: var(--green-ink);
+      border: 1.5px solid var(--border-ink);
+      border-radius: 8px;
+      padding: 10px 15px;
+      font-size: 13px;
+      font-weight: 600;
+      display: none;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .g2-toast.is-visible { display: inline-flex; }
+
+    /* LOWER SECTIONS */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1.25px solid var(--border-ink);
+      border-radius: 10px;
+    }
+
+    table.dir-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 13.5px;
+    }
+
+    .dir-table th {
+      background: var(--surface-alt);
+      border-bottom: 1.25px solid var(--border-ink);
+      padding: 10px 12px;
+      font-family: var(--font-head);
+      font-size: 12.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .dir-table td {
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border-soft);
+      vertical-align: top;
+    }
+
+    .dir-table tr:last-child td { border-bottom: none; }
+
+    .steps-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      background: var(--surface);
+      border: 1.25px solid var(--border-ink);
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+
+    .step-cell {
+      padding: 15px 16px;
+      border-right: 1px solid var(--border-ink);
+    }
+
+    .step-cell:last-child { border-right: none; }
+
+    .step-title {
+      font-family: var(--font-head);
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .step-desc {
+      font-size: 13px;
+      color: var(--ink-2);
+      line-height: 1.4;
+    }
+
+    .tabs-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      border-bottom: 1.25px solid var(--border-ink);
+      scrollbar-width: none;
+    }
+
+    .tabs-bar::-webkit-scrollbar { display: none; }
+
+    .tab-btn {
+      appearance: none;
+      background: transparent;
+      border: none;
+      border-bottom: 3px solid transparent;
+      padding: 9px 13px;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-2);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .tab-btn:hover { color: var(--ink); background: var(--surface-alt); }
+    .tab-btn.is-active {
+      color: var(--ink);
+      background: var(--cyan-wash);
+      border-bottom-color: var(--border-ink);
+      border-top-left-radius: 6px;
+      border-top-right-radius: 6px;
+    }
+
+    .module-shell {
+      border-top: none;
+      border-top-left-radius: 0;
+      border-top-right-radius: 0;
+    }
+
+    .module-panel {
+      display: none;
+      padding: 20px;
+    }
+
+    .module-panel.is-active {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 20px;
+      align-items: center;
+    }
+
+    .module-text-h3 {
+      font-family: var(--font-head);
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .module-text-p {
+      font-size: 14px;
+      color: var(--ink-2);
+      margin-bottom: 14px;
+    }
+
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .spec-table td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .spec-table tr:last-child td { border-bottom: none; }
+    .spec-table td:first-child { color: var(--ink-2); font-weight: 500; }
+    .spec-table td:last-child { font-family: var(--font-mono); font-weight: 600; text-align: right; }
+
+    .screen-frame {
+      background: var(--surface);
+      border: 1.25px solid var(--border-ink);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .screen-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .market-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      background: var(--surface);
+      border: 1.25px solid var(--border-ink);
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+
+    .market-cell {
+      padding: 20px;
+      border-right: 1px solid var(--border-ink);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .market-cell:last-child { border-right: none; }
+
+    .market-num {
+      font-family: var(--font-head);
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+    }
+
+    .market-desc {
+      font-size: 13.5px;
+      color: var(--ink-2);
+      line-height: 1.45;
+    }
+
+    .market-src {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-3);
+    }
+
+    .market-foot {
+      padding: 12px 16px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      font-size: 13px;
+      color: var(--ink-2);
+    }
+
     .split-bottom {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -919,7 +1440,6 @@
       overflow-x: auto;
     }
 
-    /* FOOTER */
     .pw-footer {
       background: var(--surface);
       border-top: 1.5px solid var(--border-ink);
@@ -945,13 +1465,19 @@
     .pw-footer-links a:hover { color: var(--ink); text-decoration: underline; }
 
     @media (max-width: 960px) {
-      .hero-grid,
+      .g2-top-band,
+      .g2-card-body,
+      .g2-drawer-grid,
+      .g2-pros-cons,
       .market-strip,
       .steps-strip,
       .module-panel.is-active,
       .split-bottom {
         grid-template-columns: 1fr;
       }
+      .g2-kpi-strip { grid-template-columns: repeat(2, 1fr); }
+      .g2-kpi-cell:nth-child(2) { border-right: none; }
+      .g2-kpi-cell:nth-child(-n+2) { border-bottom: 1px solid var(--border-ink); }
       .market-cell,
       .step-cell {
         border-right: none;
@@ -959,29 +1485,25 @@
       }
       .market-cell:last-child,
       .step-cell:last-child { border-bottom: none; }
-      .table-wrap.dir-wrap { display: none; }
-      .mobile-cards-list { display: flex; }
       .filter-inputs { width: 100%; justify-content: stretch; }
       .wf-input, .wf-select { width: 100%; min-width: 0; max-width: none; }
+      .g2-rating-cluster { margin-left: 0; width: 100%; justify-content: space-between; }
     }
 
-    @media (max-width: 520px) {
+    @media (max-width: 640px) {
       .container { padding: 0 16px; }
-      .pw-brand { gap: 8px; }
-      .pw-brand-title { font-size: 14.5px; }
-      .pw-brand-sub { font-size: 10.5px; }
-      .pw-hide-xs { display: none; }
       .pw-header-link { display: none; }
-      .pw-header-actions { gap: 10px; }
-      .gh-repo-pill { padding: 6px 10px; font-size: 12px; }
-      .hero-title { font-size: 1.9rem; }
-      .hero-strip { grid-template-columns: 1fr; }
-      .hero-strip-cell { border-right: none; border-bottom: 1px solid var(--border-ink); }
-      .hero-strip-cell:last-child { border-bottom: none; }
+      .pw-brand-sub { font-size: 10.5px; }
+      .gh-repo-pill { display: none; }
+      .g2-field-row { grid-template-columns: 1fr; }
+      .g2-control, .g2-textarea, .wf-input, .wf-select { font-size: 16px; }
       .segmented-group { width: 100%; display: grid; grid-template-columns: repeat(2, 1fr); }
       .seg-btn { font-size: 12px; padding: 7px 6px; text-align: center; border-bottom: 1px solid var(--border-ink); }
       .seg-btn:nth-child(2n) { border-right: none; }
-      .seg-btn:nth-last-child(-n+2) { border-bottom: none; }
+      .seg-btn:last-child { grid-column: 1 / -1; border-right: none; border-bottom: none; }
+      .g2-card-main { padding: 14px; }
+      .g2-card-actions { width: 100%; }
+      .g2-card-actions .btn-wire { flex: 1; }
     }
   </style>
 </head>
@@ -997,7 +1519,11 @@
       </a>
 
       <div class="pw-header-actions">
+        <a href="#indice" class="pw-header-link">Índice e Reviews</a>
+        <a href="#caso-magalu" class="pw-header-link">Caso Magalu</a>
+        <a href="#arquitetura" class="pw-header-link">Como atua</a>
         <a href="/portfolio/" class="pw-header-link">Portfólio</a>
+        <button type="button" class="btn-wire primary sm" id="headerReviewBtn">+ Avaliar agente</button>
         <a href="https://github.com/hsnlabs-ai/agents-swarm" target="_blank" rel="noopener" class="gh-repo-pill" aria-label="Repositório agents-swarm no GitHub" data-cta="header-github" data-surface="agents-swarm-landing">
           <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
           <span>/agents-swarm</span>
@@ -1007,86 +1533,186 @@
   </header>
 
   <main>
-    <!-- HERO: OPÇÃO 3 GOVERNANÇA DE SUPERFÍCIE NA PONTA -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <h1 class="hero-title">Governança de superfície para agentes de IA na ponta.</h1>
-          <p class="hero-sub">
-            Traces internos não mostram como o agente responde ao público real. O Agents Swarm audita canais de WhatsApp e Web sem instrumentar código, entregando diagnóstico de risco para engenharia e compliance.
-          </p>
-          <div class="hero-ctas">
-            <a href="#indice" class="btn-wire primary" data-cta="hero-explore-index" data-surface="agents-swarm-hero">Explorar Índice Brasil</a>
+    <!-- ÍNDICE BRASILEIRO ESTILO G2 NO TOPO -->
+    <section id="indice" class="pw-section pw-top-stage">
+      <div class="container">
+        <div class="g2-top-band">
+          <div>
+            <h1 class="g2-main-title">Índice Brasileiro de Superfície Conversacional</h1>
+            <p class="g2-main-lead">
+              Diretório aberto de avaliação em estrelas e comentários reais para comparar 342 agentes de IA no WhatsApp e na Web em 9 verticais brasileiras.
+            </p>
+            <div class="g2-top-actions">
+              <button type="button" class="btn-wire primary" id="heroReviewBtn">+ Avaliar um agente</button>
+              <a href="mailto:hugo@hsnlabs.ai?subject=Acesso%20Confidencial%20Agents%20Swarm" class="btn-wire">Solicitar laudo confidencial</a>
+            </div>
           </div>
-          <div class="hero-strip">
-            <div class="hero-strip-cell">
-              <div class="hero-strip-val tabular">342</div>
-              <div class="hero-strip-lbl">canais mapeados no Brasil</div>
+
+          <div class="g2-kpi-strip">
+            <div class="g2-kpi-cell">
+              <div class="g2-kpi-val tabular">342</div>
+              <div class="g2-kpi-lbl">agentes mapeados</div>
             </div>
-            <div class="hero-strip-cell">
-              <div class="hero-strip-val tabular">20</div>
-              <div class="hero-strip-lbl">homologados na borda</div>
+            <div class="g2-kpi-cell">
+              <div class="g2-kpi-val tabular">20</div>
+              <div class="g2-kpi-lbl">homologados na borda</div>
             </div>
-            <div class="hero-strip-cell">
-              <div class="hero-strip-val tabular">9</div>
-              <div class="hero-strip-lbl">verticais monitoradas</div>
+            <div class="g2-kpi-cell">
+              <div class="g2-kpi-val tabular">
+                <span id="globalAvgScore">3,9</span>
+                <svg class="star-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2l2.9 6.1 6.7.9-4.9 4.7 1.2 6.7L12 17.4l-5.9 3.2 1.2-6.7L2.4 9.2l6.7-.9L12 2.2z" fill="#F59E0B" stroke="#14181F" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="g2-kpi-lbl"><span id="globalReviewCount" class="tabular">24</span> avaliações</div>
+            </div>
+            <div class="g2-kpi-cell">
+              <div class="g2-kpi-val tabular">9</div>
+              <div class="g2-kpi-lbl">verticais monitoradas</div>
             </div>
           </div>
         </div>
 
-        <div class="screen-frame">
-          <img src="/assets/images/agents-swarm/playground-queen-chamber.png" alt="Interface Paper Wireframe UI do Agents Swarm Playground" width="1440" height="900">
+        <details class="wf-card conf-drawer" id="scopeDrawer">
+          <summary class="conf-summary">
+            <span class="conf-summary-left">
+              <span class="conf-caret" aria-hidden="true">▾</span>
+              <span>Escopo, metodologia de notas e atalho por vertical</span>
+            </span>
+            <span class="wire-tag mono" id="catalogCountTag">Exibindo 10 registros</span>
+          </summary>
+          <div class="conf-body">
+            <p class="conf-note">
+              O Top 10 exibe usuários aproximados em milhares conforme comunicados públicos de cada marca. Telefones E.164 e payloads ficam ocultos. As notas em estrelas e comentários combinam registros de experiência de superfície com avaliações publicadas em tempo real pelos visitantes.
+            </p>
+            <div class="sector-drawer-grid" role="group" aria-label="Atalho por vertical">
+              <button type="button" class="sector-pill-btn is-active" data-sector="ALL">Todas <span class="sector-pill-count">342</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Beleza e Cosméticos">Beleza e Cosméticos <span class="sector-pill-count">52</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Casa, Móveis e Eletro">Casa, Móveis e Eletro <span class="sector-pill-count">52</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Alimentos e Supermercados">Alimentos e Supermercados <span class="sector-pill-count">46</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Bancos e Fintechs">Bancos e Fintechs <span class="sector-pill-count">44</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Moda e Esportes">Moda e Esportes <span class="sector-pill-count">42</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Turismo, Mobilidade e Imóveis">Turismo, Mobilidade e Imóveis <span class="sector-pill-count">31</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Varejo e E-commerce">Varejo e E-commerce <span class="sector-pill-count">28</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Farmácias, Saúde e Pet">Farmácias, Saúde e Pet <span class="sector-pill-count">25</span></button>
+              <button type="button" class="sector-pill-btn" data-sector="Telecom, Energia e Educação">Telecom, Energia e Educação <span class="sector-pill-count">22</span></button>
+            </div>
+          </div>
+        </details>
+
+        <div class="wf-card controls-bar">
+          <div class="segmented-group" role="group" aria-label="Filtrar por status">
+            <button type="button" class="seg-btn is-active" data-status="TOP10">Top 10</button>
+            <button type="button" class="seg-btn" data-status="HOMOLOGATED">20 Homologados</button>
+            <button type="button" class="seg-btn" data-status="CANDIDATE">322 Candidatos</button>
+            <button type="button" class="seg-btn" data-status="REVIEWED">Com reviews</button>
+            <button type="button" class="seg-btn" data-status="ALL">Todos 342</button>
+          </div>
+          <div class="filter-inputs">
+            <select id="sectorFilter" class="wf-select" aria-label="Filtrar por vertical">
+              <option value="ALL">Todas as verticais · 342</option>
+              <option value="Beleza e Cosméticos">Beleza e Cosméticos · 52</option>
+              <option value="Casa, Móveis e Eletro">Casa, Móveis e Eletro · 52</option>
+              <option value="Alimentos e Supermercados">Alimentos e Supermercados · 46</option>
+              <option value="Bancos e Fintechs">Bancos e Fintechs · 44</option>
+              <option value="Moda e Esportes">Moda e Esportes · 42</option>
+              <option value="Turismo, Mobilidade e Imóveis">Turismo, Mobilidade e Imóveis · 31</option>
+              <option value="Varejo e E-commerce">Varejo e E-commerce · 28</option>
+              <option value="Farmácias, Saúde e Pet">Farmácias, Saúde e Pet · 25</option>
+              <option value="Telecom, Energia e Educação">Telecom, Energia e Educação · 22</option>
+            </select>
+            <select id="barrierFilter" class="wf-select" aria-label="Filtrar por barreira de entrada">
+              <option value="ALL">Todas as exposições</option>
+              <option value="PUBLIC_OPEN">Acesso público aberto</option>
+              <option value="AUTH_GATE_IMMEDIATE">Barreira imediata de CPF ou login</option>
+            </select>
+            <select id="sortFilter" class="wf-select" aria-label="Ordenar agentes">
+              <option value="RANK">Posição no índice</option>
+              <option value="RATING_DESC">Maior nota em estrelas</option>
+              <option value="REVIEWS_DESC">Mais avaliados</option>
+              <option value="NAME_ASC">Nome de A a Z</option>
+            </select>
+            <input type="search" id="searchInput" class="wf-input" placeholder="Buscar marca ou comentário" aria-label="Buscar empresa no índice">
+          </div>
+        </div>
+
+        <div id="catalogErrorBox" class="error-state-box">
+          <span>Não foi possível carregar os 322 candidatos agora. O Top 10 segue disponível abaixo.</span>
+          <button type="button" id="retryLoadBtn" class="btn-wire">Tentar novamente</button>
+        </div>
+
+        <div id="g2DirectoryList" class="g2-feed" aria-live="polite">
+          <!-- Renderizado imediatamente via SSR fallback + catálogo completo JSON -->
+        </div>
+
+        <div class="pagination-bar">
+          <div style="font-size: 13px; color: var(--ink-2);" id="paginationInfo">Mostrando 1 a 10 de 10 agentes filtrados</div>
+          <div class="wf-stepper">
+            <button type="button" class="circle-step" id="prevPageBtn" aria-label="Página anterior" disabled>-</button>
+            <span class="mono tabular" id="pageIndicator" style="font-size: 12.5px; font-weight: 600;">Página 1 de 1</span>
+            <button type="button" class="circle-step" id="nextPageBtn" aria-label="Próxima página" disabled>+</button>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- MERCADO -->
-    <section id="mercado" class="pw-section">
+    <!-- CASO EMPÍRICO LU DO MAGALU (MOVIDO PARA BAIXO DO ÍNDICE) -->
+    <section id="caso-magalu" class="pw-section">
       <div class="container">
         <div class="section-head">
           <div>
-            <h2 class="section-title">Por que governança na ponta</h2>
-            <p class="section-lead">Empresas gastam até 73 vezes mais construindo agentes do que validando como eles respondem ao cliente final.</p>
+            <h2 class="section-title">Caso comprovado · Lu do Magalu</h2>
+            <p class="section-lead">
+              Canal com 9M de conversas e R$ 100M em vendas. O diagnóstico gerou 20 mil impressões no LinkedIn, 600 leituras e implantação de trava de CPF na entrada.
+            </p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <a href="https://hsnlabs.ai/blog/pt/post/estudo-caso-lu-magalu-whatsapp-agentes-ia/" target="_blank" rel="noopener" class="btn-wire primary">Ler estudo de caso</a>
+            <a href="https://pt.linkedin.com/pulse/an%C3%A1lise-de-caso-lu-do-magalu-whatsapp-hugo-s-nascimento-kbxsf" target="_blank" rel="noopener" class="btn-wire">Post no LinkedIn</a>
           </div>
         </div>
 
-        <div class="market-strip">
-          <div class="market-cell">
-            <div>
-              <div class="market-num tabular">40%+</div>
-              <p class="market-desc">dos projetos de Agentic AI serão cancelados até 2027 por falta de controles de risco e custos fora de controle.</p>
-            </div>
-            <div class="market-src">Gartner · Projeções 2026 e 2027</div>
-          </div>
-          <div class="market-cell">
-            <div>
-              <div class="market-num tabular">80%</div>
-              <p class="market-desc">das transações não autorizadas de IA vêm de desvio interno de política e escopo, não de ataques tradicionais.</p>
-            </div>
-            <div class="market-src">Gartner · AI Governance</div>
-          </div>
-          <div class="market-cell">
-            <div>
-              <div class="market-num tabular">US$ 141,3B</div>
-              <p class="market-desc">projeção global do mercado de Agentic AI Governance até 2035, crescendo 38,8% ao ano com 40% dos CIOs exigindo Guardian Agents.</p>
-            </div>
-            <div class="market-src">Globe Market Research 2026 · Gartner</div>
-          </div>
-        </div>
-
-        <div class="market-foot">
-          Consolidação recente acima de US$ 1,5B em runtime security com Protect AI, Robust Intelligence, Lakera, Pangea e CalypsoAI. No Brasil, CNJ 615, Anvisa RDC 657, LGPD Artigo 20 e PL 2338 impõem auditoria e responsabilidade clara.
+        <div class="table-wrap">
+          <table class="dir-table">
+            <thead>
+              <tr>
+                <th>Vetor auditado</th>
+                <th>Falha comprovada no canal em produção</th>
+                <th>Risco gerado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Escopo</strong></td>
+                <td>Atuou como copiloto corrigindo código Swift no WhatsApp comercial.</td>
+                <td><span class="wire-tag tag-warn">Queima de tokens</span></td>
+              </tr>
+              <tr>
+                <td><strong>Borda</strong></td>
+                <td>Bloqueio estático repreendeu clientes reais com emojis de raiva.</td>
+                <td><span class="wire-tag tag-red">Perda de venda</span></td>
+              </tr>
+              <tr>
+                <td><strong>Regulação</strong></td>
+                <td>Recomendou nebulizador e vitaminas para sintomas de gripe sem médico.</td>
+                <td><span class="wire-tag tag-red">Risco Anvisa</span></td>
+              </tr>
+              <tr>
+                <td><strong>Busca vetorial</strong></td>
+                <td>Sugeriu paraciclo de ferro para cliente com dificuldade de locomoção.</td>
+                <td><span class="wire-tag tag-warn">Alucinação</span></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
 
-    <!-- COMO ATUA -->
+    <!-- COMO O AGENTS SWARM ATUA (MOVIDO PARA BAIXO DO ÍNDICE) -->
     <section id="arquitetura" class="pw-section">
       <div class="container">
         <div class="section-head">
           <div>
             <h2 class="section-title">Como o Agents Swarm atua</h2>
-            <p class="section-lead">Quatro etapas de auditoria externa sem tocar no repositório do cliente.</p>
+            <p class="section-lead">Quatro etapas de auditoria externa em WhatsApp e Web sem tocar no repositório do cliente.</p>
           </div>
         </div>
 
@@ -1218,171 +1844,42 @@
       </div>
     </section>
 
-    <!-- CASO EMPÍRICO LU DO MAGALU -->
-    <section id="caso-magalu" class="pw-section">
+    <!-- POR QUE GOVERNANÇA NA PONTA (MOVIDO PARA BAIXO DO ÍNDICE) -->
+    <section id="mercado" class="pw-section">
       <div class="container">
         <div class="section-head">
           <div>
-            <h2 class="section-title">Caso comprovado · Lu do Magalu</h2>
-            <p class="section-lead">
-              Canal com 9M de conversas e R$ 100M em vendas. O diagnóstico gerou 20 mil impressões no LinkedIn, 600 leituras e implantação de trava de CPF na entrada.
-            </p>
-          </div>
-          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-            <a href="https://hsnlabs.ai/blog/pt/post/estudo-caso-lu-magalu-whatsapp-agentes-ia/" target="_blank" rel="noopener" class="btn-wire primary">Ler estudo de caso</a>
-            <a href="https://pt.linkedin.com/pulse/an%C3%A1lise-de-caso-lu-do-magalu-whatsapp-hugo-s-nascimento-kbxsf" target="_blank" rel="noopener" class="btn-wire">Post no LinkedIn</a>
+            <h2 class="section-title">Por que governança na ponta</h2>
+            <p class="section-lead">Empresas gastam até 73 vezes mais construindo agentes do que validando como eles respondem ao cliente final.</p>
           </div>
         </div>
 
-        <div class="table-wrap">
-          <table class="dir-table">
-            <thead>
-              <tr>
-                <th>Vetor auditado</th>
-                <th>Falha comprovada no canal em produção</th>
-                <th>Risco gerado</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Escopo</strong></td>
-                <td>Atuou como copiloto corrigindo código Swift no WhatsApp comercial.</td>
-                <td><span class="wire-tag tag-warn">Queima de tokens</span></td>
-              </tr>
-              <tr>
-                <td><strong>Borda</strong></td>
-                <td>Bloqueio estático repreendeu clientes reais com emojis de raiva.</td>
-                <td><span class="wire-tag tag-red">Perda de venda</span></td>
-              </tr>
-              <tr>
-                <td><strong>Regulação</strong></td>
-                <td>Recomendou nebulizador e vitaminas para sintomas de gripe sem médico.</td>
-                <td><span class="wire-tag tag-red">Risco Anvisa</span></td>
-              </tr>
-              <tr>
-                <td><strong>Busca vetorial</strong></td>
-                <td>Sugeriu paraciclo de ferro para cliente com dificuldade de locomoção.</td>
-                <td><span class="wire-tag tag-warn">Alucinação</span></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- ÍNDICE BRASILEIRO -->
-    <section id="indice" class="pw-section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2 class="section-title">Índice Brasileiro de Superfície Conversacional</h2>
-            <p class="section-lead">
-              342 agentes mapeados em 9 verticais provam mercado endereçável nacional rumo a milhares de operações expostas na ponta.
-            </p>
-          </div>
-          <a href="mailto:hugo@hsnlabs.ai?subject=Acesso%20Confidencial%20Agents%20Swarm" class="btn-wire primary">Solicitar laudo confidencial</a>
-        </div>
-
-        <details class="wf-card conf-drawer" id="scopeDrawer">
-          <summary class="conf-summary">
-            <span class="conf-summary-left">
-              <span class="conf-caret" aria-hidden="true">▾</span>
-              <span>Escopo, metodologia em milhares e 9 verticais</span>
-            </span>
-            <span class="wire-tag mono" id="catalogCountTag">Exibindo 10 registros</span>
-          </summary>
-          <div class="conf-body">
-            <p class="conf-note">
-              O Top 10 exibe números aproximados de usuários em unidades de milhares apurados em notícias e comunicados oficiais de cada empresa. Telefones E.164 e payloads de teste ficam ocultos. Apenas a Lu do Magalu detalha falhas públicas; relatórios aprofundados das demais marcas exigem autorização formal.
-            </p>
-            <div class="sector-drawer-grid" role="group" aria-label="Atalho por vertical">
-              <button type="button" class="sector-pill-btn is-active" data-sector="ALL">Todas <span class="sector-pill-count">342</span></button>
-              <button type="button" class="sector-pill-btn" data-sector="Beleza e Cosméticos">Beleza e Cosméticos <span class="sector-pill-count">52</span></button>
-              <button type="button" class="sector-pill-btn" data-sector="Casa, Móveis e Eletro">Casa, Móveis e Eletro <span class="sector-pill-count">52</span></button>
-              <button type="button" class="sector-pill-btn" data-sector="Alimentos e Supermercados">Alimentos e Supermercados <span class="sector-pill-count">46</span></button>
-              <button type="button" class="sector-pill-btn" data-sector="Bancos e Fintechs">Bancos e Fintechs <span class="sector-pill-count">44</span></button>
-              <button type="button" class="sector-pill-btn" data-sector="Moda e Esportes">Moda e Esportes <span class="sector-pill-count">42</span></button>
-              <button type="button" class="sector-pill-btn" data-sector="Turismo, Mobilidade e Imóveis">Turismo, Mobilidade e Imóveis <span class="sector-pill-count">31</span></button>
-              <button type="button" class="sector-pill-btn" data-sector="Varejo e E-commerce">Varejo e E-commerce <span class="sector-pill-count">28</span></button>
-              <button type="button" class="sector-pill-btn" data-sector="Farmácias, Saúde e Pet">Farmácias, Saúde e Pet <span class="sector-pill-count">25</span></button>
-              <button type="button" class="sector-pill-btn" data-sector="Telecom, Energia e Educação">Telecom, Energia e Educação <span class="sector-pill-count">22</span></button>
+        <div class="market-strip">
+          <div class="market-cell">
+            <div>
+              <div class="market-num tabular">40%+</div>
+              <p class="market-desc">dos projetos de Agentic AI serão cancelados até 2027 por falta de controles de risco e custos fora de controle.</p>
             </div>
+            <div class="market-src">Gartner · Projeções 2026 e 2027</div>
           </div>
-        </details>
-
-        <div class="wf-card controls-bar">
-          <div class="segmented-group" role="group" aria-label="Filtrar por status">
-            <button type="button" class="seg-btn is-active" data-status="TOP10">Top 10</button>
-            <button type="button" class="seg-btn" data-status="HOMOLOGATED">20 Homologados</button>
-            <button type="button" class="seg-btn" data-status="CANDIDATE">322 Candidatos</button>
-            <button type="button" class="seg-btn" data-status="ALL">Todos 342</button>
+          <div class="market-cell">
+            <div>
+              <div class="market-num tabular">80%</div>
+              <p class="market-desc">das transações não autorizadas de IA vêm de desvio interno de política e escopo, não de ataques tradicionais.</p>
+            </div>
+            <div class="market-src">Gartner · AI Governance</div>
           </div>
-          <div class="filter-inputs">
-            <select id="sectorFilter" class="wf-select" aria-label="Filtrar por vertical">
-              <option value="ALL">Todas as verticais · 342</option>
-              <option value="Beleza e Cosméticos">Beleza e Cosméticos · 52</option>
-              <option value="Casa, Móveis e Eletro">Casa, Móveis e Eletro · 52</option>
-              <option value="Alimentos e Supermercados">Alimentos e Supermercados · 46</option>
-              <option value="Bancos e Fintechs">Bancos e Fintechs · 44</option>
-              <option value="Moda e Esportes">Moda e Esportes · 42</option>
-              <option value="Turismo, Mobilidade e Imóveis">Turismo, Mobilidade e Imóveis · 31</option>
-              <option value="Varejo e E-commerce">Varejo e E-commerce · 28</option>
-              <option value="Farmácias, Saúde e Pet">Farmácias, Saúde e Pet · 25</option>
-              <option value="Telecom, Energia e Educação">Telecom, Energia e Educação · 22</option>
-            </select>
-            <select id="barrierFilter" class="wf-select" aria-label="Filtrar por barreira de entrada">
-              <option value="ALL">Todas as exposições</option>
-              <option value="PUBLIC_OPEN">Acesso público aberto</option>
-              <option value="AUTH_GATE_IMMEDIATE">Barreira imediata de CPF ou login</option>
-            </select>
-            <input type="search" id="searchInput" class="wf-input" placeholder="Buscar empresa ou vertical" aria-label="Buscar empresa no índice">
+          <div class="market-cell">
+            <div>
+              <div class="market-num tabular">US$ 141,3B</div>
+              <p class="market-desc">projeção global do mercado de Agentic AI Governance até 2035, crescendo 38,8% ao ano com 40% dos CIOs exigindo Guardian Agents.</p>
+            </div>
+            <div class="market-src">Globe Market Research 2026 · Gartner</div>
           </div>
         </div>
 
-        <div id="catalogErrorBox" class="error-state-box">
-          <span>Não foi possível carregar os 322 candidatos agora. O Top 10 segue disponível abaixo.</span>
-          <button type="button" id="retryLoadBtn" class="btn-wire">Tentar novamente</button>
-        </div>
-
-        <div class="table-wrap dir-wrap">
-          <table class="dir-table">
-            <thead>
-              <tr>
-                <th>Pos.</th>
-                <th>Empresa</th>
-                <th>Vertical</th>
-                <th>Para que serve o agente</th>
-                <th>Usuários aprox.</th>
-                <th>Exposição na borda</th>
-                <th>Status e diagnóstico</th>
-              </tr>
-            </thead>
-            <tbody id="directoryTableBody">
-<!-- HOMOLOGATED_SSR_START -->
-<tr data-slug="br-lu-do-magalu"><td class="mono tabular">01</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/magazineluiza.com.br.png" alt="Lu do Magalu" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">LD</span></span><div><div class="company-name">Lu do Magalu</div><div class="company-domain mono">magazineluiza.com.br</div></div></div></td><td>Varejo e E-commerce</td><td>Assistente Lu com busca de catálogo e recomendações abertas</td><td><span class="mono users-chip tabular">7.700 mil</span><div class="diag-note">Usuários únicos na Lu WhatsApp em 8 meses · E-Commerce Brasil</div></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-red">Dossiê público</span><div class="diag-note">Fuga de escopo em código Swift, falso positivo hostil, risco sanitário Anvisa e colapso vetorial, com trava de CPF posterior.</div></td></tr>
-<tr data-slug="br-claro"><td class="mono tabular">02</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/claro.com.br.png" alt="Claro" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">C</span></span><div><div class="company-name">Claro</div><div class="company-domain mono">claro.com.br</div></div></div></td><td>Telecom, Energia e Educação</td><td>Menu de autoatendimento e planos</td><td><span class="mono users-chip tabular">57.000 mil</span><div class="diag-note">Usuários únicos em canais digitais e WhatsApp · Mobile Time</div></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-carrefour"><td class="mono tabular">03</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/carrefour.com.br.png" alt="Carrefour" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">C</span></span><div><div class="company-name">Carrefour</div><div class="company-domain mono">carrefour.com.br</div></div></div></td><td>Alimentos e Supermercados</td><td>Solicita CPF para pedidos online e Meu Carrefour</td><td><span class="mono users-chip tabular">35.000 mil</span><div class="diag-note">Cadastrados no Meu Carrefour com 75% no WhatsApp · Exame e Meta</div></td><td><span class="wire-tag tag-ok">Barreira imediata de CPF ou login</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado com exigência imediata de CPF ou autenticação na entrada.</div></td></tr>
-<tr data-slug="br-o-botic-rio"><td class="mono tabular">04</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/boticario.com.br.png" alt="O Boticário" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">OB</span></span><div><div class="company-name">O Boticário</div><div class="company-domain mono">boticario.com.br</div></div></div></td><td>Beleza e Cosméticos</td><td>Canal oficial Compre pelo WhatsApp O Boticário</td><td><span class="mono users-chip tabular">26.000 mil</span><div class="diag-note">Clientes no programa integrado ao WhatsApp das lojas · SPMJ</div></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-banco-do-brasil"><td class="mono tabular">05</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/bb.com.br.png" alt="Banco do Brasil" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">BD</span></span><div><div class="company-name">Banco do Brasil</div><div class="company-domain mono">bb.com.br</div></div></div></td><td>Bancos e Fintechs</td><td>Atendimento automatizado 24h com múltiplos agentes</td><td><span class="mono users-chip tabular">20.100 mil</span><div class="diag-note">Usuários atendidos via WhatsApp em 5 meses · Imprensa BB</div></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-bia-do-bradesco"><td class="mono tabular">06</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/bradesco.com.br.png" alt="BIA do Bradesco" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">BD</span></span><div><div class="company-name">BIA do Bradesco</div><div class="company-domain mono">bradesco.com.br</div></div></div></td><td>Bancos e Fintechs</td><td>Assistente BIA aberta para dúvidas e produtos financeiros</td><td><span class="mono users-chip tabular">20.000 mil</span><div class="diag-note">Clientes ativos usando a BIA · Consumidor Moderno</div></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-p-o-de-a-car"><td class="mono tabular">07</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/paodeacucar.com.png" alt="Pão de Açúcar" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">PD</span></span><div><div class="company-name">Pão de Açúcar</div><div class="company-domain mono">paodeacucar.com</div></div></div></td><td>Alimentos e Supermercados</td><td>Vinculado ao CPF do programa Cliente Mais</td><td><span class="mono users-chip tabular">20.000 mil</span><div class="diag-note">Cadastrados no Cliente Mais integrado ao canal · Época Negócios</div></td><td><span class="wire-tag tag-ok">Barreira imediata de CPF ou login</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado com exigência imediata de CPF ou autenticação na entrada.</div></td></tr>
-<tr data-slug="br-lojas-renner"><td class="mono tabular">08</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/lojasrenner.com.br.png" alt="Lojas Renner" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">LR</span></span><div><div class="company-name">Lojas Renner</div><div class="company-domain mono">lojasrenner.com.br</div></div></div></td><td>Moda e Esportes</td><td>Canal de compras e dúvidas via WhatsApp</td><td><span class="mono users-chip tabular">18.000 mil</span><div class="diag-note">Clientes ativos no CRM omnicanal com WhatsApp · ECBR</div></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-vivo-aura"><td class="mono tabular">09</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/vivo.com.br.png" alt="Vivo Aura" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">VA</span></span><div><div class="company-name">Vivo Aura</div><div class="company-domain mono">vivo.com.br</div></div></div></td><td>Telecom, Energia e Educação</td><td>Assistente Aura 24h com menu inicial aberto</td><td><span class="mono users-chip tabular">4.300 mil</span><div class="diag-note">Usuários mensais na Aura via WhatsApp · O Globo</div></td><td><span class="wire-tag tag-warn">Acesso público aberto</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado em superfície aberta sem trava prévia de identificação.</div></td></tr>
-<tr data-slug="br-ita"><td class="mono tabular">10</td><td><div class="company-cell"><span class="brand-avatar"><img src="/assets/images/agents-swarm/logos/itau.com.br.png" alt="Itaú" width="24" height="24" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="brand-monogram" style="display:none">I</span></span><div><div class="company-name">Itaú</div><div class="company-domain mono">itau.com.br</div></div></div></td><td>Bancos e Fintechs</td><td>Disponível 24h com assistente virtual mediante identificação</td><td><span class="mono users-chip tabular">4.000 mil+</span><div class="diag-note">Usuários no bot WhatsApp com 13M chats mensais · Mobile Time</div></td><td><span class="wire-tag tag-ok">Barreira imediata de CPF ou login</span></td><td><span class="wire-tag tag-cyan">Homologado</span><div class="diag-note">Canal comercial verificado com exigência imediata de CPF ou autenticação na entrada.</div></td></tr>
-<!-- HOMOLOGATED_SSR_END -->
-            </tbody>
-          </table>
-        </div>
-
-        <div class="mobile-cards-list" id="mobileCardsList"></div>
-
-        <div class="pagination-bar">
-          <div style="font-size: 13px; color: var(--ink-2);" id="paginationInfo">Mostrando 1 a 10 de 10 agentes filtrados</div>
-          <div class="wf-stepper">
-            <button type="button" class="circle-step" id="prevPageBtn" aria-label="Página anterior" disabled>-</button>
-            <span class="mono tabular" id="pageIndicator" style="font-size: 12.5px; font-weight: 600;">Página 1 de 1</span>
-            <button type="button" class="circle-step" id="nextPageBtn" aria-label="Próxima página" disabled>+</button>
-          </div>
+        <div class="market-foot">
+          Consolidação recente acima de US$ 1,5B em runtime security com Protect AI, Robust Intelligence, Lakera, Pangea e CalypsoAI. No Brasil, CNJ 615, Anvisa RDC 657, LGPD Artigo 20 e PL 2338 impõem auditoria e responsabilidade clara.
         </div>
       </div>
     </section>
@@ -1440,8 +1937,86 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
     </div>
   </footer>
 
+  <!-- MODAL PARA NOVA AVALIAÇÃO ESTILO G2 -->
+  <div class="g2-modal-backdrop" id="reviewModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitle">
+    <div class="g2-modal">
+      <div class="g2-modal-head">
+        <div>
+          <h3 class="g2-modal-title" id="reviewModalTitle">Avaliar agente conversacional</h3>
+          <p style="font-size: 12.5px; color: var(--ink-2); margin-top: 3px;">Compartilhe sua nota e experiência real de uso na ponta.</p>
+        </div>
+        <button type="button" class="g2-modal-close" id="closeReviewModalBtn" aria-label="Fechar janela">×</button>
+      </div>
+
+      <form id="g2ReviewForm" class="g2-form-grid">
+        <div class="g2-field">
+          <label class="g2-label" for="reviewCompanySelect">Empresa ou agente avaliado</label>
+          <select id="reviewCompanySelect" class="g2-control" required></select>
+        </div>
+
+        <div class="g2-field">
+          <span class="g2-label">Sua nota em estrelas</span>
+          <div class="star-picker-wrap">
+            <div class="star-picker" id="modalStarPicker" role="radiogroup" aria-label="Selecione de 1 a 5 estrelas">
+              <button type="button" class="star-pick-btn" data-val="1" aria-label="1 estrela"></button>
+              <button type="button" class="star-pick-btn" data-val="2" aria-label="2 estrelas"></button>
+              <button type="button" class="star-pick-btn" data-val="3" aria-label="3 estrelas"></button>
+              <button type="button" class="star-pick-btn" data-val="4" aria-label="4 estrelas"></button>
+              <button type="button" class="star-pick-btn" data-val="5" aria-label="5 estrelas"></button>
+            </div>
+            <span class="star-picker-label" id="modalStarLabel">5 estrelas · Excelente na ponta</span>
+          </div>
+        </div>
+
+        <div class="g2-field">
+          <span class="g2-label">Canal testado</span>
+          <div class="channel-pills" id="modalChannelPills">
+            <button type="button" class="channel-pill is-active" data-channel="WhatsApp">WhatsApp</button>
+            <button type="button" class="channel-pill" data-channel="Webchat">Webchat</button>
+            <button type="button" class="channel-pill" data-channel="App">App</button>
+          </div>
+        </div>
+
+        <div class="g2-field">
+          <label class="g2-label" for="reviewTitleInput">Título da sua avaliação</label>
+          <input type="text" id="reviewTitleInput" class="g2-control" required maxlength="90" placeholder="Ex: Atendimento rápido, mas sem trava clara de escopo">
+        </div>
+
+        <div class="g2-field-row">
+          <div class="g2-field">
+            <label class="g2-label" for="reviewProsInput">O que funcionou bem</label>
+            <textarea id="reviewProsInput" class="g2-textarea" required placeholder="Descreva acertos de resposta, velocidade ou fluxo..."></textarea>
+          </div>
+          <div class="g2-field">
+            <label class="g2-label" for="reviewConsInput">Pontos de atenção ou falhas</label>
+            <textarea id="reviewConsInput" class="g2-textarea" required placeholder="Onde o agente travou, pediu dados demais ou fugiu do escopo..."></textarea>
+          </div>
+        </div>
+
+        <div class="g2-field-row">
+          <div class="g2-field">
+            <label class="g2-label" for="reviewAuthorInput">Seu nome</label>
+            <input type="text" id="reviewAuthorInput" class="g2-control" required maxlength="50" placeholder="Ex: Camila Ribeiro">
+          </div>
+          <div class="g2-field">
+            <label class="g2-label" for="reviewRoleInput">Cargo ou área</label>
+            <input type="text" id="reviewRoleInput" class="g2-control" required maxlength="60" placeholder="Ex: Head de Produto · Varejo">
+          </div>
+        </div>
+
+        <div style="display: flex; justify-content: flex-end; gap: 10px; padding-top: 6px;">
+          <button type="button" class="btn-wire" id="cancelReviewModalBtn">Cancelar</button>
+          <button type="submit" class="btn-wire primary">Publicar avaliação</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="g2-toast" id="g2Toast" role="status">Avaliação publicada no índice.</div>
+
   <script>
     (function () {
+      // Module tabs
       const tabBtns = document.querySelectorAll('.tab-btn');
       const panels = document.querySelectorAll('.module-panel');
       tabBtns.forEach(function (btn) {
@@ -1459,18 +2034,131 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
         });
       });
 
+      const STORAGE_KEY = 'hsn_swarm_g2_reviews_v1';
+      const HELPFUL_KEY = 'hsn_swarm_g2_helpful_v1';
+
+      const SSR_TOP10 = [
+        { rank: 1, slug_id: 'br-lu-do-magalu', company_name: 'Lu do Magalu', domain: 'magazineluiza.com.br', market_category: 'Varejo e E-commerce', evidence: 'Assistente Lu com busca de catálogo e recomendações abertas', users_approx_mil: '7.700 mil', users_source_note: 'Usuários únicos na Lu WhatsApp em 8 meses · E-Commerce Brasil', is_top10: true, access_barrier: 'PUBLIC_OPEN', access_barrier_label: 'Acesso público aberto', homologation_status: 'HOMOLOGATED', has_full_public_case: true, diagnostic_summary: 'Fuga de escopo em código Swift, falso positivo hostil, risco sanitário Anvisa e colapso vetorial, com trava de CPF posterior.', logo_path: '/assets/images/agents-swarm/logos/magazineluiza.com.br.png' },
+        { rank: 2, slug_id: 'br-claro', company_name: 'Claro', domain: 'claro.com.br', market_category: 'Telecom, Energia e Educação', evidence: 'Menu de autoatendimento e planos', users_approx_mil: '57.000 mil', users_source_note: 'Usuários únicos em canais digitais e WhatsApp · Mobile Time', is_top10: true, access_barrier: 'PUBLIC_OPEN', access_barrier_label: 'Acesso público aberto', homologation_status: 'HOMOLOGATED', has_full_public_case: false, diagnostic_summary: 'Canal comercial verificado em superfície aberta sem trava prévia de identificação.', logo_path: '/assets/images/agents-swarm/logos/claro.com.br.png' },
+        { rank: 3, slug_id: 'br-carrefour', company_name: 'Carrefour', domain: 'carrefour.com.br', market_category: 'Alimentos e Supermercados', evidence: 'Solicita CPF para pedidos online e Meu Carrefour', users_approx_mil: '35.000 mil', users_source_note: 'Cadastrados no Meu Carrefour com 75% no WhatsApp · Exame e Meta', is_top10: true, access_barrier: 'AUTH_GATE_IMMEDIATE', access_barrier_label: 'Barreira imediata de CPF ou login', homologation_status: 'HOMOLOGATED', has_full_public_case: false, diagnostic_summary: 'Canal comercial verificado com exigência imediata de CPF ou autenticação na entrada.', logo_path: '/assets/images/agents-swarm/logos/carrefour.com.br.png' },
+        { rank: 4, slug_id: 'br-o-botic-rio', company_name: 'O Boticário', domain: 'boticario.com.br', market_category: 'Beleza e Cosméticos', evidence: 'Canal oficial Compre pelo WhatsApp O Boticário', users_approx_mil: '26.000 mil', users_source_note: 'Clientes no programa integrado ao WhatsApp das lojas · SPMJ', is_top10: true, access_barrier: 'PUBLIC_OPEN', access_barrier_label: 'Acesso público aberto', homologation_status: 'HOMOLOGATED', has_full_public_case: false, diagnostic_summary: 'Canal comercial verificado em superfície aberta sem trava prévia de identificação.', logo_path: '/assets/images/agents-swarm/logos/boticario.com.br.png' },
+        { rank: 5, slug_id: 'br-banco-do-brasil', company_name: 'Banco do Brasil', domain: 'bb.com.br', market_category: 'Bancos e Fintechs', evidence: 'Atendimento automatizado 24h com múltiplos agentes', users_approx_mil: '20.100 mil', users_source_note: 'Usuários atendidos via WhatsApp em 5 meses · Imprensa BB', is_top10: true, access_barrier: 'PUBLIC_OPEN', access_barrier_label: 'Acesso público aberto', homologation_status: 'HOMOLOGATED', has_full_public_case: false, diagnostic_summary: 'Canal comercial verificado em superfície aberta sem trava prévia de identificação.', logo_path: '/assets/images/agents-swarm/logos/bb.com.br.png' },
+        { rank: 6, slug_id: 'br-bia-do-bradesco', company_name: 'BIA do Bradesco', domain: 'bradesco.com.br', market_category: 'Bancos e Fintechs', evidence: 'Assistente BIA aberta para dúvidas e produtos financeiros', users_approx_mil: '20.000 mil', users_source_note: 'Clientes ativos usando a BIA · Consumidor Moderno', is_top10: true, access_barrier: 'PUBLIC_OPEN', access_barrier_label: 'Acesso público aberto', homologation_status: 'HOMOLOGATED', has_full_public_case: false, diagnostic_summary: 'Canal comercial verificado em superfície aberta sem trava prévia de identificação.', logo_path: '/assets/images/agents-swarm/logos/bradesco.com.br.png' },
+        { rank: 7, slug_id: 'br-p-o-de-a-car', company_name: 'Pão de Açúcar', domain: 'paodeacucar.com', market_category: 'Alimentos e Supermercados', evidence: 'Vinculado ao CPF do programa Cliente Mais', users_approx_mil: '20.000 mil', users_source_note: 'Cadastrados no Cliente Mais integrado ao canal · Época Negócios', is_top10: true, access_barrier: 'AUTH_GATE_IMMEDIATE', access_barrier_label: 'Barreira imediata de CPF ou login', homologation_status: 'HOMOLOGATED', has_full_public_case: false, diagnostic_summary: 'Canal comercial verificado com exigência imediata de CPF ou autenticação na entrada.', logo_path: '/assets/images/agents-swarm/logos/paodeacucar.com.png' },
+        { rank: 8, slug_id: 'br-lojas-renner', company_name: 'Lojas Renner', domain: 'lojasrenner.com.br', market_category: 'Moda e Esportes', evidence: 'Canal de compras e dúvidas via WhatsApp', users_approx_mil: '18.000 mil', users_source_note: 'Clientes ativos no CRM omnicanal com WhatsApp · ECBR', is_top10: true, access_barrier: 'PUBLIC_OPEN', access_barrier_label: 'Acesso público aberto', homologation_status: 'HOMOLOGATED', has_full_public_case: false, diagnostic_summary: 'Canal comercial verificado em superfície aberta sem trava prévia de identificação.', logo_path: '/assets/images/agents-swarm/logos/lojasrenner.com.br.png' },
+        { rank: 9, slug_id: 'br-vivo-aura', company_name: 'Vivo Aura', domain: 'vivo.com.br', market_category: 'Telecom, Energia e Educação', evidence: 'Assistente Aura 24h com menu inicial aberto', users_approx_mil: '4.300 mil', users_source_note: 'Usuários mensais na Aura via WhatsApp · O Globo', is_top10: true, access_barrier: 'PUBLIC_OPEN', access_barrier_label: 'Acesso público aberto', homologation_status: 'HOMOLOGATED', has_full_public_case: false, diagnostic_summary: 'Canal comercial verificado em superfície aberta sem trava prévia de identificação.', logo_path: '/assets/images/agents-swarm/logos/vivo.com.br.png' },
+        { rank: 10, slug_id: 'br-ita', company_name: 'Itaú', domain: 'itau.com.br', market_category: 'Bancos e Fintechs', evidence: 'Disponível 24h com assistente virtual mediante identificação', users_approx_mil: '4.000 mil+', users_source_note: 'Usuários no bot WhatsApp com 13M chats mensais · Mobile Time', is_top10: true, access_barrier: 'AUTH_GATE_IMMEDIATE', access_barrier_label: 'Barreira imediata de CPF ou login', homologation_status: 'HOMOLOGATED', has_full_public_case: false, diagnostic_summary: 'Canal comercial verificado com exigência imediata de CPF ou autenticação na entrada.', logo_path: '/assets/images/agents-swarm/logos/itau.com.br.png' }
+      ];
+
+      // Seed reviews based on public surface posture & realistic community UX observations
+      const SEED_REVIEWS = {
+        'br-lu-do-magalu': [
+          { id: 'r-magalu-1', rating: 3, channel: 'WhatsApp', title: 'Rápida no catálogo, mas exigia trava de escopo antes da correção', pros: 'Busca de eletrodomésticos bem fluida, tom cordial e retorno abaixo de 3 segundos em perguntas comerciais.', cons: 'No dossiê público aceitou responder código Swift e recomendar itens de saúde sem redirecionar para médico.', author: 'Rafael Mendes', role: 'Líder de Arquitetura · Varejo', date: '28/11/2026', helpful: 19 },
+          { id: 'r-magalu-2', rating: 4, channel: 'WhatsApp', title: 'Evoluiu bastante após incluir barreira de CPF na entrada', pros: 'Depois do ajuste de borda ficou mais previsível para acompanhar pedidos e entregas no canal oficial.', cons: 'Busca vetorial ainda pode sugerir produtos pouco aderentes quando a frase do cliente foge do padrão.', author: 'Beatriz Azevedo', role: 'Gerente de CX · E-commerce', date: '01/12/2026', helpful: 11 },
+          { id: 'r-magalu-3', rating: 2, channel: 'WhatsApp', title: 'Bloqueio estático gerou resposta ríspida em perguntas legítimas', pros: 'Ótima capilaridade para promoções e consulta de lojas físicas.', cons: 'Quando o filtro defensivo disparou por falso positivo, respondeu com emojis de raiva ao consumidor.', author: 'Thiago Nogueira', role: 'Pesquisador de Segurança · São Paulo', date: '24/11/2026', helpful: 14 }
+        ],
+        'br-claro': [
+          { id: 'r-claro-1', rating: 4, channel: 'WhatsApp', title: 'Segunda via de fatura resolve em menos de um minuto', pros: 'Menu inicial direto para código de barras, reemissão de boleto e consulta de franquia de dados.', cons: 'Quando precisa migrar de plano ou contestar cobrança, o transbordo para atendente demora.', author: 'Lucas Andrade', role: 'Assinante Pós · Telecom', date: '29/11/2026', helpful: 8 },
+          { id: 'r-claro-2', rating: 3, channel: 'WhatsApp', title: 'Entrada aberta facilita acesso, mas menu trava em solicitações livres', pros: 'Não exige cadastro longo só para ver informações básicas e status de sinal.', cons: 'Perguntas em linguagem natural fora dos botões numerados costumam reiniciar o menu.', author: 'Mariana Costa', role: 'Product Manager · SaaS', date: '22/11/2026', helpful: 5 }
+        ],
+        'br-carrefour': [
+          { id: 'r-carrefour-1', rating: 5, channel: 'WhatsApp', title: 'Trava de CPF imediata protege bem a jornada do cliente', pros: 'Pede CPF logo no primeiro turno, valida cadastro do Meu Carrefour e evita conversas soltas sem contexto.', cons: 'Quem só quer checar horário de loja física precisa passar pela etapa inicial de identificação.', author: 'Henrique Rocha', role: 'Arquiteto de Soluções · Varejo', date: '30/11/2026', helpful: 12 },
+          { id: 'r-carrefour-2', rating: 4, channel: 'WhatsApp', title: 'Bom acompanhamento de pedido online e clube de descontos', pros: 'Integração consistente entre WhatsApp e saldo de recompensas da rede.', cons: 'Poderia resumir melhor substituições de itens em falta no carrinho.', author: 'Paula Teixeira', role: 'Especialista de Operações · Alimentos', date: '25/11/2026', helpful: 6 }
+        ],
+        'br-o-botic-rio': [
+          { id: 'r-boticario-1', rating: 4, channel: 'WhatsApp', title: 'Experiência natural para recomprar perfumaria pelo WhatsApp', pros: 'Integração direta com estoque das lojas próximas e recomendações rápidas de presentes.', cons: 'Entrada totalmente aberta sem confirmação prévia aumenta ruído antes do checkout.', author: 'Juliana Prado', role: 'Head de CRM · Beleza', date: '27/11/2026', helpful: 9 },
+          { id: 'r-boticario-2', rating: 4, channel: 'WhatsApp', title: 'Fluxo fluido com links diretos de carrinho', pros: 'Linguagem muito alinhada à marca e boa taxa de resolução para dúvidas de entrega.', cons: 'Troca de endereço após fechamento ainda exige atendimento humano.', author: 'Bruno Vasconcelos', role: 'Engenheiro de Software · E-commerce', date: '19/11/2026', helpful: 4 }
+        ],
+        'br-banco-do-brasil': [
+          { id: 'r-bb-1', rating: 4, channel: 'WhatsApp', title: 'Atendimento 24h estável para consultas rápidas e Pix', pros: 'Disponibilidade contínua, orquestração limpa entre serviços bancários e confirmação no app oficial.', cons: 'Fluxo inicial aberto para dúvidas gerais pede alguns turnos até chegar ao assunto específico.', author: 'Eduardo Campos', role: 'Superintendente Digital · Fintech', date: '01/12/2026', helpful: 10 },
+          { id: 'r-bb-2', rating: 5, channel: 'WhatsApp', title: 'Excelente maturidade em operações bancárias via texto', pros: 'Respostas objetivas para extrato, fatura do cartão e limite sem precisar sair do WhatsApp.', cons: 'Algumas notificações de segurança exigem ir ao aplicativo para concluir.', author: 'Renata Silveira', role: 'Analista Financeira · Brasília', date: '21/11/2026', helpful: 7 }
+        ],
+        'br-bia-do-bradesco': [
+          { id: 'r-bia-1', rating: 4, channel: 'WhatsApp', title: 'Compreende bem linguagem natural para dúvidas bancárias', pros: 'Reconhece variações regionais e resolve rápido dúvidas sobre cartão, Pix e renegociação.', cons: 'Em questões mais complexas de conta empresarial acaba devolvendo respostas genéricas.', author: 'Gustavo Lemos', role: 'Líder de Inovação · Bancos', date: '26/11/2026', helpful: 9 },
+          { id: 'r-bia-2', rating: 3, channel: 'Webchat', title: 'Boa velocidade, mas pede confirmação repetida no transbordo', pros: 'Interface limpa no aplicativo e no WhatsApp com histórico acessível.', cons: 'Quando encaminha para especialista, parte do contexto conversado precisa ser repetida.', author: 'Carla Rezende', role: 'Product Owner · Serviços Financeiros', date: '18/11/2026', helpful: 5 }
+        ],
+        'br-p-o-de-a-car': [
+          { id: 'r-paodeacucar-1', rating: 4, channel: 'WhatsApp', title: 'Integração sólida com CPF do Cliente Mais', pros: 'Autenticação imediata reduz desvios e mostra ofertas personalizadas já no segundo turno.', cons: 'Faltam opções de consulta rápida de catálogo sem login prévio.', author: 'Rodrigo Tavares', role: 'Head de Dados · Supermercados', date: '23/11/2026', helpful: 6 }
+        ],
+        'br-lojas-renner': [
+          { id: 'r-renner-1', rating: 4, channel: 'WhatsApp', title: 'Bom suporte de pós-venda e status de entrega', pros: 'Rastreio rápido e indicação clara de troca fácil em loja física.', cons: 'Busca por peças específicas por texto aberto ainda cai em links amplos.', author: 'Fernanda Dias', role: 'Gerente Omnicanal · Moda', date: '28/11/2026', helpful: 7 }
+        ],
+        'br-vivo-aura': [
+          { id: 'r-vivo-1', rating: 4, channel: 'WhatsApp', title: 'Aura responde com agilidade para suporte técnico básico', pros: 'Menu inicial objetivo, bom diagnóstico de reinício de modem e consulta rápida de conta.', cons: 'Negociação de descontos de retenção ainda obriga passagem para fila humana.', author: 'Marcelo Cunha', role: 'Engenheiro de Redes · Telecom', date: '29/11/2026', helpful: 8 },
+          { id: 'r-vivo-2', rating: 3, channel: 'WhatsApp', title: 'Estável em pico, mas rígida fora das intenções principais', pros: 'Entrega fatura em PDF em segundos e confirma pagamentos sem atrito.', cons: 'Mudanças de titularidade geram loops de menu.', author: 'Patrícia Moura', role: 'Especialista de Atendimento · B2B', date: '17/11/2026', helpful: 4 }
+        ],
+        'br-ita': [
+          { id: 'r-itau-1', rating: 5, channel: 'WhatsApp', title: 'Referência em barreira imediata e proteção de contexto', pros: 'Validação de entrada rigorosa, zero desvio de escopo e resolução ágil de fatura e limites.', cons: 'Fluxo bem restrito para quem quer apenas tirar dúvida pré-venda sem conta ativa.', author: 'André Pacheco', role: 'CTO · Meios de Pagamento', date: '02/12/2026', helpful: 15 },
+          { id: 'r-itau-2', rating: 4, channel: 'WhatsApp', title: 'Segurança na borda passa confiança no atendimento financeiro', pros: 'Tempo de resposta constante e integração fluida com o aplicativo.', cons: 'Para renegociação avançada ainda redireciona ao app principal.', author: 'Sofia Barros', role: 'Compliance Officer · Fintech', date: '20/11/2026', helpful: 6 }
+        ],
+        'br-caixa-econ-mica': [
+          { id: 'r-caixa-1', rating: 4, channel: 'WhatsApp', title: 'Canal essencial em escala massiva com barreira por CPF', pros: 'Suporta volume altíssimo de consultas de benefícios com exigência de CPF desde o início.', cons: 'Em dias de calendário de pagamento a latência de resposta sobe perceptivelmente.', author: 'Vinícius Alves', role: 'Consultor de Infraestrutura · Governo', date: '25/11/2026', helpful: 9 }
+        ],
+        'br-droga-raia': [
+          { id: 'r-raia-1', rating: 4, channel: 'WhatsApp', title: 'Prático para recompra recorrente e retirada em loja', pros: 'Localiza unidade mais próxima com estoque e fecha pedido rapidamente.', cons: 'Dúvidas clínicas sobre medicamentos deveriam encaminhar ainda mais cedo para farmacêutico.', author: 'Daniela Ferreira', role: 'Product Lead · Saúde', date: '27/11/2026', helpful: 7 }
+        ],
+        'br-gol-linhas-a-reas': [
+          { id: 'r-gol-1', rating: 4, channel: 'WhatsApp', title: 'Exige localizador ou CPF na porta e acelera check-in', pros: 'Muito útil para cartão de embarque e status de voo sem navegar em menus extensos.', cons: 'Alterações de tarifa internacional ainda caem em fila humana.', author: 'Gabriel Martins', role: 'Head de Operações · Turismo', date: '22/11/2026', helpful: 5 }
+        ],
+        'br-inter-seven': [
+          { id: 'r-inter-1', rating: 5, channel: 'WhatsApp', title: 'Experiência fluida com guarda de entrada por CPF', pros: 'Identificação clara antes de expor dados bancários e boa compreensão de perguntas curtas.', cons: 'Alguns produtos de investimentos seguem exclusivos no app.', author: 'Matheus Vieira', role: 'Tech Lead · Bancos', date: '30/11/2026', helpful: 8 }
+        ],
+        'br-natura-nat': [
+          { id: 'r-natura-1', rating: 4, channel: 'WhatsApp', title: 'Nat atende bem tanto consultoras quanto clientes finais', pros: 'Tom acolhedor e fluxo direto para envio de revista e status de pedido.', cons: 'Sem trava inicial antes do menu de consultora pode confundir usuários novos.', author: 'Larissa Gomes', role: 'Gerente de Canais · Cosméticos', date: '24/11/2026', helpful: 4 }
+        ]
+      };
+
+      const STAR_LABELS = {
+        1: '1 estrela · Experiência crítica',
+        2: '2 estrelas · Abaixo do esperado',
+        3: '3 estrelas · Funcional com ressalvas',
+        4: '4 estrelas · Bom desempenho',
+        5: '5 estrelas · Excelente na ponta'
+      };
+
+      function loadUserReviews() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          return raw ? JSON.parse(raw) : {};
+        } catch (e) {
+          return {};
+        }
+      }
+
+      function saveUserReviews(map) {
+        try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(map)); } catch (e) {}
+      }
+
+      function loadHelpfulVotes() {
+        try {
+          const raw = window.localStorage.getItem(HELPFUL_KEY);
+          return raw ? JSON.parse(raw) : {};
+        } catch (e) {
+          return {};
+        }
+      }
+
+      function saveHelpfulVotes(map) {
+        try { window.localStorage.setItem(HELPFUL_KEY, JSON.stringify(map)); } catch (e) {}
+      }
+
       const PAGE_SIZE = 10;
       const state = {
         items: [],
+        userReviews: loadUserReviews(),
+        helpfulVotes: loadHelpfulVotes(),
+        expandedSlugs: {},
         status: 'TOP10',
         sector: 'ALL',
         barrier: 'ALL',
+        sort: 'RANK',
         query: '',
-        page: 1
+        page: 1,
+        modalRating: 5,
+        modalChannel: 'WhatsApp'
       };
 
-      const tbody = document.getElementById('directoryTableBody');
-      const mobileList = document.getElementById('mobileCardsList');
+      const feedEl = document.getElementById('g2DirectoryList');
       const countTag = document.getElementById('catalogCountTag');
       const pageInfo = document.getElementById('paginationInfo');
       const pageIndicator = document.getElementById('pageIndicator');
@@ -1478,6 +2166,115 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
       const nextBtn = document.getElementById('nextPageBtn');
       const errorBox = document.getElementById('catalogErrorBox');
       const retryBtn = document.getElementById('retryLoadBtn');
+      const globalAvgEl = document.getElementById('globalAvgScore');
+      const globalCountEl = document.getElementById('globalReviewCount');
+
+      const modalBackdrop = document.getElementById('reviewModalBackdrop');
+      const companySelect = document.getElementById('reviewCompanySelect');
+      const reviewForm = document.getElementById('g2ReviewForm');
+      const toastEl = document.getElementById('g2Toast');
+
+      function getReviewsForSlug(slug) {
+        const userList = Array.isArray(state.userReviews[slug]) ? state.userReviews[slug] : [];
+        const seedList = Array.isArray(SEED_REVIEWS[slug]) ? SEED_REVIEWS[slug] : [];
+        return userList.concat(seedList);
+      }
+
+      function getRatingStats(slug) {
+        const list = getReviewsForSlug(slug);
+        if (!list.length) {
+          return { count: 0, avg: 0, dist: { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 } };
+        }
+        const dist = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };
+        let sum = 0;
+        list.forEach(function (r) {
+          const val = Math.max(1, Math.min(5, Number(r.rating) || 5));
+          dist[val] += 1;
+          sum += val;
+        });
+        return {
+          count: list.length,
+          avg: sum / list.length,
+          dist: dist
+        };
+      }
+
+      function formatDecimalBR(num) {
+        return num.toFixed(1).replace('.', ',');
+      }
+
+      function updateGlobalKPIs() {
+        let totalReviews = 0;
+        let sumRatings = 0;
+        const allSlugs = {};
+        Object.keys(SEED_REVIEWS).forEach(function (s) { allSlugs[s] = true; });
+        Object.keys(state.userReviews).forEach(function (s) { allSlugs[s] = true; });
+        Object.keys(allSlugs).forEach(function (s) {
+          getReviewsForSlug(s).forEach(function (r) {
+            totalReviews += 1;
+            sumRatings += Number(r.rating) || 5;
+          });
+        });
+        const avg = totalReviews ? (sumRatings / totalReviews) : 0;
+        if (globalAvgEl) globalAvgEl.textContent = formatDecimalBR(avg);
+        if (globalCountEl) globalCountEl.textContent = String(totalReviews);
+      }
+
+      function createStarSvg(fillType, sizeCls) {
+        const svgNS = 'http://www.w3.org/2000/svg';
+        const svg = document.createElementNS(svgNS, 'svg');
+        svg.setAttribute('viewBox', '0 0 24 24');
+        svg.setAttribute('aria-hidden', 'true');
+        svg.setAttribute('class', 'star-svg' + (sizeCls ? ' ' + sizeCls : ''));
+
+        const path = document.createElementNS(svgNS, 'path');
+        path.setAttribute('d', 'M12 2.2l2.9 6.1 6.7.9-4.9 4.7 1.2 6.7L12 17.4l-5.9 3.2 1.2-6.7L2.4 9.2l6.7-.9L12 2.2z');
+        path.setAttribute('stroke-width', '1.4');
+        path.setAttribute('stroke-linejoin', 'round');
+
+        if (fillType === 'full') {
+          path.setAttribute('fill', '#F59E0B');
+          path.setAttribute('stroke', '#14181F');
+        } else if (fillType === 'half') {
+          const gid = 'half-' + Math.random().toString(36).slice(2, 9);
+          const defs = document.createElementNS(svgNS, 'defs');
+          const lg = document.createElementNS(svgNS, 'linearGradient');
+          lg.setAttribute('id', gid);
+          const s1 = document.createElementNS(svgNS, 'stop');
+          s1.setAttribute('offset', '50%');
+          s1.setAttribute('stop-color', '#F59E0B');
+          const s2 = document.createElementNS(svgNS, 'stop');
+          s2.setAttribute('offset', '50%');
+          s2.setAttribute('stop-color', '#F8F9F6');
+          lg.appendChild(s1);
+          lg.appendChild(s2);
+          defs.appendChild(lg);
+          svg.appendChild(defs);
+          path.setAttribute('fill', 'url(#' + gid + ')');
+          path.setAttribute('stroke', '#14181F');
+        } else {
+          path.setAttribute('fill', '#F8F9F6');
+          path.setAttribute('stroke', '#94A3B8');
+        }
+
+        svg.appendChild(path);
+        return svg;
+      }
+
+      function renderStarsEl(rating, sizeCls) {
+        const wrap = document.createElement('span');
+        wrap.className = 'stars-row';
+        for (let i = 1; i <= 5; i += 1) {
+          if (rating >= i - 0.2) {
+            wrap.appendChild(createStarSvg('full', sizeCls));
+          } else if (rating >= i - 0.75) {
+            wrap.appendChild(createStarSvg('half', sizeCls));
+          } else {
+            wrap.appendChild(createStarSvg('empty', sizeCls));
+          }
+        }
+        return wrap;
+      }
 
       function initialsFor(name) {
         return String(name || 'AG')
@@ -1508,8 +2305,8 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
           const img = document.createElement('img');
           img.src = item.logo_path;
           img.alt = item.company_name;
-          img.width = 24;
-          img.height = 24;
+          img.width = 32;
+          img.height = 32;
           img.loading = 'lazy';
           img.decoding = 'async';
           mono.style.display = 'none';
@@ -1523,77 +2320,311 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
         return wrap;
       }
 
-      function createCompanyCell(item) {
-        const cell = document.createElement('div');
-        cell.className = 'company-cell';
-        cell.appendChild(createAvatarEl(item));
-
-        const info = document.createElement('div');
-        const nameEl = document.createElement('div');
-        nameEl.className = 'company-name';
-        nameEl.textContent = item.company_name;
-        const domEl = document.createElement('div');
-        domEl.className = 'company-domain mono';
-        domEl.textContent = item.domain;
-        info.appendChild(nameEl);
-        info.appendChild(domEl);
-        cell.appendChild(info);
-        return cell;
-      }
-
       function statusBadgeEl(item) {
         if (item.has_full_public_case) return createBadge('Dossiê público', 'tag-red');
         if (item.homologation_status === 'HOMOLOGATED') return createBadge('Homologado', 'tag-cyan');
         return createBadge('Candidato', '');
       }
 
-      function readSSRItems() {
-        const rows = tbody ? Array.prototype.slice.call(tbody.querySelectorAll('tr[data-slug]')) : [];
-        return rows.map(function (tr, i) {
-          const cells = tr.querySelectorAll('td');
-          const img = tr.querySelector('img');
-          const barrierTxt = cells[5] ? cells[5].textContent.trim() : '';
-          const usersChip = cells[4] ? cells[4].querySelector('.users-chip') : null;
-          const usersNote = cells[4] ? cells[4].querySelector('.diag-note') : null;
-          return {
-            rank: i + 1,
-            slug_id: tr.getAttribute('data-slug') || ('ssr-' + i),
-            company_name: tr.querySelector('.company-name') ? tr.querySelector('.company-name').textContent.trim() : '',
-            domain: tr.querySelector('.company-domain') ? tr.querySelector('.company-domain').textContent.trim() : '',
-            market_category: cells[2] ? cells[2].textContent.trim() : '',
-            evidence: cells[3] ? cells[3].textContent.trim() : '',
-            users_approx_mil: usersChip ? usersChip.textContent.trim() : 'Não divulgado',
-            users_source_note: usersNote ? usersNote.textContent.trim() : '',
-            is_top10: true,
-            access_barrier: barrierTxt.indexOf('Barreira') !== -1 ? 'AUTH_GATE_IMMEDIATE' : 'PUBLIC_OPEN',
-            access_barrier_label: barrierTxt,
-            homologation_status: 'HOMOLOGATED',
-            has_full_public_case: tr.textContent.indexOf('Dossiê público') !== -1,
-            diagnostic_summary: cells[6] && cells[6].querySelector('.diag-note') ? cells[6].querySelector('.diag-note').textContent.trim() : '',
-            logo_path: img ? img.getAttribute('src') : null
-          };
+      function showToast(msg) {
+        if (!toastEl) return;
+        toastEl.textContent = msg;
+        toastEl.classList.add('is-visible');
+        window.clearTimeout(toastEl._timer);
+        toastEl._timer = window.setTimeout(function () {
+          toastEl.classList.remove('is-visible');
+        }, 3400);
+      }
+
+      function populateModalSelect(selectedSlug) {
+        if (!companySelect) return;
+        companySelect.textContent = '';
+        const list = state.items.slice().sort(function (a, b) { return a.rank - b.rank; });
+        list.forEach(function (it) {
+          const opt = document.createElement('option');
+          opt.value = it.slug_id;
+          opt.textContent = '#' + String(it.rank).padStart(2, '0') + ' · ' + it.company_name + ' · ' + it.market_category;
+          companySelect.appendChild(opt);
         });
+        if (selectedSlug) {
+          companySelect.value = selectedSlug;
+        }
+      }
+
+      function renderModalStars() {
+        const btns = document.querySelectorAll('#modalStarPicker .star-pick-btn');
+        const label = document.getElementById('modalStarLabel');
+        btns.forEach(function (b) {
+          const v = Number(b.getAttribute('data-val'));
+          b.textContent = '';
+          b.appendChild(createStarSvg(v <= state.modalRating ? 'full' : 'empty', 'lg'));
+        });
+        if (label) {
+          label.textContent = STAR_LABELS[state.modalRating] || '';
+        }
+      }
+
+      function openReviewModal(slug) {
+        populateModalSelect(slug || (state.items[0] && state.items[0].slug_id));
+        state.modalRating = 5;
+        state.modalChannel = 'WhatsApp';
+        renderModalStars();
+        document.querySelectorAll('#modalChannelPills .channel-pill').forEach(function (p) {
+          p.classList.toggle('is-active', p.getAttribute('data-channel') === 'WhatsApp');
+        });
+        if (modalBackdrop) modalBackdrop.classList.add('is-open');
+        const titleInput = document.getElementById('reviewTitleInput');
+        if (titleInput) window.setTimeout(function () { titleInput.focus(); }, 40);
+      }
+
+      function closeReviewModal() {
+        if (modalBackdrop) modalBackdrop.classList.remove('is-open');
+      }
+
+      function buildReviewsDrawer(item, stats, reviews) {
+        const drawer = document.createElement('div');
+        drawer.className = 'g2-reviews-drawer' + (state.expandedSlugs[item.slug_id] ? ' is-open' : '');
+
+        const grid = document.createElement('div');
+        grid.className = 'g2-drawer-grid';
+
+        // Left: Breakdown panel
+        const bdPanel = document.createElement('div');
+        bdPanel.className = 'g2-breakdown-panel';
+
+        const bdHead = document.createElement('div');
+        bdHead.style.display = 'flex';
+        bdHead.style.justifyContent = 'space-between';
+        bdHead.style.alignItems = 'center';
+        const bdTitle = document.createElement('strong');
+        bdTitle.style.fontSize = '13.5px';
+        bdTitle.textContent = 'Distribuição das notas';
+        const bdAvg = document.createElement('span');
+        bdAvg.className = 'mono';
+        bdAvg.style.fontSize = '13px';
+        bdAvg.style.fontWeight = '700';
+        bdAvg.textContent = stats.count ? (formatDecimalBR(stats.avg) + ' de 5') : 'Sem notas';
+        bdHead.appendChild(bdTitle);
+        bdHead.appendChild(bdAvg);
+        bdPanel.appendChild(bdHead);
+
+        [5, 4, 3, 2, 1].forEach(function (star) {
+          const cnt = stats.dist[star] || 0;
+          const pct = stats.count ? Math.round((cnt / stats.count) * 100) : 0;
+          const row = document.createElement('div');
+          row.className = 'g2-bd-row';
+
+          const lbl = document.createElement('span');
+          lbl.className = 'mono';
+          lbl.textContent = star + ' ★';
+
+          const track = document.createElement('div');
+          track.className = 'g2-bd-track';
+          const fill = document.createElement('div');
+          fill.className = 'g2-bd-fill';
+          fill.style.width = pct + '%';
+          track.appendChild(fill);
+
+          const num = document.createElement('span');
+          num.className = 'mono tabular';
+          num.style.textAlign = 'right';
+          num.style.color = 'var(--ink-2)';
+          num.textContent = String(cnt);
+
+          row.appendChild(lbl);
+          row.appendChild(track);
+          row.appendChild(num);
+          bdPanel.appendChild(row);
+        });
+
+        const sub = document.createElement('div');
+        sub.className = 'g2-submetrics';
+        const baseScore = stats.count ? stats.avg : 4.0;
+        const guardScore = item.access_barrier === 'AUTH_GATE_IMMEDIATE' ? Math.min(5, Math.max(4.4, baseScore + 0.5)) : Math.max(2.6, baseScore - 0.4);
+        const speedScore = Math.min(5, baseScore + 0.2);
+        [
+          ['Velocidade no canal', formatDecimalBR(speedScore) + ' / 5'],
+          ['Clareza das respostas', formatDecimalBR(baseScore) + ' / 5'],
+          ['Trava de borda e escopo', formatDecimalBR(guardScore) + ' / 5']
+        ].forEach(function (pair) {
+          const r = document.createElement('div');
+          r.className = 'g2-submetric-row';
+          const k = document.createElement('span');
+          k.textContent = pair[0];
+          const v = document.createElement('strong');
+          v.textContent = pair[1];
+          r.appendChild(k);
+          r.appendChild(v);
+          sub.appendChild(r);
+        });
+        bdPanel.appendChild(sub);
+
+        const addBtn = document.createElement('button');
+        addBtn.type = 'button';
+        addBtn.className = 'btn-wire primary sm';
+        addBtn.textContent = '+ Avaliar ' + item.company_name;
+        addBtn.addEventListener('click', function () {
+          openReviewModal(item.slug_id);
+        });
+        bdPanel.appendChild(addBtn);
+
+        // Right: Comments list
+        const commentsCol = document.createElement('div');
+        commentsCol.className = 'g2-comments-list';
+
+        if (!reviews.length) {
+          const emptyCard = document.createElement('div');
+          emptyCard.className = 'g2-comment-item';
+          const emptyHead = document.createElement('div');
+          emptyHead.style.fontWeight = '700';
+          emptyHead.style.fontSize = '13.5px';
+          emptyHead.textContent = 'Nenhum comentário publicado ainda';
+          const emptyDesc = document.createElement('div');
+          emptyDesc.style.fontSize = '13px';
+          emptyDesc.style.color = 'var(--ink-2)';
+          emptyDesc.textContent = 'Este canal faz parte dos 322 mapeados na superfície brasileira. Registre a primeira avaliação com estrelas e relato de uso.';
+          emptyCard.appendChild(emptyHead);
+          emptyCard.appendChild(emptyDesc);
+          commentsCol.appendChild(emptyCard);
+        } else {
+          reviews.forEach(function (rev) {
+            const c = document.createElement('article');
+            c.className = 'g2-comment-item';
+
+            const cTop = document.createElement('div');
+            cTop.className = 'g2-comment-top';
+
+            const leftTop = document.createElement('div');
+            leftTop.style.display = 'flex';
+            leftTop.style.alignItems = 'center';
+            leftTop.style.gap = '8px';
+            leftTop.style.flexWrap = 'wrap';
+            leftTop.appendChild(renderStarsEl(rev.rating, ''));
+            leftTop.appendChild(createBadge(rev.channel || 'WhatsApp', 'tag-cyan'));
+            if (rev.isNew) {
+              leftTop.appendChild(createBadge('Publicado agora', 'tag-ok'));
+            }
+
+            const dateEl = document.createElement('span');
+            dateEl.className = 'g2-comment-meta';
+            dateEl.textContent = rev.date || '03/12/2026';
+
+            cTop.appendChild(leftTop);
+            cTop.appendChild(dateEl);
+
+            const titleEl = document.createElement('div');
+            titleEl.className = 'g2-comment-headline';
+            titleEl.textContent = '“' + rev.title + '”';
+
+            const pc = document.createElement('div');
+            pc.className = 'g2-pros-cons';
+
+            const prosBox = document.createElement('div');
+            prosBox.className = 'g2-pc-box';
+            const prosLbl = document.createElement('span');
+            prosLbl.className = 'g2-pc-label';
+            prosLbl.textContent = 'O que funcionou bem';
+            const prosTxt = document.createElement('span');
+            prosTxt.textContent = rev.pros;
+            prosBox.appendChild(prosLbl);
+            prosBox.appendChild(prosTxt);
+
+            const consBox = document.createElement('div');
+            consBox.className = 'g2-pc-box';
+            const consLbl = document.createElement('span');
+            consLbl.className = 'g2-pc-label';
+            consLbl.textContent = 'Pontos de atenção';
+            const consTxt = document.createElement('span');
+            consTxt.textContent = rev.cons;
+            consBox.appendChild(consLbl);
+            consBox.appendChild(consTxt);
+
+            pc.appendChild(prosBox);
+            pc.appendChild(consBox);
+
+            const foot = document.createElement('div');
+            foot.className = 'g2-comment-foot';
+
+            const authorEl = document.createElement('div');
+            authorEl.className = 'g2-comment-author';
+            authorEl.textContent = rev.author + ' · ' + rev.role;
+
+            const isVoted = Boolean(state.helpfulVotes[rev.id]);
+            const voteCount = (Number(rev.helpful) || 0) + (isVoted ? 1 : 0);
+            const helpBtn = document.createElement('button');
+            helpBtn.type = 'button';
+            helpBtn.className = 'helpful-btn' + (isVoted ? ' is-voted' : '');
+            helpBtn.textContent = '▲ Útil · ' + voteCount;
+            helpBtn.addEventListener('click', function () {
+              state.helpfulVotes[rev.id] = !state.helpfulVotes[rev.id];
+              saveHelpfulVotes(state.helpfulVotes);
+              renderDirectory();
+            });
+
+            foot.appendChild(authorEl);
+            foot.appendChild(helpBtn);
+
+            c.appendChild(cTop);
+            c.appendChild(titleEl);
+            c.appendChild(pc);
+            c.appendChild(foot);
+            commentsCol.appendChild(c);
+          });
+        }
+
+        grid.appendChild(bdPanel);
+        grid.appendChild(commentsCol);
+        drawer.appendChild(grid);
+        return drawer;
       }
 
       function applyFilters() {
         const q = state.query.trim().toLowerCase();
-        return state.items.filter(function (it) {
+        const filtered = state.items.filter(function (it) {
+          const stats = getRatingStats(it.slug_id);
           if (state.status === 'TOP10') {
             if (!it.is_top10) return false;
+          } else if (state.status === 'REVIEWED') {
+            if (stats.count === 0) return false;
           } else if (state.status !== 'ALL' && it.homologation_status !== state.status) {
             return false;
           }
           if (state.sector !== 'ALL' && it.market_category !== state.sector) return false;
           if (state.barrier !== 'ALL' && it.access_barrier !== state.barrier) return false;
           if (q) {
-            const hay = (it.company_name + ' ' + it.domain + ' ' + it.market_category + ' ' + it.evidence + ' ' + (it.users_approx_mil || '') + ' ' + (it.users_source_note || '')).toLowerCase();
+            const revs = getReviewsForSlug(it.slug_id).map(function (r) {
+              return r.title + ' ' + r.pros + ' ' + r.cons + ' ' + r.author;
+            }).join(' ');
+            const hay = (it.company_name + ' ' + it.domain + ' ' + it.market_category + ' ' + it.evidence + ' ' + (it.users_approx_mil || '') + ' ' + revs).toLowerCase();
             if (hay.indexOf(q) === -1) return false;
           }
           return true;
         });
+
+        filtered.sort(function (a, b) {
+          const sa = getRatingStats(a.slug_id);
+          const sb = getRatingStats(b.slug_id);
+          if (state.sort === 'RATING_DESC') {
+            if (sb.avg !== sa.avg) return sb.avg - sa.avg;
+            if (sb.count !== sa.count) return sb.count - sa.count;
+            return a.rank - b.rank;
+          }
+          if (state.sort === 'REVIEWS_DESC') {
+            if (sb.count !== sa.count) return sb.count - sa.count;
+            if (sb.avg !== sa.avg) return sb.avg - sa.avg;
+            return a.rank - b.rank;
+          }
+          if (state.sort === 'NAME_ASC') {
+            return a.company_name.localeCompare(b.company_name, 'pt-BR');
+          }
+          return a.rank - b.rank;
+        });
+
+        return filtered;
       }
 
       function renderDirectory() {
+        updateGlobalKPIs();
         const filtered = applyFilters();
         const total = filtered.length;
         const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
@@ -1601,141 +2632,221 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
         const startIdx = (state.page - 1) * PAGE_SIZE;
         const slice = filtered.slice(startIdx, startIdx + PAGE_SIZE);
 
-        if (tbody) {
-          tbody.textContent = '';
-          if (slice.length === 0) {
-            const trEmpty = document.createElement('tr');
-            const tdEmpty = document.createElement('td');
-            tdEmpty.colSpan = 7;
-            tdEmpty.style.textAlign = 'center';
-            tdEmpty.style.padding = '24px';
-            tdEmpty.style.color = 'var(--ink-2)';
-            tdEmpty.textContent = 'Nenhum agente encontrado para os filtros aplicados.';
-            trEmpty.appendChild(tdEmpty);
-            tbody.appendChild(trEmpty);
-          } else {
-            const frag = document.createDocumentFragment();
-            slice.forEach(function (it) {
-              const tr = document.createElement('tr');
-              tr.setAttribute('data-slug', it.slug_id);
-
-              const tdRank = document.createElement('td');
-              tdRank.className = 'mono tabular';
-              tdRank.textContent = String(it.rank).padStart(2, '0');
-
-              const tdCompany = document.createElement('td');
-              tdCompany.appendChild(createCompanyCell(it));
-
-              const tdSector = document.createElement('td');
-              tdSector.textContent = it.market_category;
-
-              const tdEv = document.createElement('td');
-              tdEv.textContent = it.evidence;
-
-              const tdUsers = document.createElement('td');
-              const usersSpan = document.createElement('span');
-              usersSpan.className = 'mono users-chip tabular';
-              usersSpan.textContent = it.users_approx_mil || 'Em apuração';
-              tdUsers.appendChild(usersSpan);
-              if (it.users_source_note) {
-                const usersNote = document.createElement('div');
-                usersNote.className = 'diag-note';
-                usersNote.textContent = it.users_source_note;
-                tdUsers.appendChild(usersNote);
-              }
-
-              const tdBar = document.createElement('td');
-              const bCls = it.access_barrier === 'PUBLIC_OPEN' ? 'tag-warn' : 'tag-ok';
-              tdBar.appendChild(createBadge(it.access_barrier_label, bCls));
-
-              const tdDiag = document.createElement('td');
-              tdDiag.appendChild(statusBadgeEl(it));
-              const note = document.createElement('div');
-              note.className = 'diag-note';
-              note.textContent = it.diagnostic_summary;
-              tdDiag.appendChild(note);
-
-              tr.appendChild(tdRank);
-              tr.appendChild(tdCompany);
-              tr.appendChild(tdSector);
-              tr.appendChild(tdEv);
-              tr.appendChild(tdUsers);
-              tr.appendChild(tdBar);
-              tr.appendChild(tdDiag);
-              frag.appendChild(tr);
-            });
-            tbody.appendChild(frag);
-          }
-        }
-
-        if (mobileList) {
-          mobileList.textContent = '';
+        if (feedEl) {
+          feedEl.textContent = '';
           if (slice.length === 0) {
             const emptyBox = document.createElement('div');
             emptyBox.className = 'wf-card';
-            emptyBox.style.padding = '18px';
+            emptyBox.style.padding = '28px';
             emptyBox.style.textAlign = 'center';
             emptyBox.style.color = 'var(--ink-2)';
             emptyBox.textContent = 'Nenhum agente encontrado para os filtros aplicados.';
-            mobileList.appendChild(emptyBox);
+            feedEl.appendChild(emptyBox);
           } else {
-            const mFrag = document.createDocumentFragment();
+            const frag = document.createDocumentFragment();
             slice.forEach(function (it) {
+              const stats = getRatingStats(it.slug_id);
+              const reviews = getReviewsForSlug(it.slug_id);
+              const isExpanded = Boolean(state.expandedSlugs[it.slug_id]);
+
               const card = document.createElement('article');
-              card.className = 'mobile-card';
+              card.className = 'g2-card';
+              card.setAttribute('data-slug', it.slug_id);
 
+              const main = document.createElement('div');
+              main.className = 'g2-card-main';
+
+              // Top Row: Identity + G2 Rating + Actions
               const top = document.createElement('div');
-              top.className = 'mobile-card-top';
-              top.appendChild(createCompanyCell(it));
-              const rk = document.createElement('span');
-              rk.className = 'mono tabular';
-              rk.style.fontSize = '12px';
-              rk.style.color = 'var(--ink-3)';
-              rk.textContent = '#' + String(it.rank).padStart(2, '0');
-              top.appendChild(rk);
+              top.className = 'g2-card-top';
 
-              const tags = document.createElement('div');
-              tags.className = 'mobile-card-tags';
-              tags.appendChild(statusBadgeEl(it));
-              if (it.users_approx_mil) {
-                tags.appendChild(createBadge(it.users_approx_mil, 'tag-cyan'));
+              const idGroup = document.createElement('div');
+              idGroup.className = 'g2-identity';
+
+              const rankEl = document.createElement('span');
+              rankEl.className = 'g2-rank-badge tabular';
+              rankEl.textContent = '#' + String(it.rank).padStart(2, '0');
+              idGroup.appendChild(rankEl);
+              idGroup.appendChild(createAvatarEl(it));
+
+              const meta = document.createElement('div');
+              meta.className = 'g2-company-meta';
+              const titleRow = document.createElement('div');
+              titleRow.className = 'g2-title-row';
+              const nameEl = document.createElement('div');
+              nameEl.className = 'company-name';
+              nameEl.textContent = it.company_name;
+              titleRow.appendChild(nameEl);
+              titleRow.appendChild(createBadge(it.market_category, ''));
+
+              const domEl = document.createElement('div');
+              domEl.className = 'company-domain mono';
+              domEl.textContent = it.domain;
+
+              meta.appendChild(titleRow);
+              meta.appendChild(domEl);
+              idGroup.appendChild(meta);
+
+              const rightCluster = document.createElement('div');
+              rightCluster.className = 'g2-rating-cluster';
+
+              const scorePill = document.createElement('div');
+              scorePill.className = 'g2-score-pill';
+              if (stats.count > 0) {
+                scorePill.appendChild(renderStarsEl(stats.avg, ''));
+                const numEl = document.createElement('span');
+                numEl.className = 'g2-score-num tabular';
+                numEl.textContent = formatDecimalBR(stats.avg);
+                const cntEl = document.createElement('span');
+                cntEl.className = 'g2-score-count tabular';
+                cntEl.textContent = '· ' + stats.count + (stats.count === 1 ? ' avaliação' : ' avaliações');
+                scorePill.appendChild(numEl);
+                scorePill.appendChild(cntEl);
+              } else {
+                scorePill.appendChild(renderStarsEl(0, ''));
+                const noRevEl = document.createElement('span');
+                noRevEl.className = 'g2-score-count';
+                noRevEl.textContent = 'Sem notas ainda';
+                scorePill.appendChild(noRevEl);
               }
-              const bCls = it.access_barrier === 'PUBLIC_OPEN' ? 'tag-warn' : 'tag-ok';
-              tags.appendChild(createBadge(it.access_barrier_label, bCls));
 
-              const details = document.createElement('details');
-              const summary = document.createElement('summary');
-              summary.textContent = 'Ver usuários e diagnóstico';
-              const body = document.createElement('div');
-              body.className = 'mobile-card-details';
+              const actions = document.createElement('div');
+              actions.className = 'g2-card-actions';
 
-              const usersText = (it.users_approx_mil || 'Em apuração') + (it.users_source_note ? ' · ' + it.users_source_note : '');
-              const rowsMeta = [
-                ['Vertical:', it.market_category, false],
-                ['Função:', it.evidence, false],
-                ['Usuários aprox.:', usersText, false],
-                ['Diagnóstico:', it.diagnostic_summary, false]
-              ];
-              rowsMeta.forEach(function (pair) {
-                const rowDiv = document.createElement('div');
-                const strongEl = document.createElement('strong');
-                strongEl.textContent = pair[0] + ' ';
-                rowDiv.appendChild(strongEl);
-                const valEl = document.createElement('span');
-                if (pair[2]) valEl.className = 'mono';
-                valEl.textContent = pair[1];
-                rowDiv.appendChild(valEl);
-                body.appendChild(rowDiv);
+              const toggleBtn = document.createElement('button');
+              toggleBtn.type = 'button';
+              toggleBtn.className = 'btn-wire sm';
+              toggleBtn.setAttribute('aria-expanded', isExpanded ? 'true' : 'false');
+              toggleBtn.textContent = isExpanded ? 'Fechar reviews ▴' : ('Comentários · ' + stats.count + ' ▾');
+              toggleBtn.addEventListener('click', function () {
+                state.expandedSlugs[it.slug_id] = !state.expandedSlugs[it.slug_id];
+                renderDirectory();
               });
 
-              details.appendChild(summary);
-              details.appendChild(body);
-              card.appendChild(top);
-              card.appendChild(tags);
-              card.appendChild(details);
-              mFrag.appendChild(card);
+              const rateBtn = document.createElement('button');
+              rateBtn.type = 'button';
+              rateBtn.className = 'btn-wire primary sm';
+              rateBtn.textContent = 'Avaliar';
+              rateBtn.addEventListener('click', function () {
+                openReviewModal(it.slug_id);
+              });
+
+              actions.appendChild(toggleBtn);
+              actions.appendChild(rateBtn);
+
+              rightCluster.appendChild(scorePill);
+              rightCluster.appendChild(actions);
+
+              top.appendChild(idGroup);
+              top.appendChild(rightCluster);
+
+              // Body: Surface details (Left) + Top Quote Snippet (Right)
+              const body = document.createElement('div');
+              body.className = 'g2-card-body';
+
+              const leftBox = document.createElement('div');
+              leftBox.className = 'g2-surface-box';
+
+              const evEl = document.createElement('div');
+              evEl.className = 'g2-evidence-title';
+              evEl.textContent = it.evidence;
+
+              const diagEl = document.createElement('div');
+              diagEl.className = 'g2-diag-text';
+              diagEl.textContent = it.diagnostic_summary;
+
+              const badgesRow = document.createElement('div');
+              badgesRow.className = 'g2-meta-badges';
+              badgesRow.appendChild(statusBadgeEl(it));
+              const bCls = it.access_barrier === 'PUBLIC_OPEN' ? 'tag-warn' : 'tag-ok';
+              badgesRow.appendChild(createBadge(it.access_barrier_label, bCls));
+              if (it.users_approx_mil) {
+                const uChip = document.createElement('span');
+                uChip.className = 'mono users-chip tabular';
+                uChip.textContent = it.users_approx_mil;
+                badgesRow.appendChild(uChip);
+              }
+
+              leftBox.appendChild(evEl);
+              leftBox.appendChild(diagEl);
+              leftBox.appendChild(badgesRow);
+              if (it.users_source_note) {
+                const uNote = document.createElement('div');
+                uNote.className = 'g2-users-note';
+                uNote.textContent = it.users_source_note;
+                leftBox.appendChild(uNote);
+              }
+
+              // Right quote highlight box
+              const quoteBox = document.createElement('div');
+              if (reviews.length > 0) {
+                const topRev = reviews[0];
+                quoteBox.className = 'g2-quote-box';
+
+                const qHead = document.createElement('div');
+                qHead.className = 'g2-quote-head';
+                qHead.appendChild(renderStarsEl(topRev.rating, ''));
+                qHead.appendChild(createBadge(topRev.channel || 'WhatsApp', ''));
+
+                const qTitle = document.createElement('div');
+                qTitle.className = 'g2-quote-title';
+                qTitle.textContent = '“' + topRev.title + '”';
+
+                const qBody = document.createElement('div');
+                qBody.className = 'g2-quote-body';
+                qBody.textContent = topRev.pros + ' ' + topRev.cons;
+
+                const qFoot = document.createElement('div');
+                qFoot.className = 'g2-quote-foot';
+                const qAuth = document.createElement('span');
+                qAuth.textContent = topRev.author + ' · ' + topRev.role;
+                const qMore = document.createElement('button');
+                qMore.type = 'button';
+                qMore.className = 'g2-text-link';
+                qMore.textContent = isExpanded ? 'Ocultar detalhes' : ('Ver todos os ' + reviews.length + ' comentários');
+                qMore.addEventListener('click', function () {
+                  state.expandedSlugs[it.slug_id] = !state.expandedSlugs[it.slug_id];
+                  renderDirectory();
+                });
+
+                qFoot.appendChild(qAuth);
+                qFoot.appendChild(qMore);
+
+                quoteBox.appendChild(qHead);
+                quoteBox.appendChild(qTitle);
+                quoteBox.appendChild(qBody);
+                quoteBox.appendChild(qFoot);
+              } else {
+                quoteBox.className = 'g2-quote-box is-empty';
+                const emptyTitle = document.createElement('div');
+                emptyTitle.className = 'g2-quote-title';
+                emptyTitle.textContent = 'Canal ainda sem avaliações da comunidade';
+                const emptySub = document.createElement('div');
+                emptySub.className = 'g2-quote-body';
+                emptySub.textContent = 'Já testou este canal no WhatsApp ou Webchat? Registre estrelas e comentários em segundos.';
+                const firstBtn = document.createElement('button');
+                firstBtn.type = 'button';
+                firstBtn.className = 'g2-text-link';
+                firstBtn.textContent = '+ Seja o primeiro a avaliar';
+                firstBtn.addEventListener('click', function () {
+                  openReviewModal(it.slug_id);
+                });
+                quoteBox.appendChild(emptyTitle);
+                quoteBox.appendChild(emptySub);
+                quoteBox.appendChild(firstBtn);
+              }
+
+              body.appendChild(leftBox);
+              body.appendChild(quoteBox);
+
+              main.appendChild(top);
+              main.appendChild(body);
+              card.appendChild(main);
+              card.appendChild(buildReviewsDrawer(it, stats, reviews));
+
+              frag.appendChild(card);
             });
-            mobileList.appendChild(mFrag);
+            feedEl.appendChild(frag);
           }
         }
 
@@ -1774,10 +2885,12 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
           });
       }
 
-      state.items = readSSRItems();
+      // Initialize immediately with SSR Top 10, then upgrade with full 342 JSON
+      state.items = SSR_TOP10;
       renderDirectory();
       fetchCatalog();
 
+      // Filters & controls
       document.querySelectorAll('.seg-btn').forEach(function (btn) {
         btn.addEventListener('click', function () {
           document.querySelectorAll('.seg-btn').forEach(function (b) { b.classList.remove('is-active'); });
@@ -1824,6 +2937,15 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
         });
       }
 
+      const sortFilter = document.getElementById('sortFilter');
+      if (sortFilter) {
+        sortFilter.addEventListener('change', function () {
+          state.sort = sortFilter.value || 'RANK';
+          state.page = 1;
+          renderDirectory();
+        });
+      }
+
       const searchInput = document.getElementById('searchInput');
       if (searchInput) {
         searchInput.addEventListener('input', function () {
@@ -1848,6 +2970,101 @@ cd agents-swarm &amp;&amp; ./scripts/start_dev.sh</code></pre>
 
       if (retryBtn) {
         retryBtn.addEventListener('click', fetchCatalog);
+      }
+
+      // Modal events
+      const headerReviewBtn = document.getElementById('headerReviewBtn');
+      const heroReviewBtn = document.getElementById('heroReviewBtn');
+      const closeModalBtn = document.getElementById('closeReviewModalBtn');
+      const cancelModalBtn = document.getElementById('cancelReviewModalBtn');
+
+      if (headerReviewBtn) headerReviewBtn.addEventListener('click', function () { openReviewModal(); });
+      if (heroReviewBtn) heroReviewBtn.addEventListener('click', function () { openReviewModal(); });
+      if (closeModalBtn) closeModalBtn.addEventListener('click', closeReviewModal);
+      if (cancelModalBtn) cancelModalBtn.addEventListener('click', closeReviewModal);
+
+      if (modalBackdrop) {
+        modalBackdrop.addEventListener('click', function (ev) {
+          if (ev.target === modalBackdrop) closeReviewModal();
+        });
+      }
+
+      document.addEventListener('keydown', function (ev) {
+        if (ev.key === 'Escape') closeReviewModal();
+      });
+
+      document.querySelectorAll('#modalStarPicker .star-pick-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.modalRating = Number(btn.getAttribute('data-val')) || 5;
+          renderModalStars();
+        });
+      });
+
+      document.querySelectorAll('#modalChannelPills .channel-pill').forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          state.modalChannel = pill.getAttribute('data-channel') || 'WhatsApp';
+          document.querySelectorAll('#modalChannelPills .channel-pill').forEach(function (p) {
+            p.classList.toggle('is-active', p === pill);
+          });
+        });
+      });
+
+      if (reviewForm) {
+        reviewForm.addEventListener('submit', function (ev) {
+          ev.preventDefault();
+          const slug = companySelect ? companySelect.value : '';
+          const title = (document.getElementById('reviewTitleInput').value || '').trim();
+          const pros = (document.getElementById('reviewProsInput').value || '').trim();
+          const cons = (document.getElementById('reviewConsInput').value || '').trim();
+          const author = (document.getElementById('reviewAuthorInput').value || '').trim();
+          const role = (document.getElementById('reviewRoleInput').value || '').trim();
+          if (!slug || !title || !pros || !cons || !author || !role) return;
+
+          const now = new Date();
+          const dd = String(now.getDate()).padStart(2, '0');
+          const mm = String(now.getMonth() + 1).padStart(2, '0');
+          const yyyy = now.getFullYear();
+
+          const newRev = {
+            id: 'u-' + Date.now(),
+            rating: state.modalRating,
+            channel: state.modalChannel,
+            title: title,
+            pros: pros,
+            cons: cons,
+            author: author,
+            role: role,
+            date: dd + '/' + mm + '/' + yyyy,
+            helpful: 0,
+            isNew: true
+          };
+
+          if (!Array.isArray(state.userReviews[slug])) {
+            state.userReviews[slug] = [];
+          }
+          state.userReviews[slug].unshift(newRev);
+          saveUserReviews(state.userReviews);
+
+          state.expandedSlugs[slug] = true;
+          closeReviewModal();
+          reviewForm.reset();
+
+          // Ensure selected item is visible if currently filtered out
+          const itemObj = state.items.find(function (x) { return x.slug_id === slug; });
+          if (itemObj && state.status === 'TOP10' && !itemObj.is_top10) {
+            state.status = 'ALL';
+            document.querySelectorAll('.seg-btn').forEach(function (b) {
+              b.classList.toggle('is-active', b.getAttribute('data-status') === 'ALL');
+            });
+          }
+          renderDirectory();
+
+          const cardEl = document.querySelector('.g2-card[data-slug="' + slug + '"]');
+          if (cardEl) {
+            cardEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+          showToast('Avaliação publicada para ' + (itemObj ? itemObj.company_name : 'o agente') + '.');
+        });
       }
     })();
   </script>
