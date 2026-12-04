@@ -124,4 +124,4 @@ Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
 Architecture field notes & playbooks sent to your corporate inbox.
 
-Utilizamos telemetria para avaliar o desempenho do sistema sob normas da LGPD. Consulte nossa Política de Privacidade.
+We use cookies to analyze telemetry and evaluate system performance under LGPD and GDPR standards. Read our Privacy Policy.
