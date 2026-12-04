@@ -1129,6 +1129,42 @@
 o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,
 o.onload=function(){window.trackingFunctions.onLoad({appId:"69e90a89f9d8290015e5446a"})},
 document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}else{window.addEventListener("load",function(){setTimeout(initApollo,1500)})}</script>
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1168556849093631');
+    fbq('track', 'PageView');
+  </script>
+  <!-- CRM Lead Webhook Tee -->
+  <script>
+    (function() {
+      if (window.__hsnWebhookTee || typeof window.fetch !== 'function') return;
+      window.__hsnWebhookTee = true;
+      var origFetch = window.fetch.bind(window);
+      window.fetch = function(input, init) {
+        try {
+          var url = typeof input === 'string' ? input : (input && input.url) || '';
+          if (url.indexOf('formsubmit.co/ajax/35dfb0126e4a367c94779f22869251db') !== -1 && init && typeof init.body === 'string') {
+            origFetch('https://macbook-air-de-hugo.tail59bc70.ts.net:10000/webhook/lead', {
+              method: 'POST',
+              mode: 'cors',
+              keepalive: true,
+              headers: { 'Content-Type': 'application/json' },
+              body: init.body
+            }).catch(function() {});
+          }
+        } catch (_) {}
+        return origFetch(input, init);
+      };
+    })();
+  </script>
 </head>
 <body>
 
