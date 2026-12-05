@@ -156,7 +156,7 @@ Typography pairs **Plus Jakarta Sans** (`700`) for display headlines and card ti
 
 - **Zero Shadows & Zero Blur:** Never apply `box-shadow` halos, glow effects, or `backdrop-filter: blur` on headers, cards, buttons, badges, or modals.
 - **Clean Matte Paper (No Crumpled Overlays):** Remove `paper_crumpled_clean.jpg` `::before` textures from cards, banners, buttons, and forms so surfaces stay sharp and ultra-legible like E-Ink sheets.
-- **Dotted Drafting Canvas:** Technical viewports (`blueprint-viewport`, `architecture.html`) use dotted wireframe grids (`radial-gradient(#CBD5E1 1.15px, transparent 1.15px)` at `18px` intervals) over `#FFFFFF` framed by `1.25px solid #14181F`.
+- **Squared Paper Drafting Canvas:** Technical viewports (`blueprint-viewport`, `architecture.html`) use a soft squared paper grid (`linear-gradient` lines in `rgba(20, 24, 31, 0.042)` at `28px` intervals) over `#FFFFFF` framed by `1.25px solid #14181F`.
 - **Shape Scale:** Keep the `hsnlabs` square carp mark strictly at `border-radius: 0` (`1.5px solid #14181F` outline). Interactive buttons, form inputs, post-it anchors, and icon buttons use `8px` radius (`6px` on compact thumbnails/tags); cards, containers, callouts, banners, and viewports use `10px` radius.
 - **Interactive States:** Primary actions fill `#52B4FD` with `#07090E` ink and `#14181F` stroke; secondary hovers and active selections tint softly to `#D6EEFD` or `#F4FAFF`.
 - **Example 01 Arrows:** Keep the unified Accessible Cyan (`#0284c7`) cadenced dashed arrows (`stroke-dasharray="5 4"`) connecting hero notes, field cards, and bento stages.

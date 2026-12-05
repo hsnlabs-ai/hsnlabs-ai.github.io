@@ -3,7 +3,7 @@ title: "Swarm Self-Healing · Homeostase e Failover para Enxames · hsnlabs"
 description: "Runtime Python de homeostase determinística, failover a quente em menos de 5 segundos, governança térmica com histerese, afinidade de rede em 3 camadas e circuit breaker para enxames de agentes."
 url: "https://hsnlabs.ai/produtos/swarm-self-healing/"
 locale: "pt-BR"
-updatedAt: "2026-12-05T09:52:15Z"
+updatedAt: "2026-12-05T10:03:06Z"
 ---
 
 # Swarm Self-Healing · Homeostase e Failover para Enxames · hsnlabs

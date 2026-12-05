@@ -13,7 +13,7 @@ SVG_PATH = ROOT / "assets" / "diagrams" / "hsn_labs_agentic_architecture.svg"
 OUT_PNG = ROOT / "assets" / "diagrams" / "hsn_labs_agentic_architecture.png"
 OUT_WEBP = ROOT / "assets" / "diagrams" / "hsn_labs_agentic_architecture.webp"
 
-W, H = 2160, 1280
+W, H = 2160, 1320
 
 
 def render():

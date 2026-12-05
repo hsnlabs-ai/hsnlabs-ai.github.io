@@ -3,7 +3,7 @@ title: "Agentic Bootcamp™ · hsnlabs"
 description: "We embed senior engineering leadership with your team to build AI agents that survive production. 100% credited toward production rollout for qualified accounts."
 url: "https://hsnlabs.ai/en/bootcamp/"
 locale: "en"
-updatedAt: "2026-12-05T09:52:15Z"
+updatedAt: "2026-12-05T10:03:06Z"
 ---
 
 # Agentic Bootcamp™ · hsnlabs

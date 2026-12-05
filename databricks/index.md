@@ -3,7 +3,7 @@ title: "Databricks Lakehouse · Arquitetura de Agentes · hsnlabs"
 description: "Operacionalizamos agentes determinísticos em LangGraph e ontologias executáveis sobre Databricks Lakehouse, Unity Catalog e Mosaic AI em produção."
 url: "https://hsnlabs.ai/databricks/"
 locale: "pt-BR"
-updatedAt: "2026-12-05T09:52:15Z"
+updatedAt: "2026-12-05T10:03:06Z"
 ---
 
 # Databricks Lakehouse · Arquitetura de Agentes · hsnlabs

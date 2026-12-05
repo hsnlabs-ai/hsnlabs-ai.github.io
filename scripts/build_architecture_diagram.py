@@ -2,7 +2,7 @@
 """
 Build canonical Paper Wireframe UI Agentic Architecture SVG & /architecture.html.
 Single source of truth for:
-  - assets/diagrams/hsn_labs_agentic_architecture.svg (viewBox 0 0 2160 1280)
+  - assets/diagrams/hsn_labs_agentic_architecture.svg (viewBox 0 0 2160 1320)
   - architecture.html (fullscreen interactive viewer with pan, zoom, touch, FIT)
 """
 from __future__ import annotations
@@ -15,7 +15,7 @@ CLEAN_DIR = STACK_DIR / "clean"
 OUT_SVG = SITE_DIR / "assets" / "diagrams" / "hsn_labs_agentic_architecture.svg"
 OUT_HTML = SITE_DIR / "architecture.html"
 
-W, H = 2160, 1280
+W, H = 2160, 1320
 
 # Colors (Paper Wireframe UI tokens)
 C_INK = "#14181F"
@@ -62,32 +62,35 @@ def embed_icon(rel_path: str, x: float, y: float, size: float, prefix: str = "",
 
 
 def phase_banner(x: float, y: float, w: float, roman: str, title: str) -> str:
+    # Level 1: 26px display title, 44x44 badge
     return f"""<g transform="translate({x}, {y})">
   <rect x="0" y="0" width="{w}" height="68" rx="10" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.5"/>
   <rect x="14" y="12" width="44" height="44" rx="8" fill="{C_CYAN}" stroke="{C_INK}" stroke-width="1.5"/>
   <text x="36" y="40.5" font-family="{FONT_MONO}" font-size="18" font-weight="700" fill="{C_DEEP}" text-anchor="middle">{roman}</text>
-  <text x="74" y="43.5" font-family="{FONT_DISPLAY}" font-size="25" font-weight="700" fill="{C_INK}" letter-spacing="-0.02em">{title}</text>
+  <text x="74" y="44" font-family="{FONT_DISPLAY}" font-size="26" font-weight="700" fill="{C_INK}" letter-spacing="-0.02em">{title}</text>
 </g>"""
 
 
 def module_header(num: str, title: str) -> str:
+    # Level 2: 20px display title, 32x32 badge (strictly larger than Level 3 15px card titles)
     return f"""<g>
-  <rect x="0" y="0" width="28" height="28" rx="8" fill="{C_CYAN}" stroke="{C_INK}" stroke-width="1.25"/>
-  <text x="14" y="19" font-family="{FONT_MONO}" font-size="13" font-weight="600" fill="{C_DEEP}" text-anchor="middle">{num}</text>
-  <text x="40" y="20" font-family="{FONT_DISPLAY}" font-size="16.5" font-weight="700" fill="{C_INK}" letter-spacing="-0.015em">{title}</text>
+  <rect x="0" y="0" width="32" height="32" rx="8" fill="{C_CYAN}" stroke="{C_INK}" stroke-width="1.25"/>
+  <text x="16" y="21.5" font-family="{FONT_MONO}" font-size="14" font-weight="700" fill="{C_DEEP}" text-anchor="middle">{num}</text>
+  <text x="44" y="23" font-family="{FONT_DISPLAY}" font-size="20" font-weight="700" fill="{C_INK}" letter-spacing="-0.02em">{title}</text>
 </g>"""
 
 
 def icon_box_card(x: float, y: float, w: float, h: float, icon_markup: str, title: str, subtitle: str, href: str | None = None, icon_box: bool = True) -> str:
+    # Level 3: 15px card title, 12.5px subtitle
     iy = (h - 46) / 2
     box = f'<rect x="16" y="{iy:.1f}" width="46" height="46" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>' if icon_box else ""
     tx = 76
-    ty1 = h / 2 - 6
-    ty2 = h / 2 + 16
+    ty1 = h / 2 - 5.5
+    ty2 = h / 2 + 16.5
     card_inner = f"""<rect class="arch-card-bg" x="0" y="0" width="{w}" height="{h}" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
   {box}
   {icon_markup}
-  <text x="{tx}" y="{ty1:.1f}" font-family="{FONT_DISPLAY}" font-size="15.5" font-weight="700" fill="{C_INK}" letter-spacing="-0.01em">{title}</text>
+  <text x="{tx}" y="{ty1:.1f}" font-family="{FONT_DISPLAY}" font-size="15" font-weight="700" fill="{C_INK}" letter-spacing="-0.01em">{title}</text>
   <text x="{tx}" y="{ty2:.1f}" font-family="{FONT_SANS}" font-size="12.5" font-weight="400" fill="{C_BODY}">{subtitle}</text>"""
     if href:
         badge = f'<g transform="translate({w - 30}, 12)"><rect width="18" height="18" rx="4" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/><path d="M6 12L12 6M12 6H7.5M12 6V10.5" fill="none" stroke="{C_CYAN_TEXT}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>'
@@ -109,18 +112,18 @@ def build_svg() -> str:
   <circle cx="12" cy="13" r="1.6" fill="{C_CYAN_TEXT}" stroke="none"/>
 </svg>"""
 
-    gauge_icon = f"""<svg x="25" y="33" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="{C_INK}" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    gauge_icon = f"""<svg x="25" y="37" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="{C_INK}" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
   <path d="M3.34 19a10 10 0 1 1 17.32 0"/>
   <path d="m12 14 4.2-4.2" stroke="{C_CYAN_TEXT}" stroke-width="2.1"/>
   <circle cx="12" cy="14" r="1.5" fill="{C_INK}" stroke="none"/>
 </svg>"""
 
-    approval_badge = f"""<svg x="184" y="12" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{C_CYAN_TEXT}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    approval_badge = f"""<svg x="186" y="12" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{C_CYAN_TEXT}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
   <path d="m9 12 2 2 4-4"/>
 </svg>"""
 
-    lock_badge = f"""<svg x="186" y="12" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{C_INK}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    lock_badge = f"""<svg x="188" y="12" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{C_INK}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <rect x="4" y="11" width="16" height="10" rx="2"/>
   <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
 </svg>"""
@@ -141,140 +144,140 @@ def build_svg() -> str:
     </marker>
   </defs>""")
 
-    # PHASE BANNERS (I, II, III)
+    # PHASE BANNERS (I, II, III) -> y=28..96
     parts.append(phase_banner(40, 28, 500, "I", "Agent-Ready Data"))
     parts.append(phase_banner(600, 28, 960, "II", "Governed Agent Runtime"))
     parts.append(phase_banner(1620, 28, 500, "III", "Autonomous Operations"))
 
-    # COLUMN I: [1] Context Engineering & [2] Agent-Ready Data
+    # COLUMN I: [1] Context Engineering (y=124..570) & [2] Agent-Ready Data (y=608..1290)
     parts.append(f"""
 <!-- [1] Context Engineering -->
 <g transform="translate(40, 124)">
   {module_header("1", "Context Engineering")}
-  <rect x="0" y="36" width="500" height="404" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
-  {icon_box_card(16, 52, 468, 112, embed_icon("assets/stack/clean/langchain.svg", 25, 42, 28, prefix="c1a"), "Contextual Data", "Document Loaders, Semantic Chunking, Embeddings", href="/langchain/")}
-  {icon_box_card(16, 180, 468, 112, embed_icon("assets/stack/pydantic.svg", 25, 42, 28, prefix="c1b"), "Contextual Logic", "Pydantic Validators, Business Rules, Schema Parsers")}
-  {icon_box_card(16, 308, 468, 112, webhook_icon, "Systems of Action", "ERP Webhooks, Transactional APIs, Connectors")}
+  <rect x="0" y="42" width="500" height="404" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
+  {icon_box_card(16, 58, 468, 112, embed_icon("assets/stack/clean/langchain.svg", 25, 42, 28, prefix="c1a"), "Contextual Data", "Document Loaders, Semantic Chunking, Embeddings", href="/langchain/")}
+  {icon_box_card(16, 186, 468, 112, embed_icon("assets/stack/pydantic.svg", 25, 42, 28, prefix="c1b"), "Contextual Logic", "Pydantic Validators, Business Rules, Schema Parsers")}
+  {icon_box_card(16, 314, 468, 112, webhook_icon, "Systems of Action", "ERP Webhooks, Transactional APIs, Connectors")}
 </g>""")
 
     # Connector [1] -> [2]
-    parts.append(arrow_path("M 290 564 L 290 598", start_dot=(290, 564)))
+    parts.append(arrow_path("M 290 570 L 290 604", start_dot=(290, 570)))
 
     parts.append(f"""
 <!-- [2] Agent-Ready Data -->
-<g transform="translate(40, 604)">
+<g transform="translate(40, 608)">
   {module_header("2", "Agent-Ready Data")}
-  <rect x="0" y="36" width="500" height="612" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
+  <rect x="0" y="42" width="500" height="640" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
 
   <!-- Card 2.1: Lakehouse & Vector Stores -->
-  <g transform="translate(16, 52)">
-    <rect x="0" y="0" width="468" height="282" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
-    <text x="24" y="42" font-family="{FONT_DISPLAY}" font-size="18" font-weight="700" fill="{C_INK}">Lakehouse &amp; Vector Stores</text>
-    <text x="24" y="68" font-family="{FONT_SANS}" font-size="13" font-weight="400" fill="{C_BODY}">Databricks Unity Catalog, Snowflake Cortex, pgvector</text>
-    <line x1="24" y1="88" x2="444" y2="88" stroke="{C_HAIR}" stroke-width="1"/>
-    <g transform="translate(24, 110)">
+  <g transform="translate(16, 58)">
+    <rect x="0" y="0" width="468" height="296" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
+    <text x="24" y="38" font-family="{FONT_DISPLAY}" font-size="15" font-weight="700" fill="{C_INK}">Lakehouse &amp; Vector Stores</text>
+    <text x="24" y="62" font-family="{FONT_SANS}" font-size="12.5" font-weight="400" fill="{C_BODY}">Databricks Unity Catalog, Snowflake Cortex, pgvector</text>
+    <line x1="24" y1="82" x2="444" y2="82" stroke="{C_HAIR}" stroke-width="1"/>
+    <g transform="translate(24, 104)">
       <a class="arch-logo-link" href="/databricks/" target="_top" data-arch-href="/databricks/">
         <g transform="translate(0, 0)">
-          <rect x="0" y="0" width="128" height="142" rx="8" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
-          {embed_icon("assets/stack/clean/databricks.svg", 41, 24, 46, prefix="c2db")}
-          <text x="64" y="106" font-family="{FONT_SANS}" font-size="13" font-weight="600" fill="{C_INK}" text-anchor="middle">Databricks</text>
-          <text x="64" y="125" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" fill="{C_CYAN_TEXT}" text-anchor="middle">Unity Catalog</text>
+          <rect x="0" y="0" width="128" height="162" rx="8" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
+          {embed_icon("assets/stack/clean/databricks.svg", 41, 28, 46, prefix="c2db")}
+          <text x="64" y="116" font-family="{FONT_SANS}" font-size="12.5" font-weight="600" fill="{C_INK}" text-anchor="middle">Databricks</text>
+          <text x="64" y="137" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{C_CYAN_TEXT}" text-anchor="middle">Unity Catalog</text>
         </g>
       </a>
       <a class="arch-logo-link" href="/snowflake/" target="_top" data-arch-href="/snowflake/">
         <g transform="translate(146, 0)">
-          <rect x="0" y="0" width="128" height="142" rx="8" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
-          {embed_icon("assets/stack/clean/snowflake.svg", 41, 24, 46, prefix="c2sf")}
-          <text x="64" y="106" font-family="{FONT_SANS}" font-size="13" font-weight="600" fill="{C_INK}" text-anchor="middle">Snowflake</text>
-          <text x="64" y="125" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" fill="{C_CYAN_TEXT}" text-anchor="middle">Cortex AI</text>
+          <rect x="0" y="0" width="128" height="162" rx="8" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
+          {embed_icon("assets/stack/clean/snowflake.svg", 41, 28, 46, prefix="c2sf")}
+          <text x="64" y="116" font-family="{FONT_SANS}" font-size="12.5" font-weight="600" fill="{C_INK}" text-anchor="middle">Snowflake</text>
+          <text x="64" y="137" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{C_CYAN_TEXT}" text-anchor="middle">Cortex AI</text>
         </g>
       </a>
       <g transform="translate(292, 0)">
-        <rect x="0" y="0" width="128" height="142" rx="8" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
-        {embed_icon("assets/stack/postgresql.svg", 41, 24, 46, prefix="c2pg")}
-        <text x="64" y="106" font-family="{FONT_SANS}" font-size="13" font-weight="600" fill="{C_INK}" text-anchor="middle">PostgreSQL</text>
-        <text x="64" y="125" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" fill="{C_MUTED}" text-anchor="middle">pgvector</text>
+        <rect x="0" y="0" width="128" height="162" rx="8" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
+        {embed_icon("assets/stack/postgresql.svg", 41, 28, 46, prefix="c2pg")}
+        <text x="64" y="116" font-family="{FONT_SANS}" font-size="12.5" font-weight="600" fill="{C_INK}" text-anchor="middle">PostgreSQL</text>
+        <text x="64" y="137" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{C_MUTED}" text-anchor="middle">pgvector</text>
       </g>
     </g>
   </g>
 
   <!-- Card 2.2: Distributed Compute -->
-  <g transform="translate(16, 350)">
-    <rect x="0" y="0" width="468" height="282" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
-    <text x="24" y="42" font-family="{FONT_DISPLAY}" font-size="18" font-weight="700" fill="{C_INK}">Distributed Compute</text>
-    <text x="24" y="68" font-family="{FONT_SANS}" font-size="13" font-weight="400" fill="{C_BODY}">Python Runtime, Celery Workers, Kubernetes Pods</text>
-    <line x1="24" y1="88" x2="444" y2="88" stroke="{C_HAIR}" stroke-width="1"/>
-    <g transform="translate(24, 110)">
+  <g transform="translate(16, 370)">
+    <rect x="0" y="0" width="468" height="296" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
+    <text x="24" y="38" font-family="{FONT_DISPLAY}" font-size="15" font-weight="700" fill="{C_INK}">Distributed Compute</text>
+    <text x="24" y="62" font-family="{FONT_SANS}" font-size="12.5" font-weight="400" fill="{C_BODY}">Python Runtime, Celery Workers, Kubernetes Pods</text>
+    <line x1="24" y1="82" x2="444" y2="82" stroke="{C_HAIR}" stroke-width="1"/>
+    <g transform="translate(24, 104)">
       <g transform="translate(0, 0)">
-        <rect x="0" y="0" width="128" height="142" rx="8" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
-        {embed_icon("assets/stack/python.svg", 41, 24, 46, prefix="c2py")}
-        <text x="64" y="106" font-family="{FONT_SANS}" font-size="13" font-weight="600" fill="{C_INK}" text-anchor="middle">Python</text>
-        <text x="64" y="125" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" fill="{C_MUTED}" text-anchor="middle">Async Runtime</text>
+        <rect x="0" y="0" width="128" height="162" rx="8" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
+        {embed_icon("assets/stack/python.svg", 41, 28, 46, prefix="c2py")}
+        <text x="64" y="116" font-family="{FONT_SANS}" font-size="12.5" font-weight="600" fill="{C_INK}" text-anchor="middle">Python</text>
+        <text x="64" y="137" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{C_MUTED}" text-anchor="middle">Async Runtime</text>
       </g>
       <g transform="translate(146, 0)">
-        <rect x="0" y="0" width="128" height="142" rx="8" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
-        {embed_icon("assets/stack/celery.svg", 41, 24, 46, prefix="c2cel")}
-        <text x="64" y="106" font-family="{FONT_SANS}" font-size="13" font-weight="600" fill="{C_INK}" text-anchor="middle">Celery</text>
-        <text x="64" y="125" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" fill="{C_MUTED}" text-anchor="middle">Worker Queues</text>
+        <rect x="0" y="0" width="128" height="162" rx="8" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
+        {embed_icon("assets/stack/celery.svg", 41, 28, 46, prefix="c2cel")}
+        <text x="64" y="116" font-family="{FONT_SANS}" font-size="12.5" font-weight="600" fill="{C_INK}" text-anchor="middle">Celery</text>
+        <text x="64" y="137" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{C_MUTED}" text-anchor="middle">Worker Queues</text>
       </g>
       <g transform="translate(292, 0)">
-        <rect x="0" y="0" width="128" height="142" rx="8" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
-        {embed_icon("assets/stack/kubernetes.svg", 41, 24, 46, prefix="c2k8s")}
-        <text x="64" y="106" font-family="{FONT_SANS}" font-size="13" font-weight="600" fill="{C_INK}" text-anchor="middle">Kubernetes</text>
-        <text x="64" y="125" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" fill="{C_MUTED}" text-anchor="middle">Pod Scaling</text>
+        <rect x="0" y="0" width="128" height="162" rx="8" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
+        {embed_icon("assets/stack/kubernetes.svg", 41, 28, 46, prefix="c2k8s")}
+        <text x="64" y="116" font-family="{FONT_SANS}" font-size="12.5" font-weight="600" fill="{C_INK}" text-anchor="middle">Kubernetes</text>
+        <text x="64" y="137" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{C_MUTED}" text-anchor="middle">Pod Scaling</text>
       </g>
     </g>
   </g>
 </g>""")
 
-    # COLUMN II: [3]..[8]
+    # COLUMN II: [3]..[8] (ends at y=1290)
     parts.append(f"""
-<!-- [3] State and Ontology -->
+<!-- [3] State and Ontology (y=124..378) -->
 <g transform="translate(600, 124)">
   {module_header("3", "State and Ontology")}
-  <rect x="0" y="36" width="960" height="212" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
+  <rect x="0" y="42" width="960" height="212" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
 
   <!-- Left Sub-Container: LangGraph State Core -->
-  <g transform="translate(16, 52)">
+  <g transform="translate(16, 58)">
     <a class="arch-node-link" href="/langchain/" target="_top" data-arch-href="/langchain/">
       <rect class="arch-card-bg" x="0" y="0" width="444" height="180" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
       {embed_icon("assets/stack/clean/langgraph.svg", 16, 14, 24, prefix="c3lg")}
-      <text x="48" y="31.5" font-family="{FONT_DISPLAY}" font-size="15.5" font-weight="700" fill="{C_INK}">LangGraph State Core</text>
+      <text x="48" y="31.5" font-family="{FONT_DISPLAY}" font-size="15" font-weight="700" fill="{C_INK}">LangGraph State Core</text>
       <g transform="translate(414, 14)"><rect width="18" height="18" rx="4" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/><path d="M6 12L12 6M12 6H7.5M12 6V10.5" fill="none" stroke="{C_CYAN_TEXT}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
     </a>
     <g transform="translate(14, 52)">
       <rect x="0" y="0" width="132" height="112" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
       <text x="12" y="28" font-family="{FONT_DISPLAY}" font-size="13" font-weight="700" fill="{C_INK}">Semantic State</text>
-      <text x="12" y="54" font-family="{FONT_SANS}" font-size="11.5" fill="{C_BODY}">Business Objects</text>
-      <text x="12" y="72" font-family="{FONT_SANS}" font-size="11.5" fill="{C_BODY}">Pydantic Schemas</text>
+      <text x="12" y="54" font-family="{FONT_SANS}" font-size="11" fill="{C_BODY}">Business Objects</text>
+      <text x="12" y="72" font-family="{FONT_SANS}" font-size="11" fill="{C_BODY}">Pydantic Schemas</text>
       {embed_icon("assets/stack/pydantic.svg", 12, 84, 16, prefix="c3py")}
-      <text x="34" y="96" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{C_MUTED}">Ontology</text>
+      <text x="34" y="96" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" fill="{C_MUTED}">Ontology</text>
     </g>
     <g transform="translate(156, 52)">
       <rect x="0" y="0" width="132" height="112" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
       <text x="12" y="28" font-family="{FONT_DISPLAY}" font-size="13" font-weight="700" fill="{C_INK}">Kinetic State</text>
-      <text x="12" y="54" font-family="{FONT_SANS}" font-size="11.5" fill="{C_BODY}">Step Memory</text>
-      <text x="12" y="72" font-family="{FONT_SANS}" font-size="11.5" fill="{C_BODY}">State Reducers</text>
-      <text x="12" y="96" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{C_MUTED}">Checkpoints</text>
+      <text x="12" y="54" font-family="{FONT_SANS}" font-size="11" fill="{C_BODY}">Step Memory</text>
+      <text x="12" y="72" font-family="{FONT_SANS}" font-size="11" fill="{C_BODY}">State Reducers</text>
+      <text x="12" y="96" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" fill="{C_MUTED}">Checkpoints</text>
     </g>
     <g transform="translate(298, 52)">
       <rect x="0" y="0" width="132" height="112" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
       <text x="12" y="28" font-family="{FONT_DISPLAY}" font-size="13" font-weight="700" fill="{C_INK}">Dynamic State</text>
-      <text x="12" y="54" font-family="{FONT_SANS}" font-size="11.5" fill="{C_BODY}">Decision Paths</text>
-      <text x="12" y="72" font-family="{FONT_SANS}" font-size="11.5" fill="{C_BODY}">Conditional Edges</text>
-      <text x="12" y="96" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{C_MUTED}">StateGraph</text>
+      <text x="12" y="54" font-family="{FONT_SANS}" font-size="11" fill="{C_BODY}">Decision Paths</text>
+      <text x="12" y="72" font-family="{FONT_SANS}" font-size="11" fill="{C_BODY}">Conditional Edges</text>
+      <text x="12" y="96" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" fill="{C_MUTED}">StateGraph</text>
     </g>
   </g>
 
   <!-- Bidirectional connector State Core <-> Tool Action Protocol -->
-  {arrow_path("M 464 142 L 492 142", bidirectional=True)}
+  {arrow_path("M 464 148 L 492 148", bidirectional=True)}
 
   <!-- Right Sub-Container: Tool Action Protocol -->
-  <g transform="translate(496, 52)">
+  <g transform="translate(496, 58)">
     <a class="arch-node-link" href="/mcp/" target="_top" data-arch-href="/mcp/">
       <rect class="arch-card-bg" x="0" y="0" width="448" height="180" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
       {embed_icon("assets/stack/mcp.svg", 16, 14, 24, prefix="c3mcp")}
-      <text x="48" y="31.5" font-family="{FONT_DISPLAY}" font-size="15.5" font-weight="700" fill="{C_INK}">Tool Action Protocol</text>
+      <text x="48" y="31.5" font-family="{FONT_DISPLAY}" font-size="15" font-weight="700" fill="{C_INK}">Tool Action Protocol</text>
       <g transform="translate(418, 14)"><rect width="18" height="18" rx="4" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/><path d="M6 12L12 6M12 6H7.5M12 6V10.5" fill="none" stroke="{C_CYAN_TEXT}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
     </a>
     <g transform="translate(14, 52)">
@@ -309,174 +312,175 @@ def build_svg() -> str:
 </g>""")
 
     # Connector [3] -> [4]
-    parts.append(arrow_path("M 1080 372 L 1080 404", start_dot=(1080, 372)))
+    parts.append(arrow_path("M 1080 378 L 1080 412", start_dot=(1080, 378)))
 
     parts.append(f"""
-<!-- [4] Security and Governance -->
-<g transform="translate(600, 408)">
+<!-- [4] Security and Governance (y=416..572) -->
+<g transform="translate(600, 416)">
   {module_header("4", "Security and Governance")}
-  <rect x="0" y="36" width="960" height="114" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
+  <rect x="0" y="42" width="960" height="114" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
 
-  <g transform="translate(16, 52)">
+  <g transform="translate(16, 58)">
     <g transform="translate(0, 0)">
       <rect x="0" y="0" width="218" height="82" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
       {embed_icon("assets/stack/pydantic.svg", 190, 12, 16, prefix="c4py")}
       <text x="14" y="32" font-family="{FONT_DISPLAY}" font-size="12.5" font-weight="700" fill="{C_INK}">Deterministic Guardrails</text>
-      <text x="16" y="58" font-family="{FONT_SANS}" font-size="11.5" fill="{C_BODY}">Pydantic Schema &amp; Policy Locks</text>
+      <text x="14" y="58" font-family="{FONT_SANS}" font-size="11.5" fill="{C_BODY}">Pydantic Schema &amp; Policy Locks</text>
     </g>
     <g transform="translate(236, 0)">
       <rect x="0" y="0" width="218" height="82" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
       {approval_badge}
-      <text x="16" y="32" font-family="{FONT_DISPLAY}" font-size="13.5" font-weight="700" fill="{C_INK}">Human Approval</text>
-      <text x="16" y="58" font-family="{FONT_SANS}" font-size="11.5" fill="{C_BODY}">Sign-Off for Critical Actions</text>
+      <text x="14" y="32" font-family="{FONT_DISPLAY}" font-size="12.5" font-weight="700" fill="{C_INK}">Human Approval</text>
+      <text x="14" y="58" font-family="{FONT_SANS}" font-size="11.5" fill="{C_BODY}">Sign-Off for Critical Actions</text>
     </g>
     <g transform="translate(472, 0)">
       <rect x="0" y="0" width="218" height="82" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
-      {embed_icon("assets/stack/clean/langgraph.svg", 184, 12, 18, prefix="c4lg")}
-      <text x="16" y="32" font-family="{FONT_DISPLAY}" font-size="13.5" font-weight="700" fill="{C_INK}">State Checkpoints</text>
-      <text x="16" y="58" font-family="{FONT_SANS}" font-size="11.5" fill="{C_BODY}">Instant Undo &amp; Time-Travel</text>
+      {embed_icon("assets/stack/clean/langgraph.svg", 188, 12, 16, prefix="c4lg")}
+      <text x="14" y="32" font-family="{FONT_DISPLAY}" font-size="12.5" font-weight="700" fill="{C_INK}">State Checkpoints</text>
+      <text x="14" y="58" font-family="{FONT_SANS}" font-size="11.5" fill="{C_BODY}">Instant Undo &amp; Time-Travel</text>
     </g>
     <g transform="translate(708, 0)">
       <rect x="0" y="0" width="220" height="82" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
       {lock_badge}
-      <text x="16" y="32" font-family="{FONT_DISPLAY}" font-size="13.5" font-weight="700" fill="{C_INK}">Access Control</text>
-      <text x="16" y="58" font-family="{FONT_SANS}" font-size="11.5" fill="{C_BODY}">Scoped Identity &amp; Audit</text>
+      <text x="14" y="32" font-family="{FONT_DISPLAY}" font-size="12.5" font-weight="700" fill="{C_INK}">Access Control</text>
+      <text x="14" y="58" font-family="{FONT_SANS}" font-size="11.5" fill="{C_BODY}">Scoped Identity &amp; Audit</text>
     </g>
   </g>
 </g>""")
 
     # Connector [4] -> [5]
-    parts.append(arrow_path("M 831 558 L 831 592", start_dot=(831, 558)))
+    parts.append(arrow_path("M 831 572 L 831 604", start_dot=(831, 572)))
 
     parts.append(f"""
-<!-- [5] Agent Lifecycle & [6] Operational Automation -->
-<g transform="translate(600, 596)">
+<!-- [5] Agent Lifecycle & [6] Operational Automation (y=608..944) -->
+<g transform="translate(600, 608)">
   {module_header("5", "Agent Lifecycle")}
-  <rect x="0" y="36" width="462" height="294" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
-  {icon_box_card(16, 52, 430, 78, embed_icon("assets/stack/clean/langchain.svg", 25, 25, 28, prefix="c5lc"), "Agent Specification", "System Prompts, Tool Binding, Role Rules", href="/langchain/")}
-  {icon_box_card(16, 144, 430, 78, embed_icon("assets/stack/clean/langgraph.svg", 25, 25, 28, prefix="c5lg"), "Agent Orchestration", "LangGraph StateGraph, Supervisor Loops", href="/langchain/")}
-  {icon_box_card(16, 236, 430, 78, embed_icon("assets/stack/clean/braintrust.svg", 25, 25, 28, prefix="c5bt"), "Evaluation Suites", "Braintrust &amp; LangSmith Accuracy Gates", href="/braintrust/")}
+  <rect x="0" y="42" width="462" height="294" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
+  {icon_box_card(16, 58, 430, 78, embed_icon("assets/stack/clean/langchain.svg", 25, 25, 28, prefix="c5lc"), "Agent Specification", "System Prompts, Tool Binding, Role Rules", href="/langchain/")}
+  {icon_box_card(16, 150, 430, 78, embed_icon("assets/stack/clean/langgraph.svg", 25, 25, 28, prefix="c5lg"), "Agent Orchestration", "LangGraph StateGraph, Supervisor Loops", href="/langchain/")}
+  {icon_box_card(16, 242, 430, 78, embed_icon("assets/stack/clean/braintrust.svg", 25, 25, 28, prefix="c5bt"), "Evaluation Suites", "Braintrust &amp; LangSmith Accuracy Gates", href="/braintrust/")}
 </g>""")
 
     # Connector [5] -> [6]
-    parts.append(arrow_path("M 1062 779 L 1094 779", start_dot=(1062, 779)))
+    parts.append(arrow_path("M 1062 797 L 1094 797", start_dot=(1062, 797)))
 
     parts.append(f"""
-<g transform="translate(1098, 596)">
+<g transform="translate(1098, 608)">
   {module_header("6", "Operational Automation")}
-  <rect x="0" y="36" width="462" height="294" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
-  {icon_box_card(16, 52, 430, 78, embed_icon("assets/stack/airflow.svg", 25, 25, 28, prefix="c6af"), "Scheduled Jobs", "Apache Airflow, Celery Beat, Cron Triggers")}
-  {icon_box_card(16, 144, 430, 78, embed_icon("assets/stack/kafka.svg", 25, 25, 28, prefix="c6kf"), "Event Streams", "Apache Kafka, SQS Queues, Webhooks")}
-  {icon_box_card(16, 236, 430, 78, embed_icon("assets/stack/fastapi.svg", 25, 25, 28, prefix="c6fa"), "Service APIs", "FastAPI, LangGraph API, WebSockets")}
+  <rect x="0" y="42" width="462" height="294" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
+  {icon_box_card(16, 58, 430, 78, embed_icon("assets/stack/airflow.svg", 25, 25, 28, prefix="c6af"), "Scheduled Jobs", "Apache Airflow, Celery Beat, Cron Triggers")}
+  {icon_box_card(16, 150, 430, 78, embed_icon("assets/stack/kafka.svg", 25, 25, 28, prefix="c6kf"), "Event Streams", "Apache Kafka, SQS Queues, Webhooks")}
+  {icon_box_card(16, 242, 430, 78, embed_icon("assets/stack/fastapi.svg", 25, 25, 28, prefix="c6fa"), "Service APIs", "FastAPI, LangGraph API, WebSockets")}
 </g>""")
 
     # Connector [5] -> [7]
-    parts.append(arrow_path("M 831 926 L 831 960", start_dot=(831, 926)))
+    parts.append(arrow_path("M 831 944 L 831 978", start_dot=(831, 944)))
 
+    # [7] System Observability & [8] Secure Model Access (y=982..1290)
     parts.append(f"""
 <!-- [7] System Observability -->
-<g transform="translate(600, 964)">
+<g transform="translate(600, 982)">
   {module_header("7", "System Observability")}
-  <rect x="0" y="36" width="462" height="252" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
+  <rect x="0" y="42" width="462" height="266" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
 
-  <!-- Card 7.1: Live Flight Recorder (LangSmith + OpenTelemetry dual left tray) -->
-  <g transform="translate(16, 52)">
-    <rect x="0" y="0" width="430" height="100" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
-    <rect x="16" y="27" width="76" height="46" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
-    {embed_icon("assets/stack/clean/langsmith.svg", 25, 38, 24, prefix="c7ls")}
-    {embed_icon("assets/stack/opentelemetry.svg", 59, 38, 24, prefix="c7ot")}
-    <text x="106" y="44" font-family="{FONT_DISPLAY}" font-size="16" font-weight="700" fill="{C_INK}">Live Flight Recorder</text>
-    <text x="106" y="68" font-family="{FONT_SANS}" font-size="12" fill="{C_BODY}"><tspan font-weight="600" fill="{C_INK}">LangSmith</tspan> · OpenTelemetry Traces</text>
+  <!-- Card 7.1: Live Flight Recorder -->
+  <g transform="translate(16, 58)">
+    <rect x="0" y="0" width="430" height="104" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
+    <rect x="16" y="29" width="76" height="46" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
+    {embed_icon("assets/stack/clean/langsmith.svg", 25, 40, 24, prefix="c7ls")}
+    {embed_icon("assets/stack/opentelemetry.svg", 59, 40, 24, prefix="c7ot")}
+    <text x="106" y="46" font-family="{FONT_DISPLAY}" font-size="15" font-weight="700" fill="{C_INK}">Live Flight Recorder</text>
+    <text x="106" y="70" font-family="{FONT_SANS}" font-size="12.5" fill="{C_BODY}"><tspan font-weight="600" fill="{C_INK}">LangSmith</tspan> · OpenTelemetry Traces</text>
   </g>
 
-  {arrow_path("M 231 152 L 231 174", start_dot=(231, 152))}
+  {arrow_path("M 231 162 L 231 186", start_dot=(231, 162))}
 
   <!-- Card 7.2: Token & Cost Telemetry -->
-  <g transform="translate(16, 178)">
-    <rect x="0" y="0" width="430" height="94" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
-    <rect x="16" y="24" width="46" height="46" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
+  <g transform="translate(16, 190)">
+    <rect x="0" y="0" width="430" height="102" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
+    <rect x="16" y="28" width="46" height="46" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
     {gauge_icon}
-    <text x="76" y="42" font-family="{FONT_DISPLAY}" font-size="16" font-weight="700" fill="{C_INK}">Token &amp; Cost Telemetry</text>
-    <text x="76" y="65" font-family="{FONT_SANS}" font-size="12.5" fill="{C_BODY}">Step-Level Token Ledger, Latency SLAs &amp; Audit</text>
+    <text x="76" y="45" font-family="{FONT_DISPLAY}" font-size="15" font-weight="700" fill="{C_INK}">Token &amp; Cost Telemetry</text>
+    <text x="76" y="68" font-family="{FONT_SANS}" font-size="12.5" fill="{C_BODY}">Step-Level Token Ledger, Latency SLAs &amp; Audit</text>
   </g>
 </g>
 
 <!-- [8] Secure Model Access -->
-<g transform="translate(1098, 964)">
+<g transform="translate(1098, 982)">
   {module_header("8", "Secure Model Access")}
-  <rect x="0" y="36" width="462" height="252" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
+  <rect x="0" y="42" width="462" height="266" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
 
-  <!-- Card 8.1: Semantic Cache with authentic Redis SVG -->
-  <g transform="translate(16, 52)">
-    <rect x="0" y="0" width="430" height="72" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
-    <rect x="16" y="13" width="46" height="46" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
-    {embed_icon("assets/stack/redis.svg", 25, 22, 28, prefix="c8rd")}
-    <text x="76" y="32" font-family="{FONT_DISPLAY}" font-size="15.5" font-weight="700" fill="{C_INK}">Semantic Cache</text>
-    <text x="76" y="53" font-family="{FONT_SANS}" font-size="12" fill="{C_BODY}">Redis Enterprise Cache · Vector Similarity &amp; Failover</text>
+  <!-- Card 8.1: Semantic Cache -->
+  <g transform="translate(16, 58)">
+    <rect x="0" y="0" width="430" height="76" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
+    <rect x="16" y="15" width="46" height="46" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
+    {embed_icon("assets/stack/redis.svg", 25, 24, 28, prefix="c8rd")}
+    <text x="76" y="33" font-family="{FONT_DISPLAY}" font-size="15" font-weight="700" fill="{C_INK}">Semantic Cache</text>
+    <text x="76" y="55" font-family="{FONT_SANS}" font-size="12" fill="{C_BODY}">Redis Enterprise Cache · Vector Similarity &amp; Failover</text>
   </g>
 
-  <!-- 3 Model Gardens (100% English!) -->
-  <g transform="translate(16, 136)">
+  <!-- 3 Model Gardens (100% English) -->
+  <g transform="translate(16, 148)">
     <g transform="translate(0, 0)">
-      <rect x="0" y="0" width="134" height="136" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
-      {embed_icon("assets/stack/clean/bedrock.svg", 14, 12, 26, prefix="c8br")}
-      <text x="14" y="56" font-family="{FONT_DISPLAY}" font-size="13" font-weight="700" fill="{C_INK}">AWS Bedrock</text>
-      <text x="14" y="76" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Foundation Models</text>
-      <text x="14" y="92" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Claude, Nova API</text>
-      <text x="14" y="108" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Private VPC Access</text>
-      <text x="14" y="124" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" fill="{C_MUTED}">Native Guardrails</text>
+      <rect x="0" y="0" width="134" height="144" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
+      {embed_icon("assets/stack/clean/bedrock.svg", 14, 14, 26, prefix="c8br")}
+      <text x="14" y="60" font-family="{FONT_DISPLAY}" font-size="13" font-weight="700" fill="{C_INK}">AWS Bedrock</text>
+      <text x="14" y="80" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Foundation Models</text>
+      <text x="14" y="96" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Claude, Nova API</text>
+      <text x="14" y="112" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Private VPC Access</text>
+      <text x="14" y="130" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" fill="{C_MUTED}">Native Guardrails</text>
     </g>
     <g transform="translate(148, 0)">
-      <rect x="0" y="0" width="134" height="136" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
-      {embed_icon("assets/stack/vertexai.svg", 14, 12, 26, prefix="c8vx")}
-      <text x="14" y="56" font-family="{FONT_DISPLAY}" font-size="13" font-weight="700" fill="{C_INK}">Vertex AI Garden</text>
-      <text x="14" y="76" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Gemini Catalog</text>
-      <text x="14" y="92" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Open Weight Models</text>
-      <text x="14" y="108" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Enterprise Tuning</text>
-      <text x="14" y="124" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" fill="{C_MUTED}">Google Cloud VPC</text>
+      <rect x="0" y="0" width="134" height="144" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
+      {embed_icon("assets/stack/vertexai.svg", 14, 14, 26, prefix="c8vx")}
+      <text x="14" y="60" font-family="{FONT_DISPLAY}" font-size="13" font-weight="700" fill="{C_INK}">Vertex AI Garden</text>
+      <text x="14" y="80" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Gemini Catalog</text>
+      <text x="14" y="96" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Open Weight Models</text>
+      <text x="14" y="112" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Enterprise Tuning</text>
+      <text x="14" y="130" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" fill="{C_MUTED}">Google Cloud VPC</text>
     </g>
     <g transform="translate(296, 0)">
-      <rect x="0" y="0" width="134" height="136" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
-      {embed_icon("assets/stack/clean/azure.svg", 14, 12, 26, prefix="c8az")}
-      <text x="14" y="56" font-family="{FONT_DISPLAY}" font-size="12.5" font-weight="700" fill="{C_INK}">Azure AI Foundry</text>
-      <text x="14" y="76" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Azure OpenAI</text>
-      <text x="14" y="92" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Unified Model Hub</text>
-      <text x="14" y="108" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Enterprise Isolation</text>
-      <text x="14" y="124" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" fill="{C_MUTED}">Microsoft Cloud</text>
+      <rect x="0" y="0" width="134" height="144" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
+      {embed_icon("assets/stack/clean/azure.svg", 14, 14, 26, prefix="c8az")}
+      <text x="14" y="60" font-family="{FONT_DISPLAY}" font-size="12.5" font-weight="700" fill="{C_INK}">Azure AI Foundry</text>
+      <text x="14" y="80" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Azure OpenAI</text>
+      <text x="14" y="96" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Unified Model Hub</text>
+      <text x="14" y="112" font-family="{FONT_SANS}" font-size="10.5" fill="{C_BODY}">Enterprise Isolation</text>
+      <text x="14" y="130" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" fill="{C_MUTED}">Microsoft Cloud</text>
     </g>
   </g>
 </g>""")
 
-    # COLUMN III: [9]..[12]
+    # COLUMN III: [9]..[12] (ends at y=1290)
     parts.append(f"""
-<!-- [9] Development Environments -->
+<!-- [9] Development Environments (y=124..318) -->
 <g transform="translate(1620, 124)">
   {module_header("9", "Development Environments")}
-  <rect x="0" y="36" width="500" height="152" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
-  <g transform="translate(16, 52)">
+  <rect x="0" y="42" width="500" height="152" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
+  <g transform="translate(16, 58)">
     <a class="arch-node-link" href="/langchain/" target="_top" data-arch-href="/langchain/">
       <rect class="arch-card-bg" x="0" y="0" width="468" height="120" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
       <rect x="16" y="37" width="76" height="46" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
       {embed_icon("assets/stack/clean/langgraph.svg", 25, 48, 24, prefix="c9lg")}
       {embed_icon("assets/stack/mcp.svg", 59, 48, 24, prefix="c9mcp")}
       <g transform="translate(438, 12)"><rect width="18" height="18" rx="4" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/><path d="M6 12L12 6M12 6H7.5M12 6V10.5" fill="none" stroke="{C_CYAN_TEXT}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
-      <text x="106" y="54" font-family="{FONT_DISPLAY}" font-size="17" font-weight="700" fill="{C_INK}">Visual Graph Studio</text>
+      <text x="106" y="54" font-family="{FONT_DISPLAY}" font-size="15" font-weight="700" fill="{C_INK}">Visual Graph Studio</text>
       <text x="106" y="78" font-family="{FONT_SANS}" font-size="12.5" fill="{C_BODY}"><tspan font-weight="600" fill="{C_INK}">LangGraph Studio</tspan> · Sandboxes, MCP Inspector</text>
     </a>
   </g>
 </g>""")
 
     # Connector [9] -> [10]
-    parts.append(arrow_path("M 1870 312 L 1870 376", start_dot=(1870, 312)))
+    parts.append(arrow_path("M 1870 318 L 1870 386", start_dot=(1870, 318)))
 
     parts.append(f"""
-<!-- [10] Package and Deploy -->
-<g transform="translate(1620, 380)">
+<!-- [10] Package and Deploy (y=390..628) -->
+<g transform="translate(1620, 390)">
   {module_header("10", "Package and Deploy")}
-  <rect x="0" y="36" width="500" height="196" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
-  <g transform="translate(16, 52)">
+  <rect x="0" y="42" width="500" height="196" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
+  <g transform="translate(16, 58)">
     <rect x="0" y="0" width="468" height="164" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
-    <text x="20" y="34" font-family="{FONT_DISPLAY}" font-size="16.5" font-weight="700" fill="{C_INK}">Container Runtime &amp; Cloud</text>
+    <text x="20" y="34" font-family="{FONT_DISPLAY}" font-size="15" font-weight="700" fill="{C_INK}">Container Runtime &amp; Cloud</text>
     <text x="20" y="56" font-family="{FONT_SANS}" font-size="12.5" fill="{C_BODY}">Docker Compose, Kubernetes, AWS, Google Cloud, Azure</text>
     <line x1="20" y1="70" x2="448" y2="70" stroke="{C_HAIR}" stroke-width="1"/>
     <g transform="translate(20, 86)">
@@ -505,59 +509,59 @@ def build_svg() -> str:
 </g>""")
 
     # Connector [10] -> [11]
-    parts.append(arrow_path("M 1870 612 L 1870 676", start_dot=(1870, 612)))
+    parts.append(arrow_path("M 1870 628 L 1870 696", start_dot=(1870, 628)))
 
     parts.append(f"""
-<!-- [11] AI Applications -->
-<g transform="translate(1620, 680)">
+<!-- [11] AI Applications (y=700..894) -->
+<g transform="translate(1620, 700)">
   {module_header("11", "AI Applications")}
-  <rect x="0" y="36" width="500" height="152" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
-  <g transform="translate(16, 52)">
+  <rect x="0" y="42" width="500" height="152" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
+  <g transform="translate(16, 58)">
     <rect x="0" y="0" width="468" height="120" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
     <rect x="16" y="37" width="76" height="46" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
     {embed_icon("assets/stack/slack.svg", 25, 48, 24, prefix="c11sl")}
     {embed_icon("assets/stack/teams.svg", 59, 48, 24, prefix="c11tm")}
-    <text x="106" y="54" font-family="{FONT_DISPLAY}" font-size="17" font-weight="700" fill="{C_INK}">Copilots &amp; Workspaces</text>
+    <text x="106" y="54" font-family="{FONT_DISPLAY}" font-size="15" font-weight="700" fill="{C_INK}">Copilots &amp; Workspaces</text>
     <text x="106" y="78" font-family="{FONT_SANS}" font-size="12.5" fill="{C_BODY}">Custom Web UI, Slack &amp; Teams, Canvas</text>
   </g>
 </g>""")
 
     # Connector [11] -> [12]
-    parts.append(arrow_path("M 1870 868 L 1870 960", start_dot=(1870, 868)))
+    parts.append(arrow_path("M 1870 894 L 1870 978", start_dot=(1870, 894)))
 
     parts.append(f"""
-<!-- [12] Enterprise Automation -->
-<g transform="translate(1620, 964)">
+<!-- [12] Enterprise Automation (y=982..1290) -->
+<g transform="translate(1620, 982)">
   {module_header("12", "Enterprise Automation")}
-  <rect x="0" y="36" width="500" height="252" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
-  <g transform="translate(16, 52)">
+  <rect x="0" y="42" width="500" height="266" rx="10" fill="{C_PANEL}" stroke="{C_INK}" stroke-width="1.25"/>
+  <g transform="translate(16, 58)">
     <a class="arch-node-link" href="/langchain/" target="_top" data-arch-href="/langchain/">
-      <rect class="arch-card-bg" x="0" y="0" width="468" height="220" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
-      <rect x="16" y="20" width="46" height="46" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
-      {embed_icon("assets/stack/clean/deepagents.svg", 25, 29, 28, prefix="c12da")}
-      <text x="76" y="38" font-family="{FONT_DISPLAY}" font-size="17" font-weight="700" fill="{C_INK}">Multi-Agent Swarms</text>
-      <text x="76" y="61" font-family="{FONT_SANS}" font-size="13" fill="{C_BODY}">LangChain Deep Agents, Shared Memory, MCP</text>
+      <rect class="arch-card-bg" x="0" y="0" width="468" height="234" rx="8" fill="{C_WHITE}" stroke="{C_INK}" stroke-width="1.25"/>
+      <rect x="16" y="22" width="46" height="46" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
+      {embed_icon("assets/stack/clean/deepagents.svg", 25, 31, 28, prefix="c12da")}
+      <text x="76" y="39" font-family="{FONT_DISPLAY}" font-size="15" font-weight="700" fill="{C_INK}">Multi-Agent Swarms</text>
+      <text x="76" y="61" font-family="{FONT_SANS}" font-size="12.5" fill="{C_BODY}">LangChain Deep Agents, Shared Memory, MCP</text>
       <g transform="translate(438, 12)"><rect width="18" height="18" rx="4" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/><path d="M6 12L12 6M12 6H7.5M12 6V10.5" fill="none" stroke="{C_CYAN_TEXT}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
     </a>
-    <line x1="16" y1="88" x2="452" y2="88" stroke="{C_HAIR}" stroke-width="1"/>
-    <g transform="translate(16, 104)">
+    <line x1="16" y1="90" x2="452" y2="90" stroke="{C_HAIR}" stroke-width="1"/>
+    <g transform="translate(16, 108)">
       <g transform="translate(0, 0)">
-        <rect x="0" y="0" width="136" height="96" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
-        {embed_icon("assets/stack/clean/langgraph.svg", 12, 12, 20, prefix="c12lg")}
-        <text x="12" y="54" font-family="{FONT_DISPLAY}" font-size="12.5" font-weight="700" fill="{C_INK}">Supervisor Graph</text>
-        <text x="12" y="76" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{C_MUTED}">Role Delegation</text>
+        <rect x="0" y="0" width="136" height="106" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
+        {embed_icon("assets/stack/clean/langgraph.svg", 12, 14, 20, prefix="c12lg")}
+        <text x="12" y="60" font-family="{FONT_DISPLAY}" font-size="12.5" font-weight="700" fill="{C_INK}">Supervisor Graph</text>
+        <text x="12" y="84" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{C_MUTED}">Role Delegation</text>
       </g>
       <g transform="translate(150, 0)">
-        <rect x="0" y="0" width="136" height="96" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
-        {embed_icon("assets/stack/clean/deepagents.svg", 12, 12, 20, prefix="c12mem")}
-        <text x="12" y="54" font-family="{FONT_DISPLAY}" font-size="12.5" font-weight="700" fill="{C_INK}">Shared Memory</text>
-        <text x="12" y="76" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{C_MUTED}">Cross-Agent State</text>
+        <rect x="0" y="0" width="136" height="106" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
+        {embed_icon("assets/stack/clean/deepagents.svg", 12, 14, 20, prefix="c12mem")}
+        <text x="12" y="60" font-family="{FONT_DISPLAY}" font-size="12.5" font-weight="700" fill="{C_INK}">Shared Memory</text>
+        <text x="12" y="84" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{C_MUTED}">Cross-Agent State</text>
       </g>
       <g transform="translate(300, 0)">
-        <rect x="0" y="0" width="136" height="96" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
-        {embed_icon("assets/stack/mcp.svg", 12, 12, 20, prefix="c12mcp")}
-        <text x="12" y="54" font-family="{FONT_DISPLAY}" font-size="12.5" font-weight="700" fill="{C_INK}">MCP Mesh</text>
-        <text x="12" y="76" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{C_CYAN_TEXT}">Federated Tools</text>
+        <rect x="0" y="0" width="136" height="106" rx="6" fill="{C_PANEL}" stroke="{C_HAIR}" stroke-width="1"/>
+        {embed_icon("assets/stack/mcp.svg", 12, 14, 20, prefix="c12mcp")}
+        <text x="12" y="60" font-family="{FONT_DISPLAY}" font-size="12.5" font-weight="700" fill="{C_INK}">MCP Mesh</text>
+        <text x="12" y="84" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{C_CYAN_TEXT}">Federated Tools</text>
       </g>
     </g>
   </g>
@@ -565,12 +569,12 @@ def build_svg() -> str:
 
     # INTER-COLUMN FLOW ARROWS
     parts.append("\n<!-- INTER-COLUMN ARROWS -->")
-    parts.append(arrow_path("M 540 286 L 596 286", start_dot=(540, 286)))
-    parts.append(arrow_path("M 540 779 L 596 779", start_dot=(540, 779)))
+    parts.append(arrow_path("M 540 290 L 596 290", start_dot=(540, 290)))
+    parts.append(arrow_path("M 540 797 L 596 797", start_dot=(540, 797)))
     parts.append(arrow_path("M 1560 250 L 1616 250", start_dot=(1560, 250)))
-    parts.append(arrow_path("M 1620 516 L 1600 516 Q 1590 516 1590 526 L 1590 704 Q 1590 714 1580 714 L 1564 714", start_dot=(1620, 516)))
-    parts.append(arrow_path("M 1560 792 L 1616 792", start_dot=(1560, 792)))
-    parts.append(arrow_path("M 1560 1126 L 1616 1126", start_dot=(1560, 1126)))
+    parts.append(arrow_path("M 1620 530 L 1600 530 Q 1590 530 1590 540 L 1590 722 Q 1590 732 1580 732 L 1564 732", start_dot=(1620, 530)))
+    parts.append(arrow_path("M 1560 818 L 1616 818", start_dot=(1560, 818)))
+    parts.append(arrow_path("M 1560 1152 L 1616 1152", start_dot=(1560, 1152)))
 
     parts.append("</svg>")
     return "\n".join(parts)
@@ -612,8 +616,10 @@ def build_html(svg_markup: str) -> str:
       height: 100%;
       overflow: hidden;
       background-color: {C_WHITE};
-      background-image: radial-gradient({C_HAIR} 1.15px, transparent 1.15px);
-      background-size: 18px 18px;
+      background-image:
+        linear-gradient(to right, rgba(20, 24, 31, 0.042) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(20, 24, 31, 0.042) 1px, transparent 1px);
+      background-size: 28px 28px;
       font-family: {FONT_SANS};
       color: {C_INK};
       -webkit-font-smoothing: antialiased;
@@ -625,7 +631,7 @@ def build_html(svg_markup: str) -> str:
       flex-direction: column;
     }}
     .arch-topbar {{
-      height: 54px;
+      height: 52px;
       flex: none;
       padding: 0 16px;
       display: flex;
@@ -675,26 +681,6 @@ def build_html(svg_markup: str) -> str:
     .arch-btn:hover {{
       background: #D6EEFD;
     }}
-    .arch-badge {{
-      height: 34px;
-      padding: 0 12px;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: {C_WHITE};
-      border: 1.25px solid {C_INK};
-      border-radius: 8px;
-      font-family: {FONT_MONO};
-      font-size: 12px;
-      font-weight: 600;
-      color: {C_INK};
-    }}
-    .arch-badge-dot {{
-      width: 7px;
-      height: 7px;
-      border-radius: 9999px;
-      background: #16A34A;
-    }}
     .arch-viewport {{
       position: relative;
       flex: 1 1 auto;
@@ -723,7 +709,6 @@ def build_html(svg_markup: str) -> str:
       height: {H}px;
     }}
     @media (max-width: 768px) {{
-      .arch-badge {{ display: none; }}
       .arch-topbar {{ padding: 0 10px; }}
     }}
   </style>
@@ -755,10 +740,6 @@ document.head.appendChild(o)}}initApollo();</script>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
           <span>Back to Site</span>
         </a>
-        <div class="arch-badge">
-          <span class="arch-badge-dot"></span>
-          <span>hsnlabs · Agentic Architecture</span>
-        </div>
       </div>
 
       <div class="arch-topbar-right">
@@ -788,7 +769,7 @@ document.head.appendChild(o)}}initApollo();</script>
 
     var W = {W}, H = {H};
     var scale = 0.65, panX = 0, panY = 0;
-    var minScale = 0.35, maxScale = 2.4;
+    var minScale = 0.14, maxScale = 2.4;
     var isDragging = false, moved = false;
     var startX = 0, startY = 0, startPanX = 0, startPanY = 0;
     var touchDist = 0, touchScale = 1, touchMidX = 0, touchMidY = 0;
@@ -797,7 +778,7 @@ document.head.appendChild(o)}}initApollo();</script>
 
     function fitView() {{
       var vw = viewport.clientWidth || window.innerWidth;
-      var vh = viewport.clientHeight || (window.innerHeight - 54);
+      var vh = viewport.clientHeight || (window.innerHeight - 52);
       var fit = Math.min((vw - 24) / W, (vh - 24) / H);
       minScale = Math.max(0.12, +(fit * 0.85).toFixed(3));
       scale = clamp(fit, minScale, 1.15);
@@ -808,10 +789,8 @@ document.head.appendChild(o)}}initApollo();</script>
 
     function initMobileOrDesktop() {{
       var vw = viewport.clientWidth || window.innerWidth;
-      var vh = viewport.clientHeight || (window.innerHeight - 54);
       fitView();
       if (vw < 640) {{
-        // Start focused comfortably on Phase I (width=560) so text is readable immediately on phone, while FIT shows all 3 phases
         scale = clamp((vw - 24) / 560, minScale, maxScale);
         panX = 8 - 32 * scale;
         panY = 12;
@@ -821,14 +800,14 @@ document.head.appendChild(o)}}initApollo();</script>
 
     function clampPan() {{
       var vw = viewport.clientWidth || window.innerWidth;
-      var vh = viewport.clientHeight || (window.innerHeight - 54);
+      var vh = viewport.clientHeight || (window.innerHeight - 52);
       var sw = W * scale, sh = H * scale;
-      if (sw <= vw - 32) {{
+      if (sw <= vw - 24) {{
         panX = (vw - sw) / 2;
       }} else {{
         panX = clamp(panX, vw - 24 - sw, 24);
       }}
-      if (sh <= vh - 28) {{
+      if (sh <= vh - 24) {{
         panY = (vh - sh) / 2;
       }} else {{
         panY = clamp(panY, vh - 24 - sh, 24);
@@ -881,7 +860,9 @@ document.head.appendChild(o)}}initApollo();</script>
     viewport.addEventListener('wheel', function(e) {{
       e.preventDefault();
       var rect = viewport.getBoundingClientRect();
-      var factor = e.deltaY < 0 ? 1.12 : 0.89;
+      var dy = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY;
+      var norm = clamp(dy, -90, 90);
+      var factor = Math.exp(-norm * 0.0024);
       zoomAt(e.clientX - rect.left, e.clientY - rect.top, factor);
     }}, {{ passive: false }});
 

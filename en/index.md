@@ -3,7 +3,7 @@ title: "Agentic AI Adoption & Governance | hsnlabs"
 description: "We structure, govern, and execute your AI agent roadmap. We implement autonomous agents over legacy systems, starting with our Agentic Bootcamp™ backed by $5,000 in cloud credits, AI tokens, and tooling."
 url: "https://hsnlabs.ai/en/"
 locale: "en"
-updatedAt: "2026-12-05T09:52:15Z"
+updatedAt: "2026-12-05T10:03:06Z"
 ---
 
 # Agentic AI Adoption & Governance | hsnlabs
