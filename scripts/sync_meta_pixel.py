@@ -7,7 +7,8 @@ from pathlib import Path
 SITE_DIR = Path("/Users/hugosoares/site_hsn_labs")
 PIXEL_ID = "1168556849093631"
 GOOGLE_ADS_TAG_ID = "AW-18615672138"
-GOOGLE_ADS_LOADER_MARKER = "https://www.googletagmanager.com/gtag/js?id=AW-18615672138"
+GOOGLE_ADS_SUBACCOUNT_TAG_ID = "AW-18616395186"
+GOOGLE_ADS_LOADER_MARKER = "https://www.googletagmanager.com/gtag/js?id=AW-18616395186"
 GOOGLE_CONV_LEAD = "AW-18615672138/qwvOCJb_9MUdEMq60qxF"
 GOOGLE_CONV_SCHEDULE = "AW-18615672138/UKJLCJD_9MUdEMq60qxF"
 LINKEDIN_PARTNER_ID = "10241946"
@@ -17,7 +18,11 @@ WEBHOOK_MARKER = "macbook-air-de-hugo.tail59bc70.ts.net:10000/webhook/lead"
 CONSENT_GATE_MARKER = "window.__hsnLoadMarketingPixels = function"
 CONSENT_V2_MARKER = "Google Consent Mode v2 Regional"
 
-OLD_TEE_RE = re.compile(r"  <!-- CRM Lead Webhook Tee -->\s*<script>.*?</script>\s*</head>", re.S)
+OLD_TEE_RE = re.compile(r"  <!-- CRM Lead Webhook Tee -->\s*<script>[\s\S]*?</script>\n?", re.S)
+OLD_GOOGLE_ADS_RE = re.compile(
+    r"  <!-- Google Tag \(Google Ads [^)]+\) -->\s*<script[^>]*></script>\s*<script>[\s\S]*?</script>\n?",
+    re.S,
+)
 OLD_PIXEL_RE = re.compile(r"  <!-- Meta Pixel Code -->\s*<script>.*?</script>\n?", re.S)
 OLD_UNCOMMENTED_PIXEL_RE = re.compile(
     r"\s*<script>\s*!function\(f,b,e,v,n,t,s\)[\s\S]*?1168556849093631[\s\S]*?</script>\n?",
@@ -104,6 +109,7 @@ NEW_ACCEPT_BODY = """if (typeof gtag === 'function') {
       }
       window['ga-disable-G-GMK24ECXMF'] = false;
       window['ga-disable-AW-18615672138'] = false;
+      window['ga-disable-AW-18616395186'] = false;
       if (typeof window.__hsnLoadMarketingPixels === 'function') window.__hsnLoadMarketingPixels();
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({ 'event': 'hsn_consent_updated', 'consent_status': 'accepted' });"""
@@ -126,13 +132,14 @@ NEW_DECLINE_BODY = """if (typeof gtag === 'function') {
       window.dataLayer.push({ 'event': 'hsn_consent_updated', 'consent_status': 'declined' });"""
 
 # Dynamic first/third-party analytics tags (Google Tag/LinkedIn) are served without static SRI because vendor bundles mutate on publish.
-GOOGLE_ADS_TAG_SNIPPET = """  <!-- Google Tag (Google Ads AW-18615672138) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18615672138"></script>
+GOOGLE_ADS_TAG_SNIPPET = """  <!-- Google Tag (Google Ads AW-18615672138 + AW-18616395186) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18616395186"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
     window.gtag('js', new Date());
     window.gtag('config', 'AW-18615672138');
+    window.gtag('config', 'AW-18616395186');
   </script>
 """
 
@@ -191,6 +198,7 @@ GATED_MARKETING_SNIPPET = """  <!-- Consent-Gated Marketing Pixels (Meta 1168556
     window.__hsnRevokeMarketingPixels = function() {
       window['ga-disable-G-GMK24ECXMF'] = true;
       window['ga-disable-AW-18615672138'] = true;
+      window['ga-disable-AW-18616395186'] = true;
       try { if (typeof window.fbq === 'function') window.fbq('consent', 'revoke'); } catch (_) {}
       window.fbq = function() {};
       window.lintrk = function() {};
@@ -287,7 +295,7 @@ WEBHOOK_TEE_SNIPPET = """  <!-- CRM Lead Webhook Tee -->
       };
     })();
   </script>
-</head>"""
+"""
 
 
 def main() -> None:
@@ -336,7 +344,8 @@ def main() -> None:
             if new_txt != txt:
                 banner_updated += 1
 
-        if GOOGLE_ADS_LOADER_MARKER not in new_txt:
+        if GOOGLE_ADS_LOADER_MARKER not in new_txt or "window.gtag('config', 'AW-18615672138')" not in new_txt:
+            new_txt = OLD_GOOGLE_ADS_RE.sub("", new_txt)
             new_txt = new_txt.replace("</head>", GOOGLE_ADS_TAG_SNIPPET + "</head>", 1)
             gads_added += 1
 
@@ -344,13 +353,13 @@ def main() -> None:
         stripped = OLD_PIXEL_RE.sub("", new_txt)
         stripped = OLD_UNCOMMENTED_PIXEL_RE.sub("", stripped)
         stripped = OLD_LINKEDIN_RE.sub("", stripped)
-        stripped = OLD_GATED_MARKETING_RE.sub("", stripped)
-        if stripped != new_txt or CONSENT_GATE_MARKER not in stripped:
+        if stripped != new_txt or CONSENT_GATE_MARKER not in stripped or "ga-disable-AW-18616395186" not in stripped:
+            stripped = OLD_GATED_MARKETING_RE.sub("", stripped)
             new_txt = stripped.replace("</head>", GATED_MARKETING_SNIPPET + "</head>", 1)
             marketing_updated += 1
 
         if WEBHOOK_MARKER not in new_txt:
-            new_txt = new_txt.replace("</head>", WEBHOOK_TEE_SNIPPET, 1)
+            new_txt = new_txt.replace("</head>", WEBHOOK_TEE_SNIPPET + "</head>", 1)
             hook_added += 1
         elif (GOOGLE_CONV_LEAD not in new_txt or str(LINKEDIN_CONV_LEAD_ID) not in new_txt) and OLD_TEE_RE.search(new_txt):
             new_txt = OLD_TEE_RE.sub(lambda _m: WEBHOOK_TEE_SNIPPET, new_txt, count=1)
