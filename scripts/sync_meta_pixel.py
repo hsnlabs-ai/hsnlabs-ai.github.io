@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Inject Meta Pixel 1168556849093631 cleanly across all HTML routes in ~/site_hsn_labs."""
+"""Inject Meta Pixel, Google Tag AW-18615672138, Consent Mode v2 (EEA strict / BR opt-out), LinkedIn Insight Tag & CRM Lead Webhook Tee across all HTML routes in ~/site_hsn_labs."""
 
 import re
 from pathlib import Path
@@ -10,11 +10,103 @@ GOOGLE_ADS_TAG_ID = "AW-18615672138"
 LINKEDIN_PARTNER_ID = "10241946"
 WEBHOOK_MARKER = "macbook-air-de-hugo.tail59bc70.ts.net:10000/webhook/lead"
 ATTR_MARKER = "__hsnAttr"
+CONSENT_V2_MARKER = "Google Consent Mode v2 Regional"
 OLD_TEE_RE = re.compile(r"  <!-- CRM Lead Webhook Tee -->\s*<script>.*?</script>\s*</head>", re.S)
 
-# Dynamic first/third-party analytics tags (GTM/LinkedIn) are served without static SRI because vendor bundles mutate on publish.
+CONSENT_V2_SNIPPET = """  <!-- Google Consent Mode v2 Regional (EEA strict, Rest-of-World opt-out) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
+    (function() {
+      var saved = null;
+      try { saved = localStorage.getItem('hsn_cookie_consent'); } catch (_) {}
+      var eeaState = saved === 'accepted' ? 'granted' : 'denied';
+      var defaultState = saved === 'declined' ? 'denied' : 'granted';
+      window.gtag('consent', 'default', {
+        'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],
+        'analytics_storage': eeaState,
+        'ad_storage': eeaState,
+        'ad_user_data': eeaState,
+        'ad_personalization': eeaState,
+        'wait_for_update': 500
+      });
+      window.gtag('consent', 'default', {
+        'analytics_storage': defaultState,
+        'ad_storage': defaultState,
+        'ad_user_data': defaultState,
+        'ad_personalization': defaultState,
+        'wait_for_update': 500
+      });
+    })();
+  </script>
+"""
+
+OLD_CONSENT_DEFAULT_RE = re.compile(
+    r"(?:var savedConsent = localStorage\.getItem\('hsn_cookie_consent'\);\s*"
+    r"var consentStatus = savedConsent === 'accepted' \? 'granted' : 'denied';\s*)?"
+    r"gtag\('consent', 'default', \{.*?'wait_for_update': 500\s*\}\);",
+    re.S,
+)
+
+NEW_CONSENT_DEFAULT_BODY = """(function() {
+      var saved = null;
+      try { saved = localStorage.getItem('hsn_cookie_consent'); } catch (_) {}
+      var eeaState = saved === 'accepted' ? 'granted' : 'denied';
+      var defaultState = saved === 'declined' ? 'denied' : 'granted';
+      gtag('consent', 'default', {
+        'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],
+        'analytics_storage': eeaState,
+        'ad_storage': eeaState,
+        'ad_user_data': eeaState,
+        'ad_personalization': eeaState,
+        'wait_for_update': 500
+      });
+      gtag('consent', 'default', {
+        'analytics_storage': defaultState,
+        'ad_storage': defaultState,
+        'ad_user_data': defaultState,
+        'ad_personalization': defaultState,
+        'wait_for_update': 500
+      });
+    })();"""
+
+OLD_ACCEPT_RE = re.compile(
+    r"if \(typeof gtag === 'function'\) \{\s*"
+    r"gtag\('consent', 'update', \{\s*'analytics_storage': 'granted'\s*\}\);\s*\}",
+    re.S,
+)
+
+NEW_ACCEPT_BODY = """if (typeof gtag === 'function') {
+        gtag('consent', 'update', {
+          'analytics_storage': 'granted',
+          'ad_storage': 'granted',
+          'ad_user_data': 'granted',
+          'ad_personalization': 'granted'
+        });
+      }
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ 'event': 'hsn_consent_updated', 'consent_status': 'accepted' });"""
+
+OLD_DECLINE_RE = re.compile(
+    r"if \(typeof gtag === 'function'\) \{\s*"
+    r"gtag\('consent', 'update', \{\s*'analytics_storage': 'denied'\s*\}\);\s*\}",
+    re.S,
+)
+
+NEW_DECLINE_BODY = """if (typeof gtag === 'function') {
+        gtag('consent', 'update', {
+          'analytics_storage': 'denied',
+          'ad_storage': 'denied',
+          'ad_user_data': 'denied',
+          'ad_personalization': 'denied'
+        });
+      }
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ 'event': 'hsn_consent_updated', 'consent_status': 'declined' });"""
+
+# Dynamic first/third-party analytics tags (Google Tag/LinkedIn) are served without static SRI because vendor bundles mutate on publish.
 GOOGLE_ADS_TAG_SNIPPET = """  <!-- Google Tag (Google Ads AW-18615672138) -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=AW-18615672138"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18615672138"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
@@ -101,9 +193,14 @@ WEBHOOK_TEE_SNIPPET = """  <!-- CRM Lead Webhook Tee -->
 def main() -> None:
     pixel_added = 0
     gads_added = 0
+    gads_url_fixed = 0
+    consent_fixed = 0
+    consent_injected = 0
+    banner_updated = 0
     linkedin_added = 0
     hook_added = 0
     hook_updated = 0
+
     for html_path in sorted(SITE_DIR.rglob("*.html")):
         rel = str(html_path.relative_to(SITE_DIR))
         if rel.startswith(("components/", "scripts/", ".git/")):
@@ -112,6 +209,33 @@ def main() -> None:
         if "</head>" not in txt:
             continue
         new_txt = txt
+
+        if "https://www.googletagmanager.com/gtm.js?id=AW-18615672138" in new_txt:
+            new_txt = new_txt.replace(
+                "https://www.googletagmanager.com/gtm.js?id=AW-18615672138",
+                "https://www.googletagmanager.com/gtag/js?id=AW-18615672138",
+            )
+            gads_url_fixed += 1
+
+        if "gtag('consent', 'default'" in new_txt and "'region':" not in new_txt:
+            replaced, n = OLD_CONSENT_DEFAULT_RE.subn(lambda _m: NEW_CONSENT_DEFAULT_BODY, new_txt, count=1)
+            if n:
+                new_txt = replaced
+                consent_fixed += 1
+        elif "gtag('consent', 'default'" not in new_txt and CONSENT_V2_MARKER not in new_txt:
+            if "<head>" in new_txt:
+                new_txt = new_txt.replace("<head>", "<head>\n" + CONSENT_V2_SNIPPET.rstrip("\n"), 1)
+                consent_injected += 1
+            elif "<head " in new_txt:
+                new_txt = re.sub(r"(<head[^>]*>)", r"\1\n" + CONSENT_V2_SNIPPET.rstrip("\n"), new_txt, count=1)
+                consent_injected += 1
+
+        acc_replaced, n_acc = OLD_ACCEPT_RE.subn(lambda _m: NEW_ACCEPT_BODY, new_txt)
+        dec_replaced, n_dec = OLD_DECLINE_RE.subn(lambda _m: NEW_DECLINE_BODY, acc_replaced)
+        if n_acc or n_dec:
+            new_txt = dec_replaced
+            banner_updated += 1
+
         if PIXEL_ID not in new_txt:
             new_txt = new_txt.replace("</head>", PIXEL_SNIPPET + "</head>", 1)
             pixel_added += 1
@@ -129,7 +253,12 @@ def main() -> None:
             hook_updated += 1
         if new_txt != txt:
             html_path.write_text(new_txt, encoding="utf-8")
-    print(f"Done: pixel_added={pixel_added}, gads_added={gads_added}, linkedin_added={linkedin_added}, webhook_tee_added={hook_added}, webhook_tee_updated={hook_updated}")
+
+    print(
+        f"Done: pixel_added={pixel_added}, gads_added={gads_added}, gads_url_fixed={gads_url_fixed}, "
+        f"consent_fixed={consent_fixed}, consent_injected={consent_injected}, banner_updated={banner_updated}, "
+        f"linkedin_added={linkedin_added}, webhook_tee_added={hook_added}, webhook_tee_updated={hook_updated}"
+    )
 
 
 if __name__ == "__main__":

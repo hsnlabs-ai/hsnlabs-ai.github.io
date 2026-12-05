@@ -1,6 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Google Consent Mode v2 Regional (EEA strict, Rest-of-World opt-out) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
+    (function() {
+      var saved = null;
+      try { saved = localStorage.getItem('hsn_cookie_consent'); } catch (_) {}
+      var eeaState = saved === 'accepted' ? 'granted' : 'denied';
+      var defaultState = saved === 'declined' ? 'denied' : 'granted';
+      window.gtag('consent', 'default', {
+        'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],
+        'analytics_storage': eeaState,
+        'ad_storage': eeaState,
+        'ad_user_data': eeaState,
+        'ad_personalization': eeaState,
+        'wait_for_update': 500
+      });
+      window.gtag('consent', 'default', {
+        'analytics_storage': defaultState,
+        'ad_storage': defaultState,
+        'ad_user_data': defaultState,
+        'ad_personalization': defaultState,
+        'wait_for_update': 500
+      });
+    })();
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>The Agentic Canvas™ &middot; hsnlabs</title>
@@ -1182,7 +1208,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
     })();
   </script>
   <!-- Google Tag (Google Ads AW-18615672138) -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=AW-18615672138"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18615672138"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
