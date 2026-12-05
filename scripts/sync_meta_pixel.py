@@ -11,7 +11,7 @@ GOOGLE_ADS_LOADER_MARKER = "https://www.googletagmanager.com/gtag/js?id=AW-18615
 GOOGLE_CONV_LEAD = "AW-18615672138/qwvOCJb_9MUdEMq60qxF"
 GOOGLE_CONV_SCHEDULE = "AW-18615672138/UKJLCJD_9MUdEMq60qxF"
 LINKEDIN_PARTNER_ID = "10241946"
-LINKEDIN_CONV_LEAD_ID = 32751418
+LINKEDIN_CONV_LEAD_ID = 32751434
 LINKEDIN_CONV_SCHEDULE_ID = 32751442
 WEBHOOK_MARKER = "macbook-air-de-hugo.tail59bc70.ts.net:10000/webhook/lead"
 CONSENT_GATE_MARKER = "window.__hsnLoadMarketingPixels = function"
@@ -278,7 +278,7 @@ WEBHOOK_TEE_SNIPPET = """  <!-- CRM Lead Webhook Tee -->
                 window.fbq('track', 'Lead', { content_name: ftype || 'assessment' }, { eventID: eventId });
               }
               if (typeof window.lintrk === 'function') {
-                window.lintrk('track', { conversion_id: 32751418 });
+                window.lintrk('track', { conversion_id: 32751434 });
               }
             }
           }
@@ -352,7 +352,7 @@ def main() -> None:
         if WEBHOOK_MARKER not in new_txt:
             new_txt = new_txt.replace("</head>", WEBHOOK_TEE_SNIPPET, 1)
             hook_added += 1
-        elif GOOGLE_CONV_LEAD not in new_txt and OLD_TEE_RE.search(new_txt):
+        elif (GOOGLE_CONV_LEAD not in new_txt or str(LINKEDIN_CONV_LEAD_ID) not in new_txt) and OLD_TEE_RE.search(new_txt):
             new_txt = OLD_TEE_RE.sub(lambda _m: WEBHOOK_TEE_SNIPPET, new_txt, count=1)
             hook_updated += 1
 
