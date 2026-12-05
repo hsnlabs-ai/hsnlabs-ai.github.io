@@ -23,7 +23,8 @@ Core brand identity and surface-specific design rules for `hsnlabs`. Unifies the
   * The cyan square symbol itself ALWAYS maintains sharp 90-degree corners (`border-radius: 0`) on every surface.
 * **Web, Blog & SaaS Paper Wireframe Geometry:**
   * Outer cards, banners, callouts, and viewports use `border-radius: 10px` with `1.25px solid #14181F` structural borders and zero `box-shadow`.
-  * Buttons, form inputs, footer controls, and post-it badges use `border-radius: 8px` with `1.25px solid #14181F` outlines; compact badges and media thumbnails use `6px`.
+  * Buttons, form inputs, footer controls, and post-it badges use `border-radius: 8px` with `1.25px solid #14181F` outlines; compact live HTML badges and media thumbnails use `6px`.
+  * In static images, blog covers, diagrams, and editorial graphics, never wrap categories, legends, section indices, or summary points in closed bordered boxes, capsules, or fake CTA button frames regardless of border radius.
   * Institutional storytelling connectors on `hsnlabs.ai` retain the `Example 01` blue dashed arrow system (`#0284c7`, `stroke-dasharray="5 4"`).
 * **Angle and Orientation:**
   * Never rotate, mirror, or slant the origami carp outside its original ascending trajectory.
@@ -70,9 +71,9 @@ All canonical files reside in `assets/brand/`:
 ## 6. Prohibited Practices (Universal Anti-AI Slop Rules)
 
 * Do not apply generic AI visual tropes such as neon gradients, blurred atmospheric glow orbs, diffuse drop shadows, `backdrop-filter: blur`, thick colored left borders, or purple ribbons.
-* **Zero Uppercase Micro-Kickers:** Never place small uppercase monospace eyebrows above headlines, stats, ads, or diagram sections.
-* **Zero Decorative Pills:** Never scatter `9999px` pill badges or decorative tag clouds across web, SaaS, diagrams, or creatives.
-* **Zero Website Cloning Outside Web:** Never copy header/footer bars or HTML form wrappers into social media images, paid ads, standalone architecture diagrams, or editorial infographics.
+* **Zero Uppercase Micro-Kickers:** Never place small uppercase monospace eyebrows, column kickers, or category tags above headlines, stats, columns, ads, or diagram sections.
+* **Zero Encapsulated Labels or Pill Traps (Geometry-Agnostic Rule):** Never enclose descriptive text, categories, legends, indices, status labels, or summaries inside bordered boxes, rounded pills, chips, or tinted capsule badges across web surfaces, SaaS headings, blog covers, diagrams, or creatives — regardless of border radius (`0px`, `6px`, `8px`, or `9999px`) or CSS class name. Closed `1.25px solid #14181F` outlines are strictly reserved for clickable HTML controls or functional system/state nodes in technical diagrams.
+* **Zero Website Cloning or Fake UI Controls Outside Web:** Never copy header/footer bars, boxed category badges, numbered footer chip rows, fake clickable CTA buttons, or HTML form wrappers into social media images, paid ads, blog covers, standalone architecture diagrams, or editorial infographics.
 * Do not alter the lowercase casing of the wordmark `hsnlabs`.
 * Never use `Forward Deployed Engineering` or `FDE` as a public company category or executive bio descriptor.
 
@@ -82,13 +83,16 @@ All canonical files reside in `assets/brand/`:
 
 1. **Institutional Web & Blog (`hsnlabs.ai` & `/blog/`):**
    * Governed by `DESIGN.md` and `PRODUCT_DESIGN.md` (**Paper Wireframe UI**): `#F3F4F1` / `#F8F9F6` matte canvas, `#FFFFFF` flat sheets, `1.25px` / `1.5px` `#14181F` ink strokes, zero shadows, zero blur, zero orbs, `Plus Jakarta Sans` + `Inter` + `JetBrains Mono`, `8px` controls / `10px` panels (`0px` on square brand mark), `#52B4FD` + `#07090E` primary CTA, `#D6EEFD` active wash, and `Example 01` dashed arrows.
-2. **Organic Social Images (LinkedIn / Instagram Feed `1:1`):**
+2. **Blog Covers & Editorial Diagrams (`16:9` Paper Wireframe Media):**
+   * **Covers (`1200x675` WebP):** `#F3F4F1` dotted grid canvas, sharp `0px` `#52B4FD` square + `hsnlabs` on top-left, plain unboxed text category label or blank space on top-right, `Plus Jakarta Sans` bold headline + `Inter` subtitle on the left, clean architectural schematic inside `#FFFFFF` `10px` card on the right, and an open typographic summary strip separated by thin `1px solid #CBD5E1` hairlines (or clean `hsnlabs.ai/blog` bar) at the bottom. Zero category boxes and zero footer chips.
+   * **Comparison & Architecture Diagrams (`16:9` PNG/SVG):** Clean `#F3F4F1` dotted or `#FFFFFF` canvas with unboxed flat swatch legends, open typographic column indices (`01`, `02`, `03` in `JetBrains Mono` + sentence-case label, never colored capsule badges or uppercase kickers), balanced structural cards without fake clickable CTA buttons at column bottoms, and discreet `hsnlabs` lockup in the footer.
+3. **Organic Social Images (LinkedIn / Instagram Feed `1:1`):**
    * Full-bleed studio sculptural photography or clean editorial visual focus with generous negative space, crisp `Plus Jakarta Sans` bold headline plus one-line `Inter` subcopy, and discreet `hsnlabs` symbol + wordmark lockup in a corner. Zero uppercase kickers, zero HTML cards, zero drawn CTA buttons.
-3. **Paid B2B Ads (Meta / LinkedIn Ads `4:5` / `1:1`):**
+4. **Paid B2B Ads (Meta / LinkedIn Ads `4:5` / `1:1`):**
    * Full-bleed authentic documentary photography with dark/clean negative space, one monumental numerical or thesis hook in `Plus Jakarta Sans` (`#52B4FD` + `#FFFFFF`), one concise action line in `Inter`, and discreet `hsnlabs` lockup. Zero drawn HTML buttons, zero bottom filler credibility strips, zero white card overlays.
-4. **Technical Architecture Diagrams (`16:9` Pure Vector Topology):**
-   * Clean `#FFFFFF` canvas with zero webpage header/footer bars, zero HTML Bento card grids, zero numbered dashed zones, and zero pills. Use real topological system shapes with 1–2 word `Inter` labels directly on shapes.
-5. **Conceptual Editorial Infographics (`16:9` Illustrated Spreads):**
-   * Fine black ink and `#52B4FD` watercolor illustration across warm cream archival notebook paper (`#FAF8F4`), contrasting failure vs. governed execution visually.
-6. **SaaS & Product UI (`Leveson`, `Agents Swarm`, `Price Buddy`, Consoles & Internal Apps):**
-   * Governed by `PRODUCT_DESIGN.md` (**Paper Wireframe UI**): matte `#F3F4F1` canvas, `#FFFFFF` surfaces, `1.25px solid #14181F` borders, zero shadows/blur/gradients, `#D6EEFD` active selection, `#52B4FD` with `#07090E` ink primary action, E-Ink semantic washes (`#DCFCE7`, `#FEF3C7`, `#FEE2E2`) framed by `1px solid #14181F`, and `0px` square `hsnlabs` brand mark in the sidebar.
+5. **Technical Architecture Diagrams (`16:9` Pure Vector Topology):**
+   * Clean `#FFFFFF` canvas with zero webpage header/footer bars, zero HTML Bento card grids, zero numbered dashed zones, zero boxed legends, and zero encapsulated label chips. Use real topological system shapes with 1–2 word `Inter` labels directly on shapes.
+6. **Conceptual Editorial Infographics (`16:9` Illustrated Spreads):**
+   * Fine black ink and `#52B4FD` watercolor illustration across warm cream archival notebook paper (`#FAF8F4`), contrasting failure vs. governed execution visually without web UI chrome.
+7. **SaaS & Product UI (`Leveson`, `Agents Swarm`, `Price Buddy`, Consoles & Internal Apps):**
+   * Governed by `PRODUCT_DESIGN.md` (**Paper Wireframe UI**): matte `#F3F4F1` canvas, `#FFFFFF` surfaces, `1.25px solid #14181F` borders, zero shadows/blur/gradients, `#D6EEFD` active selection, `#52B4FD` with `#07090E` ink primary action, E-Ink semantic washes (`#DCFCE7`, `#FEF3C7`, `#FEE2E2`) framed by `1px solid #14181F` strictly inside interactive live UIs (never exported into static diagrams), and `0px` square `hsnlabs` brand mark in the sidebar.

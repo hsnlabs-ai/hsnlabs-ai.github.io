@@ -163,7 +163,7 @@ Typography pairs **Plus Jakarta Sans** (`700`) for display headlines and card ti
 
 ## Prohibited Practices
 
-- Zero uppercase micro-kickers above headlines or cards, zero decorative pill clouds (`9999px`), zero parentheses in Portuguese prose, and zero em-dashes (`—`) across all pages.
+- Zero uppercase micro-kickers above headlines, cards, or diagram columns, zero encapsulated label chips or pill clouds regardless of corner radius (`0px`, `6px`, `8px`, or `9999px`), zero fake CTA buttons inside images, zero parentheses in Portuguese prose, and zero em-dashes (`—`) across all pages.
 - Never apply `border-radius: 0` or inline `box-shadow:` to buttons, filter tabs, header badges, icon buttons, product cards, or screenshot/GIF/video browser frames.
 
 ## Component Shape Contract & Regression Audit
@@ -173,9 +173,11 @@ Every new page, filter tab, product card, media frame, or blog component must fo
 | Element Type | Radius | Border & Surface | Canonical Selectors |
 |---|---|---|---|
 | Square brand mark ONLY | `0px` | `1.5px solid #14181F`, `#52B4FD` | `.brand-symbol-box`, `.guarantee-sq` |
-| Compact header/stack badges, avatars & tags | `6px` | `1.25px solid #14181F` or `1px solid #CBD5E1` | `.blog-badge-text`, `.stack-item`, `.gh-repo-badge`, `.eva-wordmark-badge`, `.founder-avatar-box`, `.blog-sidebar-tag`, `.footer-rss-chip`, `.footer-llms-chip` |
-| Buttons, filters, icon actions, inputs, post-its, media frames inside cards & blockquotes | `8px` | `1.25px solid #14181F`; primary `#52B4FD`/`#07090E`, hover `#D6EEFD` | `.btn`, `.project-filter-btn`, `.pill-btn`, `.blog-action-icon`, `.article-nav-return-btn`, `.search-query`, `.form-input`, `.post-it-badge`, `.product-catalog-card a img`, `.product-hero-frame img`, `.product-frame-card img`, `.product-hero-frame video`, `.product-frame-card video`, `.advisory-cred-badge`, `.license-badge`, `.version-badge`, `blockquote` |
+| Live interactive HTML nav badges, avatars & functional links ONLY | `6px` | `1.25px solid #14181F` or `1px solid #CBD5E1` | `.blog-badge-text`, `.stack-item`, `.gh-repo-badge`, `.eva-wordmark-badge`, `.founder-avatar-box`, `.blog-sidebar-tag`, `.footer-rss-chip`, `.footer-llms-chip` |
+| Buttons, filters, icon actions, inputs, post-its, media frames inside cards & blockquotes | `8px` | `1.25px solid #14181F`; primary `#52B4FD`/`#07090E`, hover `#D6EEFD` | `.btn`, `.project-filter-btn`, `.blog-action-icon`, `.article-nav-return-btn`, `.search-query`, `.form-input`, `.post-it-badge`, `.product-catalog-card a img`, `.product-hero-frame img`, `.product-frame-card img`, `.product-hero-frame video`, `.product-frame-card video`, `.advisory-cred-badge`, `.license-badge`, `.version-badge`, `blockquote` |
 | Outer cards, catalog containers, hero showcase frames, callouts, banners & viewports | `10px` | `1.25px solid #14181F`, `#FFFFFF` fill, zero `box-shadow` | `.card`, `.origami-note`, `.editorial-card`, `.hero-founder-callout`, `.scoping-card`, `.reality-banner`, `.newsletter-strip`, `.product-catalog-card`, `.product-hero-frame`, `.product-frame-card`, `.field-figure`, `.canvas-bootcamp-bridge`, `.criteria-card`, `.timeline-card`, `.blueprint-viewport`, `.blog-row`, `.container.post`, `.blog-sidebar-widget`, `.author-photo`, `.cookie-banner` |
+
+**Static Media Rule (Covers, Diagrams & Infographics):** Never import `6px` web tags, bordered category labels, enclosed legend chips, colored column kicker capsules, footer chip rows, or fake clickable buttons into static images (`cover.webp`, `docs/assets/diagrams/*.png`, `assets/diagrams/*.svg`). Use plain unboxed text on the paper floor, open numeric indices (`01`, `02`, `03`), flat `10px` color swatches without outer boxes, and thin `1px solid #CBD5E1` structural dividers.
 
 Before committing any site or blog redesign:
 1. Run `python3 scripts/sync_footer.py` whenever modifying shared footer components or adding new subpages so all routes share identical Paper Wireframe footer CSS and markup.

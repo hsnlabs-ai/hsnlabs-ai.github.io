@@ -162,15 +162,15 @@ components:
 
 ## Shape Scale Contract
 
-Every product screen must enforce the exact unified corner hierarchy shared with `DESIGN.md`:
+Every live interactive product screen must enforce the exact unified corner hierarchy shared with `DESIGN.md`:
 
 - **`0px` exclusive:** Square `hsnlabs` brand anchor mark ONLY (`1px` or `1.5px solid #14181F`, `#52B4FD` fill).
-- **`6px` tags:** Status badges, semantic chips, version indicators, compact avatars, and micro-labels.
+- **`6px` live UI status indicators:** Strictly for live interactive runtime status rows, version indicators, and compact avatars inside running product interfaces (`status-ok`, `status-warn`, `status-critical`). Never export `6px` boxed labels into static diagrams, comparison charts, legends, or editorial covers.
 - **`8px` controls:** Buttons, inputs, selects, filters, sidebar nav items, dropdown menus, and icon buttons (`1.25px solid #14181F`).
 - **`10px` panels:** Outer cards, modal dialogs, drawers, tables, banners, and `18px` `#CBD5E1` dotted drafting canvases (`1.25px solid #14181F`).
-- **`9999px` circular precision:** Strictly `- / +` stepper controls, toggle knobs, and `8px` status dots.
+- **`9999px` circular precision:** Strictly `- / +` stepper controls, toggle knobs, and `8px` status dots inside interactive app widgets — never text badges or pill labels.
 
 ## Do's and Don'ts
 
 - **Do:** Keep all numbers in `tabular-nums`, divide summary strips with vertical `1px solid #14181F` hairlines, and preserve each product's domain language (`Leveson`, `Price Buddy`, `Roadmap` in `pt-BR`; `Agents Swarm`, `hsnlabs CRM` in canonical `en`).
-- **Don't:** Import `Cormorant Garamond` serif headings, crumpled paper textures, uppercase monospace micro-kickers, drop shadows, `backdrop-filter: blur`, `12px`/`16px`/`20px` oversized panel corners, or `0px` corners on SaaS buttons and cards.
+- **Don't:** Import `Cormorant Garamond` serif headings, crumpled paper textures, uppercase monospace micro-kickers, drop shadows, `backdrop-filter: blur`, `12px`/`16px`/`20px` oversized panel corners, `0px` corners on SaaS buttons and cards, or encapsulated pill labels, boxed chart legends, and fake clickable buttons inside static diagrams and covers.
