@@ -20,6 +20,12 @@ LINKEDIN_PROMO_CONV_SCHEDULE_ID = 33407929
 WEBHOOK_MARKER = "macbook-air-de-hugo.tail59bc70.ts.net:10000/webhook/lead"
 CONSENT_GATE_MARKER = "window.__hsnLoadMarketingPixels = function"
 CONSENT_V2_MARKER = "Google Consent Mode v2 Regional"
+OLD_GTM_ID = "GTM-KPL6PVKC"
+OFFICIAL_GTM_ID = "GTM-KQW7W798"
+DUP_FBQ_LEAD_RE = re.compile(
+    r"^[ \t]*if \(typeof fbq === 'function'\) fbq\('track', 'Lead', \{ content_name: '[^']+' \}\);\n",
+    re.MULTILINE,
+)
 
 OLD_TEE_RE = re.compile(r"  <!-- CRM Lead Webhook Tee -->\s*<script>[\s\S]*?</script>\n?", re.S)
 OLD_GOOGLE_ADS_RE = re.compile(
@@ -324,6 +330,11 @@ def main() -> None:
         if "</head>" not in txt:
             continue
         new_txt = txt
+
+        if OLD_GTM_ID in new_txt:
+            new_txt = new_txt.replace(OLD_GTM_ID, OFFICIAL_GTM_ID)
+
+        new_txt = DUP_FBQ_LEAD_RE.sub("", new_txt)
 
         if "https://www.googletagmanager.com/gtm.js?id=AW-18615672138" in new_txt:
             new_txt = new_txt.replace(

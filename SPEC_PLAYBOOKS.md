@@ -23,7 +23,7 @@ Conteudo central da pagina:
   * Geometria: bordas retas com 90 graus, `border-radius: 0`.
   * Textura: papel amassado `/assets/textures/paper_crumpled_clean.jpg` via `mix-blend-mode: multiply`.
 * Telemetria Oficial:
-  * GTM: GTM-KPL6PVKC
+  * GTM: GTM-KQW7W798
   * GA4: G-GMK24ECXMF
 
 ---
