@@ -1078,19 +1078,6 @@
     /* === END PAPER WIREFRAME UI BOARD LAYER === */
 
   </style>
-  <!-- Meta Pixel Code -->
-  <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1168556849093631');
-    fbq('track', 'PageView');
-  </script>
   <!-- CRM Lead Webhook Tee -->
   <script>
     (function() {
@@ -1105,6 +1092,21 @@
         });
         if (changed) sessionStorage.setItem('__hsnAttr', JSON.stringify(saved));
       } catch (_) {}
+      window.__hsnTrackSchedule = function(meta) {
+        if (typeof window.__hsnMarketingAllowed === 'function' && !window.__hsnMarketingAllowed()) return;
+        var sid = 'hsn_sch_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8);
+        try {
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', 'conversion', { 'send_to': 'AW-18615672138/UKJLCJD_9MUdEMq60qxF', 'value': 1.0, 'currency': 'BRL', 'transaction_id': sid });
+          }
+          if (typeof window.fbq === 'function') {
+            window.fbq('track', 'Schedule', meta || {}, { eventID: sid });
+          }
+          if (typeof window.lintrk === 'function') {
+            window.lintrk('track', { conversion_id: 32751442 });
+          }
+        } catch (_) {}
+      };
       if (window.__hsnWebhookTee || typeof window.fetch !== 'function') return;
       window.__hsnWebhookTee = true;
       var origFetch = window.fetch.bind(window);
@@ -1117,6 +1119,11 @@
             Object.keys(attr).forEach(function(k) {
               if (!payload[k]) payload[k] = attr[k];
             });
+            var eventId = payload.event_id || ('hsn_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8));
+            payload.event_id = eventId;
+            var consentVal = null;
+            try { consentVal = localStorage.getItem('hsn_cookie_consent'); } catch (_) {}
+            payload.cookie_consent = consentVal || (typeof window.__hsnIsEeaVisitor === 'function' && window.__hsnIsEeaVisitor() ? 'eea_pending' : 'implicit_br');
             origFetch('https://macbook-air-de-hugo.tail59bc70.ts.net:10000/webhook/lead', {
               method: 'POST',
               mode: 'cors',
@@ -1124,35 +1131,27 @@
               headers: { 'Content-Type': 'application/json' },
               body: JSON.stringify(payload)
             }).catch(function() {});
+            var ftype = String(payload.type || '').toLowerCase();
+            var allowed = typeof window.__hsnMarketingAllowed !== 'function' || window.__hsnMarketingAllowed();
+            if (allowed && ftype !== 'newsletter') {
+              if (typeof window.gtag === 'function') {
+                if (payload.email) {
+                  window.gtag('set', 'user_data', { 'email': String(payload.email).trim().toLowerCase() });
+                }
+                window.gtag('event', 'conversion', { 'send_to': 'AW-18615672138/qwvOCJb_9MUdEMq60qxF', 'value': 1.0, 'currency': 'BRL', 'transaction_id': eventId });
+              }
+              if (typeof window.fbq === 'function') {
+                window.fbq('track', 'Lead', { content_name: ftype || 'assessment' }, { eventID: eventId });
+              }
+              if (typeof window.lintrk === 'function') {
+                window.lintrk('track', { conversion_id: 32751418 });
+              }
+            }
           }
         } catch (_) {}
         return origFetch(input, init);
       };
     })();
-  </script>
-  <!-- Google Tag (Google Ads AW-18615672138) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18615672138"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
-    window.gtag('js', new Date());
-    window.gtag('config', 'AW-18615672138');
-  </script>
-  <!-- LinkedIn Insight Tag (10241946) -->
-  <script type="text/javascript">
-    _linkedin_partner_id = "10241946";
-    window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
-    window._linkedin_data_partner_ids.push(_linkedin_partner_id);
-  </script>
-  <script type="text/javascript">
-    (function(l) {
-      if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b]);};window.lintrk.q=[];}
-      var s = document.getElementsByTagName("script")[0];
-      var b = document.createElement("script");
-      b.type = "text/javascript";b.async = true;
-      b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
-      s.parentNode.insertBefore(b, s);
-    })(window.lintrk);
   </script>
 </head>
 <body>

@@ -7,11 +7,25 @@ from pathlib import Path
 SITE_DIR = Path("/Users/hugosoares/site_hsn_labs")
 PIXEL_ID = "1168556849093631"
 GOOGLE_ADS_TAG_ID = "AW-18615672138"
+GOOGLE_CONV_LEAD = "AW-18615672138/qwvOCJb_9MUdEMq60qxF"
+GOOGLE_CONV_SCHEDULE = "AW-18615672138/UKJLCJD_9MUdEMq60qxF"
 LINKEDIN_PARTNER_ID = "10241946"
+LINKEDIN_CONV_LEAD_ID = 32751418
+LINKEDIN_CONV_SCHEDULE_ID = 32751442
 WEBHOOK_MARKER = "macbook-air-de-hugo.tail59bc70.ts.net:10000/webhook/lead"
-ATTR_MARKER = "__hsnAttr"
+CONSENT_GATE_MARKER = "__hsnLoadMarketingPixels"
 CONSENT_V2_MARKER = "Google Consent Mode v2 Regional"
+
 OLD_TEE_RE = re.compile(r"  <!-- CRM Lead Webhook Tee -->\s*<script>.*?</script>\s*</head>", re.S)
+OLD_PIXEL_RE = re.compile(r"  <!-- Meta Pixel Code -->\s*<script>.*?</script>\n?", re.S)
+OLD_LINKEDIN_RE = re.compile(
+    r"  <!-- LinkedIn Insight Tag \(10241946\) -->\s*<script[^>]*>.*?</script>\s*<script[^>]*>.*?</script>\n?",
+    re.S,
+)
+OLD_GATED_MARKETING_RE = re.compile(
+    r"  <!-- Consent-Gated Marketing Pixels \(Meta 1168556849093631 \+ LinkedIn 10241946\) -->\s*<script>.*?</script>\n?",
+    re.S,
+)
 
 CONSENT_V2_SNIPPET = """  <!-- Google Consent Mode v2 Regional (EEA strict, Rest-of-World opt-out) -->
   <script>
@@ -72,7 +86,9 @@ NEW_CONSENT_DEFAULT_BODY = """(function() {
 
 OLD_ACCEPT_RE = re.compile(
     r"if \(typeof gtag === 'function'\) \{\s*"
-    r"gtag\('consent', 'update', \{\s*'analytics_storage': 'granted'\s*\}\);\s*\}",
+    r"gtag\('consent', 'update', \{[^}]*'analytics_storage': 'granted'[^}]*\}\);\s*\}"
+    r"(?:\s*window\.dataLayer = window\.dataLayer \|\| \[\];\s*"
+    r"window\.dataLayer\.push\(\{ 'event': 'hsn_consent_updated', 'consent_status': 'accepted' \}\);)?",
     re.S,
 )
 
@@ -84,12 +100,17 @@ NEW_ACCEPT_BODY = """if (typeof gtag === 'function') {
           'ad_personalization': 'granted'
         });
       }
+      window['ga-disable-G-GMK24ECXMF'] = false;
+      window['ga-disable-AW-18615672138'] = false;
+      if (typeof window.__hsnLoadMarketingPixels === 'function') window.__hsnLoadMarketingPixels();
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({ 'event': 'hsn_consent_updated', 'consent_status': 'accepted' });"""
 
 OLD_DECLINE_RE = re.compile(
     r"if \(typeof gtag === 'function'\) \{\s*"
-    r"gtag\('consent', 'update', \{\s*'analytics_storage': 'denied'\s*\}\);\s*\}",
+    r"gtag\('consent', 'update', \{[^}]*'analytics_storage': 'denied'[^}]*\}\);\s*\}"
+    r"(?:\s*window\.dataLayer = window\.dataLayer \|\| \[\];\s*"
+    r"window\.dataLayer\.push\(\{ 'event': 'hsn_consent_updated', 'consent_status': 'declined' \}\);)?",
     re.S,
 )
 
@@ -101,6 +122,7 @@ NEW_DECLINE_BODY = """if (typeof gtag === 'function') {
           'ad_personalization': 'denied'
         });
       }
+      if (typeof window.__hsnRevokeMarketingPixels === 'function') window.__hsnRevokeMarketingPixels();
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({ 'event': 'hsn_consent_updated', 'consent_status': 'declined' });"""
 
@@ -115,36 +137,62 @@ GOOGLE_ADS_TAG_SNIPPET = """  <!-- Google Tag (Google Ads AW-18615672138) -->
   </script>
 """
 
-LINKEDIN_INSIGHT_SNIPPET = """  <!-- LinkedIn Insight Tag (10241946) -->
-  <script type="text/javascript">
-    _linkedin_partner_id = "10241946";
-    window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
-    window._linkedin_data_partner_ids.push(_linkedin_partner_id);
-  </script>
-  <script type="text/javascript">
-    (function(l) {
-      if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b]);};window.lintrk.q=[];}
-      var s = document.getElementsByTagName("script")[0];
-      var b = document.createElement("script");
-      b.type = "text/javascript";b.async = true;
-      b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
-      s.parentNode.insertBefore(b, s);
-    })(window.lintrk);
-  </script>
-"""
-
-PIXEL_SNIPPET = """  <!-- Meta Pixel Code -->
+GATED_MARKETING_SNIPPET = """  <!-- Consent-Gated Marketing Pixels (Meta 1168556849093631 + LinkedIn 10241946) -->
   <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1168556849093631');
-    fbq('track', 'PageView');
+    window.__hsnIsEeaVisitor = function() {
+      try {
+        var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+        return tz.indexOf('Europe/') === 0 || tz === 'Atlantic/Reykjavik';
+      } catch (_) { return false; }
+    };
+    window.__hsnMarketingAllowed = function() {
+      try {
+        var saved = localStorage.getItem('hsn_cookie_consent');
+        if (saved === 'declined') return false;
+        if (saved === 'accepted') return true;
+        return !window.__hsnIsEeaVisitor();
+      } catch (_) { return false; }
+    };
+    window.__hsnLoadMarketingPixels = function() {
+      if (!window.__hsnMarketingAllowed() || window.__hsnMarketingLoaded) return;
+      window.__hsnMarketingLoaded = true;
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      window.fbq('init', '1168556849093631');
+      window.fbq('track', 'PageView');
+      window._linkedin_partner_id = "10241946";
+      window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+      if (window._linkedin_data_partner_ids.indexOf("10241946") === -1) {
+        window._linkedin_data_partner_ids.push("10241946");
+      }
+      (function(l) {
+        if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b]);};window.lintrk.q=[];}
+        var s = document.getElementsByTagName("script")[0];
+        var b = document.createElement("script");
+        b.type = "text/javascript";b.async = true;
+        b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+        s.parentNode.insertBefore(b, s);
+      })(window.lintrk);
+    };
+    window.__hsnRevokeMarketingPixels = function() {
+      window['ga-disable-G-GMK24ECXMF'] = true;
+      window['ga-disable-AW-18615672138'] = true;
+      try { if (typeof window.fbq === 'function') window.fbq('consent', 'revoke'); } catch (_) {}
+    };
+    (function() {
+      try {
+        if (localStorage.getItem('hsn_cookie_consent') === 'declined') {
+          window.__hsnRevokeMarketingPixels();
+        }
+      } catch (_) {}
+      window.__hsnLoadMarketingPixels();
+    })();
   </script>
 """
 
@@ -162,6 +210,21 @@ WEBHOOK_TEE_SNIPPET = """  <!-- CRM Lead Webhook Tee -->
         });
         if (changed) sessionStorage.setItem('__hsnAttr', JSON.stringify(saved));
       } catch (_) {}
+      window.__hsnTrackSchedule = function(meta) {
+        if (typeof window.__hsnMarketingAllowed === 'function' && !window.__hsnMarketingAllowed()) return;
+        var sid = 'hsn_sch_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8);
+        try {
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', 'conversion', { 'send_to': 'AW-18615672138/UKJLCJD_9MUdEMq60qxF', 'value': 1.0, 'currency': 'BRL', 'transaction_id': sid });
+          }
+          if (typeof window.fbq === 'function') {
+            window.fbq('track', 'Schedule', meta || {}, { eventID: sid });
+          }
+          if (typeof window.lintrk === 'function') {
+            window.lintrk('track', { conversion_id: 32751442 });
+          }
+        } catch (_) {}
+      };
       if (window.__hsnWebhookTee || typeof window.fetch !== 'function') return;
       window.__hsnWebhookTee = true;
       var origFetch = window.fetch.bind(window);
@@ -174,6 +237,11 @@ WEBHOOK_TEE_SNIPPET = """  <!-- CRM Lead Webhook Tee -->
             Object.keys(attr).forEach(function(k) {
               if (!payload[k]) payload[k] = attr[k];
             });
+            var eventId = payload.event_id || ('hsn_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8));
+            payload.event_id = eventId;
+            var consentVal = null;
+            try { consentVal = localStorage.getItem('hsn_cookie_consent'); } catch (_) {}
+            payload.cookie_consent = consentVal || (typeof window.__hsnIsEeaVisitor === 'function' && window.__hsnIsEeaVisitor() ? 'eea_pending' : 'implicit_br');
             origFetch('https://macbook-air-de-hugo.tail59bc70.ts.net:10000/webhook/lead', {
               method: 'POST',
               mode: 'cors',
@@ -181,6 +249,22 @@ WEBHOOK_TEE_SNIPPET = """  <!-- CRM Lead Webhook Tee -->
               headers: { 'Content-Type': 'application/json' },
               body: JSON.stringify(payload)
             }).catch(function() {});
+            var ftype = String(payload.type || '').toLowerCase();
+            var allowed = typeof window.__hsnMarketingAllowed !== 'function' || window.__hsnMarketingAllowed();
+            if (allowed && ftype !== 'newsletter') {
+              if (typeof window.gtag === 'function') {
+                if (payload.email) {
+                  window.gtag('set', 'user_data', { 'email': String(payload.email).trim().toLowerCase() });
+                }
+                window.gtag('event', 'conversion', { 'send_to': 'AW-18615672138/qwvOCJb_9MUdEMq60qxF', 'value': 1.0, 'currency': 'BRL', 'transaction_id': eventId });
+              }
+              if (typeof window.fbq === 'function') {
+                window.fbq('track', 'Lead', { content_name: ftype || 'assessment' }, { eventID: eventId });
+              }
+              if (typeof window.lintrk === 'function') {
+                window.lintrk('track', { conversion_id: 32751418 });
+              }
+            }
           }
         } catch (_) {}
         return origFetch(input, init);
@@ -191,13 +275,12 @@ WEBHOOK_TEE_SNIPPET = """  <!-- CRM Lead Webhook Tee -->
 
 
 def main() -> None:
-    pixel_added = 0
+    marketing_updated = 0
     gads_added = 0
     gads_url_fixed = 0
     consent_fixed = 0
     consent_injected = 0
     banner_updated = 0
-    linkedin_added = 0
     hook_added = 0
     hook_updated = 0
 
@@ -234,30 +317,35 @@ def main() -> None:
         dec_replaced, n_dec = OLD_DECLINE_RE.subn(lambda _m: NEW_DECLINE_BODY, acc_replaced)
         if n_acc or n_dec:
             new_txt = dec_replaced
-            banner_updated += 1
+            if new_txt != txt:
+                banner_updated += 1
 
-        if PIXEL_ID not in new_txt:
-            new_txt = new_txt.replace("</head>", PIXEL_SNIPPET + "</head>", 1)
-            pixel_added += 1
         if GOOGLE_ADS_TAG_ID not in new_txt:
             new_txt = new_txt.replace("</head>", GOOGLE_ADS_TAG_SNIPPET + "</head>", 1)
             gads_added += 1
-        if LINKEDIN_PARTNER_ID not in new_txt:
-            new_txt = new_txt.replace("</head>", LINKEDIN_INSIGHT_SNIPPET + "</head>", 1)
-            linkedin_added += 1
+
+        # Migrate unconditional Meta + LinkedIn blocks into unified EEA/Reject-gated loader
+        stripped = OLD_PIXEL_RE.sub("", new_txt)
+        stripped = OLD_LINKEDIN_RE.sub("", stripped)
+        stripped = OLD_GATED_MARKETING_RE.sub("", stripped)
+        if stripped != new_txt or CONSENT_GATE_MARKER not in stripped:
+            new_txt = stripped.replace("</head>", GATED_MARKETING_SNIPPET + "</head>", 1)
+            marketing_updated += 1
+
         if WEBHOOK_MARKER not in new_txt:
             new_txt = new_txt.replace("</head>", WEBHOOK_TEE_SNIPPET, 1)
             hook_added += 1
-        elif ATTR_MARKER not in new_txt and OLD_TEE_RE.search(new_txt):
+        elif GOOGLE_CONV_LEAD not in new_txt and OLD_TEE_RE.search(new_txt):
             new_txt = OLD_TEE_RE.sub(lambda _m: WEBHOOK_TEE_SNIPPET, new_txt, count=1)
             hook_updated += 1
+
         if new_txt != txt:
             html_path.write_text(new_txt, encoding="utf-8")
 
     print(
-        f"Done: pixel_added={pixel_added}, gads_added={gads_added}, gads_url_fixed={gads_url_fixed}, "
+        f"Done: marketing_updated={marketing_updated}, gads_added={gads_added}, gads_url_fixed={gads_url_fixed}, "
         f"consent_fixed={consent_fixed}, consent_injected={consent_injected}, banner_updated={banner_updated}, "
-        f"linkedin_added={linkedin_added}, webhook_tee_added={hook_added}, webhook_tee_updated={hook_updated}"
+        f"webhook_tee_added={hook_added}, webhook_tee_updated={hook_updated}"
     )
 
 
