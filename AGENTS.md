@@ -51,7 +51,7 @@ The home page (`index.html` and `en/index.html`) follows a 6-part editorial arch
    * Two-column paper banner (`.reality-banner`): Left column presents *"Como escapar do cemitério de PoCs."* and lead copy; right column (`.reality-stat-box`) presents the stacked double-metric grid (`46%` S&P Global PoC abandonment and `83%` Lucidworks leadership stagnation), each with its own scoped source link.
    * **Field Documentary Strip (`.field-proof-grid`):** Three original-color documentary cards (`01 · Alinhamento Arquitetural`, `02 · Imersão em Bancada`, `03 · Code to Spec`). On desktop (`> 920px`), connected along the bottom edge (`bottom: -30px`) by two belly-down Example 01 blue dashed bridges (`.bp-bridge-12` and `.bp-bridge-23`) curving left-to-right from under one card up into the bottom of the next.
 
-4. **Services Section (`#services` — "Por que agentes falham"):**
+4. **Services Section (`#services` — "Por que agentes falham?" / "Why Do Agents Fail?"):**
    * Asymmetric 4-card Bento grid (`.services-bento`) with `.post-it-badge` numbers `1` to `4`:
      * Card 1: `Preparação dos Dados` / `Data Preparation` (opens with the canonical production axiom).
      * Card 2: `Ontologia e Logs de Execução` / `Ontology & Execution Logs`.

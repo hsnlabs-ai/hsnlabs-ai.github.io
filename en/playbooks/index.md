@@ -2,7 +2,7 @@
 title: "Redirecting to The Agentic Canvas™..."
 url: "https://hsnlabs.ai/en/playbooks/"
 locale: "en"
-updatedAt: "2026-12-05T09:15:02Z"
+updatedAt: "2026-12-05T09:31:38Z"
 ---
 
 # Redirecting to The Agentic Canvas™...

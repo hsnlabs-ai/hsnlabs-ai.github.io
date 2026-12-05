@@ -3,7 +3,7 @@ title: "The Agentic Canvas™ · hsnlabs"
 description: "Solution design board by hsnlabs to structure business problems, human governance, and financial return before coding or piloting AI agents."
 url: "https://hsnlabs.ai/en/canvas/"
 locale: "en"
-updatedAt: "2026-12-05T09:15:02Z"
+updatedAt: "2026-12-05T09:31:38Z"
 ---
 
 # The Agentic Canvas™ · hsnlabs

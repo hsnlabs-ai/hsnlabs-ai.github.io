@@ -3,7 +3,7 @@ title: "Agents Swarm · Índice Brasileiro de Superfície Conversacional · hsnl
 description: "Diretório aberto estilo G2 com notas em estrelas, comentários de usuários e auditoria de superfície em 342 agentes de IA no WhatsApp e na Web no Brasil."
 url: "https://hsnlabs.ai/agents-swarm/"
 locale: "pt-BR"
-updatedAt: "2026-12-05T09:15:02Z"
+updatedAt: "2026-12-05T09:31:38Z"
 ---
 
 # Agents Swarm · Índice Brasileiro de Superfície Conversacional · hsnlabs

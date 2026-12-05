@@ -345,7 +345,8 @@ def test_gate_s10_language_leak_detection():
         "Agentic AI Adoption &amp; Governance",
         "Operational transition to enterprise agents without disrupting legacy systems",
         "Why Agents Fail",
-        "Most enterprise AI agents break when exposed to messy company data",
+        "Why Do Agents Fail?",
+        "Almost every agent looks reliable in an isolated demo",
         "Regulated Enterprise Verticals",
         "Talk to our architecture team to see if your systems are ready",
     ]
