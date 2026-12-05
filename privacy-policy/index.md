@@ -3,7 +3,7 @@ title: "Política de Privacidade · hsnlabs"
 description: "Política de Privacidade da hsnlabs. Saiba como tratamos, processamos e protegemos dados corporativos em conformidade com a LGPD e padrões internacionais de privacidade."
 url: "https://hsnlabs.ai/privacy-policy/"
 locale: "pt-BR"
-updatedAt: "2026-12-01T20:10:19Z"
+updatedAt: "2026-12-05T09:15:02Z"
 ---
 
 # Política de Privacidade · hsnlabs
@@ -118,7 +118,7 @@ Requests regarding personal data processing or exercise of statutory rights shou
 
 This Policy is governed by and construed in accordance with the Laws of the Federative Republic of Brazil, specifically Law 13709 of 2018. The forum of the judicial district of São Paulo, State of São Paulo, Brazil, is elected to resolve disputes arising from this document.
 
-Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
+Laboratório de Adoção e Governança de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

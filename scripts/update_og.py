@@ -61,16 +61,17 @@ def extract_hero_data(html_path: Path, lang: str):
         raw_h1 = m_h1.group(1).strip()
         m_span = re.search(r'^(.*?)<span[^>]*>(.*?)</span>(.*)$', raw_h1, re.DOTALL)
         if m_span:
-            lead = " ".join(m_span.group(1).split())
+            raw_lead = re.sub(r'<br\s*/?>', ' __BR__ ', m_span.group(1), flags=re.IGNORECASE)
+            lead = " ".join(raw_lead.split()).replace(' __BR__ ', '<br>').replace('__BR__', '<br>')
             accent = " ".join(m_span.group(2).split())
         else:
             lead = " ".join(re.sub(r'<[^>]+>', '', raw_h1).split())
             accent = ""
     else:
         if lang == "pt":
-            lead, accent = "Adoção de", "Agentic AI."
+            lead, accent = "Adoção e Governança<br>de", "Agentic AI."
         else:
-            lead, accent = "Agentic AI", "Adoption."
+            lead, accent = "Agentic AI Adoption<br>", "&amp; Governance."
 
     return {
         "lang": "pt-BR" if lang == "pt" else "en",
@@ -188,7 +189,7 @@ def build_paper_card_html(
     font-size: {title_size}px;
     font-weight: 700;
     letter-spacing: -0.03em;
-    line-height: 1.08;
+    line-height: 1.14;
     color: #14181F;
     max-width: 1020px;
   }}
@@ -252,13 +253,14 @@ def main():
     ]:
         if html_src.exists():
             data = extract_hero_data(html_src, lang)
-            html = build_paper_card_html(lang=data["lang"], lead=data["lead"], accent=data["accent"])
+            card_size = 56 if "<br>" in data["lead"] else 68
+            html = build_paper_card_html(lang=data["lang"], lead=data["lead"], accent=data["accent"], title_size=card_size)
             render_png(html, out, f"home_{lang}")
 
     # 2. Secondary Site OG Cards (1200x630)
     secondary_cards = [
-        ("og-master-en.png", "en", "hsnlabs", "Agentic AI.", "Enterprise Agentic Architecture, ontologies, and systems in production.", "elements/origami-carp-clean.png", 64),
-        ("og-master-pt.png", "pt-BR", "hsnlabs", "Agentic AI.", "Arquitetura corporativa de Agentic AI, ontologias e sistemas em produção.", "elements/origami-carp-clean.png", 64),
+        ("og-master-en.png", "en", "hsnlabs", "Agentic AI.", "Enterprise Agentic Architecture, ontologies, governance, and systems in production.", "elements/origami-carp-clean.png", 64),
+        ("og-master-pt.png", "pt-BR", "hsnlabs", "Agentic AI.", "Arquitetura corporativa de Agentic AI, ontologias, governança e sistemas em produção.", "elements/origami-carp-clean.png", 64),
         ("og-products.png", "en", "Products &", "Platforms", "Proprietary systems and open infrastructure for observability and governance in production.", "elements/origami-carp-clean.png", 60),
         ("og-products-pt.png", "pt-BR", "Produtos &", "Plataformas", "Sistemas proprietários e infraestrutura aberta para observabilidade e governança em produção.", "elements/origami-carp-clean.png", 60),
         ("og-agents-swarm.png", "en", "Agents", "Swarm", "Biomimetic hive for black-box conversational observability and production audit.", "elements/origami-bee-clean.png", 62),

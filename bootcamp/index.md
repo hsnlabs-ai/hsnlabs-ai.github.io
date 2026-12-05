@@ -3,7 +3,7 @@ title: "Agentic Bootcamp™ · hsnlabs"
 description: "Alocamos liderança sênior de engenharia junto à sua equipe para construir agentes de IA que operam em produção. Cem por cento creditado para o contrato de implantação em contas qualificadas."
 url: "https://hsnlabs.ai/bootcamp/"
 locale: "pt-BR"
-updatedAt: "2026-12-01T20:10:19Z"
+updatedAt: "2026-12-05T09:15:02Z"
 ---
 
 # Agentic Bootcamp™ · hsnlabs
@@ -38,7 +38,7 @@ Credenciais de homologação ou réplicas de leitura no primeiro dia. Sem necess
 
 Envie seus dados para solicitar uma chamada técnica. Analisamos seus sistemas e confirmamos os detalhes de qualificação em até 24 horas.
 
-Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
+Laboratório de Adoção e Governança de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

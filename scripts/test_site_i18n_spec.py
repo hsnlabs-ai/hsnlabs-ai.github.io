@@ -341,6 +341,8 @@ def test_gate_s10_language_leak_detection():
     print("--- Gate S10: Detector de Vazamento de Idioma (Language Leak) ---")
     en_leaks_forbidden = [
         "Agentic AI Adoption",
+        "Agentic AI Adoption & Governance",
+        "Agentic AI Adoption &amp; Governance",
         "Operational transition to enterprise agents without disrupting legacy systems",
         "Why Agents Fail",
         "Most enterprise AI agents break when exposed to messy company data",
@@ -370,8 +372,8 @@ def test_gate_s12_origami_hero_notes():
     en_content = (SITE_DIR / "en" / "index.html").read_text(encoding="utf-8")
 
     for label, content, exp_left, exp_right in [
-        ("PT", pt_content, "Agentes de backoffice, dados e automação interna.", "Agentes de frontoffice em voz e texto com o cliente."),
-        ("EN", en_content, "Back-office agents for data and internal automation.", "Front-office voice and text agents for end customers."),
+        ("PT", pt_content, "Agentes de backoffice, dados e automação sob trilhos.", "Agentes de frontoffice em voz e texto em conformidade."),
+        ("EN", en_content, "Back-office agents for data and guarded automation.", "Compliant front-office voice and text agents."),
     ]:
         assert "hero-stage-flank" in content, f"ERRO [{label}]: hero-stage-flank ausente"
         assert "hero-headline-stage" in content, f"ERRO [{label}]: hero-headline-stage ausente"

@@ -3,13 +3,13 @@
 > Enterprise Agentic AI boutique solving why enterprise AI agents fail in production. We handle the complete Agentic Development Life Cycle (ADLC): executable business ontologies, zero-trust infrastructure, stateful orchestration, and continuous evaluation in production. We structure and execute enterprise agentic roadmaps across both Headless Agents (back-office process automation, BPO replacement, and internal data workflows) and Surface Agents (front-office real-time voice and text interfaces for end customers). The primary site at root (`/`) is in Brazilian Portuguese (`pt-BR`), with the full English mirror under `/en/`.
 
 ## Canonical Positioning & Value Proposition
-- [Overview (PT-BR)](https://hsnlabs.ai/): Adoção de Agentic AI. Implementamos Headless Agents para backoffice, dados e automação interna e Surface Agents para frontoffice em voz e texto com o cliente sobre sistemas legados.
-- [Overview (EN)](https://hsnlabs.ai/en/): Agentic AI Adoption. We implement Headless Agents for back-office data and internal automation and Surface Agents for front-office voice and text interfaces over legacy systems.
+- [Overview (PT-BR)](https://hsnlabs.ai/): Adoção e Governança de Agentic AI. Implementamos Headless Agents sob trilhos e Surface Agents em conformidade sobre sistemas legados.
+- [Overview (EN)](https://hsnlabs.ai/en/): Agentic AI Adoption & Governance. We implement guarded Headless Agents and compliant Surface Agents over legacy systems.
 - [Markdown Mirror (PT-BR)](https://hsnlabs.ai/index.md): Machine-readable Markdown overview in Brazilian Portuguese.
 - [Markdown Mirror (EN)](https://hsnlabs.ai/en/index.md): Machine-readable Markdown overview in English.
 
 ## Entry Engagement: Agentic Bootcamp™
-- [Free Agentic AI Assessment (PT-BR)](https://hsnlabs.ai/assessment/): Diagnóstico técnico gratuito em 48 horas úteis como etapa prévia de qualificação para o Agentic Bootcamp™.
+- [Free Agentic AI Assessment (PT-BR)](https://hsnlabs.ai/assessment/): Diagnóstico técnico e de governança gratuito em 48 horas úteis como etapa prévia de qualificação para o Agentic Bootcamp™.
 - [Free Agentic AI Assessment (EN)](https://hsnlabs.ai/en/assessment/): Free 48-hour technical readiness diagnosis as preparation step before the Agentic Bootcamp™.
 - [Agentic Bootcamp™ (PT-BR)](https://hsnlabs.ai/bootcamp/): Validamos a arquitetura nos seus sistemas e entregamos o Business Case antes de escalar, com US$ 5.000 em créditos de nuvem, tokens de IA e ferramentas.
 - [Agentic Bootcamp™ (EN)](https://hsnlabs.ai/en/bootcamp/): We embed senior engineering leadership inside your operation to validate data access, map executable business ontologies, deploy a sandbox prototype on LangGraph, and deliver an audited production Business Case.

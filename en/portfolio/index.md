@@ -3,7 +3,7 @@ title: "Portfolio · Systems in Production · hsnlabs"
 description: "hsnlabs production portfolio. Explore our enterprise platform Eva People alongside open-source systems Agents Swarm, Agent Analyzer, Honeycomb Protocol, Stigmergy Mesh, and Swarm Self-Healing."
 url: "https://hsnlabs.ai/en/portfolio/"
 locale: "en"
-updatedAt: "2026-12-01T20:10:19Z"
+updatedAt: "2026-12-05T09:15:02Z"
 ---
 
 # Portfolio · Systems in Production · hsnlabs
@@ -74,7 +74,7 @@ Deterministic homeostasis, thermal governance, and resource protection runtime f
 
 - • 3-Tier Network Guard & Circuit Breaker: 1:1 proxy binding with /24 + ASN DHCP tolerance and a 5-failure/600s resource breaker that halts provisioning storms.
 
-Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
+Agentic AI adoption and governance boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

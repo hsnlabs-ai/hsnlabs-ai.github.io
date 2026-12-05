@@ -3,7 +3,7 @@ title: "Swarm Self-Healing · Homeostase e Failover para Enxames · hsnlabs"
 description: "Runtime Python de homeostase determinística, failover a quente em menos de 5 segundos, governança térmica com histerese, afinidade de rede em 3 camadas e circuit breaker para enxames de agentes."
 url: "https://hsnlabs.ai/produtos/swarm-self-healing/"
 locale: "pt-BR"
-updatedAt: "2026-12-01T20:10:19Z"
+updatedAt: "2026-12-05T09:15:02Z"
 ---
 
 # Swarm Self-Healing · Homeostase e Failover para Enxames · hsnlabs
@@ -72,7 +72,7 @@ Validado por uma suíte pytest isolada comprovando promoção de failover em men
 
 A especificação formal SSH-SPEC-0001 completa, as definições de portas hexagonais e o pacote Python de referência com suíte de verificação pytest estão disponíveis sob licença permissiva MIT na organização hsnlabs.
 
-Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
+Laboratório de Adoção e Governança de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

@@ -3,7 +3,7 @@ title: "The Agentic Canvas™ · hsnlabs"
 description: "Quadro de design de solução da hsnlabs para estruturar problemas de negócio, governança humana e retorno financeiro antes de codar ou pilotar agentes de IA."
 url: "https://hsnlabs.ai/canvas/"
 locale: "pt-BR"
-updatedAt: "2026-12-01T20:10:19Z"
+updatedAt: "2026-12-05T09:15:02Z"
 ---
 
 # The Agentic Canvas™ · hsnlabs
@@ -34,7 +34,7 @@ O agente nunca executa consultas livres no banco bruto. Ele interage exclusivame
 
 Substitui promessas vagas de ganho de tempo pela conta auditável de horas operacionais somadas a licenças legadas, firmando um contrato objetivo de desempenho no quinto dia para destravar a entrada em produção.
 
-Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
+Laboratório de Adoção e Governança de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

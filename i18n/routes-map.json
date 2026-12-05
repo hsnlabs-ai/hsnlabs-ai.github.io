@@ -4,10 +4,10 @@
       "id": "site_home",
       "en_path": "/en/",
       "pt_path": "/",
-      "title_en": "Agentic AI Adoption | hsnlabs",
-      "title_pt": "Adoção de Agentic AI | hsnlabs",
-      "description_en": "Your enterprise AI transformation partner. We implement autonomous agents over legacy systems, starting with our Agentic Bootcamp™ backed by $5,000 in cloud, AI tokens, and tooling.",
-      "description_pt": "Seu parceiro de transformação em IA corporativa. Implementamos agentes autônomos sobre sistemas legados, começando pelo nosso Agentic Bootcamp™ com cerca de US$ 5.000 em nuvem, tokens de IA e ferramentas."
+      "title_en": "Agentic AI Adoption & Governance | hsnlabs",
+      "title_pt": "Adoção e Governança de Agentic AI | hsnlabs",
+      "description_en": "We structure, govern, and execute your AI agent roadmap. We implement autonomous agents over legacy systems, starting with our Agentic Bootcamp™ backed by $5,000 in cloud credits, AI tokens, and tooling.",
+      "description_pt": "Estruturamos, governamos e executamos o seu roadmap de agentes de IA. Implementamos agentes autônomos sobre sistemas legados, começando pelo nosso Agentic Bootcamp™ com cerca de US$ 5.000 em nuvem, tokens de IA e ferramentas."
     },
     {
       "id": "site_bootcamp",
@@ -24,8 +24,8 @@
       "pt_path": "/assessment/",
       "title_en": "Free Agentic AI Assessment · hsnlabs",
       "title_pt": "Assessment Gratuito de Agentic AI · hsnlabs",
-      "description_en": "We evaluate your legacy systems, business rules, and AI agent security within 48 business hours. Free and non-binding preparation step before the Agentic Bootcamp™.",
-      "description_pt": "Avaliamos seus sistemas legados, regras de negócio e segurança para agentes de IA em até 48 horas úteis. Sem custo e sem compromisso, como etapa preparatória antes do Agentic Bootcamp™."
+      "description_en": "We evaluate your legacy systems, business rules, governance, and AI agent security within 48 business hours. Free and non-binding preparation step before the Agentic Bootcamp™.",
+      "description_pt": "Avaliamos seus sistemas legados, regras de negócio, governança e segurança para agentes de IA em até 48 horas úteis. Sem custo e sem compromisso, como etapa preparatória antes do Agentic Bootcamp™."
     },
     {
       "id": "site_advisory",

@@ -3,7 +3,7 @@ title: "Conselho Executivo de IA & Advisory · hsnlabs"
 description: "Conselho executivo de IA e advisory para C-levels e founders enfrentando a disrupção autônoma. Transição de arquitetura, defesa de margem e Agentic AI em produção com Hugo Nascimento."
 url: "https://hsnlabs.ai/advisory/"
 locale: "pt-BR"
-updatedAt: "2026-12-01T20:10:19Z"
+updatedAt: "2026-12-05T09:15:02Z"
 ---
 
 # Conselho Executivo de IA & Advisory · hsnlabs
@@ -12,7 +12,7 @@ updatedAt: "2026-12-01T20:10:19Z"
 
 # Advisory de IA Agentica Além da implementação técnica.
 
-Um assento executivo dedicado para founders e C-levels estruturarem times, desenharem o roadmap de maturidade agêntica e blindarem a margem operacional.
+Um assento executivo dedicado para founders e C-levels estruturarem times, governança, desenharem o roadmap de maturidade agêntica e blindarem a margem operacional.
 
 ## Hugo Nascimento.
 
@@ -76,7 +76,7 @@ Vou revisar pessoalmente cada aplicação. Busco founders e executivos de empres
 
 Obrigado pelo envio. Hugo Nascimento revisará os dados da sua empresa pessoalmente e retornará pelo seu e-mail corporativo em até 48 horas.
 
-Laboratório de Adoção de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
+Laboratório de Adoção e Governança de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 

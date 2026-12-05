@@ -1,11 +1,11 @@
 # hsnlabs
 
-> Enterprise Agentic AI boutique solving why enterprise AI agents fail in production. We handle the complete Agentic Development Life Cycle (ADLC): executable business ontologies, zero-trust infrastructure, stateful orchestration, and continuous evaluation in production. A clean machine-readable Markdown version of every page is available by appending `index.md` to the directory path (e.g., `https://hsnlabs.ai/index.md`, `https://hsnlabs.ai/bootcamp/index.md`, `https://hsnlabs.ai/en/index.md`, `https://hsnlabs.ai/en/bootcamp/index.md`). The primary site at root (`/`) is in Brazilian Portuguese (`pt-BR`), with the full English mirror under `/en/`.
+> Enterprise Agentic AI adoption and governance boutique solving why enterprise AI agents fail in production. We handle the complete Agentic Development Life Cycle (ADLC): executable business ontologies, zero-trust infrastructure, stateful orchestration, and continuous evaluation in production. A clean machine-readable Markdown version of every page is available by appending `index.md` to the directory path (e.g., `https://hsnlabs.ai/index.md`, `https://hsnlabs.ai/bootcamp/index.md`, `https://hsnlabs.ai/en/index.md`, `https://hsnlabs.ai/en/bootcamp/index.md`). The primary site at root (`/`) is in Brazilian Portuguese (`pt-BR`), with the full English mirror under `/en/`.
 
 ## Canonical Positioning & Value Proposition
 - Overview (PT-BR): https://hsnlabs.ai/
 - Overview (EN): https://hsnlabs.ai/en/
-hsnlabs is an enterprise AI transformation partner operationalizing autonomous agents over legacy systems, starting with the Agentic Bootcamp™ backed by US$ 5,000 in cloud, AI tokens, and tooling.
+hsnlabs is an enterprise AI adoption and governance partner operationalizing autonomous agents over legacy systems, starting with the Agentic Bootcamp™ backed by US$ 5,000 in cloud, AI tokens, and tooling.
 - Escape the PoC Graveyard: https://hsnlabs.ai/#market-reality
 46% of enterprise AI agent proofs of concept are abandoned before production (S&P Global Market Intelligence) and 83% of leaders face technical stagnation scaling agents (Lucidworks). Connecting AI to legacy systems without architectural redesign only creates technical debt.
 

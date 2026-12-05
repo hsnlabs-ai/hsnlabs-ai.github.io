@@ -3,7 +3,7 @@ title: "Enterprise MCP Servers · hsnlabs"
 description: "We build private, secure Model Context Protocol servers inside your enterprise infrastructure. Connect autonomous agents to core ERPs and databases under zero-trust governance."
 url: "https://hsnlabs.ai/en/mcp/"
 locale: "en"
-updatedAt: "2026-12-01T20:10:19Z"
+updatedAt: "2026-12-05T09:15:02Z"
 ---
 
 # Enterprise MCP Servers · hsnlabs
@@ -82,7 +82,7 @@ An active enterprise roadmap deploying autonomous agents on core company workflo
 
 Talk directly with our engineering team to review systems, evaluate perimeter constraints, and schedule deployment.
 
-Agentic AI adoption boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
+Agentic AI adoption and governance boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
 Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 
