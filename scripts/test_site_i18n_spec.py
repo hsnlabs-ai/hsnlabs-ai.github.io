@@ -415,6 +415,7 @@ def test_gate_s14_paper_wireframe_invariant():
     print("--- Gate S14: Contrato Visual Paper Wireframe UI (Zero 0px/Shadow/Cormorant Drift) ---")
     target_files = [
         SITE_DIR / "index.html",
+        SITE_DIR / "architecture.html",
         SITE_DIR / "en" / "index.html",
         SITE_DIR / "portfolio" / "index.html",
         SITE_DIR / "en" / "portfolio" / "index.html",

@@ -3,7 +3,7 @@ title: "The Agentic Canvas™ · hsnlabs"
 description: "Quadro de design de solução da hsnlabs para estruturar problemas de negócio, governança humana e retorno financeiro antes de codar ou pilotar agentes de IA."
 url: "https://hsnlabs.ai/canvas/"
 locale: "pt-BR"
-updatedAt: "2026-12-05T09:31:38Z"
+updatedAt: "2026-12-05T09:52:15Z"
 ---
 
 # The Agentic Canvas™ · hsnlabs

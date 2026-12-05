@@ -3,7 +3,7 @@ title: "Agent Analyzer · Mapeador Topológico e Engenharia Reversa LangGraph ·
 description: "Mapeador topológico em caixa-preta via sonda única para reconstrução de máquinas de estado LangGraph StateGraph no WhatsApp pela hsnlabs."
 url: "https://hsnlabs.ai/produtos/agent-analyzer/"
 locale: "pt-BR"
-updatedAt: "2026-12-05T09:31:38Z"
+updatedAt: "2026-12-05T09:52:15Z"
 ---
 
 # Agent Analyzer · Mapeador Topológico e Engenharia Reversa LangGraph · hsnlabs

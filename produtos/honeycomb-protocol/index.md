@@ -3,7 +3,7 @@ title: "Protocolo Honeycomb · Coordenação Estigmérgica e Idempotência Atôm
 description: "Protocolo aberto de coordenação estigmérgica para enxames autônomos de IA com aperto de mão dinâmico, envelopes em grafo tipados e idempotência atômica em SQLite WAL pela hsnlabs."
 url: "https://hsnlabs.ai/produtos/honeycomb-protocol/"
 locale: "pt-BR"
-updatedAt: "2026-12-05T09:31:38Z"
+updatedAt: "2026-12-05T09:52:15Z"
 ---
 
 # Protocolo Honeycomb · Coordenação Estigmérgica e Idempotência Atômica · hsnlabs
