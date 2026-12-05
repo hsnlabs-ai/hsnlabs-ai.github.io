@@ -1,6 +1,6 @@
 ---
 title: "Portfolio · Systems in Production · hsnlabs"
-description: "hsnlabs production portfolio. Explore our enterprise platform Eva People alongside open-source systems Agents Swarm, Agent Analyzer, Honeycomb Protocol, Stigmergy Mesh, and Swarm Self-Healing."
+description: "hsnlabs production portfolio. Explore our enterprise platform Eva People, our human homologation plane Leveson, and open-source systems Agents Swarm, Agent Analyzer, Honeycomb Protocol, Stigmergy Mesh, and Swarm Self-Healing."
 url: "https://hsnlabs.ai/en/portfolio/"
 locale: "en"
 updatedAt: "2026-12-05T10:03:06Z"
@@ -8,7 +8,7 @@ updatedAt: "2026-12-05T10:03:06Z"
 
 # Portfolio · Systems in Production · hsnlabs
 
-> hsnlabs production portfolio. Explore our enterprise platform Eva People alongside open-source systems Agents Swarm, Agent Analyzer, Honeycomb Protocol, Stigmergy Mesh, and Swarm Self-Healing.
+> hsnlabs production portfolio. Explore our enterprise platform Eva People, our human homologation plane Leveson, and open-source systems Agents Swarm, Agent Analyzer, Honeycomb Protocol, Stigmergy Mesh, and Swarm Self-Healing.
 
 # Portfolio
 
@@ -23,6 +23,16 @@ Enterprise platform built by hsnlabs for HR and internal operations, serving ove
 - • Architecture & Integrations: Hexagonal core backed by BullJS and Redis queues, MongoDB Atlas, Auth0, and connectors for TOTVS, Senior, SAP, and Gupy.
 
 - • Agent-Assisted Operations: Operated daily by 1 person supported by internal triage and support agents with human approval gates and 70%+ operating margin.
+
+### Leveson
+
+Human homologation and continuous compliance plane for mission-critical AI agents. Detects silent business policy drift in CI, binds executive approvals with masked national IDs over Magic Links, and produces verifiable audit dossiers with zero external PII custody.
+
+- • CI Drift Guard: Canonical RFC 8785 separation between business rules and code, blocking unapproved policy drift with exit 2.
+
+- • Ephemeral Seal Homologation: Formal accountability from executives or boards via Magic Link with masked IDs, fixed validity windows, and auto-expiry.
+
+- • Zero-PII Audit Dossiers: CSR scoring that isolates technical outages from critical policy breaches, plus HMAC-signed JSON bundles and executive PDF exports.
 
 ### Agents Swarm
 

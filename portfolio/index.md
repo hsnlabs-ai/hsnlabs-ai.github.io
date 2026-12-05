@@ -1,6 +1,6 @@
 ---
 title: "Portfólio · Projetos em Produção · hsnlabs"
-description: "Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing."
+description: "Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People, o plano de homologação Leveson e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing."
 url: "https://hsnlabs.ai/portfolio/"
 locale: "pt-BR"
 updatedAt: "2026-12-05T10:03:06Z"
@@ -8,7 +8,7 @@ updatedAt: "2026-12-05T10:03:06Z"
 
 # Portfólio · Projetos em Produção · hsnlabs
 
-> Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing.
+> Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People, o plano de homologação Leveson e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing.
 
 # Portfólio
 
@@ -23,6 +23,16 @@ Plataforma corporativa da hsnlabs para RH e operações internas que já atendeu
 - • Arquitetura e Integrações: Núcleo hexagonal com filas em BullJS e Redis, MongoDB Atlas, Auth0 e conectores para TOTVS, Sênior, SAP e Gupy.
 
 - • Operação Assistida por Agentes: Base mantida por 1 pessoa apoiada por agentes internos de suporte e triagem com revisão humana e margem acima de 70%.
+
+### Leveson
+
+Plano de homologação humana e conformidade contínua para agentes de IA em operações críticas. Detecta deriva silenciosa em regras de negócio no CI, vincula aprovações executivas com CPF mascarado via Magic Link e gera dossiês auditáveis sem custódia externa de dados pessoais.
+
+- • Trava de Deriva no CI: Separação canônica RFC 8785 entre regras de negócio e código, barrando deploys não aprovados com saída exit 2.
+
+- • Homologação com Selo Efêmero: Aprovação formal por diretores ou conselhos via Magic Link com CPF mascarado, validade programada e renovação automática.
+
+- • Conformidade e Dossiê Sem Dados Pessoais: Cálculo de CSR com separação entre violação crítica e falha técnica, além de pacote JSON com HMAC e relatório executivo em PDF.
 
 ### Agents Swarm
 

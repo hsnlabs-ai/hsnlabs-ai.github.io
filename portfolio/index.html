@@ -9,7 +9,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hsnlabs.ai/portfolio/">
   <meta property="og:title" content="Portfólio &middot; Projetos em Produção &middot; hsnlabs">
-  <meta property="og:description" content="Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing.">
+  <meta property="og:description" content="Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People, o plano de homologação Leveson e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing.">
   <meta property="og:image" content="https://hsnlabs.ai/assets/brand/og-image-pt.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -18,7 +18,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://hsnlabs.ai/portfolio/">
   <meta name="twitter:title" content="Portfólio &middot; Projetos em Produção &middot; hsnlabs">
-  <meta name="twitter:description" content="Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing.">
+  <meta name="twitter:description" content="Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People, o plano de homologação Leveson e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing.">
   <meta name="twitter:image" content="https://hsnlabs.ai/assets/brand/og-image-pt.png">
 
   <link rel="canonical" href="https://hsnlabs.ai/portfolio/">
@@ -26,7 +26,7 @@
   <link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/portfolio/">
   <link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/portfolio/">
   <link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/portfolio/">
-  <meta name="description" content="Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing.">
+  <meta name="description" content="Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People, o plano de homologação Leveson e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing.">
 
   <!-- Favicons -->
   <link rel="icon" type="image/x-icon" href="/assets/brand/favicons/favicon.ico">
@@ -42,7 +42,7 @@
     "name": "Portfólio e Projetos em Produção hsnlabs",
     "applicationCategory": "SecurityApplication",
     "operatingSystem": "Cross-platform",
-    "description": "Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing.",
+    "description": "Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People, o plano de homologação Leveson e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing.",
     "author": {
       "@type": "Organization",
       "name": "hsnlabs",
@@ -2052,6 +2052,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
             <div class="project-index-bar" role="tablist" aria-label="Filtrar projetos por categoria de mercado">
         <button type="button" class="project-filter-btn active" onclick="filterPortfolio('all', this)">Todos</button>
         <button type="button" class="project-filter-btn" onclick="filterPortfolio('saas-b2b', this)">SaaS B2B</button>
+        <button type="button" class="project-filter-btn" onclick="filterPortfolio('ai-governance', this)">Governança de IA</button>
         <button type="button" class="project-filter-btn" onclick="filterPortfolio('cybersecurity', this)">Cibersegurança</button>
         <button type="button" class="project-filter-btn" onclick="filterPortfolio('ai-infra', this)">Infraestrutura de IA</button>
       </div>
@@ -2088,9 +2089,36 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
         </div>
       </div>
 
+      <!-- PROJETO 02: LEVESON -->
+      <div class="product-catalog-card" id="leveson" data-cat="ai-governance cybersecurity">
+        <div>
+          <div class="product-meta-kicker" style="margin-bottom: 10px;">02 · Governança de IA · Em Produção</div>
+          <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 14px;">
+            <img src="/assets/brand/symbol/symbol-leveson-square-clean.png" alt="Leveson" width="44" height="44" style="width: 44px; height: 44px; display: block; padding: 4px; background: #ffffff; border: 1.25px solid #14181F; border-radius: 8px;">
+            <h3 class="card-title" style="font-size: 2.1rem; margin-bottom: 0; white-space: nowrap;">Leveson</h3>
+          </div>
+          <p class="card-body" style="margin-bottom: 20px;">
+            Plano de homologação humana e conformidade contínua para agentes de IA em operações críticas. Detecta deriva silenciosa em regras de negócio no CI, vincula aprovações executivas com CPF mascarado via Magic Link e gera dossiês auditáveis sem custódia externa de dados pessoais.
+          </p>
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 24px;">
+            <a href="/#contact" class="btn btn-primary" style="padding: 10px 22px; font-size: 0.90rem; white-space: nowrap;" data-cta="leveson-pilot" data-surface="portfolio-catalog">Solicitar Piloto</a>
+          </div>
+          <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 0.90rem; color: var(--body);">
+            <li><strong>• Trava de Deriva no CI:</strong> Separação canônica RFC 8785 entre regras de negócio e código, barrando deploys não aprovados com saída exit 2.</li>
+            <li><strong>• Homologação com Selo Efêmero:</strong> Aprovação formal por diretores ou conselhos via Magic Link com CPF mascarado, validade programada e renovação automática.</li>
+            <li><strong>• Conformidade e Dossiê Sem Dados Pessoais:</strong> Cálculo de CSR com separação entre violação crítica e falha técnica, além de pacote JSON com HMAC e relatório executivo em PDF.</li>
+          </ul>
+        </div>
+        <div>
+          <a href="/#contact" style="display: block;">
+            <img src="/assets/images/portfolio/leveson_tour.gif" alt="Telas de Conformidade, Fluxo e Sandbox do Leveson" width="960" height="586" loading="lazy" decoding="async">
+          </a>
+        </div>
+      </div>
+
       <div class="product-catalog-card" id="agents-swarm" data-cat="cybersecurity" >
         <div>
-          <div class="product-meta-kicker" style="margin-bottom: 10px;">02 · Cibersegurança · Licença MIT</div>
+          <div class="product-meta-kicker" style="margin-bottom: 10px;">03 · Cibersegurança · Licença MIT</div>
           <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 14px;">
             <img src="/assets/brand/symbol/symbol-bee-square-clean.png" alt="Agents Swarm" width="44" height="44" style="width: 44px; height: 44px; display: block; padding: 4px; background: #ffffff; border: 1.25px solid #14181F; border-radius: 8px;">
             <h3 class="card-title" style="font-size: 2.1rem; margin-bottom: 0;">Agents Swarm</h3>
@@ -2117,7 +2145,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
 
       <div class="product-catalog-card" id="agent-analyzer" data-cat="cybersecurity" >
         <div>
-          <div class="product-meta-kicker" style="margin-bottom: 10px;">03 · Cibersegurança · Licença MIT</div>
+          <div class="product-meta-kicker" style="margin-bottom: 10px;">04 · Cibersegurança · Licença MIT</div>
           <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 14px;">
             <img src="/assets/brand/symbol/symbol-analyzer-square-clean.png" alt="Agent Analyzer" width="44" height="44" style="width: 44px; height: 44px; display: block; padding: 4px; background: #ffffff; border: 1.25px solid #14181F; border-radius: 8px;">
             <h3 class="card-title" style="font-size: 2.1rem; margin-bottom: 0; white-space: nowrap;">Agent Analyzer</h3>
@@ -2143,7 +2171,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
 
       <div class="product-catalog-card" id="honeycomb-protocol" data-cat="ai-infra" >
         <div>
-          <div class="product-meta-kicker" style="margin-bottom: 10px;">04 · Infraestrutura de IA · Licença MIT</div>
+          <div class="product-meta-kicker" style="margin-bottom: 10px;">05 · Infraestrutura de IA · Licença MIT</div>
           <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 14px;">
             <img src="/assets/brand/symbol/symbol-honeycomb-square-clean.png" alt="Protocolo Honeycomb" width="44" height="44" style="width: 44px; height: 44px; display: block; padding: 4px; background: #ffffff; border: 1.25px solid #14181F; border-radius: 8px;">
             <h3 class="card-title" style="font-size: 2.1rem; margin-bottom: 0; white-space: nowrap;">Protocolo Honeycomb</h3>
@@ -2169,7 +2197,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
 
       <div class="product-catalog-card" id="stigmergy-mesh" data-cat="cybersecurity" >
         <div>
-          <div class="product-meta-kicker" style="margin-bottom: 10px;">05 · Cibersegurança · Licença MIT</div>
+          <div class="product-meta-kicker" style="margin-bottom: 10px;">06 · Cibersegurança · Licença MIT</div>
           <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 14px;">
             <img src="/assets/brand/symbol/symbol-stigmergy-square-clean.png" alt="Stigmergy Mesh" width="44" height="44" style="width: 44px; height: 44px; display: block; padding: 4px; background: #ffffff; border: 1.25px solid #14181F; border-radius: 8px;">
             <h3 class="card-title" style="font-size: 2.1rem; margin-bottom: 0; white-space: nowrap;">Stigmergy Mesh</h3>
@@ -2195,7 +2223,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
 
       <div class="product-catalog-card" id="swarm-self-healing" data-cat="ai-infra" >
         <div>
-          <div class="product-meta-kicker" style="margin-bottom: 10px;">06 · Infraestrutura de IA · Licença MIT</div>
+          <div class="product-meta-kicker" style="margin-bottom: 10px;">07 · Infraestrutura de IA · Licença MIT</div>
           <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 14px;">
             <img src="/assets/brand/symbol/symbol-self-healing-square-clean.png" alt="Swarm Self-Healing" width="44" height="44" style="width: 44px; height: 44px; display: block; padding: 4px; background: #ffffff; border: 1.25px solid #14181F; border-radius: 8px;">
             <h3 class="card-title" style="font-size: 2.1rem; margin-bottom: 0; white-space: nowrap;">Swarm Self-Healing</h3>
@@ -2544,7 +2572,8 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
       });
       if (btn) btn.classList.add('active');
       document.querySelectorAll('.portfolio-cards-stack .product-catalog-card').forEach(function(card) {
-        if (cat === 'all' || card.getAttribute('data-cat') === cat) {
+        var cats = (card.getAttribute('data-cat') || '').split(/\s+/);
+        if (cat === 'all' || cats.indexOf(cat) !== -1) {
           card.style.display = '';
         } else {
           card.style.display = 'none';
