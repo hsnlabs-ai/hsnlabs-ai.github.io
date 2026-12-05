@@ -7,17 +7,22 @@ from pathlib import Path
 SITE_DIR = Path("/Users/hugosoares/site_hsn_labs")
 PIXEL_ID = "1168556849093631"
 GOOGLE_ADS_TAG_ID = "AW-18615672138"
+GOOGLE_ADS_LOADER_MARKER = "https://www.googletagmanager.com/gtag/js?id=AW-18615672138"
 GOOGLE_CONV_LEAD = "AW-18615672138/qwvOCJb_9MUdEMq60qxF"
 GOOGLE_CONV_SCHEDULE = "AW-18615672138/UKJLCJD_9MUdEMq60qxF"
 LINKEDIN_PARTNER_ID = "10241946"
 LINKEDIN_CONV_LEAD_ID = 32751418
 LINKEDIN_CONV_SCHEDULE_ID = 32751442
 WEBHOOK_MARKER = "macbook-air-de-hugo.tail59bc70.ts.net:10000/webhook/lead"
-CONSENT_GATE_MARKER = "__hsnLoadMarketingPixels"
+CONSENT_GATE_MARKER = "window.__hsnLoadMarketingPixels = function"
 CONSENT_V2_MARKER = "Google Consent Mode v2 Regional"
 
 OLD_TEE_RE = re.compile(r"  <!-- CRM Lead Webhook Tee -->\s*<script>.*?</script>\s*</head>", re.S)
 OLD_PIXEL_RE = re.compile(r"  <!-- Meta Pixel Code -->\s*<script>.*?</script>\n?", re.S)
+OLD_UNCOMMENTED_PIXEL_RE = re.compile(
+    r"\s*<script>\s*!function\(f,b,e,v,n,t,s\)[\s\S]*?1168556849093631[\s\S]*?</script>\n?",
+    re.S,
+)
 OLD_LINKEDIN_RE = re.compile(
     r"  <!-- LinkedIn Insight Tag \(10241946\) -->\s*<script[^>]*>.*?</script>\s*<script[^>]*>.*?</script>\n?",
     re.S,
@@ -85,10 +90,7 @@ NEW_CONSENT_DEFAULT_BODY = """(function() {
     })();"""
 
 OLD_ACCEPT_RE = re.compile(
-    r"if \(typeof gtag === 'function'\) \{\s*"
-    r"gtag\('consent', 'update', \{[^}]*'analytics_storage': 'granted'[^}]*\}\);\s*\}"
-    r"(?:\s*window\.dataLayer = window\.dataLayer \|\| \[\];\s*"
-    r"window\.dataLayer\.push\(\{ 'event': 'hsn_consent_updated', 'consent_status': 'accepted' \}\);)?",
+    r"(?<=localStorage\.setItem\('hsn_cookie_consent', 'accepted'\);\n      )(.*?)(?=\n      var banner = document\.getElementById\('cookieBanner'\);)",
     re.S,
 )
 
@@ -107,10 +109,7 @@ NEW_ACCEPT_BODY = """if (typeof gtag === 'function') {
       window.dataLayer.push({ 'event': 'hsn_consent_updated', 'consent_status': 'accepted' });"""
 
 OLD_DECLINE_RE = re.compile(
-    r"if \(typeof gtag === 'function'\) \{\s*"
-    r"gtag\('consent', 'update', \{[^}]*'analytics_storage': 'denied'[^}]*\}\);\s*\}"
-    r"(?:\s*window\.dataLayer = window\.dataLayer \|\| \[\];\s*"
-    r"window\.dataLayer\.push\(\{ 'event': 'hsn_consent_updated', 'consent_status': 'declined' \}\);)?",
+    r"(?<=localStorage\.setItem\('hsn_cookie_consent', 'declined'\);\n      )(.*?)(?=\n      var banner = document\.getElementById\('cookieBanner'\);)",
     re.S,
 )
 
@@ -320,12 +319,13 @@ def main() -> None:
             if new_txt != txt:
                 banner_updated += 1
 
-        if GOOGLE_ADS_TAG_ID not in new_txt:
+        if GOOGLE_ADS_LOADER_MARKER not in new_txt:
             new_txt = new_txt.replace("</head>", GOOGLE_ADS_TAG_SNIPPET + "</head>", 1)
             gads_added += 1
 
         # Migrate unconditional Meta + LinkedIn blocks into unified EEA/Reject-gated loader
         stripped = OLD_PIXEL_RE.sub("", new_txt)
+        stripped = OLD_UNCOMMENTED_PIXEL_RE.sub("", stripped)
         stripped = OLD_LINKEDIN_RE.sub("", stripped)
         stripped = OLD_GATED_MARKETING_RE.sub("", stripped)
         if stripped != new_txt or CONSENT_GATE_MARKER not in stripped:
