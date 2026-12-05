@@ -12,8 +12,11 @@ GOOGLE_ADS_LOADER_MARKER = "https://www.googletagmanager.com/gtag/js?id=AW-18616
 GOOGLE_CONV_LEAD = "AW-18615672138/qwvOCJb_9MUdEMq60qxF"
 GOOGLE_CONV_SCHEDULE = "AW-18615672138/UKJLCJD_9MUdEMq60qxF"
 LINKEDIN_PARTNER_ID = "10241946"
+LINKEDIN_PROMO_PARTNER_ID = "11487329"
 LINKEDIN_CONV_LEAD_ID = 32751434
+LINKEDIN_PROMO_CONV_LEAD_ID = 33407921
 LINKEDIN_CONV_SCHEDULE_ID = 32751442
+LINKEDIN_PROMO_CONV_SCHEDULE_ID = 33407929
 WEBHOOK_MARKER = "macbook-air-de-hugo.tail59bc70.ts.net:10000/webhook/lead"
 CONSENT_GATE_MARKER = "window.__hsnLoadMarketingPixels = function"
 CONSENT_V2_MARKER = "Google Consent Mode v2 Regional"
@@ -186,6 +189,9 @@ GATED_MARKETING_SNIPPET = """  <!-- Consent-Gated Marketing Pixels (Meta 1168556
       if (window._linkedin_data_partner_ids.indexOf("10241946") === -1) {
         window._linkedin_data_partner_ids.push("10241946");
       }
+      if (window._linkedin_data_partner_ids.indexOf("11487329") === -1) {
+        window._linkedin_data_partner_ids.push("11487329");
+      }
       (function(l) {
         if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b]);};window.lintrk.q=[];}
         var s = document.getElementsByTagName("script")[0];
@@ -246,6 +252,7 @@ WEBHOOK_TEE_SNIPPET = """  <!-- CRM Lead Webhook Tee -->
           }
           if (typeof window.lintrk === 'function') {
             window.lintrk('track', { conversion_id: 32751442 });
+            window.lintrk('track', { conversion_id: 33407929 });
           }
         } catch (_) {}
       };
@@ -287,6 +294,7 @@ WEBHOOK_TEE_SNIPPET = """  <!-- CRM Lead Webhook Tee -->
               }
               if (typeof window.lintrk === 'function') {
                 window.lintrk('track', { conversion_id: 32751434 });
+                window.lintrk('track', { conversion_id: 33407921 });
               }
             }
           }
@@ -353,7 +361,7 @@ def main() -> None:
         stripped = OLD_PIXEL_RE.sub("", new_txt)
         stripped = OLD_UNCOMMENTED_PIXEL_RE.sub("", stripped)
         stripped = OLD_LINKEDIN_RE.sub("", stripped)
-        if stripped != new_txt or CONSENT_GATE_MARKER not in stripped or "ga-disable-AW-18616395186" not in stripped:
+        if stripped != new_txt or CONSENT_GATE_MARKER not in stripped or "ga-disable-AW-18616395186" not in stripped or LINKEDIN_PROMO_PARTNER_ID not in stripped:
             stripped = OLD_GATED_MARKETING_RE.sub("", stripped)
             new_txt = stripped.replace("</head>", GATED_MARKETING_SNIPPET + "</head>", 1)
             marketing_updated += 1
@@ -361,7 +369,7 @@ def main() -> None:
         if WEBHOOK_MARKER not in new_txt:
             new_txt = new_txt.replace("</head>", WEBHOOK_TEE_SNIPPET + "</head>", 1)
             hook_added += 1
-        elif (GOOGLE_CONV_LEAD not in new_txt or str(LINKEDIN_CONV_LEAD_ID) not in new_txt) and OLD_TEE_RE.search(new_txt):
+        elif (GOOGLE_CONV_LEAD not in new_txt or str(LINKEDIN_CONV_LEAD_ID) not in new_txt or str(LINKEDIN_PROMO_CONV_LEAD_ID) not in new_txt) and OLD_TEE_RE.search(new_txt):
             new_txt = OLD_TEE_RE.sub(lambda _m: WEBHOOK_TEE_SNIPPET, new_txt, count=1)
             hook_updated += 1
 
