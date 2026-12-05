@@ -366,18 +366,27 @@
   </script>
   <!-- Consent-Gated Marketing Pixels (Meta 1168556849093631 + LinkedIn 10241946) -->
   <script>
-    window.__hsnIsEeaVisitor = function() {
+    window.__hsnIsBrazilTz = function() {
       try {
         var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
-        return tz.indexOf('Europe/') === 0 || tz === 'Atlantic/Reykjavik';
+        return [
+          'America/Sao_Paulo','America/Fortaleza','America/Recife','America/Bahia',
+          'America/Belem','America/Manaus','America/Cuiaba','America/Campo_Grande',
+          'America/Porto_Velho','America/Boa_Vista','America/Rio_Branco',
+          'America/Maceio','America/Araguaina','America/Santarem','America/Noronha',
+          'Brazil/East','Brazil/West','Brazil/Acre','Brazil/DeNoronha'
+        ].indexOf(tz) !== -1;
       } catch (_) { return false; }
+    };
+    window.__hsnIsEeaVisitor = function() {
+      return !window.__hsnIsBrazilTz();
     };
     window.__hsnMarketingAllowed = function() {
       try {
         var saved = localStorage.getItem('hsn_cookie_consent');
         if (saved === 'declined') return false;
         if (saved === 'accepted') return true;
-        return !window.__hsnIsEeaVisitor();
+        return window.__hsnIsBrazilTz();
       } catch (_) { return false; }
     };
     window.__hsnLoadMarketingPixels = function() {
@@ -411,6 +420,14 @@
       window['ga-disable-G-GMK24ECXMF'] = true;
       window['ga-disable-AW-18615672138'] = true;
       try { if (typeof window.fbq === 'function') window.fbq('consent', 'revoke'); } catch (_) {}
+      window.fbq = function() {};
+      window.lintrk = function() {};
+      try {
+        ['_fbp', '_fbc', '_gcl_au', 'li_sugr', 'bcookie', 'lidc'].forEach(function(c) {
+          document.cookie = c + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.' + location.hostname;
+          document.cookie = c + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+        });
+      } catch (_) {}
     };
     (function() {
       try {
