@@ -22,6 +22,8 @@ CONSENT_GATE_MARKER = "window.__hsnLoadMarketingPixels = function"
 CONSENT_V2_MARKER = "Google Consent Mode v2 Regional"
 OLD_GTM_ID = "GTM-KPL6PVKC"
 OFFICIAL_GTM_ID = "GTM-KQW7W798"
+OLD_GA4_ID = "G-GMK24ECXMF"
+GA4_MEASUREMENT_ID = "G-5W07LG1W4K"
 DUP_FBQ_LEAD_RE = re.compile(
     r"^[ \t]*if \(typeof fbq === 'function'\) fbq\('track', 'Lead', \{ content_name: '[^']+' \}\);\n",
     re.MULTILINE,
@@ -116,7 +118,7 @@ NEW_ACCEPT_BODY = """if (typeof gtag === 'function') {
           'ad_personalization': 'granted'
         });
       }
-      window['ga-disable-G-GMK24ECXMF'] = false;
+      window['ga-disable-G-5W07LG1W4K'] = false;
       window['ga-disable-AW-18615672138'] = false;
       window['ga-disable-AW-18616395186'] = false;
       if (typeof window.__hsnLoadMarketingPixels === 'function') window.__hsnLoadMarketingPixels();
@@ -140,7 +142,17 @@ NEW_DECLINE_BODY = """if (typeof gtag === 'function') {
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({ 'event': 'hsn_consent_updated', 'consent_status': 'declined' });"""
 
-# Dynamic first/third-party analytics tags (Google Tag/LinkedIn) are served without static SRI because vendor bundles mutate on publish.
+# Dynamic first/third-party analytics tags (GA4/Google Tag/LinkedIn) are served without static SRI because vendor bundles mutate on publish.
+GA4_TAG_SNIPPET = """  <!-- Google Analytics 4 (G-5W07LG1W4K) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5W07LG1W4K"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
+    window.gtag('js', new Date());
+    window.gtag('config', 'G-5W07LG1W4K');
+  </script>
+"""
+
 GOOGLE_ADS_TAG_SNIPPET = """  <!-- Google Tag (Google Ads AW-18615672138 + AW-18616395186) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18616395186"></script>
   <script>
@@ -208,7 +220,7 @@ GATED_MARKETING_SNIPPET = """  <!-- Consent-Gated Marketing Pixels (Meta 1168556
       })(window.lintrk);
     };
     window.__hsnRevokeMarketingPixels = function() {
-      window['ga-disable-G-GMK24ECXMF'] = true;
+      window['ga-disable-G-5W07LG1W4K'] = true;
       window['ga-disable-AW-18615672138'] = true;
       window['ga-disable-AW-18616395186'] = true;
       try { if (typeof window.fbq === 'function') window.fbq('consent', 'revoke'); } catch (_) {}
@@ -333,6 +345,8 @@ def main() -> None:
 
         if OLD_GTM_ID in new_txt:
             new_txt = new_txt.replace(OLD_GTM_ID, OFFICIAL_GTM_ID)
+        if OLD_GA4_ID in new_txt:
+            new_txt = new_txt.replace(OLD_GA4_ID, GA4_MEASUREMENT_ID)
 
         new_txt = DUP_FBQ_LEAD_RE.sub("", new_txt)
 
@@ -367,6 +381,16 @@ def main() -> None:
             new_txt = OLD_GOOGLE_ADS_RE.sub("", new_txt)
             new_txt = new_txt.replace("</head>", GOOGLE_ADS_TAG_SNIPPET + "</head>", 1)
             gads_added += 1
+
+        is_redirect = 'http-equiv="refresh"' in new_txt.lower() or "http-equiv='refresh'" in new_txt.lower()
+        is_scratch = (
+            rel.startswith("assets/")
+            or rel.startswith("agentic_pilot_canvas_v0.")
+            or rel.startswith("langchain-")
+            or rel in ("carreira_em_y_high_ic.html", "high_ic_domino_cover.html", "chat_preview_architecture.html")
+        )
+        if not is_redirect and not is_scratch and f"gtag('config', '{GA4_MEASUREMENT_ID}')" not in new_txt:
+            new_txt = new_txt.replace("</head>", GA4_TAG_SNIPPET + "</head>", 1)
 
         # Migrate unconditional Meta + LinkedIn blocks into unified EEA/Reject-gated loader
         stripped = OLD_PIXEL_RE.sub("", new_txt)

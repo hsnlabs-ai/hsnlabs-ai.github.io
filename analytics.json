@@ -1,8 +1,10 @@
 {
   "provider": "google_tag_manager",
-  "gtm_container_id": "GTM-KPL6PVKC",
+  "gtm_container_id": "GTM-KQW7W798",
+  "ga4_account_id": "418772365",
+  "ga4_property_id": "567606264",
   "ga4_stream_name": "hsnlabs",
-  "ga4_stream_url": "https://hsnlabs.com",
-  "ga4_stream_id": "15812853732",
-  "ga4_measurement_id": "G-GMK24ECXMF"
+  "ga4_stream_url": "https://hsnlabs.ai",
+  "ga4_stream_id": "16492629203",
+  "ga4_measurement_id": "G-5W07LG1W4K"
 }

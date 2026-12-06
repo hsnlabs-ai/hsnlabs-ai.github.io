@@ -24,7 +24,7 @@ Conteudo central da pagina:
   * Textura: papel amassado `/assets/textures/paper_crumpled_clean.jpg` via `mix-blend-mode: multiply`.
 * Telemetria Oficial:
   * GTM: GTM-KQW7W798
-  * GA4: G-GMK24ECXMF
+  * GA4: G-5W07LG1W4K
 
 ---
 
