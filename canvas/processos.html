@@ -1078,20 +1078,93 @@
     /* === END PAPER WIREFRAME UI BOARD LAYER === */
 
   </style>
-  <!-- CRM Lead Webhook Tee -->
+  <!-- CRM Lead Webhook Tee v2 -->
   <script>
     (function() {
-      var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'li_fat_id', 'fbclid'];
-      try {
-        var qs = new URLSearchParams(window.location.search);
-        var saved = JSON.parse(sessionStorage.getItem('__hsnAttr') || '{}');
-        var changed = false;
-        keys.forEach(function(k) {
-          var v = qs.get(k);
-          if (v) { saved[k] = v; changed = true; }
+      var ATTR_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'li_fat_id', 'fbclid'];
+      var SESSION_TTL_MS = 30 * 60 * 1000;
+      var FIRST_PARTY_HOSTS = { 'hsnlabs.ai': 1, 'www.hsnlabs.ai': 1, 'localhost': 1, '127.0.0.1': 1 };
+
+      function normPath(raw) {
+        if (!raw) return '/';
+        var p = String(raw).split('#')[0].split('?')[0].toLowerCase().replace(/\/+/g, '/');
+        if (p.charAt(0) !== '/') p = '/' + p;
+        if (p.slice(-11) === '/index.html') p = p.slice(0, -10) || '/';
+        else if (p === '/index.html') p = '/';
+        if (p.slice(-1) !== '/' && !/\.(html|xml|json|pdf|txt)$/i.test(p)) p += '/';
+        return p;
+      }
+
+      function cleanRef(raw) {
+        if (!raw) return '';
+        try {
+          var u = new URL(String(raw));
+          var h = (u.hostname || '').toLowerCase();
+          if (FIRST_PARTY_HOSTS[h]) return '';
+          return (u.protocol.toLowerCase() + '//' + u.host.toLowerCase() + u.pathname.toLowerCase().replace(/\/+/g, '/')).slice(0, 300);
+        } catch (_) {
+          return String(raw).split('#')[0].split('?')[0].slice(0, 300);
+        }
+      }
+
+      function loadSession() {
+        var now = Date.now();
+        var sess = null;
+        try { sess = JSON.parse(localStorage.getItem('__hsnWebSession') || 'null'); } catch (_) {}
+        if (!sess || !sess.ts || (now - sess.ts) > SESSION_TTL_MS) {
+          var ss = {};
+          try { ss = JSON.parse(sessionStorage.getItem('__hsnAttr') || '{}'); } catch (_) {}
+          sess = {
+            ts: now,
+            landing_page: ss.landing_page || normPath(window.location.pathname),
+            initial_referrer: ss.initial_referrer || cleanRef(document.referrer)
+          };
+          ATTR_KEYS.forEach(function(k) { if (ss[k]) sess[k] = ss[k]; });
+        } else {
+          sess.ts = now;
+        }
+        try {
+          var qs = new URLSearchParams(window.location.search);
+          ATTR_KEYS.forEach(function(k) {
+            var v = qs.get(k);
+            if (v) sess[k] = v;
+          });
+        } catch (_) {}
+        try { localStorage.setItem('__hsnWebSession', JSON.stringify(sess)); } catch (_) {}
+        try { sessionStorage.setItem('__hsnAttr', JSON.stringify(sess)); } catch (_) {}
+        return sess;
+      }
+
+      var currentSession = loadSession();
+
+      window.__hsnGetWebAttribution = function() {
+        var s = loadSession();
+        var out = {
+          landing_page: s.landing_page || normPath(window.location.pathname),
+          conversion_page: normPath(window.location.pathname),
+          initial_referrer: s.initial_referrer || ''
+        };
+        ATTR_KEYS.forEach(function(k) { if (s[k]) out[k] = s[k]; });
+        return out;
+      };
+
+      if (!window.__hsnFunnelAdvanceBound) {
+        window.__hsnFunnelAdvanceBound = true;
+        document.addEventListener('click', function(ev) {
+          var target = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+          if (!target || target.hasAttribute('data-canvas-cta')) return;
+          var href = String(target.getAttribute('href') || '');
+          if (href.indexOf('/assessment') === -1 && href.indexOf('/canvas') === -1) return;
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', 'funnel_advance', {
+              target_step: href.indexOf('/canvas') !== -1 ? 'canvas' : 'assessment',
+              source_page: normPath(window.location.pathname),
+              transport_type: 'beacon'
+            });
+          }
         });
-        if (changed) sessionStorage.setItem('__hsnAttr', JSON.stringify(saved));
-      } catch (_) {}
+      }
+
       window.__hsnTrackSchedule = function(meta) {
         if (typeof window.__hsnMarketingAllowed === 'function' && !window.__hsnMarketingAllowed()) return;
         var sid = 'hsn_sch_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8);
@@ -1110,18 +1183,41 @@
       };
       if (window.__hsnWebhookTee || typeof window.fetch !== 'function') return;
       window.__hsnWebhookTee = true;
+      window.__hsnDispatchedEventIds = window.__hsnDispatchedEventIds || {};
       var origFetch = window.fetch.bind(window);
       window.fetch = function(input, init) {
         try {
           var url = typeof input === 'string' ? input : (input && input.url) || '';
-          if (url.indexOf('formsubmit.co/ajax/35dfb0126e4a367c94779f22869251db') !== -1 && init && typeof init.body === 'string') {
-            var payload = JSON.parse(init.body);
-            var attr = JSON.parse(sessionStorage.getItem('__hsnAttr') || '{}');
+          var isAjax = url.indexOf('formsubmit.co/ajax/35dfb0126e4a367c94779f22869251db') !== -1;
+          var isFormBackup = !isAjax && url.indexOf('formsubmit.co/35dfb0126e4a367c94779f22869251db') !== -1;
+          var attr = window.__hsnGetWebAttribution ? window.__hsnGetWebAttribution() : currentSession;
+          var payload = null;
+          if (isAjax && init && typeof init.body === 'string') {
+            payload = JSON.parse(init.body);
             Object.keys(attr).forEach(function(k) {
-              if (!payload[k]) payload[k] = attr[k];
+              if (!payload[k] && attr[k]) payload[k] = attr[k];
             });
-            var eventId = payload.event_id || ('hsn_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8));
-            payload.event_id = eventId;
+            payload.conversion_page = payload.conversion_page || normPath(window.location.pathname);
+            payload.event_id = payload.event_id || ('hsn_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8));
+            init = Object.assign({}, init, { body: JSON.stringify(payload) });
+          } else if (isFormBackup && init && typeof FormData !== 'undefined' && init.body instanceof FormData) {
+            payload = {};
+            init.body.forEach(function(val, key) { payload[key] = typeof val === 'string' ? val : String(val); });
+            Object.keys(attr).forEach(function(k) {
+              if (!payload[k] && attr[k]) { payload[k] = attr[k]; init.body.set(k, attr[k]); }
+            });
+            if (!payload.conversion_page) {
+              payload.conversion_page = normPath(window.location.pathname);
+              init.body.set('conversion_page', payload.conversion_page);
+            }
+            if (!payload.event_id) {
+              payload.event_id = 'hsn_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8);
+              init.body.set('event_id', payload.event_id);
+            }
+          }
+          if (payload && payload.event_id && !window.__hsnDispatchedEventIds[payload.event_id]) {
+            window.__hsnDispatchedEventIds[payload.event_id] = true;
+            var eventId = payload.event_id;
             var consentVal = null;
             try { consentVal = localStorage.getItem('hsn_cookie_consent'); } catch (_) {}
             payload.cookie_consent = consentVal || (typeof window.__hsnIsEeaVisitor === 'function' && window.__hsnIsEeaVisitor() ? 'eea_pending' : 'implicit_br');
