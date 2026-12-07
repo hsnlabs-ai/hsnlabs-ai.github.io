@@ -64,6 +64,15 @@
       "description_pt": "Quadro de design de solução da hsnlabs para estruturar problemas de negócio, governança humana e retorno financeiro antes de codar ou pilotar agentes de IA."
     },
     {
+      "id": "site_careers",
+      "en_path": "/en/careers/",
+      "pt_path": "/vagas/",
+      "title_en": "Careers · Forward Deployed Engineer & Intern · hsnlabs",
+      "title_pt": "Vagas · Forward Deployed Engineer e Estágio · hsnlabs",
+      "description_en": "Open roles at hsnlabs for Forward Deployed Engineer and AI Engineering Intern. Build production AI agents on real enterprise systems.",
+      "description_pt": "Vagas abertas na hsnlabs para Forward Deployed Engineer e Estágio em Engenharia de IA. Construa agentes autônomos em produção sobre sistemas corporativos."
+    },
+    {
       "id": "site_mcp",
       "en_path": "/en/mcp/",
       "pt_path": "/mcp/",

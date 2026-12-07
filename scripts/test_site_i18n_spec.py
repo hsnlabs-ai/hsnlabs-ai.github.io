@@ -22,6 +22,7 @@ PAGES = [
     {"id": "databricks", "pt": SITE_DIR / "databricks" / "index.html", "en": SITE_DIR / "en" / "databricks" / "index.html", "path_pt": "/databricks/", "path_en": "/en/databricks/"},
     {"id": "braintrust", "pt": SITE_DIR / "braintrust" / "index.html", "en": SITE_DIR / "en" / "braintrust" / "index.html", "path_pt": "/braintrust/", "path_en": "/en/braintrust/"},
     {"id": "canvas", "pt": SITE_DIR / "canvas" / "index.html", "en": SITE_DIR / "en" / "canvas" / "index.html", "path_pt": "/canvas/", "path_en": "/en/canvas/"},
+    {"id": "careers", "pt": SITE_DIR / "vagas" / "index.html", "en": SITE_DIR / "en" / "careers" / "index.html", "path_pt": "/vagas/", "path_en": "/en/careers/"},
     {"id": "privacy", "pt": SITE_DIR / "privacy-policy" / "index.html", "en": SITE_DIR / "en" / "privacy-policy" / "index.html", "path_pt": "/privacy-policy/", "path_en": "/en/privacy-policy/"},
     {"id": "compliance", "pt": SITE_DIR / "modern-slavery-statement" / "index.html", "en": SITE_DIR / "en" / "modern-slavery-statement" / "index.html", "path_pt": "/modern-slavery-statement/", "path_en": "/en/modern-slavery-statement/"},
 ]
