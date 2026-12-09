@@ -2682,12 +2682,17 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
       font-family: 'JetBrains Mono', ui-monospace, monospace;
       font-size: 0.72rem;
       font-weight: 600;
-      background: #52B4FD;
-      color: #07090E;
+      background: #07090E;
+      color: #F3F4F1;
+      border: 1px solid #52B4FD;
       border-radius: 6px;
       padding: 3px 8px;
       white-space: nowrap;
       flex-shrink: 0;
+    }
+    .hsn-event-ribbon-detail {
+      color: #CBD5E1;
+      font-weight: 400;
     }
     .hsn-event-ribbon-dot {
       width: 7px;
@@ -2747,13 +2752,23 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
     }
     @media (max-width: 640px) {
       .hsn-event-ribbon {
-        padding: 9px 44px 9px 14px;
+        padding: 8px 42px 9px 12px;
         justify-content: flex-start;
-        font-size: 0.78rem;
-        gap: 6px 8px;
+        font-size: 0.76rem;
+        gap: 6px 10px;
+      }
+      .hsn-event-ribbon-badge {
+        order: 1;
+      }
+      .hsn-event-ribbon-cta {
+        order: 2;
+      }
+      .hsn-event-ribbon-copy {
+        order: 3;
+        width: 100%;
       }
       .hsn-event-ribbon-close {
-        top: 10px;
+        top: 8px;
         right: 10px;
         transform: none;
       }
@@ -2774,12 +2789,11 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
     <div class="orb orb-emerald"></div>
     <div class="orb orb-lavender"></div>
   </div>
-
   <!-- HSN EVENT RIBBON -->
   <div id="hsnEventRibbon" class="hsn-event-ribbon" role="region" aria-label="Aviso de evento ao vivo">
-    <span class="hsn-event-ribbon-badge"><span class="hsn-event-ribbon-dot" aria-hidden="true"></span>16/12 &middot; 19h</span>
-    <span class="hsn-event-ribbon-copy">AI Agents Hub Brasil, Meetup #01 &middot; Casos reais de agentes em produção</span>
-    <a class="hsn-event-ribbon-cta" href="https://luma.com/b027bwp8?utm_source=hsnlabs_site&utm_medium=top_ribbon&utm_campaign=meetup_01" target="_blank" rel="noopener" onclick="if(typeof gtag==='function'){gtag('event','meetup_ribbon_click',{event_category:'event_promo',page_path:window.location.pathname});}">Reservar vaga no Luma &rarr;</a>
+    <span class="hsn-event-ribbon-badge"><span class="hsn-event-ribbon-dot" aria-hidden="true"></span>MEETUP #01 &middot; 19h</span>
+    <span class="hsn-event-ribbon-copy">16 de dezembro, quarta-feira vamos promover o AI Agents Hub Brasil</span>
+    <a class="hsn-event-ribbon-cta" href="https://luma.com/b027bwp8?utm_source=hsnlabs_site&utm_medium=top_ribbon&utm_campaign=meetup_01" target="_blank" rel="noopener" onclick="if(typeof gtag==='function'){gtag('event','meetup_ribbon_click',{event_category:'event_promo',page_path:window.location.pathname});}">Inscri&ccedil;&atilde;o gratuita &rarr;</a>
     <button type="button" class="hsn-event-ribbon-close" aria-label="Fechar aviso" onclick="(function(){var el=document.getElementById('hsnEventRibbon');if(el){el.hidden=true;}try{localStorage.setItem('hsn_meetup_01_ribbon_dismissed','1');}catch(_){}})()">&times;</button>
   </div>
   <script>
