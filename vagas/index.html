@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Vagas · AI Engineer, FDE e Estágio · hsnlabs</title>
+  <title>Vagas, Alocação PJ e Talentos · hsnlabs</title>
   <!-- Open Graph / WhatsApp / LinkedIn -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hsnlabs.ai/vagas/">
-  <meta property="og:title" content="Vagas · AI Engineer, FDE e Estágio · hsnlabs">
-  <meta property="og:description" content="Vagas abertas na hsnlabs para AI Engineer Jr. no Recife, Forward Deployed Engineer em São Paulo e Estágio remoto em Engenharia de IA.">
+  <meta property="og:title" content="Vagas, Alocação PJ e Talentos · hsnlabs">
+  <meta property="og:description" content="Vagas abertas na hsnlabs e em clientes parceiros, alocação PJ recorrente em Agentic AI, mural curado do ecossistema e banco contínuo de talentos.">
   <meta property="og:image" content="https://hsnlabs.ai/assets/brand/og-image-pt.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -16,8 +16,8 @@
   <!-- Twitter / X Cards -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://hsnlabs.ai/vagas/">
-  <meta name="twitter:title" content="Vagas · AI Engineer, FDE e Estágio · hsnlabs">
-  <meta name="twitter:description" content="Vagas abertas na hsnlabs para AI Engineer Jr. no Recife, Forward Deployed Engineer em São Paulo e Estágio remoto em Engenharia de IA.">
+  <meta name="twitter:title" content="Vagas, Alocação PJ e Talentos · hsnlabs">
+  <meta name="twitter:description" content="Vagas abertas na hsnlabs e em clientes parceiros, alocação PJ recorrente em Agentic AI, mural curado do ecossistema e banco contínuo de talentos.">
   <meta name="twitter:image" content="https://hsnlabs.ai/assets/brand/og-image-pt.png">
 
   <link rel="canonical" href="https://hsnlabs.ai/vagas/">
@@ -25,7 +25,7 @@
   <link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/">
   <link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/">
   <link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/">
-  <meta name="description" content="Vagas abertas na hsnlabs para AI Engineer Jr. no Recife, Forward Deployed Engineer em São Paulo e Estágio remoto em Engenharia de IA.">
+  <meta name="description" content="Vagas abertas na hsnlabs e em clientes parceiros, alocação PJ recorrente em Agentic AI, mural curado do ecossistema e banco contínuo de talentos.">
 
   <!-- Favicons -->
   <link rel="icon" type="image/x-icon" href="/assets/brand/favicons/favicon.ico">
@@ -2215,6 +2215,19 @@
     /* === END PAPER WIREFRAME UI UNIFIED LAYER === */
 
   
+    .jobs-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    @media (max-width: 900px) {
+      .jobs-grid-2 {
+        grid-template-columns: 1fr;
+        max-width: 680px;
+      }
+    }
     .jobs-grid-3 {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -2223,7 +2236,20 @@
       margin: 0 auto;
     }
     @media (max-width: 1024px) {
-      .jobs-grid-3 {
+      .jobs-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    @media (max-width: 900px) {
+      .jobs-grid-2 {
+        grid-template-columns: 1fr;
+        max-width: 680px;
+      }
+    }
+    .jobs-grid-3 {
         grid-template-columns: 1fr;
         max-width: 680px;
       }
@@ -2666,17 +2692,18 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
       </div>
 
       <h1 class="display-hero">
-        <span class="hero-title-lead">Vagas na hsnlabs</span>
-        <span class="hero-title-sub" style="color: var(--cyan-text);">Engenharia de agentes em produção.</span>
+        <span class="hero-title-lead">Vagas e Talentos</span>
+        <span class="hero-title-sub" style="color: var(--cyan-text);">Engenharia agêntica em produção.</span>
       </h1>
 
-      <p class="hero-sub" style="max-width: 720px; margin: 0 auto 36px auto; font-size: 1.12rem; color: var(--body); line-height: 1.65;">
-        Posições abertas e banco contínuo de talentos para quem coloca agentes de IA em produção dentro de empresas reais, conectando código determinístico a bancos corporativos e ERPs legados.
+      <p class="hero-sub" style="max-width: 740px; margin: 0 auto 36px auto; font-size: 1.12rem; color: var(--body); line-height: 1.65;">
+        Posições na hsnlabs e em squads de clientes corporativos parceiros via alocação PJ recorrente, conectando código determinístico, servidores MCP privados e evals sobre sistemas legados.
       </p>
 
       <div class="hero-actions" style="display: flex; gap: 14px; justify-content: center; align-items: center; flex-wrap: wrap;">
-        <a href="#vagas" class="btn btn-primary" style="padding: 16px 36px; font-size: 1.05rem;">Ver Posições Abertas</a>
-        <a href="#comunidade" class="btn btn-outline" style="padding: 16px 28px; font-size: 1.05rem;">Meetup e Conteúdo</a>
+        <a href="#vagas" class="btn btn-primary" style="padding: 16px 34px; font-size: 1.05rem;">Ver Posições Abertas</a>
+        <a href="#empresas" class="btn btn-outline" style="padding: 16px 28px; font-size: 1.05rem;">Para Empresas Contratantes</a>
+        <a href="#mural" class="btn btn-outline" style="padding: 16px 24px; font-size: 1.05rem;">Mural do Ecossistema</a>
       </div>
     </div>
   </section>
@@ -2684,12 +2711,12 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
   <!-- VAGAS ABERTAS -->
   <section class="section-block section-alt" id="vagas" style="padding: 92px 0;">
     <div class="container">
-      <div style="text-align: center; max-width: 740px; margin: 0 auto 52px auto;">
+      <div style="text-align: center; max-width: 760px; margin: 0 auto 52px auto;">
         <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.75rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 14px;">
           Posições Abertas
         </h2>
         <p style="font-size: 1.02rem; color: var(--body); line-height: 1.6;">
-          Escopo enxuto, autonomia técnica e contato direto com operação real em clientes corporativos.
+          Atuação técnica direta em entregas da hsnlabs e em alocação PJ gerenciada dentro de clientes corporativos parceiros, sem burocracia de fábrica de software.
         </p>
       </div>
 
@@ -2704,7 +2731,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
               AI Engineer Jr. · AI Agents
             </h3>
             <p style="font-size: 0.95rem; color: var(--body); line-height: 1.6; margin-bottom: 18px;">
-              Construir Headless Agents, servidores MCP privados, conectores com ERPs e suítes de evals com LangGraph direto com o Founder e CPTO, com dois dias presenciais por semana no Recife e início previsto para fevereiro de 2027.
+              Construir Headless Agents, servidores MCP privados, conectores com ERPs e suítes de evals com LangGraph direto com o Founder e CPTO em projetos da hsnlabs e de clientes parceiros, com início em fevereiro de 2027.
             </p>
             <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 0.9rem; color: var(--ink);">
               <li>· Backend Python com Pydantic, FastAPI ou httpx e SQL</li>
@@ -2714,7 +2741,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
             <a href="/vagas/ai-engineer-jr/" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center;">Ver escopo e candidatar-se</a>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfLyILfF_rqtKnQHAvYUJ8sPvTKtRGuwXv90OBfDk_2ZfQxIA/viewform?usp=pp_url&entry.1303252941=AI+Engineer+Jr.+%C2%B7+AI+Agents&entry.1499484199=H%C3%ADbrido+no+Recife" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">Formulário direto</a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfLyILfF_rqtKnQHAvYUJ8sPvTKtRGuwXv90OBfDk_2ZfQxIA/viewform?usp=pp_url&entry.1303252941=AI+Engineer+Jr.+%C2%B7+AI+Agents+-+Recife&entry.1499484199=Recife+-+presencial+ou+h%C3%ADbrido" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">Formulário direto</a>
           </div>
         </div>
 
@@ -2728,17 +2755,17 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
               Forward Deployed Engineer
             </h3>
             <p style="font-size: 0.95rem; color: var(--body); line-height: 1.6; margin-bottom: 18px;">
-              Implementar agentes autônomos em produção sobre ERPs e bancos corporativos usando LangGraph, Python, servidores MCP privados e suítes de avaliação contínua com atuação em São Paulo.
+              Atuação na linha de frente técnica em squads da hsnlabs e em clientes corporativos parceiros via alocação PJ, implementando agentes autônomos sobre ERPs e bancos SQL em São Paulo.
             </p>
             <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 0.9rem; color: var(--ink);">
               <li>· Python em produção com APIs, filas e bancos SQL</li>
               <li>· Orquestração de agentes ou máquinas de estado finitas</li>
-              <li>· Postura de dono para atuar direto em São Paulo</li>
+              <li>· Autonomia técnica para atuar direto em São Paulo</li>
             </ul>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
             <a href="/vagas/forward-deployed-engineer/" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center;">Ver escopo e candidatar-se</a>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfLyILfF_rqtKnQHAvYUJ8sPvTKtRGuwXv90OBfDk_2ZfQxIA/viewform?usp=pp_url&entry.1303252941=Forward+Deployed+Engineer&entry.1499484199=S%C3%A3o+Paulo+presencial+ou+h%C3%ADbrido" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">Formulário direto</a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfLyILfF_rqtKnQHAvYUJ8sPvTKtRGuwXv90OBfDk_2ZfQxIA/viewform?usp=pp_url&entry.1303252941=Forward+Deployed+Engineer+-+S%C3%A3o+Paulo&entry.1499484199=S%C3%A3o+Paulo+-+presencial+ou+h%C3%ADbrido" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">Formulário direto</a>
           </div>
         </div>
 
@@ -2752,7 +2779,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
               Estágio em Engenharia de IA
             </h3>
             <p style="font-size: 0.95rem; color: var(--body); line-height: 1.6; margin-bottom: 18px;">
-              Apoiar a equipe técnica na construção de protótipos em sandbox, conectores MCP, pipelines de testes automatizados e ferramentas internas da hsnlabs em regime totalmente remoto.
+              Apoiar a engenharia da hsnlabs na construção de protótipos em sandbox, conectores MCP, pipelines de testes automatizados e ferramentas internas em regime totalmente remoto.
             </p>
             <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 0.9rem; color: var(--ink);">
               <li>· Graduação em curso em Computação, Engenharia ou exatas</li>
@@ -2762,9 +2789,170 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
             <a href="/vagas/estagio-engenharia-ia/" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center;">Ver escopo e candidatar-se</a>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfLyILfF_rqtKnQHAvYUJ8sPvTKtRGuwXv90OBfDk_2ZfQxIA/viewform?usp=pp_url&entry.1303252941=Est%C3%A1gio+em+Engenharia+de+IA&entry.1499484199=100%25+Remoto" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">Formulário direto</a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfLyILfF_rqtKnQHAvYUJ8sPvTKtRGuwXv90OBfDk_2ZfQxIA/viewform?usp=pp_url&entry.1303252941=Est%C3%A1gio+em+Engenharia+de+IA+-+Remoto&entry.1499484199=100%25+Remoto" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">Formulário direto</a>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARA EMPRESAS CONTRATANTES -->
+  <section class="section-block" id="empresas" style="padding: 92px 0;">
+    <div class="container">
+      <div style="text-align: center; max-width: 760px; margin: 0 auto 52px auto;">
+        <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.75rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 14px;">
+          Para Empresas Contratantes
+        </h2>
+        <p style="font-size: 1.02rem; color: var(--body); line-height: 1.6;">
+          Quando sua operação prefere incorporar especialistas diretamente no time interno, nossa alocação PJ recorrente entrega engenheiros validados em produção com governança da hsnlabs.
+        </p>
+      </div>
+
+      <div class="jobs-grid-3" style="margin-bottom: 48px;">
+        <div style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px;">
+          <div class="post-it-badge" style="margin-bottom: 20px;"><div class="content">1</div></div>
+          <h3 style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">Curadoria por Código Real</h3>
+          <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">Triagem técnica conduzida por liderança de engenharia com base em repositórios, conectores MCP, LangGraph e histórico em produção.</p>
+        </div>
+        <div style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px;">
+          <div class="post-it-badge" style="margin-bottom: 20px;"><div class="content">2</div></div>
+          <h3 style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">Alocação PJ Gerenciada</h3>
+          <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">Contrato PJ recorrente com NDA, DPA pré-produção, propriedade intelectual integral do cliente e acompanhamento técnico contínuo.</p>
+        </div>
+        <div style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px;">
+          <div class="post-it-badge" style="margin-bottom: 20px;"><div class="content">3</div></div>
+          <h3 style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">Garantia e Fluxo Previsível</h3>
+          <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">Reposição sem custo adicional nos primeiros noventa dias caso não haja aderência e primeiro faturamento somente trinta dias após o início.</p>
+        </div>
+      </div>
+
+      <div id="b2b-intake" class="scoping-card" style="max-width: 820px; margin: 0 auto; background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 40px;">
+        <h3 style="font-family: var(--font-display); font-size: 1.55rem; font-weight: 700; color: var(--ink); margin-bottom: 10px; text-align: center;">
+          Solicitar Alocação ou Enviar Vaga
+        </h3>
+        <p style="font-size: 0.96rem; color: var(--body); line-height: 1.6; max-width: 600px; margin: 0 auto 28px auto; text-align: center;">
+          Peça engenheiros validados em alocação PJ recorrente ou envie gratuitamente sua vaga de Agentic AI para avaliação no mural curado.
+        </p>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label class="form-label" for="reqTypePt">Objetivo da Solicitação</label>
+              <select id="reqTypePt" name="request_type" class="form-select" required>
+                <option value="alocacao_pj">Contratar em alocação PJ</option>
+                <option value="mural_vaga">Enviar vaga para o mural</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="companyInputPt">Nome da Empresa</label>
+              <input id="companyInputPt" type="text" name="company" class="form-input" placeholder="Nome da Empresa" required>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label class="form-label" for="nameInputPt">Nome Completo</label>
+              <input id="nameInputPt" type="text" name="name" class="form-input" placeholder="Seu Nome" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="emailInputPt">E-mail Corporativo</label>
+              <input id="emailInputPt" type="email" name="email" class="form-input" placeholder="voce@empresa.com" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="msgInputPt">Perfil Buscado ou Link da Vaga</label>
+            <textarea id="msgInputPt" name="message" rows="3" class="form-textarea" placeholder="Descreva stack, senioridade, formato presencial ou remoto e cole o link da vaga caso queira divulgar no mural." required></textarea>
+          </div>
+
+          <div style="text-align: center; margin-top: 8px;">
+            <button type="submit" class="btn btn-primary" style="padding: 13px 32px; font-size: 0.98rem;">Enviar Solicitação</button>
+          </div>
+        </form>
+
+        <div class="form-success-msg" id="formSuccess">
+          Recebido. Nossa liderança técnica analisará seu pedido ou vaga e responderá em até vinte e quatro horas úteis.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MURAL CURADO DE VAGAS EXTERNAS -->
+  <section class="section-block section-alt" id="mural" style="padding: 92px 0;">
+    <div class="container">
+      <div style="text-align: center; max-width: 780px; margin: 0 auto 52px auto;">
+        <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.75rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 14px;">
+          Mural Curado do Ecossistema
+        </h2>
+        <p style="font-size: 1.02rem; color: var(--body); line-height: 1.6;">
+          Além das vagas da hsnlabs, reunimos posições reais em empresas de tecnologia que operam agentes e sistemas com LLMs em produção no Brasil e na América Latina.
+        </p>
+      </div>
+
+      <div class="jobs-grid-2">
+        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px;">
+          <div>
+            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 600; color: var(--cyan-text); margin-bottom: 8px;">
+              JEEVES · SÃO PAULO · REMOTO OU HÍBRIDO
+            </div>
+            <h3 style="font-family: var(--font-display); font-size: 1.26rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">
+              AI Engineer Sênior
+            </h3>
+            <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">
+              Fluxos agênticos ponta a ponta em Python, structured outputs, evals automatizados, tracing e trilha auditável em produto financeiro global.
+            </p>
+          </div>
+          <a href="https://jobs.lever.co/tryjeeves/b293a996-baf1-453d-9883-75854c0072d0" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">Ver vaga oficial na Jeeves ↗</a>
+        </div>
+
+        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px;">
+          <div>
+            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 600; color: var(--cyan-text); margin-bottom: 8px;">
+              CI&amp;T · BRASIL · REMOTO
+            </div>
+            <h3 style="font-family: var(--font-display); font-size: 1.26rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">
+              AI Engineer Specialist
+            </h3>
+            <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">
+              Arquiteturas multiagentes com LangChain e LangGraph, RAG, FastAPI, Python e integração corporativa em cliente global de energia.
+            </p>
+          </div>
+          <a href="https://jobs.lever.co/ciandt/c1658cbc-3d0f-4188-9f4d-f4991bd3b0a3" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">Ver vaga oficial na CI&amp;T ↗</a>
+        </div>
+
+        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px;">
+          <div>
+            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 600; color: var(--cyan-text); margin-bottom: 8px;">
+              ALTERNATIVE PAYMENTS · BRASIL · REMOTO USD
+            </div>
+            <h3 style="font-family: var(--font-display); font-size: 1.26rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">
+              Lead Software Engineer · Alti AI
+            </h3>
+            <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">
+              Direção técnica de produto agêntico em fintech, definindo padrões de RAG, pipelines de avaliação de LLMs e agentes para Slack, Teams e WhatsApp.
+            </p>
+          </div>
+          <a href="https://jobs.ashbyhq.com/alternativepayments/7ad6c63d-995f-43f8-86f6-7422de8d4cbb" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">Ver vaga oficial na Alternative Payments ↗</a>
+        </div>
+
+        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px;">
+          <div>
+            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 600; color: var(--cyan-text); margin-bottom: 8px;">
+              ARIONKODER · AMÉRICA LATINA · REMOTO USD
+            </div>
+            <h3 style="font-family: var(--font-display); font-size: 1.26rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">
+              Sr AI Engineer · Backend e Plataforma
+            </h3>
+            <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">
+              Construção e operação ponta a ponta de agentes em logística e compliance com Python ou TypeScript, protocolo MCP, evals e nuvem.
+            </p>
+          </div>
+          <a href="https://job-boards.greenhouse.io/arionkoder/jobs/5470073008" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">Ver vaga oficial na Arionkoder ↗</a>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 32px; font-size: 0.95rem; color: var(--body);">
+        Sua empresa contrata para times Agentic AI? <a href="#b2b-intake" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Envie sua vaga gratuita para revisão no mural →</a>
       </div>
     </div>
   </section>
@@ -2777,7 +2965,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
           Processo de Triagem
         </h2>
         <p style="font-size: 1.02rem; color: var(--body); line-height: 1.6;">
-          Filtro direto pelo que você já construiu, sem etapas burocráticas.
+          Filtro direto pelo que você já construiu, válido tanto para squads da hsnlabs quanto para clientes parceiros.
         </p>
       </div>
 
@@ -2795,7 +2983,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
         <div style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px;">
           <div class="post-it-badge" style="margin-bottom: 20px;"><div class="content">3</div></div>
           <h3 style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">Conversa Prática</h3>
-          <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">Bate-papo técnico direto com a liderança de engenharia sobre arquitetura de agentes e alinhamento de momento.</p>
+          <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">Bate-papo técnico direto com a liderança de engenharia sobre arquitetura de agentes, cliente e momento.</p>
         </div>
       </div>
     </div>
@@ -2808,12 +2996,12 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
         <h2 style="font-family: var(--font-display); font-size: clamp(1.85rem, 3vw, 2.35rem); font-weight: 700; color: var(--ink); margin-bottom: 14px;">
           Banco de Talentos e Comunidade
         </h2>
-        <p style="font-size: 1rem; color: var(--body); line-height: 1.65; max-width: 620px; margin: 0 auto 24px auto;">
-          Todas as inscrições para AI Engineer Jr., Forward Deployed Engineer e Estágio em Engenharia de IA entram no nosso funil técnico de engenharia e no radar do AI Agents Hub Brasil. Recomendamos ler nossos ensaios de arquitetura antes de aplicar e acompanhar o próximo encontro ao vivo.
+        <p style="font-size: 1rem; color: var(--body); line-height: 1.65; max-width: 660px; margin: 0 auto 24px auto;">
+          Nosso radar contínuo conecta profissionais de projetos Agentic AI em frentes como AI Engineer, Forward Deployed Engineer, Product Manager de IA, Ontologia Operacional, Harness Engineering e Evals tanto com a hsnlabs quanto com clientes parceiros e o AI Agents Hub Brasil.
         </p>
         <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px;">
-          <a id="googleFormApplyBtn" href="https://docs.google.com/forms/d/e/1FAIpQLSfLyILfF_rqtKnQHAvYUJ8sPvTKtRGuwXv90OBfDk_2ZfQxIA/viewform" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 15px 30px; font-size: 1rem;">
-            Preencher Formulário de Candidatura
+          <a id="googleFormApplyBtn" href="https://docs.google.com/forms/d/e/1FAIpQLSfLyILfF_rqtKnQHAvYUJ8sPvTKtRGuwXv90OBfDk_2ZfQxIA/viewform?usp=pp_url&entry.1303252941=Nenhuma+das+vagas+abertas+%C2%B7+Aplicar+para+o+Banco+de+Talentos" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 15px 30px; font-size: 1rem;">
+            Entrar no Banco de Talentos
           </a>
           <a href="https://luma.com/b027bwp8" target="_blank" rel="noopener" class="btn btn-outline" style="padding: 15px 24px; font-size: 1rem;">
             Meetup 01 · 16 de Dezembro
@@ -3117,7 +3305,8 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
           }
           const formData = new FormData(cForm);
           const data = Object.fromEntries(formData.entries());
-          data._subject = 'Aplicação Conselho Executivo IA: ' + (data.company || data.name || 'Site');
+          data.type = 'staffing_b2b';
+          data._subject = (data.request_type === 'mural_vaga' ? 'Nova Vaga para Mural Curado hsnlabs: ' : 'Solicitação Alocação PJ hsnlabs: ') + (data.company || data.name || 'Site');
           data._captcha = 'false';
 
           fetch('https://formsubmit.co/ajax/35dfb0126e4a367c94779f22869251db', {

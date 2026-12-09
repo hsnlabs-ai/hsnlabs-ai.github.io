@@ -1,26 +1,26 @@
 ---
-title: "Vagas · AI Engineer, FDE e Estágio · hsnlabs"
-description: "Vagas abertas na hsnlabs para AI Engineer Jr. no Recife, Forward Deployed Engineer em São Paulo e Estágio remoto em Engenharia de IA."
+title: "Vagas, Alocação PJ e Talentos · hsnlabs"
+description: "Vagas abertas na hsnlabs e em clientes parceiros, alocação PJ recorrente em Agentic AI, mural curado do ecossistema e banco contínuo de talentos."
 url: "https://hsnlabs.ai/vagas/"
 locale: "pt-BR"
-updatedAt: "2026-12-09T18:55:42Z"
+updatedAt: "2026-12-09T19:47:24Z"
 ---
 
-# Vagas · AI Engineer, FDE e Estágio · hsnlabs
+# Vagas, Alocação PJ e Talentos · hsnlabs
 
-> Vagas abertas na hsnlabs para AI Engineer Jr. no Recife, Forward Deployed Engineer em São Paulo e Estágio remoto em Engenharia de IA.
+> Vagas abertas na hsnlabs e em clientes parceiros, alocação PJ recorrente em Agentic AI, mural curado do ecossistema e banco contínuo de talentos.
 
-# Vagas na hsnlabs Engenharia de agentes em produção.
+# Vagas e Talentos Engenharia agêntica em produção.
 
-Posições abertas e banco contínuo de talentos para quem coloca agentes de IA em produção dentro de empresas reais, conectando código determinístico a bancos corporativos e ERPs legados.
+Posições na hsnlabs e em squads de clientes corporativos parceiros via alocação PJ recorrente, conectando código determinístico, servidores MCP privados e evals sobre sistemas legados.
 
 ## Posições Abertas
 
-Escopo enxuto, autonomia técnica e contato direto com operação real em clientes corporativos.
+Atuação técnica direta em entregas da hsnlabs e em alocação PJ gerenciada dentro de clientes corporativos parceiros, sem burocracia de fábrica de software.
 
 ### AI Engineer Jr. · AI Agents
 
-Construir Headless Agents, servidores MCP privados, conectores com ERPs e suítes de evals com LangGraph direto com o Founder e CPTO, com dois dias presenciais por semana no Recife e início previsto para fevereiro de 2027.
+Construir Headless Agents, servidores MCP privados, conectores com ERPs e suítes de evals com LangGraph direto com o Founder e CPTO em projetos da hsnlabs e de clientes parceiros, com início em fevereiro de 2027.
 
 - · Backend Python com Pydantic, FastAPI ou httpx e SQL
 
@@ -30,17 +30,17 @@ Construir Headless Agents, servidores MCP privados, conectores com ERPs e suíte
 
 ### Forward Deployed Engineer
 
-Implementar agentes autônomos em produção sobre ERPs e bancos corporativos usando LangGraph, Python, servidores MCP privados e suítes de avaliação contínua com atuação em São Paulo.
+Atuação na linha de frente técnica em squads da hsnlabs e em clientes corporativos parceiros via alocação PJ, implementando agentes autônomos sobre ERPs e bancos SQL em São Paulo.
 
 - · Python em produção com APIs, filas e bancos SQL
 
 - · Orquestração de agentes ou máquinas de estado finitas
 
-- · Postura de dono para atuar direto em São Paulo
+- · Autonomia técnica para atuar direto em São Paulo
 
 ### Estágio em Engenharia de IA
 
-Apoiar a equipe técnica na construção de protótipos em sandbox, conectores MCP, pipelines de testes automatizados e ferramentas internas da hsnlabs em regime totalmente remoto.
+Apoiar a engenharia da hsnlabs na construção de protótipos em sandbox, conectores MCP, pipelines de testes automatizados e ferramentas internas em regime totalmente remoto.
 
 - · Graduação em curso em Computação, Engenharia ou exatas
 
@@ -48,9 +48,49 @@ Apoiar a equipe técnica na construção de protótipos em sandbox, conectores M
 
 - · Interesse prático em LLMs, código limpo e evals
 
+## Para Empresas Contratantes
+
+Quando sua operação prefere incorporar especialistas diretamente no time interno, nossa alocação PJ recorrente entrega engenheiros validados em produção com governança da hsnlabs.
+
+### Curadoria por Código Real
+
+Triagem técnica conduzida por liderança de engenharia com base em repositórios, conectores MCP, LangGraph e histórico em produção.
+
+### Alocação PJ Gerenciada
+
+Contrato PJ recorrente com NDA, DPA pré-produção, propriedade intelectual integral do cliente e acompanhamento técnico contínuo.
+
+### Garantia e Fluxo Previsível
+
+Reposição sem custo adicional nos primeiros noventa dias caso não haja aderência e primeiro faturamento somente trinta dias após o início.
+
+### Solicitar Alocação ou Enviar Vaga
+
+Peça engenheiros validados em alocação PJ recorrente ou envie gratuitamente sua vaga de Agentic AI para avaliação no mural curado.
+
+## Mural Curado do Ecossistema
+
+Além das vagas da hsnlabs, reunimos posições reais em empresas de tecnologia que operam agentes e sistemas com LLMs em produção no Brasil e na América Latina.
+
+### AI Engineer Sênior
+
+Fluxos agênticos ponta a ponta em Python, structured outputs, evals automatizados, tracing e trilha auditável em produto financeiro global.
+
+### AI Engineer Specialist
+
+Arquiteturas multiagentes com LangChain e LangGraph, RAG, FastAPI, Python e integração corporativa em cliente global de energia.
+
+### Lead Software Engineer · Alti AI
+
+Direção técnica de produto agêntico em fintech, definindo padrões de RAG, pipelines de avaliação de LLMs e agentes para Slack, Teams e WhatsApp.
+
+### Sr AI Engineer · Backend e Plataforma
+
+Construção e operação ponta a ponta de agentes em logística e compliance com Python ou TypeScript, protocolo MCP, evals e nuvem.
+
 ## Processo de Triagem
 
-Filtro direto pelo que você já construiu, sem etapas burocráticas.
+Filtro direto pelo que você já construiu, válido tanto para squads da hsnlabs quanto para clientes parceiros.
 
 ### Aplicação Direta
 
@@ -62,11 +102,11 @@ Revisão direta de código real ou arquitetura publicada no GitHub, sem testes a
 
 ### Conversa Prática
 
-Bate-papo técnico direto com a liderança de engenharia sobre arquitetura de agentes e alinhamento de momento.
+Bate-papo técnico direto com a liderança de engenharia sobre arquitetura de agentes, cliente e momento.
 
 ## Banco de Talentos e Comunidade
 
-Todas as inscrições para AI Engineer Jr., Forward Deployed Engineer e Estágio em Engenharia de IA entram no nosso funil técnico de engenharia e no radar do AI Agents Hub Brasil. Recomendamos ler nossos ensaios de arquitetura antes de aplicar e acompanhar o próximo encontro ao vivo.
+Nosso radar contínuo conecta profissionais de projetos Agentic AI em frentes como AI Engineer, Forward Deployed Engineer, Product Manager de IA, Ontologia Operacional, Harness Engineering e Evals tanto com a hsnlabs quanto com clientes parceiros e o AI Agents Hub Brasil.
 
 Laboratório de Adoção e Governança de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 

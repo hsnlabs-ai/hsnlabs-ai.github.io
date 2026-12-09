@@ -3,7 +3,7 @@ title: "Forward Deployed Engineer · São Paulo · hsnlabs"
 description: "São Paulo contractor role for Forward Deployed Engineer shipping production AI agents on top of enterprise ERPs and databases at hsnlabs."
 url: "https://hsnlabs.ai/en/careers/forward-deployed-engineer/"
 locale: "en"
-updatedAt: "2026-12-09T18:55:42Z"
+updatedAt: "2026-12-09T19:47:24Z"
 ---
 
 # Forward Deployed Engineer · São Paulo · hsnlabs
@@ -16,7 +16,7 @@ Deploy autonomous agents into production on top of enterprise ERPs and databases
 
 ## Role scope in São Paulo
 
-We are hiring a Mid or Senior Forward Deployed Engineer based in São Paulo to work directly with client engineering leadership, architecting and shipping autonomous agents on top of enterprise ERPs and databases.
+We are hiring a Mid or Senior Forward Deployed Engineer based in São Paulo to work on hsnlabs deployments and managed contractor placements directly with partner enterprise engineering leadership, shipping autonomous agents on top of enterprise ERPs and databases.
 
 - · Architect and deploy production agents using Python, LangGraph, and private MCP servers.
 
