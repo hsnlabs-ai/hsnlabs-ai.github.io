@@ -3,7 +3,7 @@ title: "Swarm Self-Healing · Deterministic Homeostasis & Failover for AI Swarms
 description: "Deterministic homeostasis, sub-5s hot failover, preventive heat cooldown, 3-tier proxy affinity, and resource circuit breakers for autonomous AI swarms by hsnlabs."
 url: "https://hsnlabs.ai/en/products/swarm-self-healing/"
 locale: "en"
-updatedAt: "2026-12-05T10:03:06Z"
+updatedAt: "2026-12-09T18:55:42Z"
 ---
 
 # Swarm Self-Healing · Deterministic Homeostasis & Failover for AI Swarms · hsnlabs
@@ -85,6 +85,8 @@ Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 - Enterprise MCP
 
 - The Agentic Canvas™
+
+- Careers
 
 - Blog
 

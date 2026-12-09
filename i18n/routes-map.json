@@ -67,10 +67,10 @@
       "id": "site_careers",
       "en_path": "/en/careers/",
       "pt_path": "/vagas/",
-      "title_en": "Careers · Forward Deployed Engineer & Intern · hsnlabs",
-      "title_pt": "Vagas · Forward Deployed Engineer e Estágio · hsnlabs",
-      "description_en": "Open roles at hsnlabs for Forward Deployed Engineer and AI Engineering Intern. Build production AI agents on real enterprise systems.",
-      "description_pt": "Vagas abertas na hsnlabs para Forward Deployed Engineer e Estágio em Engenharia de IA. Construa agentes autônomos em produção sobre sistemas corporativos."
+      "title_en": "Careers · AI Engineer, FDE & Intern · hsnlabs",
+      "title_pt": "Vagas · AI Engineer, FDE e Estágio · hsnlabs",
+      "description_en": "Open roles at hsnlabs for AI Engineer Jr. in Recife, Forward Deployed Engineer in São Paulo, and Remote AI Engineering Intern.",
+      "description_pt": "Vagas abertas na hsnlabs para AI Engineer Jr. no Recife, Forward Deployed Engineer em São Paulo e Estágio remoto em Engenharia de IA."
     },
     {
       "id": "site_mcp",
@@ -188,6 +188,33 @@
       "title_pt": "Agent Analyzer · hsnlabs",
       "description_en": "Static and dynamic diagnostic analyzer for enterprise AI agent architectures.",
       "description_pt": "Analisador de diagnóstico estático e dinâmico para arquiteturas de agentes de IA corporativos."
+    },
+    {
+      "id": "site_careers_ai_engineer_jr",
+      "en_path": "/en/careers/ai-engineer-jr/",
+      "pt_path": "/vagas/ai-engineer-jr/",
+      "title_en": "AI Engineer Jr. · AI Agents · Recife · hsnlabs",
+      "title_pt": "AI Engineer Jr. · AI Agents · Recife · hsnlabs",
+      "description_en": "Hybrid contractor role in Recife for AI Engineer Jr. focused on AI Agents, Python, LangGraph, MCP servers, and February 2027 start at hsnlabs.",
+      "description_pt": "Vaga PJ híbrida no Recife para AI Engineer Jr. com foco em agentes de IA, Python, LangGraph, servidores MCP e início em fevereiro de 2027 na hsnlabs."
+    },
+    {
+      "id": "site_careers_fde",
+      "en_path": "/en/careers/forward-deployed-engineer/",
+      "pt_path": "/vagas/forward-deployed-engineer/",
+      "title_en": "Forward Deployed Engineer · São Paulo · hsnlabs",
+      "title_pt": "Forward Deployed Engineer · São Paulo · hsnlabs",
+      "description_en": "São Paulo contractor role for Forward Deployed Engineer shipping production AI agents on top of enterprise ERPs and databases at hsnlabs.",
+      "description_pt": "Vaga PJ em São Paulo para Forward Deployed Engineer construindo agentes autônomos em produção sobre ERPs e bancos corporativos na hsnlabs."
+    },
+    {
+      "id": "site_careers_estagio",
+      "en_path": "/en/careers/ai-engineering-intern/",
+      "pt_path": "/vagas/estagio-engenharia-ia/",
+      "title_en": "AI Engineering Intern · 100% Remote · hsnlabs",
+      "title_pt": "Estágio em Engenharia de IA · 100% Remoto · hsnlabs",
+      "description_en": "100% remote AI Engineering Internship at hsnlabs building Python sandbox prototypes, MCP servers, and automated agent test pipelines.",
+      "description_pt": "Vaga de estágio 100% remota em Engenharia de IA na hsnlabs para construir protótipos em Python, servidores MCP e testes automatizados de agentes."
     }
   ],
   "blog_posts": [

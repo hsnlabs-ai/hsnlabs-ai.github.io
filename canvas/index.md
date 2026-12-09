@@ -3,7 +3,7 @@ title: "The Agentic Canvas™ · hsnlabs"
 description: "Quadro de design de solução da hsnlabs para estruturar problemas de negócio, governança humana e retorno financeiro antes de codar ou pilotar agentes de IA."
 url: "https://hsnlabs.ai/canvas/"
 locale: "pt-BR"
-updatedAt: "2026-12-05T10:03:06Z"
+updatedAt: "2026-12-09T18:55:42Z"
 ---
 
 # The Agentic Canvas™ · hsnlabs
@@ -47,6 +47,8 @@ Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 - Enterprise MCP
 
 - The Agentic Canvas™
+
+- Vagas
 
 - Blog
 

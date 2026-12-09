@@ -3,7 +3,7 @@ title: "Privacy Policy · hsnlabs"
 description: "Privacy Policy for hsnlabs. Learn how we handle, process, and safeguard enterprise data in compliance with LGPD and international privacy frameworks."
 url: "https://hsnlabs.ai/en/privacy-policy/"
 locale: "en"
-updatedAt: "2026-12-05T10:03:06Z"
+updatedAt: "2026-12-09T18:55:42Z"
 ---
 
 # Privacy Policy · hsnlabs
@@ -131,6 +131,8 @@ Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 - Enterprise MCP
 
 - The Agentic Canvas™
+
+- Careers
 
 - Blog
 

@@ -3,7 +3,7 @@ title: "Agentic AI Adoption & Governance | hsnlabs"
 description: "We structure, govern, and execute your AI agent roadmap. We implement autonomous agents over legacy systems, starting with our Agentic Bootcamp™ backed by $5,000 in cloud credits, AI tokens, and tooling."
 url: "https://hsnlabs.ai/en/"
 locale: "en"
-updatedAt: "2026-12-05T10:03:06Z"
+updatedAt: "2026-12-09T18:55:42Z"
 ---
 
 # Agentic AI Adoption & Governance | hsnlabs
@@ -95,6 +95,8 @@ Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 - Enterprise MCP
 
 - The Agentic Canvas™
+
+- Careers
 
 - Blog
 

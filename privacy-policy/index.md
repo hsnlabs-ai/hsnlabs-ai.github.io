@@ -3,7 +3,7 @@ title: "Política de Privacidade · hsnlabs"
 description: "Política de Privacidade da hsnlabs. Saiba como tratamos, processamos e protegemos dados corporativos em conformidade com a LGPD e padrões internacionais de privacidade."
 url: "https://hsnlabs.ai/privacy-policy/"
 locale: "pt-BR"
-updatedAt: "2026-12-05T10:03:06Z"
+updatedAt: "2026-12-09T18:55:42Z"
 ---
 
 # Política de Privacidade · hsnlabs
@@ -131,6 +131,8 @@ Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 - Enterprise MCP
 
 - The Agentic Canvas™
+
+- Vagas
 
 - Blog
 

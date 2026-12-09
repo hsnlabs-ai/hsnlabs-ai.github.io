@@ -3,7 +3,7 @@ title: "Stigmergy Mesh · Biomimetic Pheromone Routing & Collective Immune Memor
 description: "Zero-daemon Python library by hsnlabs for multi-agent indirect coordination, continuous lazy exponential pheromone decay, ACO Boltzmann routing, K-Origin Anti-Sybil quorum circuit breaking, and structural antigen fingerprinting over SQLite WAL and Redis Lua."
 url: "https://hsnlabs.ai/en/products/stigmergy-mesh/"
 locale: "en"
-updatedAt: "2026-12-05T10:03:06Z"
+updatedAt: "2026-12-09T18:55:42Z"
 ---
 
 # Stigmergy Mesh · Biomimetic Pheromone Routing & Collective Immune Memory · hsnlabs
@@ -103,6 +103,8 @@ Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 - Enterprise MCP
 
 - The Agentic Canvas™
+
+- Careers
 
 - Blog
 

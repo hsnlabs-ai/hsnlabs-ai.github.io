@@ -3,7 +3,7 @@ title: "Agent Analyzer · Topological Mapper & LangGraph Reverse Engineering · 
 description: "Single-probe black-box conversational agent topology mapper for WhatsApp and LangGraph StateGraph reconstruction by hsnlabs."
 url: "https://hsnlabs.ai/en/products/agent-analyzer/"
 locale: "en"
-updatedAt: "2026-12-05T10:03:06Z"
+updatedAt: "2026-12-09T18:55:42Z"
 ---
 
 # Agent Analyzer · Topological Mapper & LangGraph Reverse Engineering · hsnlabs
@@ -111,6 +111,8 @@ Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 - Enterprise MCP
 
 - The Agentic Canvas™
+
+- Careers
 
 - Blog
 

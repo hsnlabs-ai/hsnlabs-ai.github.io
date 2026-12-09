@@ -3,7 +3,7 @@ title: "LangChain & LangGraph · In Production Since 2023 · hsnlabs"
 description: "Independent Agentic AI architecture with LangChain & LangGraph since 2023. Architecting deterministic state machines and LangSmith observability for mission-critical systems."
 url: "https://hsnlabs.ai/en/langchain/"
 locale: "en"
-updatedAt: "2026-12-05T10:03:06Z"
+updatedAt: "2026-12-09T18:55:42Z"
 ---
 
 # LangChain & LangGraph · In Production Since 2023 · hsnlabs
@@ -79,6 +79,8 @@ Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 - Enterprise MCP
 
 - The Agentic Canvas™
+
+- Careers
 
 - Blog
 

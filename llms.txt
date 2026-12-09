@@ -85,3 +85,11 @@
 ## Contact & Channels
 - [GitHub Organization](https://github.com/hsnlabs-ai): Open-source repositories and reference implementations.
 - [LinkedIn Newsletter ([Agentes] x [a Gente])](https://www.linkedin.com/newsletters/agentes-x-gente-7397999984089935872/): Notas executivas sobre Agentic AI e futuro do trabalho.
+
+
+## Open Roles & Careers
+- [Vagas na hsnlabs (PT-BR)](https://hsnlabs.ai/vagas/): AI Engineer Jr. híbrido no Recife, Forward Deployed Engineer em São Paulo e Estágio 100% remoto em Engenharia de IA.
+- [Careers at hsnlabs (EN)](https://hsnlabs.ai/en/careers/): Open positions for AI Engineer Jr. in Recife, Forward Deployed Engineer in São Paulo, and 100% remote AI Engineering Intern.
+- [AI Engineer Jr. · AI Agents (Recife Hybrid)](https://hsnlabs.ai/vagas/ai-engineer-jr/): Contractor role building Headless Agents, private MCP servers, ERP connectors, and LangGraph eval suites starting February 2027.
+- [Forward Deployed Engineer (São Paulo)](https://hsnlabs.ai/vagas/forward-deployed-engineer/): Mid/Senior contractor role deploying autonomous enterprise agents on-site/hybrid in São Paulo.
+- [Estágio em Engenharia de IA (100% Remoto)](https://hsnlabs.ai/vagas/estagio-engenharia-ia/): 100% remote AI Engineering Internship in Brazil.

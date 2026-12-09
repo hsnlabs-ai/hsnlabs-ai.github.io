@@ -3,7 +3,7 @@ title: "Portfólio · Projetos em Produção · hsnlabs"
 description: "Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People, o plano de homologação Leveson e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing."
 url: "https://hsnlabs.ai/portfolio/"
 locale: "pt-BR"
-updatedAt: "2026-12-05T10:03:06Z"
+updatedAt: "2026-12-09T18:55:42Z"
 ---
 
 # Portfólio · Projetos em Produção · hsnlabs
@@ -97,6 +97,8 @@ Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 - Enterprise MCP
 
 - The Agentic Canvas™
+
+- Vagas
 
 - Blog
 

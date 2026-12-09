@@ -1,0 +1,69 @@
+---
+title: "Estágio em Engenharia de IA · 100% Remoto · hsnlabs"
+description: "Vaga de estágio 100% remota em Engenharia de IA na hsnlabs para construir protótipos em Python, servidores MCP e testes automatizados de agentes."
+url: "https://hsnlabs.ai/vagas/estagio-engenharia-ia/"
+locale: "pt-BR"
+updatedAt: "2026-12-09T18:55:42Z"
+---
+
+# Estágio em Engenharia de IA · 100% Remoto · hsnlabs
+
+> Vaga de estágio 100% remota em Engenharia de IA na hsnlabs para construir protótipos em Python, servidores MCP e testes automatizados de agentes.
+
+# Estágio em Engenharia de IA
+
+Apoiar engenheiros na construção de protótipos em sandbox, servidores MCP, pipelines de testes automatizados e ferramentas internas em regime 100% remoto.
+
+## O que você vai fazer na prática
+
+Vaga de estágio 100% remota para estudantes de tecnologia que querem trabalhar direto com problemas reais de engenharia de agentes em produção, sem burocracia de fábrica de software.
+
+- · Apoiar a equipe técnica na construção de protótipos em sandbox e integrações via protocolo MCP.
+
+- · Desenvolver scripts, fluxos em Python e suítes automatizadas de testes e observabilidade de agentes.
+
+- · Documentar arquiteturas, validar contratos de APIs e evoluir ferramentas internas da hsnlabs.
+
+## O que avaliamos na triagem
+
+- · Graduação em andamento em Ciência da Computação, Engenharia, Sistemas de Informação ou áreas exatas.
+
+- · Base sólida em Python, Git e consumo de APIs REST.
+
+- · Projetos práticos publicados no GitHub usando LLMs ou automações reais.
+
+- · Atuação 100% remota em qualquer cidade do Brasil.
+
+## Antes de aplicar
+
+Conheça nossa tese sobre ontologia operacional e agentes em produção, acompanhe a hsnlabs no LinkedIn e garanta sua vaga no nosso encontro online gratuito.
+
+Laboratório de Adoção e Governança de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
+
+Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
+
+- Agentic Bootcamp™
+
+- Portfólio
+
+- Advisory
+
+- Enterprise MCP
+
+- The Agentic Canvas™
+
+- Vagas
+
+- Blog
+
+- Fale Conosco
+
+- LangChain & LangGraph
+
+- Snowflake AI Data Cloud
+
+- Databricks Lakehouse
+
+Notas de campo de arquitetura e playbooks no seu e-mail corporativo.
+
+Utilizamos telemetria para avaliar o desempenho do sistema sob normas da LGPD. Consulte nossa Política de Privacidade.

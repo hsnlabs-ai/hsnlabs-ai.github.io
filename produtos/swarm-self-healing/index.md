@@ -3,7 +3,7 @@ title: "Swarm Self-Healing · Homeostase e Failover para Enxames · hsnlabs"
 description: "Runtime Python de homeostase determinística, failover a quente em menos de 5 segundos, governança térmica com histerese, afinidade de rede em 3 camadas e circuit breaker para enxames de agentes."
 url: "https://hsnlabs.ai/produtos/swarm-self-healing/"
 locale: "pt-BR"
-updatedAt: "2026-12-05T10:03:06Z"
+updatedAt: "2026-12-09T18:55:42Z"
 ---
 
 # Swarm Self-Healing · Homeostase e Failover para Enxames · hsnlabs
@@ -85,6 +85,8 @@ Rua Pais Leme, 215 Conjunto 1713 Pinheiros, São Paulo
 - Enterprise MCP
 
 - The Agentic Canvas™
+
+- Vagas
 
 - Blog
 
