@@ -3,7 +3,7 @@ title: "AI Engineer Jr. · AI Agents · Recife · hsnlabs"
 description: "Vaga PJ híbrida no Recife para AI Engineer Jr. com foco em agentes de IA, Python, LangGraph, servidores MCP e início em fevereiro de 2027 na hsnlabs."
 url: "https://hsnlabs.ai/vagas/ai-engineer-jr/"
 locale: "pt-BR"
-updatedAt: "2026-12-09T19:47:24Z"
+updatedAt: "2026-12-09T20:02:04Z"
 ---
 
 # AI Engineer Jr. · AI Agents · Recife · hsnlabs

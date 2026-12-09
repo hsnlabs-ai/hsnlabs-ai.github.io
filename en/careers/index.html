@@ -2149,6 +2149,28 @@
     /* === END PAPER WIREFRAME UI UNIFIED LAYER === */
 
   
+    .mural-filters {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+    .mural-filter-btn {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 8px;
+      border: 1.25px solid #14181F;
+      background: #ffffff;
+      color: #14181F;
+      cursor: pointer;
+    }
+    .mural-filter-btn.active {
+      background: #52B4FD;
+      color: #07090E;
+    }
     .jobs-grid-2 {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2630,44 +2652,44 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
         <span class="hero-title-sub" style="color: var(--cyan-text);">Production agent engineering.</span>
       </h1>
 
-      <p class="hero-sub" style="max-width: 740px; margin: 0 auto 36px auto; font-size: 1.12rem; color: var(--body); line-height: 1.65;">
-        Engineering roles at hsnlabs and embedded contractor placements inside partner enterprise squads, binding deterministic code, private MCP servers, and evals to legacy systems.
+      <p class="hero-sub" style="max-width: 740px; margin: 0 auto 32px auto; font-size: 1.1rem; color: var(--body); line-height: 1.65;">
+        Engineering roles where hsnlabs hires builders for internal projects and dedicated contractor placements at partner companies, plus an independent AI agent jobs board.
       </p>
 
-      <div class="hero-actions" style="display: flex; gap: 14px; justify-content: center; align-items: center; flex-wrap: wrap;">
-        <a href="#roles" class="btn btn-primary" style="padding: 16px 34px; font-size: 1.05rem;">View Open Positions</a>
-        <a href="#hiring" class="btn btn-outline" style="padding: 16px 28px; font-size: 1.05rem;">For Hiring Companies</a>
-        <a href="#board" class="btn btn-outline" style="padding: 16px 24px; font-size: 1.05rem;">Ecosystem Board</a>
+      <div class="hero-actions" style="display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap;">
+        <a href="#roles" class="btn btn-primary" style="padding: 15px 30px; font-size: 1rem;">View Open Positions</a>
+        <a href="#hiring" class="btn btn-outline" style="padding: 15px 24px; font-size: 1rem;">For Hiring Companies</a>
+        <a href="#board" class="btn btn-outline" style="padding: 15px 24px; font-size: 1rem;">AI Agent Jobs Board</a>
       </div>
     </div>
   </section>
 
   <!-- OPEN ROLES -->
-  <section class="section-block section-alt" id="roles" style="padding: 92px 0;">
+  <section class="section-block section-alt" id="roles" style="padding: 76px 0;">
     <div class="container">
-      <div style="text-align: center; max-width: 760px; margin: 0 auto 52px auto;">
-        <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.75rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 14px;">
-          Open Positions
+      <div style="text-align: center; max-width: 760px; margin: 0 auto 44px auto;">
+        <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.65rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 12px;">
+          Open Positions at hsnlabs
         </h2>
         <p style="font-size: 1.02rem; color: var(--body); line-height: 1.6;">
-          Direct engineering roles for internal hsnlabs products and managed contractor placements inside partner corporate squads, without software-factory bureaucracy.
+          Roles hired directly through hsnlabs to ship internal deliveries and allocate engineers inside partner corporate squads.
         </p>
       </div>
 
       <div class="jobs-grid-3">
-        <!-- ROLE 1: AI ENGINEER JR RECIFE -->
-        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 32px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px;">
+        <!-- ROLE 1 -->
+        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 22px;">
           <div>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 600; color: var(--cyan-text); margin-bottom: 10px;">
+            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; color: var(--cyan-text); margin-bottom: 10px;">
               JUNIOR · CONTRACTOR · HYBRID RECIFE
             </div>
-            <h3 style="font-family: var(--font-display); font-size: 1.42rem; font-weight: 700; color: var(--ink); margin-bottom: 14px;">
+            <h3 style="font-family: var(--font-display); font-size: 1.38rem; font-weight: 700; color: var(--ink); margin-bottom: 12px;">
               AI Engineer Jr. · AI Agents
             </h3>
-            <p style="font-size: 0.95rem; color: var(--body); line-height: 1.6; margin-bottom: 18px;">
-              Build Headless Agents, private MCP servers, ERP connectors, and LangGraph evaluation suites with our Founder and CPTO across hsnlabs and partner enterprise squads starting February 2027.
+            <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6; margin-bottom: 16px;">
+              Build Headless Agents, private MCP servers, ERP connectors, and LangGraph evaluation suites alongside the Founder and CPTO for hsnlabs and partner client placements.
             </p>
-            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 0.9rem; color: var(--ink);">
+            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.89rem; color: var(--ink);">
               <li>· Python backend with Pydantic, FastAPI or httpx, and SQL</li>
               <li>· Functional GitHub project using tool calling or LLM agents</li>
               <li>· On-site presence 2 days per week in Recife starting Feb 2027</li>
@@ -2679,19 +2701,19 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
           </div>
         </div>
 
-        <!-- ROLE 2: FDE SAO PAULO -->
-        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 32px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px;">
+        <!-- ROLE 2 -->
+        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 22px;">
           <div>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 600; color: var(--cyan-text); margin-bottom: 10px;">
+            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; color: var(--cyan-text); margin-bottom: 10px;">
               MID / SENIOR · CONTRACTOR · SÃO PAULO
             </div>
-            <h3 style="font-family: var(--font-display); font-size: 1.42rem; font-weight: 700; color: var(--ink); margin-bottom: 14px;">
+            <h3 style="font-family: var(--font-display); font-size: 1.38rem; font-weight: 700; color: var(--ink); margin-bottom: 12px;">
               Forward Deployed Engineer
             </h3>
-            <p style="font-size: 0.95rem; color: var(--body); line-height: 1.6; margin-bottom: 18px;">
-              Embedded technical deployment across hsnlabs engagements and partner corporate squads via managed contractor placement, shipping production agents over ERPs and SQL databases in São Paulo.
+            <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6; margin-bottom: 16px;">
+              Frontline deployment across hsnlabs engagements and managed contractor placements inside corporate client squads in São Paulo, wiring autonomous agents into ERPs and SQL databases.
             </p>
-            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 0.9rem; color: var(--ink);">
+            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.89rem; color: var(--ink);">
               <li>· Production Python with APIs, queues, and SQL databases</li>
               <li>· Agent orchestration or finite state machines</li>
               <li>· Ownership mindset working with teams in São Paulo</li>
@@ -2703,19 +2725,19 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
           </div>
         </div>
 
-        <!-- ROLE 3: INTERNSHIP REMOTE -->
-        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 32px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px;">
+        <!-- ROLE 3 -->
+        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 22px;">
           <div>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 600; color: var(--cyan-text); margin-bottom: 10px;">
+            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; color: var(--cyan-text); margin-bottom: 10px;">
               INTERNSHIP · 100% REMOTE
             </div>
-            <h3 style="font-family: var(--font-display); font-size: 1.42rem; font-weight: 700; color: var(--ink); margin-bottom: 14px;">
+            <h3 style="font-family: var(--font-display); font-size: 1.38rem; font-weight: 700; color: var(--ink); margin-bottom: 12px;">
               AI Engineering Intern
             </h3>
-            <p style="font-size: 0.95rem; color: var(--body); line-height: 1.6; margin-bottom: 18px;">
+            <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6; margin-bottom: 16px;">
               Support engineering leadership building sandbox prototypes, MCP servers, automated evaluation pipelines, and internal hsnlabs tooling in a 100% remote arrangement.
             </p>
-            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 0.9rem; color: var(--ink);">
+            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.89rem; color: var(--ink);">
               <li>· Undergraduate student in Computer Science or Engineering</li>
               <li>· Strong foundation in Python, Git, and REST APIs</li>
               <li>· Practical interest in LLMs, clean code, and observability</li>
@@ -2731,43 +2753,18 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
   </section>
 
   <!-- FOR HIRING COMPANIES -->
-  <section class="section-block" id="hiring" style="padding: 92px 0;">
+  <section class="section-block" id="hiring" style="padding: 76px 0;">
     <div class="container">
-      <div style="text-align: center; max-width: 760px; margin: 0 auto 52px auto;">
-        <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.75rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 14px;">
+      <div style="text-align: center; max-width: 760px; margin: 0 auto 40px auto;">
+        <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.65rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 12px;">
           For Hiring Companies
         </h2>
         <p style="font-size: 1.02rem; color: var(--body); line-height: 1.6;">
-          When your engineering team prefers embedding specialists directly inside your squad, our managed contractor placement model delivers production-vetted talent under hsnlabs technical governance.
+          Recurring contractor placement vetted in real production code by hsnlabs engineering leadership, backed by a ninety-day replacement guarantee and Net-30 invoicing after start.
         </p>
       </div>
 
-      <div class="jobs-grid-3" style="margin-bottom: 48px;">
-        <div style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px;">
-          <div class="post-it-badge" style="margin-bottom: 20px;"><div class="content">1</div></div>
-          <h3 style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">Code-First Technical Vetting</h3>
-          <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">Technical vetting led by senior agent engineers reviewing real repositories, MCP connectors, LangGraph state machines, and production telemetry.</p>
-        </div>
-        <div style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px;">
-          <div class="post-it-badge" style="margin-bottom: 20px;"><div class="content">2</div></div>
-          <h3 style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">Managed Contractor Model</h3>
-          <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">Recurring contractor agreement with strict NDA, pre-production DPA compliance, full client IP ownership, and continuous engineering alignment.</p>
-        </div>
-        <div style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px;">
-          <div class="post-it-badge" style="margin-bottom: 20px;"><div class="content">3</div></div>
-          <h3 style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">90-Day Guarantee &amp; Net-30</h3>
-          <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">Zero-cost replacement guarantee during the first ninety days and first invoice issued only thirty days after your engineer starts.</p>
-        </div>
-      </div>
-
-      <div id="b2b-intake" class="scoping-card" style="max-width: 820px; margin: 0 auto; background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 40px;">
-        <h3 style="font-family: var(--font-display); font-size: 1.55rem; font-weight: 700; color: var(--ink); margin-bottom: 10px; text-align: center;">
-          Request Placement or Submit a Role
-        </h3>
-        <p style="font-size: 0.96rem; color: var(--body); line-height: 1.6; max-width: 600px; margin: 0 auto 28px auto; text-align: center;">
-          Request vetted Agentic AI engineers on a managed contractor retainer or submit your external Agentic AI role for free publication on our curated board.
-        </p>
-
+      <div id="b2b-intake" class="scoping-card" style="max-width: 820px; margin: 0 auto; background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 36px;">
         <form class="contact-form" id="contactForm">
           <div class="form-grid-2">
             <div class="form-group">
@@ -2796,7 +2793,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
 
           <div class="form-group">
             <label class="form-label" for="msgInputEn">Target Profile or Job URL</label>
-            <textarea id="msgInputEn" name="message" rows="3" class="form-textarea" placeholder="Share stack, seniority, remote or hybrid setup, and job posting URL if submitting to the curated board." required></textarea>
+            <textarea id="msgInputEn" name="message" rows="3" class="form-textarea" placeholder="Share stack, seniority, remote or hybrid setup, and job posting URL if submitting to the public jobs board." required></textarea>
           </div>
 
           <div style="text-align: center; margin-top: 8px;">
@@ -2811,137 +2808,332 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
     </div>
   </section>
 
-  <!-- CURATED ECOSYSTEM BOARD -->
-  <section class="section-block section-alt" id="board" style="padding: 92px 0;">
+  <!-- CURATED AI AGENT JOBS BOARD -->
+  <section class="section-block section-alt" id="board" style="padding: 76px 0;">
     <div class="container">
-      <div style="text-align: center; max-width: 780px; margin: 0 auto 52px auto;">
-        <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.75rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 14px;">
-          Curated Ecosystem Roles
+      <div style="text-align: center; max-width: 780px; margin: 0 auto 28px auto;">
+        <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.65rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 12px;">
+          AI Agent Jobs Board
         </h2>
         <p style="font-size: 1.02rem; color: var(--body); line-height: 1.6;">
-          Beyond internal hsnlabs positions, we curate active engineering openings from technology companies shipping production LLM systems and agents across Brazil and Latin America.
+          Independent curation of active roles at technology companies across Brazil and abroad. All links direct applicants straight to each hiring company's official portal.
         </p>
+      </div>
+
+      <div class="mural-filters" role="group" aria-label="Job board filters">
+        <button type="button" class="mural-filter-btn active" data-filter="all">All · 8</button>
+        <button type="button" class="mural-filter-btn" data-filter="brasil">Brazil · 7</button>
+        <button type="button" class="mural-filter-btn" data-filter="internacional">Remote USD · 3</button>
+        <button type="button" class="mural-filter-btn" data-filter="langgraph_mcp">LangGraph &amp; MCP · 5</button>
       </div>
 
       <div class="jobs-grid-2">
-        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px;">
+        <div class="card mural-job-card" data-cats="all brasil langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 600; color: var(--cyan-text); margin-bottom: 8px;">
-              JEEVES · SÃO PAULO · REMOTE OR HYBRID
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/images/jobs/coinbase.png" alt="Coinbase" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; color: var(--muted);">Coinbase</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Machine Learning Engineer · CX Intelligence</h3>
+                </div>
+              </div>
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 600; color: var(--cyan-text); background: #F8F9F6; border: 1px solid #CBD5E1; border-radius: 6px; padding: 4px 8px; white-space: nowrap; flex-shrink: 0;">BRAZIL · REMOTE</span>
             </div>
-            <h3 style="font-family: var(--font-display); font-size: 1.26rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">
-              Senior AI Engineer
-            </h3>
-            <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">
-              End-to-end agentic workflows in Python with structured outputs, automated evals, tracing, and audit trails for a global regulated financial platform.
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Architect multi-agent support workflows at scale connecting LLMs to internal APIs via Model Context Protocol.
             </p>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">COMPENSATION</span>
+                <span style="color: var(--ink); font-weight: 600; text-align: right;">Brazil Full-Time + Comprehensive Benefits</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">LOCATION</span>
+                <span style="color: var(--ink); text-align: right;">Remote in Brazil with quarterly offsites</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">STACK</span>
+                <span style="color: var(--ink); text-align: right;">Python · LangGraph · Google ADK · MCP · LLM-as-a-judge</span>
+              </div>
+            </div>
           </div>
-          <a href="https://jobs.lever.co/tryjeeves/b293a996-baf1-453d-9883-75854c0072d0" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">View official role at Jeeves ↗</a>
+          <a href="https://www.coinbase.com/careers/positions/8031260?gh_jid=8031260" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
         </div>
 
-        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px;">
+        <div class="card mural-job-card" data-cats="all brasil langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 600; color: var(--cyan-text); margin-bottom: 8px;">
-              CI&amp;T · BRAZIL · REMOTE
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/images/jobs/inter.png" alt="Banco Inter" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; color: var(--muted);">Banco Inter</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Software Developer Specialist · GenAI & Agents</h3>
+                </div>
+              </div>
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 600; color: var(--cyan-text); background: #F8F9F6; border: 1px solid #CBD5E1; border-radius: 6px; padding: 4px 8px; white-space: nowrap; flex-shrink: 0;">BRAZIL · FINTECH</span>
             </div>
-            <h3 style="font-family: var(--font-display); font-size: 1.26rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">
-              AI Engineer Specialist
-            </h3>
-            <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">
-              Multi-agent architectures with LangChain and LangGraph, RAG, FastAPI, Python, and enterprise integration for a global energy enterprise.
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Build the generative AI agent platform behind Seven, connecting orchestrated LLMs to digital banking core APIs.
             </p>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">COMPENSATION</span>
+                <span style="color: var(--ink); font-weight: 600; text-align: right;">Brazil Full-Time + Inter Benefits</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">LOCATION</span>
+                <span style="color: var(--ink); text-align: right;">Belo Horizonte, Brazil</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">STACK</span>
+                <span style="color: var(--ink); text-align: right;">Java · Python · FastAPI · LangGraph · pgvector · MCP</span>
+              </div>
+            </div>
           </div>
-          <a href="https://jobs.lever.co/ciandt/c1658cbc-3d0f-4188-9f4d-f4991bd3b0a3" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">View official role at CI&amp;T ↗</a>
+          <a href="https://job-boards.greenhouse.io/inter/jobs/4662330005" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
         </div>
 
-        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px;">
+        <div class="card mural-job-card" data-cats="all brasil internacional" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 600; color: var(--cyan-text); margin-bottom: 8px;">
-              ALTERNATIVE PAYMENTS · BRAZIL · REMOTE USD
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/images/jobs/alternativepayments.png" alt="Alternative Payments" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; color: var(--muted);">Alternative Payments</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Lead Software Engineer · Alti AI</h3>
+                </div>
+              </div>
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 600; color: var(--cyan-text); background: #F8F9F6; border: 1px solid #CBD5E1; border-radius: 6px; padding: 4px 8px; white-space: nowrap; flex-shrink: 0;">REMOTE USD · BRAZIL</span>
             </div>
-            <h3 style="font-family: var(--font-display); font-size: 1.26rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">
-              Lead Software Engineer · Alti AI
-            </h3>
-            <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">
-              Technical leadership for a fintech AI agent product, setting RAG architectures, LLM evaluation pipelines, and Slack, Teams, and WhatsApp agents.
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Set technical direction, RAG pipelines, and LLM evaluation standards for the Alti fintech AI agent product.
             </p>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">COMPENSATION</span>
+                <span style="color: var(--ink); font-weight: 600; text-align: right;">USD 100k to USD 120k/year + Equity</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">LOCATION</span>
+                <span style="color: var(--ink); text-align: right;">100% Remote based in Brazil</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">STACK</span>
+                <span style="color: var(--ink); text-align: right;">Python · Go · TypeScript · RAG · LLM Evals · Slack e Teams</span>
+              </div>
+            </div>
           </div>
-          <a href="https://jobs.ashbyhq.com/alternativepayments/7ad6c63d-995f-43f8-86f6-7422de8d4cbb" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">View official role at Alternative Payments ↗</a>
+          <a href="https://jobs.ashbyhq.com/alternativepayments/7ad6c63d-995f-43f8-86f6-7422de8d4cbb" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
         </div>
 
-        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px;">
+        <div class="card mural-job-card" data-cats="all brasil internacional" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 600; color: var(--cyan-text); margin-bottom: 8px;">
-              ARIONKODER · LATIN AMERICA · REMOTE USD
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/images/jobs/commure.png" alt="Commure" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; color: var(--muted);">Commure</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Senior Fullstack Engineer · Agent Platform</h3>
+                </div>
+              </div>
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 600; color: var(--cyan-text); background: #F8F9F6; border: 1px solid #CBD5E1; border-radius: 6px; padding: 4px 8px; white-space: nowrap; flex-shrink: 0;">RIO DE JANEIRO · USD</span>
             </div>
-            <h3 style="font-family: var(--font-display); font-size: 1.26rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">
-              Sr AI Engineer · Backend &amp; Platform
-            </h3>
-            <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">
-              End-to-end production AI agents for fleet compliance and logistics using Python or TypeScript, MCP, eval suites, and cloud infrastructure.
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Own infrastructure, runtime harnesses, permissions, and evaluation frameworks for autonomous healthcare agent fleets.
             </p>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">COMPENSATION</span>
+                <span style="color: var(--ink); font-weight: 600; text-align: right;">USD 50k to USD 93k/year + Equity</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">LOCATION</span>
+                <span style="color: var(--ink); text-align: right;">Rio de Janeiro · Hybrid</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">STACK</span>
+                <span style="color: var(--ink); text-align: right;">Python · Agent Harnesses · Linux · Kubernetes · Evals</span>
+              </div>
+            </div>
           </div>
-          <a href="https://job-boards.greenhouse.io/arionkoder/jobs/5470073008" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">View official role at Arionkoder ↗</a>
+          <a href="https://jobs.ashbyhq.com/Commure/145d71a2-94d2-40b8-98c3-ea20525c0521" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
+        </div>
+
+        <div class="card mural-job-card" data-cats="all brasil" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+          <div>
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/images/jobs/jeeves.png" alt="Jeeves" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; color: var(--muted);">Jeeves</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Senior AI Engineer · End-to-End Workflows</h3>
+                </div>
+              </div>
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 600; color: var(--cyan-text); background: #F8F9F6; border: 1px solid #CBD5E1; border-radius: 6px; padding: 4px 8px; white-space: nowrap; flex-shrink: 0;">SÃO PAULO · REMOTE</span>
+            </div>
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Design multi-step agentic workflows with structured outputs, automated evals, and audit trails for regulated finance.
+            </p>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">COMPENSATION</span>
+                <span style="color: var(--ink); font-weight: 600; text-align: right;">Competitive Global Package</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">LOCATION</span>
+                <span style="color: var(--ink); text-align: right;">São Paulo · Remote or Hybrid</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">STACK</span>
+                <span style="color: var(--ink); text-align: right;">Python · Anthropic e OpenAI · Evals · Tracing · SQL</span>
+              </div>
+            </div>
+          </div>
+          <a href="https://jobs.lever.co/tryjeeves/b293a996-baf1-453d-9883-75854c0072d0" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
+        </div>
+
+        <div class="card mural-job-card" data-cats="all brasil langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+          <div>
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/images/jobs/ciandt.png" alt="CI&T" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; color: var(--muted);">CI&T</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">AI Engineer Specialist · Multi-Agent Systems</h3>
+                </div>
+              </div>
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 600; color: var(--cyan-text); background: #F8F9F6; border: 1px solid #CBD5E1; border-radius: 6px; padding: 4px 8px; white-space: nowrap; flex-shrink: 0;">BRAZIL · REMOTE</span>
+            </div>
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Build multi-agent enterprise AI platforms and FastAPI integrations for a global energy sector client.
+            </p>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">COMPENSATION</span>
+                <span style="color: var(--ink); font-weight: 600; text-align: right;">Brazil Full-Time + Profit Sharing</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">LOCATION</span>
+                <span style="color: var(--ink); text-align: right;">Remote across Brazil</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">STACK</span>
+                <span style="color: var(--ink); text-align: right;">Python · LangChain · LangGraph · FastAPI · Azure</span>
+              </div>
+            </div>
+          </div>
+          <a href="https://jobs.lever.co/ciandt/c1658cbc-3d0f-4188-9f4d-f4991bd3b0a3" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
+        </div>
+
+        <div class="card mural-job-card" data-cats="all brasil langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+          <div>
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/images/jobs/arena.png" alt="Arena" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; color: var(--muted);">Arena</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">AI Engineer · Agents & Multimodal</h3>
+                </div>
+              </div>
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 600; color: var(--cyan-text); background: #F8F9F6; border: 1px solid #CBD5E1; border-radius: 6px; padding: 4px 8px; white-space: nowrap; flex-shrink: 0;">SÃO PAULO · PRODUCT</span>
+            </div>
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Build and scale conversational AI agents, RAG pipelines, and latency/quality evals serving millions of users.
+            </p>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">COMPENSATION</span>
+                <span style="color: var(--ink); font-weight: 600; text-align: right;">Competitive Package + 4 Weeks PTO</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">LOCATION</span>
+                <span style="color: var(--ink); text-align: right;">São Paulo, Brazil</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">STACK</span>
+                <span style="color: var(--ink); text-align: right;">Python · LangChain · LangGraph · RAG · Tool Calling · AWS</span>
+              </div>
+            </div>
+          </div>
+          <a href="https://job-boards.greenhouse.io/arenaim/jobs/4740889005" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
+        </div>
+
+        <div class="card mural-job-card" data-cats="all internacional langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+          <div>
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/images/jobs/arionkoder.png" alt="Arionkoder" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; color: var(--muted);">Arionkoder</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Sr AI Engineer · Backend & Platform</h3>
+                </div>
+              </div>
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 600; color: var(--cyan-text); background: #F8F9F6; border: 1px solid #CBD5E1; border-radius: 6px; padding: 4px 8px; white-space: nowrap; flex-shrink: 0;">LATAM · REMOTE USD</span>
+            </div>
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Build and operate production AI agents for logistics and fleet compliance with full CI/CD, MCP, and evals.
+            </p>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">COMPENSATION</span>
+                <span style="color: var(--ink); font-weight: 600; text-align: right;">Monthly USD Fee + 20 Business Days PTO</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">LOCATION</span>
+                <span style="color: var(--ink); text-align: right;">Remote LATAM · US Eastern Overlap</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 600; color: var(--muted);">STACK</span>
+                <span style="color: var(--ink); text-align: right;">Python · TypeScript · MCP · Agent SDKs · Databricks · Evals</span>
+              </div>
+            </div>
+          </div>
+          <a href="https://job-boards.greenhouse.io/arionkoder/jobs/5470073008" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
         </div>
       </div>
 
-      <div style="text-align: center; margin-top: 32px; font-size: 0.95rem; color: var(--body);">
-        Hiring for an Agentic AI squad? <a href="#b2b-intake" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Submit your role free for curated board review →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- SCREENING -->
-  <section class="section-block" id="screening" style="padding: 92px 0;">
-    <div class="container">
-      <div style="text-align: center; max-width: 700px; margin: 0 auto 52px auto;">
-        <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.75rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 14px;">
-          Screening Process
-        </h2>
-        <p style="font-size: 1.02rem; color: var(--body); line-height: 1.6;">
-          Filtered by what you have actually shipped, covering both internal hsnlabs squads and partner client deployments.
-        </p>
-      </div>
-
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; max-width: 1040px; margin: 0 auto;">
-        <div style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px;">
-          <div class="post-it-badge" style="margin-bottom: 20px;"><div class="content">1</div></div>
-          <h3 style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">Direct Application</h3>
-          <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">Submit your LinkedIn, GitHub or portfolio and the highest-impact technical project you have shipped.</p>
-        </div>
-        <div style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px;">
-          <div class="post-it-badge" style="margin-bottom: 20px;"><div class="content">2</div></div>
-          <h3 style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">Technical Filter</h3>
-          <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">Direct review of real code or production architecture on GitHub, without artificial algorithm puzzles.</p>
-        </div>
-        <div style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px;">
-          <div class="post-it-badge" style="margin-bottom: 20px;"><div class="content">3</div></div>
-          <h3 style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--ink); margin-bottom: 10px;">Practical Call</h3>
-          <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6;">Direct engineering conversation with leadership on agent architecture, client context, and timing.</p>
-        </div>
+      <div style="text-align: center; margin-top: 28px; font-size: 0.95rem; color: var(--body);">
+        Hiring for an AI agent team? <a href="#b2b-intake" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Submit your role free for board review →</a>
       </div>
     </div>
   </section>
 
   <!-- TALENT POOL & COMMUNITY -->
-  <section class="section-block section-alt" id="community" style="padding: 92px 0;">
+  <section class="section-block" id="community" style="padding: 76px 0;">
     <div class="container">
-      <div id="apply" class="scoping-card" style="max-width: 820px; margin: 0 auto; background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 48px; text-align: center;">
-        <h2 style="font-family: var(--font-display); font-size: clamp(1.85rem, 3vw, 2.35rem); font-weight: 700; color: var(--ink); margin-bottom: 14px;">
-          Talent Pool & Community
+      <div id="apply" class="scoping-card" style="max-width: 820px; margin: 0 auto; background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 40px; text-align: center;">
+        <h2 style="font-family: var(--font-display); font-size: clamp(1.75rem, 3vw, 2.25rem); font-weight: 700; color: var(--ink); margin-bottom: 12px;">
+          Talent Pool &amp; Community
         </h2>
-        <p style="font-size: 1rem; color: var(--body); line-height: 1.65; max-width: 660px; margin: 0 auto 24px auto;">
-          Our continuous radar connects Agentic AI builders across AI Engineering, Forward Deployed Engineering, AI Product Management, Operational Ontology, Harness Engineering, and Evals with hsnlabs, partner enterprises, and AI Agents Hub Brasil.
+        <p style="font-size: 0.98rem; color: var(--body); line-height: 1.65; max-width: 650px; margin: 0 auto 22px auto;">
+          If you are targeting upcoming projects at hsnlabs or partner client squads across Agentic Engineering, AI Product, Operational Ontology, or Evals, join our continuous talent pool and upcoming meetup.
         </p>
-        <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px;">
-          <a id="googleFormApplyBtn" href="https://docs.google.com/forms/d/e/1FAIpQLSfLyILfF_rqtKnQHAvYUJ8sPvTKtRGuwXv90OBfDk_2ZfQxIA/viewform?usp=pp_url&entry.1303252941=Nenhuma+das+vagas+abertas+%C2%B7+Aplicar+para+o+Banco+de+Talentos" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 15px 30px; font-size: 1rem;">
+        <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 18px;">
+          <a id="googleFormApplyBtn" href="https://docs.google.com/forms/d/e/1FAIpQLSfLyILfF_rqtKnQHAvYUJ8sPvTKtRGuwXv90OBfDk_2ZfQxIA/viewform?usp=pp_url&entry.1303252941=Nenhuma+das+vagas+abertas+%C2%B7+Aplicar+para+o+Banco+de+Talentos" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 14px 28px; font-size: 0.98rem;">
             Join Talent Pool
           </a>
-          <a href="https://luma.com/b027bwp8" target="_blank" rel="noopener" class="btn btn-outline" style="padding: 15px 24px; font-size: 1rem;">
+          <a href="https://luma.com/b027bwp8" target="_blank" rel="noopener" class="btn btn-outline" style="padding: 14px 22px; font-size: 0.98rem;">
             Meetup 01 · Dec 16
           </a>
         </div>
-        <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; font-size: 0.92rem;">
+        <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; font-size: 0.9rem;">
           <a href="/blog/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Read Engineering Blog</a>
           <a href="https://www.linkedin.com/company/hsnlabs" target="_blank" rel="noopener" style="color: var(--ink); font-weight: 600; text-decoration: none;">Follow hsnlabs on LinkedIn</a>
           <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872" target="_blank" rel="noopener" style="color: var(--ink); font-weight: 600; text-decoration: none;">Subscribe to Newsletter</a>
@@ -3225,6 +3417,23 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
       container.addEventListener('touchstart', () => {
         trigger(210);
       }, { passive: true });
+
+      // Mural Filter Handler
+      const fBtns = document.querySelectorAll('.mural-filter-btn');
+      const mCards = document.querySelectorAll('.mural-job-card');
+      if (fBtns.length && mCards.length) {
+        fBtns.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const target = btn.getAttribute('data-filter') || 'all';
+            fBtns.forEach(function(b) { b.classList.remove('active'); });
+            btn.classList.add('active');
+            mCards.forEach(function(card) {
+              const cats = (card.getAttribute('data-cats') || '').split(' ');
+              card.style.display = (target === 'all' || cats.indexOf(target) !== -1) ? 'flex' : 'none';
+            });
+          });
+        });
+      }
 
       // Contact Form Handler
       const cForm = document.getElementById('contactForm');

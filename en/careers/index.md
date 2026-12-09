@@ -3,7 +3,7 @@ title: "Careers, Contractor Placement & Talent · hsnlabs"
 description: "Open engineering roles inside hsnlabs and embedded in partner enterprise squads, managed contractor placement, and curated Agentic AI ecosystem jobs."
 url: "https://hsnlabs.ai/en/careers/"
 locale: "en"
-updatedAt: "2026-12-09T19:47:24Z"
+updatedAt: "2026-12-09T20:02:04Z"
 ---
 
 # Careers, Contractor Placement & Talent · hsnlabs
@@ -12,15 +12,15 @@ updatedAt: "2026-12-09T19:47:24Z"
 
 # Careers and Talent Production agent engineering.
 
-Engineering roles at hsnlabs and embedded contractor placements inside partner enterprise squads, binding deterministic code, private MCP servers, and evals to legacy systems.
+Engineering roles where hsnlabs hires builders for internal projects and dedicated contractor placements at partner companies, plus an independent AI agent jobs board.
 
-## Open Positions
+## Open Positions at hsnlabs
 
-Direct engineering roles for internal hsnlabs products and managed contractor placements inside partner corporate squads, without software-factory bureaucracy.
+Roles hired directly through hsnlabs to ship internal deliveries and allocate engineers inside partner corporate squads.
 
 ### AI Engineer Jr. · AI Agents
 
-Build Headless Agents, private MCP servers, ERP connectors, and LangGraph evaluation suites with our Founder and CPTO across hsnlabs and partner enterprise squads starting February 2027.
+Build Headless Agents, private MCP servers, ERP connectors, and LangGraph evaluation suites alongside the Founder and CPTO for hsnlabs and partner client placements.
 
 - · Python backend with Pydantic, FastAPI or httpx, and SQL
 
@@ -30,7 +30,7 @@ Build Headless Agents, private MCP servers, ERP connectors, and LangGraph evalua
 
 ### Forward Deployed Engineer
 
-Embedded technical deployment across hsnlabs engagements and partner corporate squads via managed contractor placement, shipping production agents over ERPs and SQL databases in São Paulo.
+Frontline deployment across hsnlabs engagements and managed contractor placements inside corporate client squads in São Paulo, wiring autonomous agents into ERPs and SQL databases.
 
 - · Production Python with APIs, queues, and SQL databases
 
@@ -50,63 +50,47 @@ Support engineering leadership building sandbox prototypes, MCP servers, automat
 
 ## For Hiring Companies
 
-When your engineering team prefers embedding specialists directly inside your squad, our managed contractor placement model delivers production-vetted talent under hsnlabs technical governance.
+Recurring contractor placement vetted in real production code by hsnlabs engineering leadership, backed by a ninety-day replacement guarantee and Net-30 invoicing after start.
 
-### Code-First Technical Vetting
+## AI Agent Jobs Board
 
-Technical vetting led by senior agent engineers reviewing real repositories, MCP connectors, LangGraph state machines, and production telemetry.
+Independent curation of active roles at technology companies across Brazil and abroad. All links direct applicants straight to each hiring company's official portal.
 
-### Managed Contractor Model
+### Machine Learning Engineer · CX Intelligence
 
-Recurring contractor agreement with strict NDA, pre-production DPA compliance, full client IP ownership, and continuous engineering alignment.
+Architect multi-agent support workflows at scale connecting LLMs to internal APIs via Model Context Protocol.
 
-### 90-Day Guarantee & Net-30
+### Software Developer Specialist · GenAI & Agents
 
-Zero-cost replacement guarantee during the first ninety days and first invoice issued only thirty days after your engineer starts.
-
-### Request Placement or Submit a Role
-
-Request vetted Agentic AI engineers on a managed contractor retainer or submit your external Agentic AI role for free publication on our curated board.
-
-## Curated Ecosystem Roles
-
-Beyond internal hsnlabs positions, we curate active engineering openings from technology companies shipping production LLM systems and agents across Brazil and Latin America.
-
-### Senior AI Engineer
-
-End-to-end agentic workflows in Python with structured outputs, automated evals, tracing, and audit trails for a global regulated financial platform.
-
-### AI Engineer Specialist
-
-Multi-agent architectures with LangChain and LangGraph, RAG, FastAPI, Python, and enterprise integration for a global energy enterprise.
+Build the generative AI agent platform behind Seven, connecting orchestrated LLMs to digital banking core APIs.
 
 ### Lead Software Engineer · Alti AI
 
-Technical leadership for a fintech AI agent product, setting RAG architectures, LLM evaluation pipelines, and Slack, Teams, and WhatsApp agents.
+Set technical direction, RAG pipelines, and LLM evaluation standards for the Alti fintech AI agent product.
+
+### Senior Fullstack Engineer · Agent Platform
+
+Own infrastructure, runtime harnesses, permissions, and evaluation frameworks for autonomous healthcare agent fleets.
+
+### Senior AI Engineer · End-to-End Workflows
+
+Design multi-step agentic workflows with structured outputs, automated evals, and audit trails for regulated finance.
+
+### AI Engineer Specialist · Multi-Agent Systems
+
+Build multi-agent enterprise AI platforms and FastAPI integrations for a global energy sector client.
+
+### AI Engineer · Agents & Multimodal
+
+Build and scale conversational AI agents, RAG pipelines, and latency/quality evals serving millions of users.
 
 ### Sr AI Engineer · Backend & Platform
 
-End-to-end production AI agents for fleet compliance and logistics using Python or TypeScript, MCP, eval suites, and cloud infrastructure.
-
-## Screening Process
-
-Filtered by what you have actually shipped, covering both internal hsnlabs squads and partner client deployments.
-
-### Direct Application
-
-Submit your LinkedIn, GitHub or portfolio and the highest-impact technical project you have shipped.
-
-### Technical Filter
-
-Direct review of real code or production architecture on GitHub, without artificial algorithm puzzles.
-
-### Practical Call
-
-Direct engineering conversation with leadership on agent architecture, client context, and timing.
+Build and operate production AI agents for logistics and fleet compliance with full CI/CD, MCP, and evals.
 
 ## Talent Pool & Community
 
-Our continuous radar connects Agentic AI builders across AI Engineering, Forward Deployed Engineering, AI Product Management, Operational Ontology, Harness Engineering, and Evals with hsnlabs, partner enterprises, and AI Agents Hub Brasil.
+If you are targeting upcoming projects at hsnlabs or partner client squads across Agentic Engineering, AI Product, Operational Ontology, or Evals, join our continuous talent pool and upcoming meetup.
 
 Agentic AI adoption and governance boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
