@@ -3,7 +3,7 @@ title: "Vagas, Alocação PJ e Talentos · hsnlabs"
 description: "Vagas abertas na hsnlabs e em clientes parceiros, alocação PJ recorrente em Agentic AI, mural curado do ecossistema e banco contínuo de talentos."
 url: "https://hsnlabs.ai/vagas/"
 locale: "pt-BR"
-updatedAt: "2026-12-09T20:02:04Z"
+updatedAt: "2026-12-09T20:48:31Z"
 ---
 
 # Vagas, Alocação PJ e Talentos · hsnlabs
@@ -54,7 +54,7 @@ Alocação PJ recorrente com curadoria técnica da hsnlabs em código real, repo
 
 ## Mural de Vagas em Agentes de IA
 
-Curadoria independente de oportunidades abertas em empresas de tecnologia no Brasil e exterior. As candidaturas direcionam diretamente aos portais oficiais das empresas contratantes.
+Curadoria independente com 228 oportunidades mapeadas em empresas de tecnologia no Brasil e exterior. A vitrine pública exibe 8 vagas recentes; inscreva-se no Banco de Talentos para liberar a visualização completa.
 
 ### Machine Learning Engineer · CX Intelligence
 
@@ -64,9 +64,13 @@ Arquitetar sistemas multiagentes para suporte automatizado em escala conectando 
 
 Construir a plataforma corporativa de agentes da assistente Seven conectando LLMs aos sistemas do banco digital.
 
-### Lead Software Engineer · Alti AI
+### AI Engineer Sênior · SDKs e Agentes
 
-Definir a direção técnica e padrões de avaliação do produto de agentes Alti em plataforma financeira B2B.
+Construir SDKs em Python, memória de curto e longo prazo, templates de servidores MCP e hooks de avaliação em produção.
+
+### Sr AI Engineer · Backend e Plataforma
+
+Construir e operar agentes de IA em produção para logística e compliance com infraestrutura, CI/CD e observabilidade.
 
 ### Engenheiro Fullstack Sênior · Agent Platform
 
@@ -76,17 +80,13 @@ Construir a infraestrutura e os harnesses de execução, memória e segurança p
 
 Projetar fluxos agênticos com revisão humana, structured outputs e trilha auditável para operação financeira global.
 
-### AI Engineer Specialist · Multiagentes
-
-Desenvolver plataforma corporativa de agentes inteligentes integrados a sistemas de cliente global do setor de energia.
-
 ### AI Engineer · Agentes e Multimodal
 
 Escalar pipelines conversacionais, agentes e avaliação contínua de qualidade e latência para milhões de usuários.
 
-### Sr AI Engineer · Backend e Plataforma
+### Lead Software Engineer · Alti AI
 
-Construir e operar agentes de IA em produção para logística e compliance com infraestrutura, CI/CD e observabilidade.
+Definir a direção técnica e padrões de avaliação do produto de agentes Alti em plataforma financeira B2B.
 
 ## Banco de Talentos e Comunidade
 

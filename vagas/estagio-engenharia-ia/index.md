@@ -3,7 +3,7 @@ title: "Estágio em Engenharia de IA · 100% Remoto · hsnlabs"
 description: "Vaga de estágio 100% remota em Engenharia de IA na hsnlabs para construir protótipos em Python, servidores MCP e testes automatizados de agentes."
 url: "https://hsnlabs.ai/vagas/estagio-engenharia-ia/"
 locale: "pt-BR"
-updatedAt: "2026-12-09T20:02:04Z"
+updatedAt: "2026-12-09T20:48:31Z"
 ---
 
 # Estágio em Engenharia de IA · 100% Remoto · hsnlabs

@@ -3,7 +3,7 @@ title: "Forward Deployed Engineer · São Paulo · hsnlabs"
 description: "Vaga PJ em São Paulo para Forward Deployed Engineer construindo agentes autônomos em produção sobre ERPs e bancos corporativos na hsnlabs."
 url: "https://hsnlabs.ai/vagas/forward-deployed-engineer/"
 locale: "pt-BR"
-updatedAt: "2026-12-09T20:02:04Z"
+updatedAt: "2026-12-09T20:48:31Z"
 ---
 
 # Forward Deployed Engineer · São Paulo · hsnlabs

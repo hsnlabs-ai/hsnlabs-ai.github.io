@@ -3,7 +3,7 @@ title: "Careers, Contractor Placement & Talent · hsnlabs"
 description: "Open engineering roles inside hsnlabs and embedded in partner enterprise squads, managed contractor placement, and curated Agentic AI ecosystem jobs."
 url: "https://hsnlabs.ai/en/careers/"
 locale: "en"
-updatedAt: "2026-12-09T20:02:04Z"
+updatedAt: "2026-12-09T20:48:31Z"
 ---
 
 # Careers, Contractor Placement & Talent · hsnlabs
@@ -54,7 +54,7 @@ Recurring contractor placement vetted in real production code by hsnlabs enginee
 
 ## AI Agent Jobs Board
 
-Independent curation of active roles at technology companies across Brazil and abroad. All links direct applicants straight to each hiring company's official portal.
+Independent curation tracking 228 active openings across Brazil and abroad. This public showcase highlights 8 recent roles; join our Talent Pool to unlock the remaining catalog.
 
 ### Machine Learning Engineer · CX Intelligence
 
@@ -64,9 +64,13 @@ Architect multi-agent support workflows at scale connecting LLMs to internal API
 
 Build the generative AI agent platform behind Seven, connecting orchestrated LLMs to digital banking core APIs.
 
-### Lead Software Engineer · Alti AI
+### AI Engineer Senior · Agent SDKs & MCP
 
-Set technical direction, RAG pipelines, and LLM evaluation standards for the Alti fintech AI agent product.
+Build core agent Python SDKs, memory services, MCP server templates, and evaluation hooks for production squads.
+
+### Sr AI Engineer · Backend & Platform
+
+Build and operate production AI agents for logistics and fleet compliance with full CI/CD, MCP, and evals.
 
 ### Senior Fullstack Engineer · Agent Platform
 
@@ -76,17 +80,13 @@ Own infrastructure, runtime harnesses, permissions, and evaluation frameworks fo
 
 Design multi-step agentic workflows with structured outputs, automated evals, and audit trails for regulated finance.
 
-### AI Engineer Specialist · Multi-Agent Systems
-
-Build multi-agent enterprise AI platforms and FastAPI integrations for a global energy sector client.
-
 ### AI Engineer · Agents & Multimodal
 
 Build and scale conversational AI agents, RAG pipelines, and latency/quality evals serving millions of users.
 
-### Sr AI Engineer · Backend & Platform
+### Lead Software Engineer · Alti AI
 
-Build and operate production AI agents for logistics and fleet compliance with full CI/CD, MCP, and evals.
+Set technical direction, RAG pipelines, and LLM evaluation standards for the Alti fintech AI agent product.
 
 ## Talent Pool & Community
 
