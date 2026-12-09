@@ -3,7 +3,7 @@ title: "Vagas, Alocação PJ e Talentos · hsnlabs"
 description: "Vagas abertas na hsnlabs e em clientes parceiros, alocação PJ recorrente em Agentic AI, mural curado do ecossistema e banco contínuo de talentos."
 url: "https://hsnlabs.ai/vagas/"
 locale: "pt-BR"
-updatedAt: "2026-12-09T20:48:31Z"
+updatedAt: "2026-12-09T20:58:22Z"
 ---
 
 # Vagas, Alocação PJ e Talentos · hsnlabs
@@ -54,7 +54,7 @@ Alocação PJ recorrente com curadoria técnica da hsnlabs em código real, repo
 
 ## Mural de Vagas em Agentes de IA
 
-Curadoria independente com 228 oportunidades mapeadas em empresas de tecnologia no Brasil e exterior. A vitrine pública exibe 8 vagas recentes; inscreva-se no Banco de Talentos para liberar a visualização completa.
+Curadoria de vagas abertas em engenharia e operação de agentes de IA no Brasil e exterior. Candidate-se diretamente no portal de cada empresa.
 
 ### Machine Learning Engineer · CX Intelligence
 

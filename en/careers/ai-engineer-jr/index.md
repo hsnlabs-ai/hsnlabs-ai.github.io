@@ -3,7 +3,7 @@ title: "AI Engineer Jr. · AI Agents · Recife · hsnlabs"
 description: "Hybrid contractor role in Recife for AI Engineer Jr. focused on AI Agents, Python, LangGraph, MCP servers, and February 2027 start at hsnlabs."
 url: "https://hsnlabs.ai/en/careers/ai-engineer-jr/"
 locale: "en"
-updatedAt: "2026-12-09T20:48:31Z"
+updatedAt: "2026-12-09T20:58:22Z"
 ---
 
 # AI Engineer Jr. · AI Agents · Recife · hsnlabs

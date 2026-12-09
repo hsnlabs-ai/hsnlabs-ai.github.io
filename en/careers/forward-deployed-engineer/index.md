@@ -3,7 +3,7 @@ title: "Forward Deployed Engineer · São Paulo · hsnlabs"
 description: "São Paulo contractor role for Forward Deployed Engineer shipping production AI agents on top of enterprise ERPs and databases at hsnlabs."
 url: "https://hsnlabs.ai/en/careers/forward-deployed-engineer/"
 locale: "en"
-updatedAt: "2026-12-09T20:48:31Z"
+updatedAt: "2026-12-09T20:58:22Z"
 ---
 
 # Forward Deployed Engineer · São Paulo · hsnlabs

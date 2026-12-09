@@ -3,7 +3,7 @@ title: "Careers, Contractor Placement & Talent · hsnlabs"
 description: "Open engineering roles inside hsnlabs and embedded in partner enterprise squads, managed contractor placement, and curated Agentic AI ecosystem jobs."
 url: "https://hsnlabs.ai/en/careers/"
 locale: "en"
-updatedAt: "2026-12-09T20:48:31Z"
+updatedAt: "2026-12-09T20:58:22Z"
 ---
 
 # Careers, Contractor Placement & Talent · hsnlabs
@@ -54,7 +54,7 @@ Recurring contractor placement vetted in real production code by hsnlabs enginee
 
 ## AI Agent Jobs Board
 
-Independent curation tracking 228 active openings across Brazil and abroad. This public showcase highlights 8 recent roles; join our Talent Pool to unlock the remaining catalog.
+Curated openings in AI agent engineering and operations across Brazil and abroad. Apply directly on each company's official portal.
 
 ### Machine Learning Engineer · CX Intelligence
 
