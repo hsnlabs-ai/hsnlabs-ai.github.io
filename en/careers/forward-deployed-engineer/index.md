@@ -3,7 +3,7 @@ title: "Forward Deployed Engineer · São Paulo · hsnlabs"
 description: "São Paulo contractor role for Forward Deployed Engineer targeting a February 2027 start shipping production AI agents on top of enterprise ERPs and databases at hsnlabs."
 url: "https://hsnlabs.ai/en/careers/forward-deployed-engineer/"
 locale: "en"
-updatedAt: "2026-12-10T14:15:26Z"
+updatedAt: "2026-12-10T14:49:21Z"
 ---
 
 # Forward Deployed Engineer · São Paulo · hsnlabs
@@ -46,7 +46,7 @@ We are hiring a Mid or Senior Forward Deployed Engineer based in São Paulo acro
 
 ## Before you apply
 
-Explore our writing on operational ontologies and production agents, follow hsnlabs on LinkedIn, and reserve a seat at our next online meetup.
+Explore our writing on operational ontologies and production agents and follow hsnlabs on LinkedIn.
 
 Agentic AI adoption and governance boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 

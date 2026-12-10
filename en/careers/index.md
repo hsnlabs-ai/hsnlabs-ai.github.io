@@ -3,7 +3,7 @@ title: "Careers, Contractor Placement & Talent · hsnlabs"
 description: "Open engineering roles inside hsnlabs and embedded in partner enterprise squads, managed contractor placement, and curated Agentic AI ecosystem jobs."
 url: "https://hsnlabs.ai/en/careers/"
 locale: "en"
-updatedAt: "2026-12-10T14:15:26Z"
+updatedAt: "2026-12-10T14:49:21Z"
 ---
 
 # Careers, Contractor Placement & Talent · hsnlabs
@@ -90,7 +90,7 @@ Set technical direction, RAG pipelines, and LLM evaluation standards for the Alt
 
 ## Talent Pool & Community
 
-If you are targeting upcoming projects at hsnlabs or openings with partner corporate clients across Agentic Engineering, AI Product, Operational Ontology, or Evals, join our continuous talent pool and upcoming meetup.
+If you are targeting upcoming projects at hsnlabs or openings with partner corporate clients across Agentic Engineering, AI Product, Operational Ontology, or Evals, join our continuous talent pool.
 
 Agentic AI adoption and governance boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 

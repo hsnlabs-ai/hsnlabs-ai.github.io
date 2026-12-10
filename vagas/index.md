@@ -3,7 +3,7 @@ title: "Vagas, Alocação PJ e Talentos · hsnlabs"
 description: "Vagas abertas na hsnlabs e em clientes parceiros, alocação PJ recorrente em Agentic AI, mural curado do ecossistema e banco contínuo de talentos."
 url: "https://hsnlabs.ai/vagas/"
 locale: "pt-BR"
-updatedAt: "2026-12-10T14:15:26Z"
+updatedAt: "2026-12-10T14:49:21Z"
 ---
 
 # Vagas, Alocação PJ e Talentos · hsnlabs
@@ -90,7 +90,7 @@ Definir a direção técnica e padrões de avaliação do produto de agentes Alt
 
 ## Banco de Talentos e Comunidade
 
-Se busca projetos futuros na hsnlabs ou vagas abertas com clientes parceiros em engenharia agêntica, produto de IA, ontologia operacional ou evals, entre no nosso banco contínuo e participe do próximo meetup.
+Se busca projetos futuros na hsnlabs ou vagas abertas com clientes parceiros em engenharia agêntica, produto de IA, ontologia operacional ou evals, entre no nosso banco contínuo.
 
 Laboratório de Adoção e Governança de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 

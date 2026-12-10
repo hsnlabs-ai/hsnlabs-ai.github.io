@@ -3,7 +3,7 @@ title: "AI Engineer Jr. · AI Agents · Recife · hsnlabs"
 description: "Vaga PJ híbrida no Recife para AI Engineer Jr. com foco em agentes de IA, Python, LangGraph, servidores MCP e início em fevereiro de 2027 na hsnlabs."
 url: "https://hsnlabs.ai/vagas/ai-engineer-jr/"
 locale: "pt-BR"
-updatedAt: "2026-12-10T14:15:26Z"
+updatedAt: "2026-12-10T14:49:21Z"
 ---
 
 # AI Engineer Jr. · AI Agents · Recife · hsnlabs
@@ -64,11 +64,11 @@ A área técnica é liderada diretamente por Hugo S. Nascimento, Founder e CPTO 
 
 - · Não aplicamos testes algorítmicos artificiais nem etapas genéricas de RH. Avaliamos seu código real no GitHub, sua bagagem em backend Python em produção e o sistema mais relevante que você já colocou no ar.
 
-- · Recomendamos ler nossos artigos sobre ontologia operacional e agentes antes de aplicar e conhecer a comunidade AI Agents Hub Brasil.
+- · Recomendamos ler nossos artigos sobre ontologia operacional e agentes antes de aplicar.
 
 ## Antes de aplicar
 
-Conheça nossa tese sobre ontologia operacional e agentes em produção, acompanhe a hsnlabs no LinkedIn e garanta sua vaga no nosso encontro online gratuito.
+Conheça nossa tese sobre ontologia operacional e agentes em produção e acompanhe a hsnlabs no LinkedIn.
 
 Laboratório de Adoção e Governança de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 

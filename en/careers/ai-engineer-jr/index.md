@@ -3,7 +3,7 @@ title: "AI Engineer Jr. · AI Agents · Recife · hsnlabs"
 description: "Hybrid contractor role in Recife for AI Engineer Jr. focused on AI Agents, Python, LangGraph, MCP servers, and February 2027 start at hsnlabs."
 url: "https://hsnlabs.ai/en/careers/ai-engineer-jr/"
 locale: "en"
-updatedAt: "2026-12-10T14:15:26Z"
+updatedAt: "2026-12-10T14:49:21Z"
 ---
 
 # AI Engineer Jr. · AI Agents · Recife · hsnlabs
@@ -62,7 +62,7 @@ Engineering is led directly by Hugo S. Nascimento, Founder & CPTO with 14+ years
 
 ## Before you apply
 
-Explore our writing on operational ontologies and production agents, follow hsnlabs on LinkedIn, and reserve a seat at our next online meetup.
+Explore our writing on operational ontologies and production agents and follow hsnlabs on LinkedIn.
 
 Agentic AI adoption and governance boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 
