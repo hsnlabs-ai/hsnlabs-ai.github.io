@@ -3,16 +3,68 @@
 <head>
   <meta charset="UTF-8">
   <script>
-    // Clean URL auto-redirect for GitHub Pages
-    if (window.location.pathname.endsWith('.html') && window.location.pathname !== '/404.html') {
-      var clean = '/' + window.location.pathname.replace(/^\/+/, '').replace(/\.html$/, '');
-      try {
-        var targetUrl = new URL(clean + window.location.search + window.location.hash, window.location.origin);
-        if (targetUrl.origin === window.location.origin) {
-          window.location.replace(targetUrl.pathname + targetUrl.search + targetUrl.hash);
-        }
-      } catch (e) {}
-    }
+    // Clean URL & legacy route auto-redirect for GitHub Pages
+    (function() {
+      var p = window.location.pathname || '/';
+      var suffix = (window.location.search || '') + (window.location.hash || '');
+      var go = function(target) {
+        try {
+          var u = new URL(target + suffix, window.location.origin);
+          if (u.origin === window.location.origin) {
+            window.location.replace(u.pathname + u.search + u.hash);
+            return true;
+          }
+        } catch (e) {}
+        return false;
+      };
+      if (p.endsWith('.html') && p !== '/404.html') {
+        if (go('/' + p.replace(/^\/+/, '').replace(/\.html$/, ''))) return;
+      }
+      var norm = p.replace(/\/+$/, '') || '/';
+      if (norm === '/privacidade' || norm === '/politica-de-privacidade') {
+        if (go('/privacy-policy/')) return;
+      }
+      if (norm === '/vagas/estagio-engenharia-de-ia') {
+        if (go('/vagas/estagio-engenharia-ia/')) return;
+      }
+      if (norm === '/post' || norm === '/writing') {
+        if (go('/blog/')) return;
+      }
+      var mPost = norm.match(/^\/post\/([a-z0-9-]+)$/i);
+      if (mPost) {
+        var slug = mPost[1].toLowerCase();
+        var ptOnly = {
+          'a-ontologia-operacional':1,'agentes-always-on-arquitetura-orientada-eventos':1,
+          'agentes-ilimitados-maquinas-estados-finitos':1,'agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf':1,
+          'agents-vs-criptografia-pos-quantica-auditoria-cbom':1,'arbitragem-protocolo-sinistros-subscricao':1,
+          'arquitetura-agentes-braintrust-evals-cicd-langgraph':1,'arquitetura-agentes-databricks-lakehouse-unity-catalog-langgraph':1,
+          'arquitetura-agentes-snowflake-ai-data-cloud-langgraph':1,'cemiterio-de-pocs':1,'chatbot-vs-agente':1,
+          'colapso-rpa-legado':1,'como-construir-ontologia-enterprise-do-zero':1,'como-construir-ontologia-operacional-python-mcp':1,
+          'comprar-ou-construir-crm-vendas-b2b':1,'context-engineering-engenharia-de-contexto-agentes':1,
+          'custo-humano-ia-tokens-e-fim-propriedade-intelectual-software':1,'custo-ia-ilimitada-ti-legada':1,
+          'de-usuario-a-gerente-de-agentes-assinatura-no-cpf':1,'deepseek-harness-e-a-armadilha-dos-plugins-em-2027':1,
+          'deriva-de-integracao':1,'estudo-caso-cleveland-clinic-agentes-operacionais':1,'estudo-caso-latam-airlines':1,
+          'estudo-caso-lu-magalu-whatsapp-agentes-ia':1,'falacia-llm-como-juiz':1,'fim-do-trabalho-estavel-transicao-fluxos-agenticos':1,
+          'fim-licenciamento-por-usuario-saas-2027':1,'frota-de-agentes-vs-headcount-singularidade-organograma-2027':1,
+          'gtm-e-menos-sobre-funil-e-mais-sobre-gravidade-do-mercado':1,'guarda-do-balanco-extincao-bpo':1,
+          'hermes-agent-v1-olympus-novidades-futuro-trabalho':1,'isolamento-perimetro-mcp-contratos-dados':1,
+          'langsmith-evals-producao-agentes':1,'loop-engineering-controle-custos-agentes':1,'matriz-substituicao-bpo':1,
+          'morte-suporte-nivel-1-erp':1,'negociacoes-autonomas-cobranca-contratos':1,'o-fenomeno-high-ic':1,
+          'o-que-e-agent-harness-producao':1,'o-que-e-uma-ontologia-para-agentes-ia':1,'o-que-sao-agentes-de-ia-producao':1,
+          'ontologia-vs-grafo-conhecimento':1,'ontologia-vs-schema-banco-dados':1,'palantir-aip-bootcamp-ontologia-operacional':1,
+          'palantir-vs-databricks-arquitetura-agentes':1,'playbook-c-suite-protecao-margem':1,
+          'por-que-agentes-de-compras-travaram-na-black-friday-2026':1,'por-que-rag-falha-em-erp':1,
+          'preco-palantir-tco-alternativas-abertas':1,'quando-agente-ia-erra-qual-cpf-responde':1,
+          'sabotadores-silenciosos-harness-agentico-lastro-cpf':1,'sistemas-legados-motor-execucao':1,
+          'sprint-arquitetura-cinco-dias':1
+        };
+        if (go((ptOnly[slug] ? '/blog/pt/post/' : '/blog/post/') + slug + '/')) return;
+      }
+      var mWriting = norm.match(/^\/writing\/([a-z0-9-]+)$/i);
+      if (mWriting) {
+        if (go('/blog/post/' + mWriting[1].toLowerCase() + '/')) return;
+      }
+    })();
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Page Not Found &middot; hsnlabs</title>

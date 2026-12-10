@@ -31,9 +31,9 @@
       "id": "site_advisory",
       "en_path": "/en/advisory/",
       "pt_path": "/advisory/",
-      "title_en": "Agentic AI Advisory · hsnlabs",
+      "title_en": "Enterprise Agentic AI Advisory for CTOs & CFOs · hsnlabs",
       "title_pt": "Conselho Executivo de IA & Advisory · hsnlabs",
-      "description_en": "Agentic AI advisory for C-levels facing autonomous disruption. Modernize operating models, defend unit margins, and deploy production guardrails and system boundaries.",
+      "description_en": "Executive Agentic AI advisory for CTOs, CFOs, and founders. Defend unit margins, govern legacy AI adoption, and ship deterministic agents to production.",
       "description_pt": "Conselho executivo de IA e advisory para C-levels e founders enfrentando a disrupção autônoma. Transição de arquitetura, defesa de margem e Agentic AI em produção com Hugo Nascimento."
     },
     {
@@ -94,10 +94,10 @@
       "id": "site_snowflake",
       "en_path": "/en/snowflake/",
       "pt_path": "/snowflake/",
-      "title_en": "Snowflake AI Data Cloud · Agent Architecture · hsnlabs",
-      "title_pt": "Snowflake AI Data Cloud · Arquitetura de Agentes · hsnlabs",
-      "description_en": "Operationalize deterministic LangGraph agents and executable business ontologies directly over the Snowflake AI Data Cloud with zero-copy governance.",
-      "description_pt": "Operacionalizamos agentes determinísticos em LangGraph e ontologias executáveis diretamente sobre a Snowflake AI Data Cloud com governança sem cópias."
+      "title_en": "Snowflake AI Data Cloud · Enterprise AI Agents · hsnlabs",
+      "title_pt": "Snowflake AI Data Cloud · Agentes em Produção · hsnlabs",
+      "description_en": "Build deterministic LangGraph agents and executable ontologies on Snowflake AI Data Cloud. Zero-copy governance, Cortex grounding, and production control.",
+      "description_pt": "Snowflake AI Data Cloud com agentes LangGraph e ontologias executáveis. Conecte dados corporativos sem cópias com governança e controle em produção."
     },
     {
       "id": "site_databricks",
@@ -249,7 +249,7 @@
     {
       "slug_en": "snowflake-ai-data-cloud-langgraph-agent-architecture",
       "slug_pt": "arquitetura-agentes-snowflake-ai-data-cloud-langgraph",
-      "title_en": "Snowflake AI Data Cloud & LangGraph: Binding State Machines to Enterprise Data",
+      "title_en": "Snowflake AI Data Cloud & LangGraph: Agent Architecture",
       "title_pt": "Snowflake AI Data Cloud e LangGraph: Conectando Maquinas de Estado aos Dados Corporativos",
       "category_en": "Agentic AI",
       "category_pt": "Agentic AI",
@@ -458,7 +458,7 @@
     {
       "slug_en": "ontology-vs-database-schema",
       "slug_pt": "ontologia-vs-schema-banco-dados",
-      "title_en": "Ontology vs. Database Schema: Why Relational Tables Break Agents",
+      "title_en": "Ontology vs. Database Schema: Why Raw SQL Fails AI Agents",
       "title_pt": "Ontologia vs Schema de Banco de Dados: Por Que Tabelas Relacionais Quebram Agentes",
       "category_en": "Why Agents Fail",
       "category_pt": "Por Que Agentes Falham",
@@ -480,7 +480,7 @@
     {
       "slug_en": "palantir-aip-bootcamp-operational-ontology",
       "slug_pt": "palantir-aip-bootcamp-ontologia-operacional",
-      "title_en": "The Architecture of Palantir AIP: Why Enterprise Agents Require an Operational Ontology",
+      "title_en": "Palantir AIP Architecture: Operational Ontology Explained",
       "title_pt": "A Arquitetura do Palantir AIP: Por Que Agentes Exigem Ontologia Operacional",
       "category_en": "Agentic AI",
       "category_pt": "Agentic AI",
