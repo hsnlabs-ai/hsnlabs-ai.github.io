@@ -3,7 +3,7 @@ title: "Forward Deployed Engineer · São Paulo · hsnlabs"
 description: "Vaga PJ em São Paulo para Forward Deployed Engineer com início previsto em fevereiro de 2027 construindo agentes autônomos em produção na hsnlabs."
 url: "https://hsnlabs.ai/vagas/forward-deployed-engineer/"
 locale: "pt-BR"
-updatedAt: "2026-12-10T14:49:21Z"
+updatedAt: "2026-12-10T15:00:01Z"
 ---
 
 # Forward Deployed Engineer · São Paulo · hsnlabs
@@ -12,11 +12,11 @@ updatedAt: "2026-12-10T14:49:21Z"
 
 # Forward Deployed Engineer
 
-Implementar agentes autônomos em produção sobre ERPs e bancos corporativos usando LangGraph, Python, servidores MCP privados e evals contínuos em São Paulo, com início previsto para fevereiro de 2027.
+Implementar agentes autônomos em produção sobre ERPs e bancos corporativos em projetos de consultoria da hsnlabs e em vagas que clientes estão abrindo e fechando conosco em São Paulo, com início previsto para fevereiro de 2027.
 
 ## Sobre a vaga e cronograma transparente
 
-- · Modelo e localidade: atuação presencial ou híbrida em São Paulo para projetos da hsnlabs e vagas abertas com clientes corporativos parceiros.
+- · Modelo e localidade: atuação presencial ou híbrida em São Paulo para projetos de consultoria da hsnlabs e vagas que clientes corporativos estão abrindo e fechando conosco.
 
 - · Previsão de início: entrada prevista para fevereiro de 2027.
 
@@ -24,7 +24,7 @@ Implementar agentes autônomos em produção sobre ERPs e bancos corporativos us
 
 ## Escopo da função em São Paulo
 
-Buscamos Forward Deployed Engineer pleno ou sênior para atuar em projetos da hsnlabs e em vagas abertas com clientes corporativos parceiros em São Paulo, arquitetando e colocando agentes autônomos em produção sobre ERPs e bancos legados.
+Buscamos Forward Deployed Engineer pleno ou sênior para atuar tanto em projetos de consultoria da hsnlabs quanto em vagas que clientes corporativos estão abrindo e fechando conosco em São Paulo, arquitetando e colocando agentes autônomos em produção sobre ERPs e bancos legados.
 
 - · Arquitetar e implementar agentes em produção usando Python, LangGraph e servidores MCP privados.
 

@@ -3,7 +3,7 @@ title: "AI Engineer Jr. · AI Agents · Recife · hsnlabs"
 description: "Hybrid contractor role in Recife for AI Engineer Jr. focused on AI Agents, Python, LangGraph, MCP servers, and February 2027 start at hsnlabs."
 url: "https://hsnlabs.ai/en/careers/ai-engineer-jr/"
 locale: "en"
-updatedAt: "2026-12-10T14:49:21Z"
+updatedAt: "2026-12-10T15:00:01Z"
 ---
 
 # AI Engineer Jr. · AI Agents · Recife · hsnlabs
@@ -12,7 +12,7 @@ updatedAt: "2026-12-10T14:49:21Z"
 
 # AI Engineer Jr. · AI Agents
 
-Work directly with the Founder & CPTO building Headless Agents, MCP connectors, ERP integrations, and eval suites across hsnlabs deliveries and openings with partner enterprise clients in a hybrid setup in Recife.
+Hybrid role in Recife building Headless Agents, MCP connectors, ERP integrations, and eval suites across hsnlabs consulting projects and positions enterprise clients are opening and closing with us, targeting a February 2027 start.
 
 ## About hsnlabs and our engineering culture
 
@@ -24,7 +24,7 @@ Engineering is led directly by Hugo S. Nascimento, Founder & CPTO with 14+ years
 
 ## Role setup and transparent timeline
 
-- · Work model and location: role in a hybrid model in Recife, Brazil across internal hsnlabs engagements and openings launched with partner corporate clients, two days per week on-site at Porto Digital or local coworking and three days remote.
+- · Work model and location: hybrid setup in Recife, Brazil for both hsnlabs consulting projects and openings corporate clients are opening and closing with us, two days per week on-site at Porto Digital or local coworking and three days remote.
 
 - · Target start date: February 2027.
 

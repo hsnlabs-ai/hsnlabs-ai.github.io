@@ -1,26 +1,26 @@
 ---
 title: "Careers, Contractor Placement & Talent · hsnlabs"
-description: "Open engineering roles inside hsnlabs and embedded in partner enterprise squads, managed contractor placement, and curated Agentic AI ecosystem jobs."
+description: "Engineering roles across hsnlabs consulting projects and openings corporate clients are launching and closing with us in Agentic AI, curated ecosystem board, and continuous talent pool."
 url: "https://hsnlabs.ai/en/careers/"
 locale: "en"
-updatedAt: "2026-12-10T14:49:21Z"
+updatedAt: "2026-12-10T15:00:01Z"
 ---
 
 # Careers, Contractor Placement & Talent · hsnlabs
 
-> Open engineering roles inside hsnlabs and embedded in partner enterprise squads, managed contractor placement, and curated Agentic AI ecosystem jobs.
+> Engineering roles across hsnlabs consulting projects and openings corporate clients are launching and closing with us in Agentic AI, curated ecosystem board, and continuous talent pool.
 
 # Careers and Talent Production agent engineering.
 
-Engineering roles at hsnlabs for internal deliveries and openings launched with partner companies at junior and senior levels, plus an independent AI agent jobs board.
+Roles across hsnlabs consulting deliveries and new openings that corporate clients are opening and closing with us at junior and mid or senior levels, alongside an internal internship and an independent AI agent jobs board.
 
 ## Open Positions at hsnlabs & Partner Clients
 
-Roles targeting a February 2027 start across internal hsnlabs consulting deliveries and openings launched by partner clients at junior and senior levels, while internships remain strictly internal to hsnlabs. Continuous applications are open now ahead of February onboarding.
+The roles below target a February 2027 start and are not limited to working inside hsnlabs on our consulting deliveries. Junior and mid or senior tracks also cover positions our clients are opening and closing with us, while the remote internship stays strictly internal to our team.
 
 ### AI Engineer Jr. · AI Agents
 
-Build Headless Agents, private MCP servers, ERP connectors, and LangGraph evaluation suites alongside the Founder and CPTO for hsnlabs deliveries and partner client openings.
+Build Headless Agents, private MCP servers, ERP connectors, and LangGraph evaluation suites alongside the Founder and CPTO for hsnlabs consulting projects and openings clients are closing with us.
 
 - · Python backend with Pydantic, FastAPI or httpx, and SQL
 
@@ -30,7 +30,7 @@ Build Headless Agents, private MCP servers, ERP connectors, and LangGraph evalua
 
 ### Forward Deployed Engineer
 
-Frontline deployment across hsnlabs consulting projects and openings at partner enterprise clients in São Paulo, wiring autonomous agents into ERPs and SQL databases.
+Frontline work across hsnlabs consulting projects and openings corporate clients are opening and closing with us in São Paulo, wiring autonomous agents into ERPs and SQL databases.
 
 - · Production Python with APIs, queues, and SQL databases
 
@@ -90,7 +90,7 @@ Set technical direction, RAG pipelines, and LLM evaluation standards for the Alt
 
 ## Talent Pool & Community
 
-If you are targeting upcoming projects at hsnlabs or openings with partner corporate clients across Agentic Engineering, AI Product, Operational Ontology, or Evals, join our continuous talent pool.
+If you are targeting consulting engagements at hsnlabs or openings corporate clients are launching with us across Agentic Engineering, AI Product, Operational Ontology, or Evals, join our continuous talent pool.
 
 Agentic AI adoption and governance boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 

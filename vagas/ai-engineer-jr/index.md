@@ -3,7 +3,7 @@ title: "AI Engineer Jr. · AI Agents · Recife · hsnlabs"
 description: "Vaga PJ híbrida no Recife para AI Engineer Jr. com foco em agentes de IA, Python, LangGraph, servidores MCP e início em fevereiro de 2027 na hsnlabs."
 url: "https://hsnlabs.ai/vagas/ai-engineer-jr/"
 locale: "pt-BR"
-updatedAt: "2026-12-10T14:49:21Z"
+updatedAt: "2026-12-10T15:00:01Z"
 ---
 
 # AI Engineer Jr. · AI Agents · Recife · hsnlabs
@@ -12,7 +12,7 @@ updatedAt: "2026-12-10T14:49:21Z"
 
 # AI Engineer Jr. · AI Agents
 
-Atuação direta com o Founder e CPTO construindo Headless Agents, conectores MCP, integrações com ERPs e suítes de evals para projetos da hsnlabs e vagas abertas em clientes corporativos parceiros em regime híbrido no Recife.
+Atuação em regime híbrido no Recife construindo Headless Agents, conectores MCP, integrações com ERPs e suítes de evals para projetos de consultoria da hsnlabs e vagas que clientes estão abrindo e fechando conosco, com início previsto em fevereiro de 2027.
 
 ## Sobre a hsnlabs e nossa cultura
 
@@ -24,7 +24,7 @@ A área técnica é liderada diretamente por Hugo S. Nascimento, Founder e CPTO 
 
 ## Sobre a vaga e cronograma transparente
 
-- · Modelo e localidade: contratação em regime híbrido no Recife para entregas internas da hsnlabs ou vagas abertas com clientes parceiros, com dois dias presenciais por semana no polo do Porto Digital ou coworking local e três dias remotos.
+- · Modelo e localidade: contratação em regime híbrido no Recife para projetos de consultoria da hsnlabs e vagas que clientes estão abrindo e fechando conosco, com dois dias presenciais por semana no polo do Porto Digital ou coworking local e três dias remotos.
 
 - · Previsão de início: entrada prevista para fevereiro de 2027.
 

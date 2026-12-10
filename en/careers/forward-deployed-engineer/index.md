@@ -3,7 +3,7 @@ title: "Forward Deployed Engineer · São Paulo · hsnlabs"
 description: "São Paulo contractor role for Forward Deployed Engineer targeting a February 2027 start shipping production AI agents on top of enterprise ERPs and databases at hsnlabs."
 url: "https://hsnlabs.ai/en/careers/forward-deployed-engineer/"
 locale: "en"
-updatedAt: "2026-12-10T14:49:21Z"
+updatedAt: "2026-12-10T15:00:01Z"
 ---
 
 # Forward Deployed Engineer · São Paulo · hsnlabs
@@ -12,11 +12,11 @@ updatedAt: "2026-12-10T14:49:21Z"
 
 # Forward Deployed Engineer
 
-Deploy autonomous agents into production on top of enterprise ERPs and databases using LangGraph, Python, private MCP servers, and evals in São Paulo, targeting a February 2027 start.
+Deploy autonomous agents into production on top of enterprise ERPs and databases across hsnlabs consulting projects and positions enterprise clients are opening and closing with us in São Paulo, targeting a February 2027 start.
 
 ## Role setup and transparent timeline
 
-- · Work model and location: on-site or hybrid role in São Paulo across hsnlabs deliveries and openings with partner enterprise clients.
+- · Work model and location: on-site or hybrid role in São Paulo across hsnlabs consulting projects and openings corporate clients are opening and closing with us.
 
 - · Target start date: February 2027.
 
@@ -24,7 +24,7 @@ Deploy autonomous agents into production on top of enterprise ERPs and databases
 
 ## Role scope in São Paulo
 
-We are hiring a Mid or Senior Forward Deployed Engineer based in São Paulo across hsnlabs deployments and openings launched with partner enterprise clients, working with engineering leadership to ship autonomous agents on top of enterprise ERPs and databases.
+We are hiring a Mid or Senior Forward Deployed Engineer based in São Paulo for both hsnlabs consulting deliveries and openings corporate clients are opening and closing with us, working with engineering leadership to ship autonomous agents on top of enterprise ERPs and databases.
 
 - · Architect and deploy production agents using Python, LangGraph, and private MCP servers.
 
