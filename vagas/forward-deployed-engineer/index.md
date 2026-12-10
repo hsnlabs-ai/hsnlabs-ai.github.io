@@ -1,22 +1,30 @@
 ---
 title: "Forward Deployed Engineer · São Paulo · hsnlabs"
-description: "Vaga PJ em São Paulo para Forward Deployed Engineer construindo agentes autônomos em produção sobre ERPs e bancos corporativos na hsnlabs."
+description: "Vaga PJ em São Paulo para Forward Deployed Engineer com início previsto em fevereiro de 2027 construindo agentes autônomos em produção na hsnlabs."
 url: "https://hsnlabs.ai/vagas/forward-deployed-engineer/"
 locale: "pt-BR"
-updatedAt: "2026-12-09T20:58:22Z"
+updatedAt: "2026-12-10T14:15:26Z"
 ---
 
 # Forward Deployed Engineer · São Paulo · hsnlabs
 
-> Vaga PJ em São Paulo para Forward Deployed Engineer construindo agentes autônomos em produção sobre ERPs e bancos corporativos na hsnlabs.
+> Vaga PJ em São Paulo para Forward Deployed Engineer com início previsto em fevereiro de 2027 construindo agentes autônomos em produção na hsnlabs.
 
 # Forward Deployed Engineer
 
-Implementar agentes autônomos em produção sobre ERPs e bancos corporativos usando LangGraph, Python, servidores MCP privados e evals contínuos em São Paulo.
+Implementar agentes autônomos em produção sobre ERPs e bancos corporativos usando LangGraph, Python, servidores MCP privados e evals contínuos em São Paulo, com início previsto para fevereiro de 2027.
+
+## Sobre a vaga e cronograma transparente
+
+- · Modelo e localidade: atuação presencial ou híbrida em São Paulo para projetos da hsnlabs e vagas abertas com clientes corporativos parceiros.
+
+- · Previsão de início: entrada prevista para fevereiro de 2027.
+
+- · Duração do processo: banco de candidaturas aberto desde já com triagem transparente até fevereiro, combinando análise técnica, discussão de arquitetura em produção e conversas finais.
 
 ## Escopo da função em São Paulo
 
-Buscamos Forward Deployed Engineer pleno ou sênior para atuar em projetos da hsnlabs e em alocação PJ gerenciada junto à liderança técnica de clientes corporativos parceiros em São Paulo, arquitetando e colocando agentes autônomos em produção sobre ERPs e bancos legados.
+Buscamos Forward Deployed Engineer pleno ou sênior para atuar em projetos da hsnlabs e em vagas abertas com clientes corporativos parceiros em São Paulo, arquitetando e colocando agentes autônomos em produção sobre ERPs e bancos legados.
 
 - · Arquitetar e implementar agentes em produção usando Python, LangGraph e servidores MCP privados.
 

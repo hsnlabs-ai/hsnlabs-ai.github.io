@@ -91,5 +91,5 @@
 - [Vagas, Alocação PJ e Talentos (PT-BR)](https://hsnlabs.ai/vagas/): Posições na hsnlabs e em clientes parceiros, contratação de engenheiros em alocação PJ recorrente, mural curado de vagas externas em Agentic AI e banco de talentos.
 - [Careers, Contractor Placement & Talent (EN)](https://hsnlabs.ai/en/careers/): Open engineering roles at hsnlabs and partner enterprise squads, managed contractor placement, curated ecosystem job board, and continuous talent pool.
 - [AI Engineer Jr. · AI Agents (Recife Hybrid)](https://hsnlabs.ai/vagas/ai-engineer-jr/): Contractor role building Headless Agents, private MCP servers, ERP connectors, and LangGraph eval suites starting February 2027.
-- [Forward Deployed Engineer (São Paulo)](https://hsnlabs.ai/vagas/forward-deployed-engineer/): Mid/Senior contractor role deploying autonomous enterprise agents on-site/hybrid in São Paulo.
-- [Estágio em Engenharia de IA (100% Remoto)](https://hsnlabs.ai/vagas/estagio-engenharia-ia/): 100% remote AI Engineering Internship in Brazil.
+- [Forward Deployed Engineer (São Paulo)](https://hsnlabs.ai/vagas/forward-deployed-engineer/): Mid/Senior contractor role deploying autonomous enterprise agents on-site/hybrid in São Paulo starting February 2027.
+- [Estágio em Engenharia de IA (100% Remoto)](https://hsnlabs.ai/vagas/estagio-engenharia-ia/): 100% remote AI Engineering Internship in Brazil targeting February 2027 onboarding.

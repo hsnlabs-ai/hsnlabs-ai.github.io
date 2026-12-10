@@ -3,7 +3,7 @@ title: "Vagas, Alocação PJ e Talentos · hsnlabs"
 description: "Vagas abertas na hsnlabs e em clientes parceiros, alocação PJ recorrente em Agentic AI, mural curado do ecossistema e banco contínuo de talentos."
 url: "https://hsnlabs.ai/vagas/"
 locale: "pt-BR"
-updatedAt: "2026-12-09T20:58:22Z"
+updatedAt: "2026-12-10T14:15:26Z"
 ---
 
 # Vagas, Alocação PJ e Talentos · hsnlabs
@@ -12,15 +12,15 @@ updatedAt: "2026-12-09T20:58:22Z"
 
 # Vagas e Talentos Engenharia agêntica em produção.
 
-Posições em que contratamos engenheiros na hsnlabs para atuar em nossos projetos e em alocação PJ dedicada dentro de clientes corporativos, além de um mural independente de vagas em agentes de IA.
+Posições na hsnlabs para nossas entregas internas e vagas abertas com clientes parceiros para engenharia júnior e pleno ou sênior, além de um mural independente de vagas em agentes de IA.
 
-## Posições Abertas na hsnlabs
+## Posições na hsnlabs e em Clientes
 
-Vagas onde contratamos diretamente pela hsnlabs para construir nossas entregas internas e para alocar engenheiros em squads de clientes parceiros.
+Posições com início previsto para fevereiro de 2027 em projetos internos da hsnlabs e em vagas abertas por clientes parceiros nos níveis júnior e pleno ou sênior, enquanto o estágio é exclusivo do nosso time interno.
 
 ### AI Engineer Jr. · AI Agents
 
-Construir Headless Agents, servidores MCP privados, conectores com ERPs e suítes de evals com LangGraph junto ao Founder e CPTO para entregas da hsnlabs e alocação em clientes parceiros.
+Construir Headless Agents, servidores MCP privados, conectores com ERPs e suítes de evals com LangGraph junto ao Founder e CPTO para entregas da hsnlabs e vagas abertas em clientes parceiros.
 
 - · Backend Python com Pydantic, FastAPI ou httpx e SQL
 
@@ -30,23 +30,23 @@ Construir Headless Agents, servidores MCP privados, conectores com ERPs e suíte
 
 ### Forward Deployed Engineer
 
-Atuação direta na linha de frente de projetos da hsnlabs e em alocação PJ dedicada dentro de clientes corporativos em São Paulo, integrando agentes autônomos a ERPs e bancos SQL.
+Atuação direta em projetos da hsnlabs e em vagas abertas com clientes parceiros em São Paulo, integrando agentes autônomos a ERPs e bancos SQL em produção.
 
 - · Python em produção com APIs, filas e bancos SQL
 
 - · Orquestração de agentes ou máquinas de estado finitas
 
-- · Autonomia técnica para atuar direto em São Paulo
+- · Autonomia técnica em São Paulo com início em fevereiro de 2027
 
 ### Estágio em Engenharia de IA
 
-Apoiar o time de engenharia da hsnlabs na criação de protótipos em sandbox, conectores MCP, pipelines de testes automatizados e ferramentas internas em regime remoto.
+Atuação exclusiva no time interno de engenharia da hsnlabs na criação de protótipos em sandbox, conectores MCP, pipelines de testes automatizados e ferramentas próprias.
 
 - · Graduação em curso em Computação, Engenharia ou exatas
 
 - · Base sólida em Python, Git e consumo de APIs REST
 
-- · Interesse prático em LLMs, código limpo e evals
+- · Interesse prático em LLMs e evals com início em fevereiro de 2027
 
 ## Para Empresas Contratantes
 
@@ -90,7 +90,7 @@ Definir a direção técnica e padrões de avaliação do produto de agentes Alt
 
 ## Banco de Talentos e Comunidade
 
-Se busca projetos futuros na hsnlabs ou alocação em clientes parceiros em engenharia agêntica, produto de IA, ontologia operacional ou evals, entre no nosso banco contínuo e participe do próximo meetup.
+Se busca projetos futuros na hsnlabs ou vagas abertas com clientes parceiros em engenharia agêntica, produto de IA, ontologia operacional ou evals, entre no nosso banco contínuo e participe do próximo meetup.
 
 Laboratório de Adoção e Governança de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 
