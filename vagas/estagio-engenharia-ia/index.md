@@ -3,7 +3,7 @@ title: "Estágio em Engenharia de IA · 100% Remoto · hsnlabs"
 description: "Vaga de estágio 100% remota em Engenharia de IA com início previsto em fevereiro de 2027 na hsnlabs para protótipos em Python, servidores MCP e testes de agentes."
 url: "https://hsnlabs.ai/vagas/estagio-engenharia-ia/"
 locale: "pt-BR"
-updatedAt: "2026-12-11T00:23:52Z"
+updatedAt: "2026-12-11T00:26:51Z"
 ---
 
 # Estágio em Engenharia de IA · 100% Remoto · hsnlabs

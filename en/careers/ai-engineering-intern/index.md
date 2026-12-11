@@ -3,7 +3,7 @@ title: "AI Engineering Intern · 100% Remote · hsnlabs"
 description: "100% remote AI Engineering Internship targeting a February 2027 start at hsnlabs building Python sandbox prototypes, MCP servers, and automated agent test pipelines."
 url: "https://hsnlabs.ai/en/careers/ai-engineering-intern/"
 locale: "en"
-updatedAt: "2026-12-11T00:23:52Z"
+updatedAt: "2026-12-11T00:26:51Z"
 ---
 
 # AI Engineering Intern · 100% Remote · hsnlabs
