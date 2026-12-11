@@ -29,6 +29,7 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="msvalidate.01" content="fb6d944d28fc4484bd669f6d9c4d3292">
   <title>Braintrust Evals &amp; CI/CD &middot; Agent Architecture &middot; hsnlabs</title>
 
   <!-- Open Graph / WhatsApp / LinkedIn -->
@@ -1989,6 +1990,39 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
       }
     }
   </style>
+  <!-- Schema.org FAQPage Structured Data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Braintrust Loop and continuous evaluation for AI agents?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Braintrust pairs dataset logging, deterministic code-level scorers, and automated CI/CD regression gates so prompt or model updates cannot ship if agent accuracy, latency, or policy adherence drops."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why combine Braintrust evals with LangGraph state machines?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "LangGraph governs execution transitions in deterministic state graphs, while Braintrust captures production traces and tests every edge case before release, eliminating vibe-check testing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why prefer code-level scorers over subjective LLM-as-a-Judge checks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Code-level scorers verify schema compliance, numeric invariants, and business constraints deterministically without compounding probabilistic variance in banking or ERP workflows."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 

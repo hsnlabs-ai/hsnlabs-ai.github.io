@@ -3,7 +3,7 @@ title: "Careers, Contractor Placement & Talent · hsnlabs"
 description: "Engineering roles across hsnlabs consulting projects and openings corporate clients are launching and closing with us in Agentic AI, curated ecosystem board, and continuous talent pool."
 url: "https://hsnlabs.ai/en/careers/"
 locale: "en"
-updatedAt: "2026-12-10T15:00:01Z"
+updatedAt: "2026-12-11T00:09:03Z"
 ---
 
 # Careers, Contractor Placement & Talent · hsnlabs
@@ -91,6 +91,14 @@ Set technical direction, RAG pipelines, and LLM evaluation standards for the Alt
 ## Talent Pool & Community
 
 If you are targeting consulting engagements at hsnlabs or openings corporate clients are launching with us across Agentic Engineering, AI Product, Operational Ontology, or Evals, join our continuous talent pool.
+
+### Top 3 preparatory technical reads
+
+- How to Build an Enterprise Ontology from Scratch · code architecture, contracts, and diagrams
+
+- Ontology vs. Database Schema · why raw SQL breaks agents in production
+
+- Lu do Magalu on WhatsApp · production case study on identity locks
 
 Agentic AI adoption and governance boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 

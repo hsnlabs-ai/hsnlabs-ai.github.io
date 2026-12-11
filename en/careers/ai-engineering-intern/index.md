@@ -3,7 +3,7 @@ title: "AI Engineering Intern · 100% Remote · hsnlabs"
 description: "100% remote AI Engineering Internship targeting a February 2027 start at hsnlabs building Python sandbox prototypes, MCP servers, and automated agent test pipelines."
 url: "https://hsnlabs.ai/en/careers/ai-engineering-intern/"
 locale: "en"
-updatedAt: "2026-12-10T14:49:21Z"
+updatedAt: "2026-12-11T00:09:03Z"
 ---
 
 # AI Engineering Intern · 100% Remote · hsnlabs
@@ -45,6 +45,14 @@ Internal internship inside the hsnlabs engineering team building sandbox prototy
 ## Before you apply
 
 Explore our writing on operational ontologies and production agents and follow hsnlabs on LinkedIn.
+
+### Top 3 preparatory technical reads
+
+- · How to Build an Enterprise Ontology from Scratch · code architecture, contracts, and diagrams
+
+- · Ontology vs. Database Schema · why raw SQL breaks agents in production
+
+- · Lu do Magalu on WhatsApp · production case study on identity locks
 
 Agentic AI adoption and governance boutique launching production agents since 2023, with over 1 million interactions between humans and agents.
 

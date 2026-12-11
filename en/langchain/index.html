@@ -29,6 +29,7 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="msvalidate.01" content="fb6d944d28fc4484bd669f6d9c4d3292">
   <title>LangChain & LangGraph · In Production Since 2023 · hsnlabs</title>
 
   <!-- Open Graph / WhatsApp / LinkedIn -->
@@ -1989,6 +1990,39 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
       }
     }
   </style>
+  <!-- Schema.org FAQPage Structured Data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why build enterprise agents on LangGraph instead of simple prompt chains?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enterprise workflows require cyclic retries, durable checkpoints, deterministic routing, and human-in-the-loop approvals that stateless prompt chains cannot guarantee in production."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does hsnlabs deploy LangChain and LangGraph in enterprise VPCs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We run sovereign VPC runtimes with LangSmith trace observability, typed Pydantic tool contracts, and executable business ontologies connected to existing ERPs and data warehouses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Since when has hsnlabs operated LangChain architectures in production?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hugo S. Nascimento and hsnlabs have shipped production agentic systems with LangChain and LangGraph since 2022–2023, exceeding 1 million real human-agent interactions."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 

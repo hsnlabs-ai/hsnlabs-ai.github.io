@@ -3,7 +3,7 @@ title: "Forward Deployed Engineer · São Paulo · hsnlabs"
 description: "Vaga PJ em São Paulo para Forward Deployed Engineer com início previsto em fevereiro de 2027 construindo agentes autônomos em produção na hsnlabs."
 url: "https://hsnlabs.ai/vagas/forward-deployed-engineer/"
 locale: "pt-BR"
-updatedAt: "2026-12-10T15:00:01Z"
+updatedAt: "2026-12-11T00:09:03Z"
 ---
 
 # Forward Deployed Engineer · São Paulo · hsnlabs
@@ -47,6 +47,14 @@ Buscamos Forward Deployed Engineer pleno ou sênior para atuar tanto em projetos
 ## Antes de aplicar
 
 Conheça nossa tese sobre ontologia operacional e agentes em produção e acompanhe a hsnlabs no LinkedIn.
+
+### Top 3 de leitura técnica preparatória
+
+- · Como Construir uma Ontologia Enterprise do Zero · arquitetura em código, contratos e diagramas
+
+- · Ontologia vs Schema de Banco de Dados · por que SQL puro quebra agentes em produção
+
+- · Lu do Magalu no WhatsApp · estudo de caso brasileiro sobre trava de identidade
 
 Laboratório de Adoção e Governança de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 

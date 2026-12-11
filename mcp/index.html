@@ -29,6 +29,7 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="msvalidate.01" content="fb6d944d28fc4484bd669f6d9c4d3292">
   <title>Servidores MCP Enterprise &middot; hsnlabs</title>
   
   <!-- Open Graph / WhatsApp / LinkedIn -->
@@ -2131,6 +2132,39 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
       }
     }
   </style>
+  <!-- Schema.org FAQPage Structured Data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "O que é um servidor MCP corporativo privado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É um servidor baseado no Model Context Protocol hospedado dentro do perímetro da sua nuvem que expõe contratos tipados, controle de acesso e trilha de auditoria para agentes de IA sem abrir o banco SQL diretamente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como vocês protegem conexões MCP com ERPs legados como SAP e TOTVS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aplicamos isolamento zero-trust, contas de serviço com menor privilégio, validação determinística de schemas, travas de escrita idempotentes e logs completos de execução."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual a diferença entre MCP público e runtime MCP soberano na VPC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Conectores MCP genéricos não trazem RBAC corporativo nem limites transacionais. Nossa arquitetura roda dentro da sua nuvem validando cada chamada antes de tocar sistemas críticos."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 

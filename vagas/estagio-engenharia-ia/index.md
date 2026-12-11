@@ -3,7 +3,7 @@ title: "Estágio em Engenharia de IA · 100% Remoto · hsnlabs"
 description: "Vaga de estágio 100% remota em Engenharia de IA com início previsto em fevereiro de 2027 na hsnlabs para protótipos em Python, servidores MCP e testes de agentes."
 url: "https://hsnlabs.ai/vagas/estagio-engenharia-ia/"
 locale: "pt-BR"
-updatedAt: "2026-12-10T14:49:21Z"
+updatedAt: "2026-12-11T00:09:03Z"
 ---
 
 # Estágio em Engenharia de IA · 100% Remoto · hsnlabs
@@ -45,6 +45,14 @@ Vaga de estágio 100% remota para estudantes de tecnologia que querem trabalhar 
 ## Antes de aplicar
 
 Conheça nossa tese sobre ontologia operacional e agentes em produção e acompanhe a hsnlabs no LinkedIn.
+
+### Top 3 de leitura técnica preparatória
+
+- · Como Construir uma Ontologia Enterprise do Zero · arquitetura em código, contratos e diagramas
+
+- · Ontologia vs Schema de Banco de Dados · por que SQL puro quebra agentes em produção
+
+- · Lu do Magalu no WhatsApp · estudo de caso brasileiro sobre trava de identidade
 
 Laboratório de Adoção e Governança de Agentic AI lançando agentes em produção desde 2023, com mais de 1 milhão de interações entre humanos e agentes.
 

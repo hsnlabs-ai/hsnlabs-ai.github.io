@@ -29,6 +29,7 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="msvalidate.01" content="fb6d944d28fc4484bd669f6d9c4d3292">
   <title>Braintrust Evals e CI/CD &middot; Arquitetura de Agentes &middot; hsnlabs</title>
 
   <!-- Open Graph / WhatsApp / LinkedIn -->
@@ -1989,6 +1990,39 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
       }
     }
   </style>
+  <!-- Schema.org FAQPage Structured Data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Como funciona a avaliação contínua no Braintrust para agentes de IA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Braintrust combina coleta de traces em produção, avaliadores determinísticos em código e travas automáticas em CI/CD para impedir que ajustes de prompt ou modelo quebrem regras de negócio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Por que combinar Braintrust com máquinas de estado em LangGraph?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O LangGraph garante transições determinísticas no fluxo de execução, enquanto o Braintrust testa regressões, latência e aderência a contratos antes de cada deploy em produção."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Por que priorizar scorers em código em vez de depender só de LLM como juiz?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Avaliadores em código verificam schemas, cálculos e travas de negócio de forma determinística, evitando que erros probabilísticos cheguem a operações financeiras ou ERPs."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 

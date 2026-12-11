@@ -29,6 +29,7 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="msvalidate.01" content="fb6d944d28fc4484bd669f6d9c4d3292">
   <title>Enterprise MCP Servers &middot; hsnlabs</title>
   
   <!-- Open Graph / WhatsApp / LinkedIn -->
@@ -2131,6 +2132,39 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
       }
     }
   </style>
+  <!-- Schema.org FAQPage Structured Data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is an Enterprise MCP Server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A private Model Context Protocol server hosted inside your cloud perimeter that exposes typed data contracts, row-level access controls, and audited tool calls to AI agents without exposing raw SQL databases."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you secure MCP connections for legacy ERPs and multi-source data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We enforce zero-trust isolation, scoped service accounts, schema validation, read-only guards or idempotent write gates, and full runtime audit trails for SAP, TOTVS, and relational databases."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is this different from generic public MCP servers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Public or desktop MCP connectors lack enterprise RBAC, boundary checks, and observability. Our sovereign MCP runtime runs inside your VPC with deterministic validation before any mutation."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 

@@ -73,14 +73,26 @@
 - [Enterprise MCP Servers (EN)](https://hsnlabs.ai/en/mcp/): Private, zero-trust Model Context Protocol servers inside your cloud perimeter.
 
 ## Knowledge Engine & Research
-- [hsnlabs Blog (PT-BR)](https://hsnlabs.ai/blog/pt/): Ensaios técnicos sobre Agentic AI, ontologias e substituição de BPO.
-- [hsnlabs Blog (EN)](https://hsnlabs.ai/blog/): Technical essays on Agentic AI, ontologies, and BPO replacement.
+- [Complete Blog LLM Index (57 EN & 57 PT Essays)](https://hsnlabs.ai/blog/llms.txt): Full machine-readable catalog of all technical articles, guides, and case studies in English and Brazilian Portuguese.
+- [hsnlabs Blog (PT-BR)](https://hsnlabs.ai/blog/pt/): Ensaios técnicos sobre Agentic AI, ontologias executáveis, governança e casos brasileiros em produção.
+- [hsnlabs Blog (EN)](https://hsnlabs.ai/blog/): Technical essays on Agentic AI, operational ontologies, and BPO replacement.
+- [What Is an Ontology for AI Agents? (EN)](https://hsnlabs.ai/blog/post/what-is-an-ontology-for-ai-agents/): Definitive guide to business entities, relational constraints, and executable action interfaces for agents.
+- [How to Build an Enterprise Ontology from Scratch (EN)](https://hsnlabs.ai/blog/post/how-to-build-an-enterprise-ontology-from-scratch/): Step-by-step Python and Pydantic architecture connecting LLMs to enterprise systems.
+- [Ontology vs. Database Schema (EN)](https://hsnlabs.ai/blog/post/ontology-vs-database-schema/): Why raw SQL schemas and vector stores fail AI agents in production.
+- [Palantir AIP Architecture & Operational Ontology (EN)](https://hsnlabs.ai/blog/post/palantir-aip-bootcamp-operational-ontology/): How operational ontologies compress 9-month AI pilots into 5-day production deployments, plus open-source alternatives.
+- [Snowflake AI Data Cloud & LangGraph (EN)](https://hsnlabs.ai/blog/post/snowflake-ai-data-cloud-langgraph-agent-architecture/): Binding stateful LangGraph execution and business ontologies over Snowflake zero-copy governance.
+- [Lu do Magalu no WhatsApp (PT-BR)](https://hsnlabs.ai/blog/pt/post/estudo-caso-lu-magalu-whatsapp-agentes-ia/): Estudo de caso brasileiro sobre desvio de escopo, trava de identidade e governança em canais conversacionais.
+- [Agentes em Profissões Reguladas (PT-BR)](https://hsnlabs.ai/blog/pt/post/agentes-profissoes-reguladas-oab-cfm-crea-lastro-cpf/): Por que OAB, CFM e Crea exigem lastro nominal por CPF na atuação autônoma.
+- [Frota de Agentes vs. Headcount em 2027 (PT-BR)](https://hsnlabs.ai/blog/pt/post/frota-de-agentes-vs-headcount-singularidade-organograma-2027/): Impacto da escala agêntica sobre organogramas corporativos e modelos de liderança técnica.
 - [O Cemitério de PoCs (PT-BR)](https://hsnlabs.ai/blog/pt/post/cemiterio-de-pocs/): Por que 90% dos pilotos corporativos colapsam ao tocar dados reais.
 - [The PoC Graveyard (EN)](https://hsnlabs.ai/blog/post/the-poc-graveyard/): Why 90% of enterprise pilots collapse when touching real data.
 - [Roadmaps de Features versus Maturidade Agêntica (PT-BR)](https://hsnlabs.ai/blog/pt/post/sprint-arquitetura-cinco-dias/): Como evoluir de copilotos restritos para sistemas multiagentes sobre o legado.
 - [A Matriz de Substituição de BPO (PT-BR)](https://hsnlabs.ai/blog/pt/post/matriz-substituicao-bpo/): Eliminando custos por licença de usuário em SaaS e passivos operacionais.
 - [The BPO Replacement Matrix (EN)](https://hsnlabs.ai/blog/post/bpo-replacement-matrix/): Eliminating per-seat SaaS licensing costs and operational liabilities.
-- [RSS Feed](https://hsnlabs.ai/blog/feed_rss_created.xml): Syndicated XML feed of all research posts.
+- [RSS Feed (EN)](https://hsnlabs.ai/blog/feed_rss_created.xml): Syndicated XML feed of English research posts.
+- [JSON Feed (EN)](https://hsnlabs.ai/blog/feed_json_created.json): Machine-readable JSON Feed 1.1 in English.
+- [RSS Feed (PT-BR)](https://hsnlabs.ai/blog/feed_rss_pt.xml): Feed RSS de artigos técnicos em português do Brasil.
+- [JSON Feed (PT-BR)](https://hsnlabs.ai/blog/feed_json_pt.json): Feed JSON 1.1 em português do Brasil.
 
 ## Contact & Channels
 - [GitHub Organization](https://github.com/hsnlabs-ai): Open-source repositories and reference implementations.
