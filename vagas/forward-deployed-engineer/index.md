@@ -3,7 +3,7 @@ title: "Forward Deployed Engineer · São Paulo · hsnlabs"
 description: "Forward Deployed Engineer em São Paulo atuando dentro da operação de clientes corporativos para levar agentes de IA da descoberta à produção com Python, LangGraph e MCP."
 url: "https://hsnlabs.ai/vagas/forward-deployed-engineer/"
 locale: "pt-BR"
-updatedAt: "2026-12-11T00:37:22Z"
+updatedAt: "2026-12-11T01:02:55Z"
 ---
 
 # Forward Deployed Engineer · São Paulo · hsnlabs
@@ -54,7 +54,7 @@ O Forward Deployed Engineer da hsnlabs entra na operação dos nossos clientes e
 
 ## Modelo de atuação e processo
 
-- · Atuação PJ em São Paulo no nosso banco contínuo de talentos para projetos de consultoria da hsnlabs e posições que clientes corporativos estão abrindo conosco.
+- · Atuação PJ em modelo presencial e híbrido junto aos clientes em São Paulo.
 
 - · Avaliação em três etapas práticas: histórico de entregas com clientes, discussão profunda de arquitetura e cenário de descoberta sob ambiguidade, e alinhamento final.
 

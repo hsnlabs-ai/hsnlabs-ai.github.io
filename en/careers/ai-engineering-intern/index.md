@@ -3,7 +3,7 @@ title: "AI Engineering Intern · 100% Remote · hsnlabs"
 description: "100% remote AI Engineering Internship at hsnlabs targeting a February 2027 start to build Python prototypes, MCP integrations, and automated agent tests alongside senior engineers."
 url: "https://hsnlabs.ai/en/careers/ai-engineering-intern/"
 locale: "en"
-updatedAt: "2026-12-11T00:37:22Z"
+updatedAt: "2026-12-11T01:02:55Z"
 ---
 
 # AI Engineering Intern · 100% Remote · hsnlabs

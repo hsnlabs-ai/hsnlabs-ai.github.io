@@ -1,26 +1,26 @@
 ---
-title: "Vagas, Alocação PJ e Talentos · hsnlabs"
-description: "Vagas para projetos de consultoria da hsnlabs e posições que clientes corporativos estão abrindo conosco em Agentic AI, mural curado e banco contínuo de talentos."
+title: "Vagas para o mercado de engenharia agêntica · hsnlabs"
+description: "Oportunidades na hsnlabs, posições em empresas parceiras e mural selecionado de vagas para profissionais de engenharia agêntica."
 url: "https://hsnlabs.ai/vagas/"
 locale: "pt-BR"
-updatedAt: "2026-12-11T00:37:22Z"
+updatedAt: "2026-12-11T01:02:55Z"
 ---
 
-# Vagas, Alocação PJ e Talentos · hsnlabs
+# Vagas para o mercado de engenharia agêntica · hsnlabs
 
-> Vagas para projetos de consultoria da hsnlabs e posições que clientes corporativos estão abrindo conosco em Agentic AI, mural curado e banco contínuo de talentos.
+> Oportunidades na hsnlabs, posições em empresas parceiras e mural selecionado de vagas para profissionais de engenharia agêntica.
 
-# Vagas e Talentos Engenharia agêntica em produção.
+# Vagas para o mercado de engenharia agêntica.
 
-Posições para atuar nos projetos de consultoria da hsnlabs e em vagas que clientes corporativos estão abrindo e fechando conosco nos níveis júnior e pleno ou sênior, além de estágio interno e um mural independente de vagas em agentes de IA.
+Oportunidades na hsnlabs, posições abertas em empresas parceiras e um mural independente de vagas selecionadas para quem constrói agentes de IA.
 
 ## Posições na hsnlabs e em Clientes
 
-Os níveis júnior e sênior alimentam nosso banco contínuo para projetos de consultoria da hsnlabs e posições que clientes corporativos estão abrindo conosco, enquanto o estágio remoto integra diretamente nosso time interno de engenharia.
+Posições em engenharia de agentes de IA abertas na hsnlabs e em empresas parceiras no Brasil.
 
 ### AI Engineer Jr. · AI Agents
 
-Construa agentes em produção com Python, LangGraph e MCP conectados a ERPs, APIs e dados corporativos trabalhando direto com engenharia sênior em entregas da hsnlabs e clientes parceiros.
+Construa agentes com Python, LangGraph e MCP conectados a ERPs, APIs e bancos de dados, trabalhando ao lado de engenheiros seniores em sistemas reais.
 
 - · Até 2 anos de prática em software, dados ou IA, incluindo estágios
 
@@ -48,9 +48,9 @@ Construa protótipos, integrações MCP, testes automatizados e automações em 
 
 - · Ao menos um projeto próprio fora da faculdade para discutir
 
-## Para Empresas Contratantes
+## Divulgar Vaga no Mural
 
-Alocação PJ recorrente com curadoria técnica da hsnlabs em código real, reposição sem custo nos primeiros noventa dias e primeiro faturamento somente trinta dias após o início.
+Sua empresa contrata engenheiros ou especialistas em agentes de IA? Envie o link da posição aberta para avaliação editorial gratuita no mural da hsnlabs.
 
 ## Mural de Vagas em Agentes de IA
 
@@ -90,7 +90,7 @@ Definir a direção técnica e padrões de avaliação do produto de agentes Alt
 
 ## Banco de Talentos e Comunidade
 
-Se busca projetos de consultoria na hsnlabs ou vagas que nossos clientes estão abrindo e fechando em engenharia agêntica, produto de IA, ontologia operacional ou evals, entre no nosso banco contínuo.
+Entre na rede de profissionais da hsnlabs para receber oportunidades em engenharia agêntica, produto de IA, ontologia operacional e avaliação de modelos, além de acompanhar nossos encontros técnicos.
 
 ### Top 3 de leitura técnica preparatória
 

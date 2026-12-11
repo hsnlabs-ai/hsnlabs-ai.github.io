@@ -1,26 +1,26 @@
 ---
-title: "Careers, Contractor Placement & Talent · hsnlabs"
-description: "Engineering roles across hsnlabs consulting projects and openings corporate clients are launching and closing with us in Agentic AI, curated ecosystem board, and continuous talent pool."
+title: "Careers in Agentic Engineering · hsnlabs"
+description: "Open roles at hsnlabs, partner opportunities, and a curated jobs board for builders in agentic engineering."
 url: "https://hsnlabs.ai/en/careers/"
 locale: "en"
-updatedAt: "2026-12-11T00:37:22Z"
+updatedAt: "2026-12-11T01:02:55Z"
 ---
 
-# Careers, Contractor Placement & Talent · hsnlabs
+# Careers in Agentic Engineering · hsnlabs
 
-> Engineering roles across hsnlabs consulting projects and openings corporate clients are launching and closing with us in Agentic AI, curated ecosystem board, and continuous talent pool.
+> Open roles at hsnlabs, partner opportunities, and a curated jobs board for builders in agentic engineering.
 
-# Careers and Talent Production agent engineering.
+# Careers across the agentic engineering market.
 
-Roles across hsnlabs consulting deliveries and new openings that corporate clients are opening and closing with us at junior and mid or senior levels, alongside an internal internship and an independent AI agent jobs board.
+Open roles at hsnlabs, partner opportunities, and an independent board of curated positions for engineers building AI agents.
 
 ## Open Positions at hsnlabs & Partner Clients
 
-Junior and mid or senior tracks feed our continuous talent pool for hsnlabs consulting deliveries and openings corporate clients are closing with us, while the remote internship stays strictly inside our core engineering team.
+Open engineering positions in AI agents at hsnlabs and partner companies across Brazil.
 
 ### AI Engineer Jr. · AI Agents
 
-Build production AI agents with Python, LangGraph, and MCP wired into enterprise ERPs, APIs, and databases alongside senior engineers across hsnlabs deliveries and client openings.
+Build agents with Python, LangGraph, and MCP wired into ERPs, APIs, and databases alongside senior engineers on live systems.
 
 - · Up to 2 years hands-on in software, data, or AI, including internships
 
@@ -48,9 +48,9 @@ Build prototypes, MCP integrations, automated tests, and Python workflows side b
 
 - · At least one original project outside coursework to walk us through
 
-## For Hiring Companies
+## Post a Role on the Board
 
-Recurring contractor placement vetted in real production code by hsnlabs engineering leadership, backed by a ninety-day replacement guarantee and Net-30 invoicing after start.
+Hiring engineers or specialists building AI agents? Submit your open role link for free editorial review on the public hsnlabs jobs board.
 
 ## AI Agent Jobs Board
 
@@ -90,7 +90,7 @@ Set technical direction, RAG pipelines, and LLM evaluation standards for the Alt
 
 ## Talent Pool & Community
 
-If you are targeting consulting engagements at hsnlabs or openings corporate clients are launching with us across Agentic Engineering, AI Product, Operational Ontology, or Evals, join our continuous talent pool.
+Join the hsnlabs network of builders to discover opportunities across agentic engineering, AI product, operational ontology, and model evaluation, and follow our technical meetups.
 
 ### Top 3 preparatory technical reads
 

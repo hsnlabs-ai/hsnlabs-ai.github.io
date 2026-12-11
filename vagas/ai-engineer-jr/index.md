@@ -1,14 +1,14 @@
 ---
 title: "AI Engineer Jr. · AI Agents · Recife · hsnlabs"
-description: "AI Engineer Jr. PJ híbrido 2x por semana no Recife para construir agentes em produção com Python, LangGraph, MCP e evals na hsnlabs e em clientes."
+description: "AI Engineer Jr. PJ híbrido 2x por semana no Recife para construir agentes com Python, LangGraph, MCP e evals."
 url: "https://hsnlabs.ai/vagas/ai-engineer-jr/"
 locale: "pt-BR"
-updatedAt: "2026-12-11T00:37:22Z"
+updatedAt: "2026-12-11T01:02:55Z"
 ---
 
 # AI Engineer Jr. · AI Agents · Recife · hsnlabs
 
-> AI Engineer Jr. PJ híbrido 2x por semana no Recife para construir agentes em produção com Python, LangGraph, MCP e evals na hsnlabs e em clientes.
+> AI Engineer Jr. PJ híbrido 2x por semana no Recife para construir agentes com Python, LangGraph, MCP e evals.
 
 # AI Engineer Jr. · AI Agents
 
@@ -58,7 +58,7 @@ Você vai atuar na construção e sustentação de agentes que rodam em ambiente
 
 ## Formato e processo seletivo
 
-- · Contratação PJ em banco contínuo de talentos para projetos da hsnlabs e vagas abertas por clientes parceiros, com atuação híbrida de dois dias presenciais no Recife.
+- · Contratação PJ em modelo híbrido com dois dias presenciais por semana no Recife.
 
 - · Não aplicamos testes algorítmicos artificiais. Fazemos um alinhamento inicial de perfil, revisão técnica prática sobre um projeto real seu mais desenho de integração com agente e conversa final de escopo.
 

@@ -3,7 +3,7 @@ title: "Forward Deployed Engineer · São Paulo · hsnlabs"
 description: "Client-embedded Forward Deployed Engineer in São Paulo working alongside CTOs and engineering teams to take AI agents from ambiguous discovery to governed ERP production."
 url: "https://hsnlabs.ai/en/careers/forward-deployed-engineer/"
 locale: "en"
-updatedAt: "2026-12-11T00:37:22Z"
+updatedAt: "2026-12-11T01:02:55Z"
 ---
 
 # Forward Deployed Engineer · São Paulo · hsnlabs
@@ -54,7 +54,7 @@ As an hsnlabs Forward Deployed Engineer in São Paulo, you embed directly inside
 
 ## Setup and hiring loop
 
-- · Contractor engagement in São Paulo across our continuous talent pool for hsnlabs consulting deliveries and openings corporate clients are closing with us.
+- · Contractor engagement working on-site and hybrid inside client operations in São Paulo.
 
 - · Three-stage loop: client deployment track record review, live architecture and ambiguous discovery scenario, and executive alignment.
 

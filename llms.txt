@@ -100,8 +100,8 @@
 
 
 ## Open Roles & Careers
-- [Vagas, Alocação PJ e Talentos (PT-BR)](https://hsnlabs.ai/vagas/): Posições para projetos de consultoria da hsnlabs e vagas que clientes corporativos estão abrindo conosco para Jr. e FDE em banco contínuo, estágio interno remoto, mural curado com atualização em 10/12/2026 e banco contínuo de talentos.
-- [Careers, Contractor Placement & Talent (EN)](https://hsnlabs.ai/en/careers/): Engineering roles across hsnlabs consulting deliveries and openings corporate clients are closing with us for Jr. and FDE in our continuous talent pool, internal remote internship, curated jobs board updated Dec 10, 2026, and talent pool.
-- [AI Engineer Jr. · AI Agents (Recife Hybrid)](https://hsnlabs.ai/vagas/ai-engineer-jr/): Hybrid 2x/week contractor role in Recife requiring up to 2 years hands-on software/data/AI experience, Python, REST APIs, SQL, LangGraph, MCP, and a working GitHub LLM project.
-- [Forward Deployed Engineer (São Paulo)](https://hsnlabs.ai/vagas/forward-deployed-engineer/): Client-embedded contractor role in São Paulo requiring 3+ years production engineering, 1+ year production LLM/agent systems, technical discovery under ambiguity, executive alignment, and ERP/LangGraph/MCP delivery.
-- [Estágio em IA (100% Remoto)](https://hsnlabs.ai/vagas/estagio-engenharia-ia/): 100% remote internal AI Engineering Internship in Brazil targeting February 2027 onboarding, building Python prototypes, MCP integrations, and automated tests alongside senior engineers.
+- [Vagas para o mercado de engenharia agêntica (PT-BR)](https://hsnlabs.ai/vagas/): Oportunidades na hsnlabs, posições em empresas parceiras, estágio remoto e mural selecionado de vagas em engenharia agêntica atualizado em 10/12/2026.
+- [Careers in Agentic Engineering (EN)](https://hsnlabs.ai/en/careers/): Open engineering roles at hsnlabs, partner openings, remote internship, and curated AI agent jobs board updated Dec 10, 2026.
+- [AI Engineer Jr. · AI Agents (Recife Hybrid)](https://hsnlabs.ai/vagas/ai-engineer-jr/): Hybrid 2x/week contractor role in Recife building AI agents with Python, LangGraph, MCP, REST APIs, and SQL.
+- [Forward Deployed Engineer (São Paulo)](https://hsnlabs.ai/vagas/forward-deployed-engineer/): Client-embedded contractor role in São Paulo requiring 3+ years production engineering, 1+ year production LLM/agent systems, technical discovery under ambiguity, and ERP/LangGraph/MCP delivery.
+- [Estágio em IA (100% Remoto)](https://hsnlabs.ai/vagas/estagio-engenharia-ia/): 100% remote internal AI Engineering Internship in Brazil targeting February 2027 onboarding alongside senior engineers.
