@@ -3,7 +3,7 @@ title: "AI Engineering Intern · 100% Remote · hsnlabs"
 description: "100% remote AI Engineering Internship targeting a February 2027 start at hsnlabs building Python sandbox prototypes, MCP servers, and automated agent test pipelines."
 url: "https://hsnlabs.ai/en/careers/ai-engineering-intern/"
 locale: "en"
-updatedAt: "2026-12-11T00:09:03Z"
+updatedAt: "2026-12-11T00:23:52Z"
 ---
 
 # AI Engineering Intern · 100% Remote · hsnlabs
@@ -34,13 +34,13 @@ Internal internship inside the hsnlabs engineering team building sandbox prototy
 
 ## What we look for
 
-- · Enrolled undergraduate in Computer Science, Engineering, Information Systems, or related fields.
+- · At least 6 months of continuous hands-on experience with Python 3, type hints, Git pull requests, and REST APIs outside coursework.
 
-- · Solid foundation in Python, Git, and REST API integration.
+- · At least 1 original working GitHub repository using FastAPI, SQL queries, or LLM tool calling with automated pytest coverage beyond tutorial clones.
 
-- · Practical GitHub projects using LLMs or real automations.
+- · Enrolled undergraduate in Computer Science, Engineering, Information Systems, or quantitative fields.
 
-- · 100% remote across Brazil.
+- · Availability for 30 hours per week in a 100% remote setup across Brazil starting February 2027.
 
 ## Before you apply
 

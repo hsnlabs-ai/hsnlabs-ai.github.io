@@ -1,26 +1,26 @@
 ---
 title: "Forward Deployed Engineer · São Paulo · hsnlabs"
-description: "Vaga PJ em São Paulo para Forward Deployed Engineer com início previsto em fevereiro de 2027 construindo agentes autônomos em produção na hsnlabs."
+description: "Banco contínuo PJ em São Paulo para Forward Deployed Engineer com 3+ anos em Python e 1+ ano operando agentes com LangGraph, MCP e ERPs na hsnlabs."
 url: "https://hsnlabs.ai/vagas/forward-deployed-engineer/"
 locale: "pt-BR"
-updatedAt: "2026-12-11T00:09:03Z"
+updatedAt: "2026-12-11T00:23:52Z"
 ---
 
 # Forward Deployed Engineer · São Paulo · hsnlabs
 
-> Vaga PJ em São Paulo para Forward Deployed Engineer com início previsto em fevereiro de 2027 construindo agentes autônomos em produção na hsnlabs.
+> Banco contínuo PJ em São Paulo para Forward Deployed Engineer com 3+ anos em Python e 1+ ano operando agentes com LangGraph, MCP e ERPs na hsnlabs.
 
 # Forward Deployed Engineer
 
-Implementar agentes autônomos em produção sobre ERPs e bancos corporativos em projetos de consultoria da hsnlabs e em vagas que clientes estão abrindo e fechando conosco em São Paulo, com início previsto para fevereiro de 2027.
+Banco de talentos contínuo em São Paulo para implementar agentes autônomos em produção sobre ERPs e bancos corporativos em projetos de consultoria da hsnlabs e vagas que clientes estão abrindo e fechando conosco.
 
 ## Sobre a vaga e cronograma transparente
 
 - · Modelo e localidade: atuação presencial ou híbrida em São Paulo para projetos de consultoria da hsnlabs e vagas que clientes corporativos estão abrindo e fechando conosco.
 
-- · Previsão de início: entrada prevista para fevereiro de 2027.
+- · Modelo de fluxo: banco contínuo de talentos para alocação imediata em projetos da hsnlabs e posições abertas por clientes corporativos em São Paulo.
 
-- · Duração do processo: banco de candidaturas aberto desde já com triagem transparente até fevereiro, combinando análise técnica, discussão de arquitetura em produção e conversas finais.
+- · Duração do processo: revisão contínua do histórico em produção, entrevista profunda de arquitetura em ERPs e agentes, mais alinhamento final com diretoria técnica.
 
 ## Escopo da função em São Paulo
 
@@ -36,13 +36,15 @@ Buscamos Forward Deployed Engineer pleno ou sênior para atuar tanto em projetos
 
 ## Requisitos essenciais
 
-- · Experiência sólida com Python em produção, processamento assíncrono em filas, bancos SQL e integrações REST.
+- · Mínimo de 3 anos de experiência em produção com Python assíncrono, workers e filas como Redis, Celery ou SQS, containers Docker e SQL avançado em PostgreSQL.
 
-- · Experiência comprovada colocando sistemas ou agentes de IA com usuários reais no ar.
+- · Pelo menos 1 ano colocando agentes ou fluxos com LLMs em produção real com usuários finais usando LangGraph, servidores MCP privados e observabilidade com LangSmith ou Braintrust.
 
-- · Capacidade de traduzir regra de negócio complexa em código auditável e máquinas de estado finitas.
+- · Experiência comprovada integrando ERPs legados como SAP, TOTVS ou sistemas financeiros via APIs instáveis, webhooks, controle transacional e chaves de idempotência.
 
-- · Disponibilidade presencial e híbrida na cidade de São Paulo.
+- · Capacidade prática de modelar ontologias operacionais, controle de acesso por papel em ferramentas e travas determinísticas de estado para bloquear ações irreversíveis fora de política.
+
+- · Vivência com evals determinísticos em CI/CD, rastreamento de custo por trace e diagnóstico de latência p95, com disponibilidade presencial e híbrida em São Paulo.
 
 ## Antes de aplicar
 

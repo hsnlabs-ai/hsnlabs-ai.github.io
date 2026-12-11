@@ -3,7 +3,7 @@ title: "Careers, Contractor Placement & Talent · hsnlabs"
 description: "Engineering roles across hsnlabs consulting projects and openings corporate clients are launching and closing with us in Agentic AI, curated ecosystem board, and continuous talent pool."
 url: "https://hsnlabs.ai/en/careers/"
 locale: "en"
-updatedAt: "2026-12-11T00:09:03Z"
+updatedAt: "2026-12-11T00:23:52Z"
 ---
 
 # Careers, Contractor Placement & Talent · hsnlabs
@@ -16,37 +16,37 @@ Roles across hsnlabs consulting deliveries and new openings that corporate clien
 
 ## Open Positions at hsnlabs & Partner Clients
 
-The roles below target a February 2027 start and are not limited to working inside hsnlabs on our consulting deliveries. Junior and mid or senior tracks also cover positions our clients are opening and closing with us, while the remote internship stays strictly internal to our team.
+The tracks below are not limited to working inside hsnlabs on our consulting deliveries. Junior and mid or senior tracks feed our continuous talent pool for positions corporate clients are opening and closing with us, while the remote internship stays strictly internal to our team.
 
 ### AI Engineer Jr. · AI Agents
 
-Build Headless Agents, private MCP servers, ERP connectors, and LangGraph evaluation suites alongside the Founder and CPTO for hsnlabs consulting projects and openings clients are closing with us.
+Build Headless Agents, private MCP servers, ERP connectors, and LangGraph evaluation suites alongside the Founder and CPTO for hsnlabs consulting projects and open client roles.
 
-- · Python backend with Pydantic, FastAPI or httpx, and SQL
+- · 1 to 2 years with production Python, FastAPI, Pydantic v2, and SQL
 
-- · Functional GitHub project using tool calling or LLM agents
+- · 6+ months with LangGraph, tool calling, MCP, or async APIs
 
-- · On-site presence 2 days per week in Recife starting Feb 2027
+- · Real GitHub pytest and eval suite plus 2 days per week in Recife
 
 ### Forward Deployed Engineer
 
 Frontline work across hsnlabs consulting projects and openings corporate clients are opening and closing with us in São Paulo, wiring autonomous agents into ERPs and SQL databases.
 
-- · Production Python with APIs, queues, and SQL databases
+- · 3+ years with production Python, async queues, and advanced SQL
 
-- · Agent orchestration or finite state machines
+- · 1+ year shipping LangGraph agents, MCP, evals, and observability
 
-- · Ownership mindset in São Paulo starting February 2027
+- · Legacy ERP integration, deterministic guardrails, and SP on-site
 
 ### AI Engineering Intern
 
 Internal engineering internship exclusively inside the hsnlabs team, building sandbox prototypes, MCP servers, automated evaluation pipelines, and core tooling 100% remotely.
 
-- · Undergraduate student in Computer Science or Engineering
+- · 6+ months hands-on with Python 3, Git, and REST APIs outside class
 
-- · Strong foundation in Python, Git, and REST APIs
+- · 1+ working GitHub project using FastAPI, SQL, or tool calling
 
-- · Practical interest in LLMs and evals starting February 2027
+- · CS or Engineering undergrad with automated testing in pytest
 
 ## For Hiring Companies
 

@@ -1,18 +1,18 @@
 ---
 title: "AI Engineer Jr. · AI Agents · Recife · hsnlabs"
-description: "Hybrid contractor role in Recife for AI Engineer Jr. focused on AI Agents, Python, LangGraph, MCP servers, and February 2027 start at hsnlabs."
+description: "Continuous contractor talent pool in Recife for AI Engineer Jr. requiring 1 to 2 years production Python, FastAPI, Pydantic v2, PostgreSQL, and 6+ months LangGraph/MCP."
 url: "https://hsnlabs.ai/en/careers/ai-engineer-jr/"
 locale: "en"
-updatedAt: "2026-12-11T00:09:03Z"
+updatedAt: "2026-12-11T00:24:20Z"
 ---
 
 # AI Engineer Jr. · AI Agents · Recife · hsnlabs
 
-> Hybrid contractor role in Recife for AI Engineer Jr. focused on AI Agents, Python, LangGraph, MCP servers, and February 2027 start at hsnlabs.
+> Continuous contractor talent pool in Recife for AI Engineer Jr. requiring 1 to 2 years production Python, FastAPI, Pydantic v2, PostgreSQL, and 6+ months LangGraph/MCP.
 
 # AI Engineer Jr. · AI Agents
 
-Hybrid role in Recife building Headless Agents, MCP connectors, ERP integrations, and eval suites across hsnlabs consulting projects and positions enterprise clients are opening and closing with us, targeting a February 2027 start.
+Continuous hybrid talent pool in Recife building Headless Agents, private MCP servers, ERP integrations, and eval suites across hsnlabs consulting projects and openings corporate clients are closing with us.
 
 ## About hsnlabs and our engineering culture
 
@@ -26,9 +26,9 @@ Engineering is led directly by Hugo S. Nascimento, Founder & CPTO with 14+ years
 
 - · Work model and location: hybrid setup in Recife, Brazil for both hsnlabs consulting projects and openings corporate clients are opening and closing with us, two days per week on-site at Porto Digital or local coworking and three days remote.
 
-- · Target start date: February 2027.
+- · Pipeline setup: continuous talent pool activated immediately as hsnlabs consulting deliveries and client mandates open.
 
-- · Selection timeline: transparent two-month window combining real GitHub code review, technical architecture discussion, and final interviews ahead of February onboarding.
+- · Selection process: rolling review of real GitHub repositories, production architecture discussion, and direct technical interview with the Founder & CPTO.
 
 ## What you will build in the first 90 days
 
@@ -42,17 +42,17 @@ Engineering is led directly by Hugo S. Nascimento, Founder & CPTO with 14+ years
 
 ## Required qualifications
 
-- · 1 to 2 years of professional Python backend experience in production environments.
+- · Minimum 1 to 2 years of professional production experience with Python 3.11+, FastAPI or httpx, static type hints, and Pydantic v2 schema validation.
 
-- · Strong command of modern Python with type hints, Pydantic contracts and structured outputs, plus async services using FastAPI or httpx.
+- · At least 6 months of hands-on experience with LangGraph or finite state machines, structured outputs, tool calling, and typed MCP servers.
 
-- · Hands-on experience with REST APIs, timeouts, retries, rate limits, collaborative Git, and PostgreSQL queries or schema design.
+- · Real production experience handling idempotency keys, exponential-backoff retries, timeouts, rate limits, and async queues on external REST APIs.
 
-- · At least one working GitHub project using tool calling, complex automations, or LLM agent orchestration with a clear architectural README.
+- · At least 1 year writing tuned SQL queries or schema migrations in PostgreSQL alongside pull-request workflows in Git.
 
-- · Clear understanding of deterministic code boundaries versus probabilistic LLM reasoning, plus comfortable English technical reading.
+- · Automated pytest coverage and agent regression eval suites published in a real GitHub repository beyond tutorial notebooks.
 
-- · On-site availability two days a week in Recife starting February 2027.
+- · Strict separation between deterministic code guardrails and probabilistic LLM inference, technical English reading fluency, and 2 days/week on-site in Recife.
 
 ## Nice to have
 

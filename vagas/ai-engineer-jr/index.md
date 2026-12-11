@@ -1,18 +1,18 @@
 ---
 title: "AI Engineer Jr. · AI Agents · Recife · hsnlabs"
-description: "Vaga PJ híbrida no Recife para AI Engineer Jr. com foco em agentes de IA, Python, LangGraph, servidores MCP e início em fevereiro de 2027 na hsnlabs."
+description: "Banco contínuo para AI Engineer Jr. PJ híbrido no Recife com 1 a 2 anos em Python, FastAPI, Pydantic v2, SQL, LangGraph e servidores MCP na hsnlabs."
 url: "https://hsnlabs.ai/vagas/ai-engineer-jr/"
 locale: "pt-BR"
-updatedAt: "2026-12-11T00:09:03Z"
+updatedAt: "2026-12-11T00:23:52Z"
 ---
 
 # AI Engineer Jr. · AI Agents · Recife · hsnlabs
 
-> Vaga PJ híbrida no Recife para AI Engineer Jr. com foco em agentes de IA, Python, LangGraph, servidores MCP e início em fevereiro de 2027 na hsnlabs.
+> Banco contínuo para AI Engineer Jr. PJ híbrido no Recife com 1 a 2 anos em Python, FastAPI, Pydantic v2, SQL, LangGraph e servidores MCP na hsnlabs.
 
 # AI Engineer Jr. · AI Agents
 
-Atuação em regime híbrido no Recife construindo Headless Agents, conectores MCP, integrações com ERPs e suítes de evals para projetos de consultoria da hsnlabs e vagas que clientes estão abrindo e fechando conosco, com início previsto em fevereiro de 2027.
+Banco de talentos contínuo em regime híbrido no Recife para construir Headless Agents, servidores MCP privados, integrações com ERPs e suítes de evals em projetos da hsnlabs e vagas que clientes estão abrindo e fechando conosco.
 
 ## Sobre a hsnlabs e nossa cultura
 
@@ -26,9 +26,9 @@ A área técnica é liderada diretamente por Hugo S. Nascimento, Founder e CPTO 
 
 - · Modelo e localidade: contratação em regime híbrido no Recife para projetos de consultoria da hsnlabs e vagas que clientes estão abrindo e fechando conosco, com dois dias presenciais por semana no polo do Porto Digital ou coworking local e três dias remotos.
 
-- · Previsão de início: entrada prevista para fevereiro de 2027.
+- · Modelo de fluxo: banco contínuo de talentos acionado imediatamente na abertura de frentes da hsnlabs e mandatos de clientes parceiros.
 
-- · Duração do processo: seleção transparente e sem pressa artificial, com duração de até dois meses entre análise de código, revisão técnica e conversas finais até o fechamento para fevereiro.
+- · Duração do processo: avaliação contínua com revisão de código no GitHub, entrevista de arquitetura em produção e conversa técnica direta com o Founder e CPTO.
 
 ## O que você vai construir nos primeiros noventa dias
 
@@ -42,17 +42,17 @@ A área técnica é liderada diretamente por Hugo S. Nascimento, Founder e CPTO 
 
 ## Requisitos técnicos obrigatórios
 
-- · Pelo menos um a dois anos de experiência profissional em backend Python em ambiente de produção.
+- · Mínimo de 1 a 2 anos de experiência profissional com Python 3.11+ em ambiente de produção, FastAPI ou httpx, tipagem estática e validação com Pydantic v2.
 
-- · Domínio de Python moderno com type hints, validação de contratos e structured outputs com Pydantic, além de serviços assíncronos com FastAPI ou httpx.
+- · Pelo menos 6 meses de experiência prática com LangGraph ou máquinas de estado finitas, structured outputs, tool calling e servidores MCP com contratos tipados.
 
-- · Vivência prática com APIs REST, tratamento de timeouts, retries e rate limits, Git colaborativo e consultas ou modelagem SQL com PostgreSQL.
+- · Experiência real tratando idempotência, retries com backoff exponencial, timeouts, rate limits e filas assíncronas em integrações REST externas.
 
-- · Pelo menos um projeto funcional no GitHub usando tool calling, automações complexas ou orquestração de agentes com LLMs, com README explicando arquitetura e execução local.
+- · Pelo menos 1 ano modelando ou escrevendo queries SQL otimizadas em PostgreSQL e usando Git com revisão de pull requests.
 
-- · Clareza sobre a diferença entre código determinístico e decisão probabilística de modelo, além de leitura técnica confortável em inglês.
+- · Suíte automatizada de testes em pytest e métricas ou evals de regressão publicadas em repositório autoral no GitHub, sem depender de notebooks de tutorial.
 
-- · Disponibilidade presencial dois dias por semana no Recife a partir de fevereiro de 2027.
+- · Clareza para separar regra determinística em código da decisão probabilística do modelo, leitura técnica em inglês e presença de dois dias por semana no Recife.
 
 ## Diferenciais valorizados
 

@@ -1,26 +1,26 @@
 ---
 title: "Forward Deployed Engineer · São Paulo · hsnlabs"
-description: "São Paulo contractor role for Forward Deployed Engineer targeting a February 2027 start shipping production AI agents on top of enterprise ERPs and databases at hsnlabs."
+description: "Continuous São Paulo talent pool for Forward Deployed Engineer requiring 3+ years production Python/SQL/queues and 1+ year shipping LangGraph agents, private MCP, ERPs, and evals."
 url: "https://hsnlabs.ai/en/careers/forward-deployed-engineer/"
 locale: "en"
-updatedAt: "2026-12-11T00:09:03Z"
+updatedAt: "2026-12-11T00:24:20Z"
 ---
 
 # Forward Deployed Engineer · São Paulo · hsnlabs
 
-> São Paulo contractor role for Forward Deployed Engineer targeting a February 2027 start shipping production AI agents on top of enterprise ERPs and databases at hsnlabs.
+> Continuous São Paulo talent pool for Forward Deployed Engineer requiring 3+ years production Python/SQL/queues and 1+ year shipping LangGraph agents, private MCP, ERPs, and evals.
 
 # Forward Deployed Engineer
 
-Deploy autonomous agents into production on top of enterprise ERPs and databases across hsnlabs consulting projects and positions enterprise clients are opening and closing with us in São Paulo, targeting a February 2027 start.
+Continuous talent pool in São Paulo to deploy autonomous agents into production on top of enterprise ERPs and databases across hsnlabs consulting deliveries and openings clients are closing with us.
 
 ## Role setup and transparent timeline
 
 - · Work model and location: on-site or hybrid role in São Paulo across hsnlabs consulting projects and openings corporate clients are opening and closing with us.
 
-- · Target start date: February 2027.
+- · Pipeline setup: continuous talent pool activated on demand as hsnlabs engagements and corporate client openings go live in São Paulo.
 
-- · Selection timeline: applications are open now with transparent screening running through February, covering production track record review, architecture discussion, and final interviews.
+- · Selection process: rolling review of production track record, deep-dive ERP and agent architecture session, and executive alignment.
 
 ## Role scope in São Paulo
 
@@ -36,13 +36,15 @@ We are hiring a Mid or Senior Forward Deployed Engineer based in São Paulo for 
 
 ## Essential qualifications
 
-- · Solid production Python experience across APIs, async queues, and relational SQL databases.
+- · Minimum 3 years of production engineering experience with async Python, message queues and workers like Redis, Celery, or SQS, Docker, and advanced PostgreSQL tuning.
 
-- · Proven track record shipping AI systems or agents used by real users in production.
+- · At least 1 year operating LLM systems or autonomous agents with real production users using LangGraph, private MCP servers, and LangSmith or Braintrust tracing.
 
-- · Strong ownership translating strict business rules into auditable code and state machines.
+- · Proven experience integrating legacy ERPs such as SAP, TOTVS, or core financial APIs with transactional safeguards, webhooks, and strict idempotency keys.
 
-- · Availability to work on-site or hybrid in São Paulo, Brazil.
+- · Hands-on skill designing operational ontologies, tool-level RBAC, and finite-state guardrails that block unauthorized or irreversible mutations.
+
+- · Track record running deterministic CI/CD eval gates, per-trace token cost attribution, and p95 latency diagnostics, with on-site or hybrid availability in São Paulo.
 
 ## Before you apply
 
