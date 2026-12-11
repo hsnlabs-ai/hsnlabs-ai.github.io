@@ -1,50 +1,62 @@
 ---
 title: "Forward Deployed Engineer · São Paulo · hsnlabs"
-description: "Banco contínuo PJ em São Paulo para Forward Deployed Engineer com 3+ anos em Python e 1+ ano operando agentes com LangGraph, MCP e ERPs na hsnlabs."
+description: "Forward Deployed Engineer em São Paulo atuando dentro da operação de clientes corporativos para levar agentes de IA da descoberta à produção com Python, LangGraph e MCP."
 url: "https://hsnlabs.ai/vagas/forward-deployed-engineer/"
 locale: "pt-BR"
-updatedAt: "2026-12-11T00:23:52Z"
+updatedAt: "2026-12-11T00:37:22Z"
 ---
 
 # Forward Deployed Engineer · São Paulo · hsnlabs
 
-> Banco contínuo PJ em São Paulo para Forward Deployed Engineer com 3+ anos em Python e 1+ ano operando agentes com LangGraph, MCP e ERPs na hsnlabs.
+> Forward Deployed Engineer em São Paulo atuando dentro da operação de clientes corporativos para levar agentes de IA da descoberta à produção com Python, LangGraph e MCP.
 
 # Forward Deployed Engineer
 
-Banco de talentos contínuo em São Paulo para implementar agentes autônomos em produção sobre ERPs e bancos corporativos em projetos de consultoria da hsnlabs e vagas que clientes estão abrindo e fechando conosco.
+Atue dentro da operação de clientes corporativos em São Paulo junto a CTOs e times de engenharia, traduzindo processos ambíguos de negócio em agentes autônomos confiáveis em produção sobre ERPs e sistemas críticos.
 
-## Sobre a vaga e cronograma transparente
+## O desafio e a imersão no cliente
 
-- · Modelo e localidade: atuação presencial ou híbrida em São Paulo para projetos de consultoria da hsnlabs e vagas que clientes corporativos estão abrindo e fechando conosco.
+Em IA corporativa, o gargalo raramente é escrever uma demonstração de modelo. O problema difícil acontece quando o agente encontra regras de negócio não documentadas, ERPs legados instáveis, restrições de segurança e times com prioridades conflitantes. Nesta posição, você não fica protegido atrás de fila de tarefas nem entrega diagnóstico apenas em slides.
 
-- · Modelo de fluxo: banco contínuo de talentos para alocação imediata em projetos da hsnlabs e posições abertas por clientes corporativos em São Paulo.
+O Forward Deployed Engineer da hsnlabs entra na operação dos nossos clientes em São Paulo, trabalha lado a lado com engenheiros locais, operadores na ponta e C-level, conduz a descoberta técnica do problema e assume responsabilidade pelos resultados em produção até o sistema gerar impacto real.
 
-- · Duração do processo: revisão contínua do histórico em produção, entrevista profunda de arquitetura em ERPs e agentes, mais alinhamento final com diretoria técnica.
+## O que você faz em campo e em código
 
-## Escopo da função em São Paulo
+- · Conduzir sessões de descoberta técnica com CTOs, diretores de área e usuários finais para recortar escopo e transformar problemas vagos em arquitetura executável.
 
-Buscamos Forward Deployed Engineer pleno ou sênior para atuar tanto em projetos de consultoria da hsnlabs quanto em vagas que clientes corporativos estão abrindo e fechando conosco em São Paulo, arquitetando e colocando agentes autônomos em produção sobre ERPs e bancos legados.
+- · Construir e colocar em produção agentes com Python, LangGraph e servidores MCP privados integrados a ERPs legados, bancos relacionais e APIs internas.
 
-- · Arquitetar e implementar agentes em produção usando Python, LangGraph e servidores MCP privados.
+- · Modelar ontologias operacionais, controle de acesso por papel em ferramentas e travas determinísticas de estado para impedir ações irreversíveis fora de política.
 
-- · Integrar modelos de linguagem a bancos relacionais SQL, APIs legadas e travas determinísticas de negócio.
+- · Estruturar avaliações contínuas offline e online, análise de rastros, revisão humana nos fluxos críticos e observabilidade em produção.
 
-- · Estruturar suítes de avaliação contínua, testes de regressão e observabilidade antes e depois do go-live.
+- · Arbitrar trade-offs de escopo, latência, custo e segurança diante de lideranças técnicas e transformar aprendizados de campo em padrões reutilizáveis.
 
-- · Atuar com autonomia direta em reuniões técnicas e sessões de arquitetura com CTOs e diretores em São Paulo.
+## O que separa quem entrega nesta cadeira
 
-## Requisitos essenciais
+- · Pelo menos 3 anos colocando sistemas backend ou de dados em produção com Python, filas assíncronas, integrações corporativas e SQL avançado.
 
-- · Mínimo de 3 anos de experiência em produção com Python assíncrono, workers e filas como Redis, Celery ou SQS, containers Docker e SQL avançado em PostgreSQL.
+- · Mínimo de 1 ano operando sistemas com LLMs ou agentes em ambiente real com usuários finais, além de chamadas simples de API, cobrindo orquestração, avaliações, travas e depuração de rastros.
 
-- · Pelo menos 1 ano colocando agentes ou fluxos com LLMs em produção real com usuários finais usando LangGraph, servidores MCP privados e observabilidade com LangSmith ou Braintrust.
+- · Experiência comprovada em função voltada a clientes ou liderança técnica direta, como engenharia de soluções, consultoria técnica, implementação corporativa ou engenheiro fundador.
 
-- · Experiência comprovada integrando ERPs legados como SAP, TOTVS ou sistemas financeiros via APIs instáveis, webhooks, controle transacional e chaves de idempotência.
+- · Segurança para entrar em uma sala difícil sem especificação pronta, fazer as perguntas certas ao negócio, defender decisões técnicas com baixo ego e sair com um plano que o cliente confia.
 
-- · Capacidade prática de modelar ontologias operacionais, controle de acesso por papel em ferramentas e travas determinísticas de estado para bloquear ações irreversíveis fora de política.
+- · Vivência integrando sistemas corporativos reais como SAP, TOTVS, CRMs ou plataformas financeiras lidando com autenticação, controle transacional e idempotência.
 
-- · Vivência com evals determinísticos em CI/CD, rastreamento de custo por trace e diagnóstico de latência p95, com disponibilidade presencial e híbrida em São Paulo.
+- · Alta agência sob incerteza, comunicação direta em português e inglês técnico, e disponibilidade presencial e híbrida dentro dos clientes em São Paulo.
+
+## Diferenciais valorizados
+
+- · Experiência operando LangSmith ou Braintrust conectados a portões automáticos de regressão em entrega contínua.
+
+- · Histórico prévio liderando implantações em bancos, fintechs, consultorias ou grandes operações B2B no Brasil.
+
+## Modelo de atuação e processo
+
+- · Atuação PJ em São Paulo no nosso banco contínuo de talentos para projetos de consultoria da hsnlabs e posições que clientes corporativos estão abrindo conosco.
+
+- · Avaliação em três etapas práticas: histórico de entregas com clientes, discussão profunda de arquitetura e cenário de descoberta sob ambiguidade, e alinhamento final.
 
 ## Antes de aplicar
 

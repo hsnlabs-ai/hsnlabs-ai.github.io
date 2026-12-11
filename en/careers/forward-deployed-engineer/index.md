@@ -1,50 +1,62 @@
 ---
 title: "Forward Deployed Engineer · São Paulo · hsnlabs"
-description: "Continuous São Paulo talent pool for Forward Deployed Engineer requiring 3+ years production Python/SQL/queues and 1+ year shipping LangGraph agents, private MCP, ERPs, and evals."
+description: "Client-embedded Forward Deployed Engineer in São Paulo working alongside CTOs and engineering teams to take AI agents from ambiguous discovery to governed ERP production."
 url: "https://hsnlabs.ai/en/careers/forward-deployed-engineer/"
 locale: "en"
-updatedAt: "2026-12-11T00:24:20Z"
+updatedAt: "2026-12-11T00:37:22Z"
 ---
 
 # Forward Deployed Engineer · São Paulo · hsnlabs
 
-> Continuous São Paulo talent pool for Forward Deployed Engineer requiring 3+ years production Python/SQL/queues and 1+ year shipping LangGraph agents, private MCP, ERPs, and evals.
+> Client-embedded Forward Deployed Engineer in São Paulo working alongside CTOs and engineering teams to take AI agents from ambiguous discovery to governed ERP production.
 
 # Forward Deployed Engineer
 
-Continuous talent pool in São Paulo to deploy autonomous agents into production on top of enterprise ERPs and databases across hsnlabs consulting deliveries and openings clients are closing with us.
+Embed inside enterprise client operations in São Paulo alongside CTOs and engineering teams, turning ambiguous business workflows into reliable production AI agents on top of ERPs and core systems.
 
-## Role setup and transparent timeline
+## The challenge and client immersion
 
-- · Work model and location: on-site or hybrid role in São Paulo across hsnlabs consulting projects and openings corporate clients are opening and closing with us.
+In enterprise AI, building a clean model demo is rarely the hard part. Things break when agents hit undocumented business rules, brittle legacy ERPs, security boundaries, and competing stakeholder priorities. This is neither back-end engineering shielded behind a product backlog nor slide-deck consulting.
 
-- · Pipeline setup: continuous talent pool activated on demand as hsnlabs engagements and corporate client openings go live in São Paulo.
+As an hsnlabs Forward Deployed Engineer in São Paulo, you embed directly inside client operations, pair with local engineers, frontline operators, and C-level sponsors, drive technical discovery from scratch, and own delivery outcomes all the way through production adoption.
 
-- · Selection process: rolling review of production track record, deep-dive ERP and agent architecture session, and executive alignment.
+## What you do in the field and in code
 
-## Role scope in São Paulo
+- · Lead technical discovery with CTOs, business directors, and frontline operators to scope ambiguity into concrete software architecture.
 
-We are hiring a Mid or Senior Forward Deployed Engineer based in São Paulo for both hsnlabs consulting deliveries and openings corporate clients are opening and closing with us, working with engineering leadership to ship autonomous agents on top of enterprise ERPs and databases.
+- · Build and ship production agents in Python, LangGraph, and private MCP servers integrated with legacy ERPs, SQL databases, and internal APIs.
 
-- · Architect and deploy production agents using Python, LangGraph, and private MCP servers.
+- · Design operational ontologies, tool-level access controls, and deterministic state guardrails that prevent unauthorized or irreversible mutations.
 
-- · Integrate LLMs with SQL databases, legacy APIs, and deterministic business guardrails.
+- · Implement offline and online evals, trace inspection, human-in-the-loop approvals, and production observability.
 
-- · Build continuous evaluation suites, regression gates, and runtime observability.
+- · Navigate trade-offs across speed, cost, reliability, and governance with executive stakeholders, feeding field lessons back into reusable patterns.
 
-- · Work on-site in São Paulo directly with CTOs and engineering directors.
+## What separates strong FDEs in this role
 
-## Essential qualifications
+- · At least 3 years shipping production backend or data systems with Python, async queues, enterprise APIs, and advanced SQL.
 
-- · Minimum 3 years of production engineering experience with async Python, message queues and workers like Redis, Celery, or SQS, Docker, and advanced PostgreSQL tuning.
+- · Minimum 1 year operating LLM systems or agents with real production users beyond simple wrapper calls, spanning orchestration, evals, guardrails, and trace debugging.
 
-- · At least 1 year operating LLM systems or autonomous agents with real production users using LangGraph, private MCP servers, and LangSmith or Braintrust tracing.
+- · Proven track record in client-facing engineering or direct technical ownership, such as solutions engineering, technical consulting, enterprise implementation, or founding engineer.
 
-- · Proven experience integrating legacy ERPs such as SAP, TOTVS, or core financial APIs with transactional safeguards, webhooks, and strict idempotency keys.
+- · Confidence walking into messy rooms without a pre-written spec, asking sharp operational questions, defending technical decisions with low ego, and earning client trust.
 
-- · Hands-on skill designing operational ontologies, tool-level RBAC, and finite-state guardrails that block unauthorized or irreversible mutations.
+- · Hands-on experience integrating legacy enterprise systems such as SAP, TOTVS, CRMs, or financial cores under auth, transactional, and idempotency constraints.
 
-- · Track record running deterministic CI/CD eval gates, per-trace token cost attribution, and p95 latency diagnostics, with on-site or hybrid availability in São Paulo.
+- · High agency under uncertainty, clear communication in Portuguese and technical English, and on-site or hybrid availability across client sites in São Paulo.
+
+## Nice to have
+
+- · Experience running LangSmith or Braintrust automated regression gates in CI/CD pipelines.
+
+- · Prior track record leading production deployments in banking, fintech, global consulting, or regulated B2B operations.
+
+## Setup and hiring loop
+
+- · Contractor engagement in São Paulo across our continuous talent pool for hsnlabs consulting deliveries and openings corporate clients are closing with us.
+
+- · Three-stage loop: client deployment track record review, live architecture and ambiguous discovery scenario, and executive alignment.
 
 ## Before you apply
 

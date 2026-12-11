@@ -1,64 +1,66 @@
 ---
 title: "AI Engineer Jr. · AI Agents · Recife · hsnlabs"
-description: "Continuous contractor talent pool in Recife for AI Engineer Jr. requiring 1 to 2 years production Python, FastAPI, Pydantic v2, PostgreSQL, and 6+ months LangGraph/MCP."
+description: "Hybrid AI Engineer Jr. contractor track in Recife building production AI agents with Python, LangGraph, MCP servers, and eval suites across hsnlabs and client roles."
 url: "https://hsnlabs.ai/en/careers/ai-engineer-jr/"
 locale: "en"
-updatedAt: "2026-12-11T00:24:20Z"
+updatedAt: "2026-12-11T00:37:22Z"
 ---
 
 # AI Engineer Jr. · AI Agents · Recife · hsnlabs
 
-> Continuous contractor talent pool in Recife for AI Engineer Jr. requiring 1 to 2 years production Python, FastAPI, Pydantic v2, PostgreSQL, and 6+ months LangGraph/MCP.
+> Hybrid AI Engineer Jr. contractor track in Recife building production AI agents with Python, LangGraph, MCP servers, and eval suites across hsnlabs and client roles.
 
 # AI Engineer Jr. · AI Agents
 
-Continuous hybrid talent pool in Recife building Headless Agents, private MCP servers, ERP integrations, and eval suites across hsnlabs consulting projects and openings corporate clients are closing with us.
+Build production AI agents with Python, LangGraph, and MCP servers wired into enterprise ERPs, APIs, and databases in a hybrid setup in Recife.
 
-## About hsnlabs and our engineering culture
+## About hsnlabs and the role
 
-hsnlabs is an Agentic AI adoption and governance lab focused on moving agents out of fragile prototypes and into production on top of legacy ERPs, internal APIs, and corporate databases. Unlike software factories or fragile proofs of concept, we build deterministic architectures, operational ontologies, and continuous observability through the Agentic Bootcamp and The Agentic Canvas.
+hsnlabs is a Brazilian engineering boutique specializing in Agentic AI adoption and governance. We help enterprises turn messy operational workflows into reliable, auditable agent systems wired directly into ERPs, corporate databases, and internal APIs.
 
-Our engineering work has reached over 100,000 corporate employees and surpassed 1 million real production interactions between humans and agents since 2023 across banking, global consulting, corporate benefits fintechs, legal software, chemicals, and mobility.
+You will build and maintain production AI agents running inside real client environments, not throwaway chat demos. Working closely with senior engineers at hsnlabs, you start by owning well-scoped integrations, agent tools, and evaluation runs, growing into broader system design as you ramp up. Our two weekly on-site days in Recife exist to accelerate your growth with live code reviews, pair programming, and joint architecture sessions.
 
-Engineering is led directly by Hugo S. Nascimento, Founder & CPTO with 14+ years in B2B software and data, LangChain Ambassador in Brazil, and organizer of AI Agents Hub Brasil.
+## What you will work on
 
-## Role setup and transparent timeline
+- · Build multi-step agent workflows in LangGraph, drawing a clear boundary between deterministic application code and probabilistic LLM reasoning.
 
-- · Work model and location: hybrid setup in Recife, Brazil for both hsnlabs consulting projects and openings corporate clients are opening and closing with us, two days per week on-site at Porto Digital or local coworking and three days remote.
+- · Develop MCP servers, custom tools, and Python connectors linking agents to ERPs, relational databases, and real-world REST APIs with proper auth, pagination, retries, and rate-limit handling.
 
-- · Pipeline setup: continuous talent pool activated immediately as hsnlabs consulting deliveries and client mandates open.
+- · Implement structured outputs, schema validation with Pydantic, guardrails, and fallback paths so agents behave safely under production constraints.
 
-- · Selection process: rolling review of real GitHub repositories, production architecture discussion, and direct technical interview with the Founder & CPTO.
+- · Build automated evaluation datasets and inspect execution traces to balance accuracy, latency, and token cost across model and prompt changes.
 
-## What you will build in the first 90 days
+- · Ship clean backend services and asynchronous background workers to run long-lived agent tasks reliably.
 
-- · Build private MCP servers and typed Python connectors integrating LLMs with REST APIs, asynchronous queues, and corporate SQL databases.
+## What we look for
 
-- · Implement agentic workflows as finite state machines with LangGraph, separating deterministic code rules from probabilistic model outputs.
+- · Up to 2 years of hands-on experience in software, data, or AI engineering, where internships, applied research, freelance work, and substantial projects all count.
 
-- · Build automated tests and evaluation suites measuring regressions, error rates, latency, and token consumption before each deployment.
+- · Solid Python fundamentals including type hints, error handling, automated testing with pytest, and REST API integration.
 
-- · Investigate production traces, isolate integration failures, and contribute directly to architectural decisions without bureaucracy.
+- · Practical command of SQL, including joins, aggregations, and debugging data issues in relational databases such as PostgreSQL.
 
-## Required qualifications
+- · Comfort with Git pull-request workflows, Linux command line, and Docker for local development and debugging.
 
-- · Minimum 1 to 2 years of professional production experience with Python 3.11+, FastAPI or httpx, static type hints, and Pydantic v2 schema validation.
+- · At least one LLM or agent project on GitHub you built end to end and can walk us through in detail, covering trade-offs, where it broke, and what you would redesign next.
 
-- · At least 6 months of hands-on experience with LangGraph or finite state machines, structured outputs, tool calling, and typed MCP servers.
+- · Daily fluency with AI coding tools such as Cursor or Claude Code, paired with the engineering discipline to review, debug, and explain every line you ship.
 
-- · Real production experience handling idempotency keys, exponential-backoff retries, timeouts, rate limits, and async queues on external REST APIs.
-
-- · At least 1 year writing tuned SQL queries or schema migrations in PostgreSQL alongside pull-request workflows in Git.
-
-- · Automated pytest coverage and agent regression eval suites published in a real GitHub repository beyond tutorial notebooks.
-
-- · Strict separation between deterministic code guardrails and probabilistic LLM inference, technical English reading fluency, and 2 days/week on-site in Recife.
+- · Clear written and spoken Portuguese, strong technical English reading skills, and availability for 2 on-site days per week in Recife.
 
 ## Nice to have
 
-- · Previous experience with LangGraph, LangChain, LangSmith, Model Context Protocol, Docker, or eval frameworks.
+- · Hands-on experience with LangGraph, FastAPI, Pydantic, or building custom MCP servers.
 
-- · Experience integrating corporate ERPs or data pipelines under strict security and audit requirements.
+- · Exposure to enterprise ERP integrations, webhooks, queues, or asynchronous Python services.
+
+- · Familiarity with LLM observability and evals using LangSmith, Braintrust, or similar tooling.
+
+## Engagement and hiring loop
+
+- · Continuous contractor talent pool serving both hsnlabs deliveries and corporate client openings, hybrid 2 days per week in Recife.
+
+- · No artificial algorithm puzzles: an intro alignment call, a deep-dive technical review of your real project plus a practical agent integration exercise, and final scope alignment.
 
 ## Before you apply
 

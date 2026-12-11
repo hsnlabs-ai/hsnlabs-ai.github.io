@@ -1,68 +1,66 @@
 ---
 title: "AI Engineer Jr. · AI Agents · Recife · hsnlabs"
-description: "Banco contínuo para AI Engineer Jr. PJ híbrido no Recife com 1 a 2 anos em Python, FastAPI, Pydantic v2, SQL, LangGraph e servidores MCP na hsnlabs."
+description: "AI Engineer Jr. PJ híbrido 2x por semana no Recife para construir agentes em produção com Python, LangGraph, MCP e evals na hsnlabs e em clientes."
 url: "https://hsnlabs.ai/vagas/ai-engineer-jr/"
 locale: "pt-BR"
-updatedAt: "2026-12-11T00:23:52Z"
+updatedAt: "2026-12-11T00:37:22Z"
 ---
 
 # AI Engineer Jr. · AI Agents · Recife · hsnlabs
 
-> Banco contínuo para AI Engineer Jr. PJ híbrido no Recife com 1 a 2 anos em Python, FastAPI, Pydantic v2, SQL, LangGraph e servidores MCP na hsnlabs.
+> AI Engineer Jr. PJ híbrido 2x por semana no Recife para construir agentes em produção com Python, LangGraph, MCP e evals na hsnlabs e em clientes.
 
 # AI Engineer Jr. · AI Agents
 
-Banco de talentos contínuo em regime híbrido no Recife para construir Headless Agents, servidores MCP privados, integrações com ERPs e suítes de evals em projetos da hsnlabs e vagas que clientes estão abrindo e fechando conosco.
+Construa agentes de IA em produção com Python, LangGraph e servidores MCP conectados a ERPs, APIs e dados reais de clientes em regime PJ híbrido no Recife.
 
-## Sobre a hsnlabs e nossa cultura
+## Sobre a hsnlabs e o papel
 
-A hsnlabs é um laboratório de adoção e governança de Agentic AI focado em tirar agentes do protótipo e colocar em produção sobre ERPs legados, APIs internas e bancos corporativos. Diferente de fábricas de software ou provas de conceito que quebram ao encostar em dados reais, operamos com arquitetura determinística, ontologia operacional e observabilidade contínua por meio do Agentic Bootcamp e do The Agentic Canvas.
+A hsnlabs é uma boutique brasileira especializada em adoção e governança de Agentic AI. Ajudamos times de tecnologia e operações a transformar fluxos críticos de negócio em sistemas agênticos confiáveis, auditáveis e integrados a ERPs, bancos de dados e APIs internas.
 
-Nossa engenharia já impactou mais de cem mil colaboradores corporativos e superou um milhão de interações reais entre humanos e agentes em produção desde 2023. Atendemos operações em grandes bancos, consultorias globais, fintechs de benefícios corporativos, empresas de software jurídico e corporativo, indústria química e mobilidade.
+Você vai atuar na construção e sustentação de agentes que rodam em ambientes reais de clientes, longe de protótipos descartáveis. Trabalhando próximo à nossa engenharia sênior, você começa assumindo integrações, ferramentas e suítes de avaliação bem definidas e ganha autonomia arquitetural conforme domina a operação. Os dois encontros presenciais por semana no Recife servem para acelerar sua evolução com programação em par, revisão de código ao vivo e desenho conjunto de soluções.
 
-A área técnica é liderada diretamente por Hugo S. Nascimento, Founder e CPTO com mais de catorze anos em software B2B e dados, LangChain Ambassador no Brasil e organizador do AI Agents Hub Brasil.
+## O que você vai construir
 
-## Sobre a vaga e cronograma transparente
+- · Fluxos multi-etapas em LangGraph, separando com rigor o que fica sob lógica determinística em código do que o modelo decide.
 
-- · Modelo e localidade: contratação em regime híbrido no Recife para projetos de consultoria da hsnlabs e vagas que clientes estão abrindo e fechando conosco, com dois dias presenciais por semana no polo do Porto Digital ou coworking local e três dias remotos.
+- · Servidores e ferramentas no padrão MCP e conectores Python ligando agentes a ERPs, bancos relacionais e APIs REST sujeitas a falhas, paginação, autenticação e limites de taxa.
 
-- · Modelo de fluxo: banco contínuo de talentos acionado imediatamente na abertura de frentes da hsnlabs e mandatos de clientes parceiros.
+- · Camadas de saída estruturada, validação de contratos com Pydantic, tratamento de erros, retentativas e travas para evitar ações indevidas em produção.
 
-- · Duração do processo: avaliação contínua com revisão de código no GitHub, entrevista de arquitetura em produção e conversa técnica direta com o Founder e CPTO.
+- · Conjuntos de avaliação automatizada e análise de rastros para medir acurácia, latência e custo de tokens antes e depois de cada mudança.
 
-## O que você vai construir nos primeiros noventa dias
+- · Serviços backend enxutos e rotinas assíncronas para executar tarefas longas de agentes com observabilidade.
 
-- · Desenvolver servidores MCP privados e conectores tipados em Python integrando LLMs a APIs REST, filas assíncronas e bancos SQL corporativos.
+## O que esperamos de você
 
-- · Implementar fluxos agênticos como máquinas de estado finitas com LangGraph, separando regra determinística em código da decisão probabilística do modelo.
+- · Até 2 anos de experiência prática com desenvolvimento de software, dados ou IA, considerando também estágios relevantes, pesquisa aplicada, trabalhos como autônomo ou projetos em produção.
 
-- · Estruturar testes automatizados e suítes de evals para medir regressões, taxa de erro, latência e consumo de tokens antes de cada deploy.
+- · Base sólida em Python com tipagem, tratamento de exceções, testes automatizados com pytest e construção ou consumo de APIs REST.
 
-- · Investigar logs de produção, isolar falhas de integração e participar de decisões reais de arquitetura sem camadas de burocracia.
+- · Bom domínio de SQL para escrever consultas com junções, agregações e investigar inconsistências em bancos relacionais como PostgreSQL.
 
-## Requisitos técnicos obrigatórios
+- · Fluxo disciplinado com Git em pull requests, ambiente Linux e Docker para rodar serviços localmente.
 
-- · Mínimo de 1 a 2 anos de experiência profissional com Python 3.11+ em ambiente de produção, FastAPI ou httpx, tipagem estática e validação com Pydantic v2.
+- · Ao menos um projeto construído por você com APIs de LLMs, chamadas de ferramentas ou orquestração de agentes no GitHub, sabendo explicar escolhas técnicas, onde quebrou e o que faria diferente.
 
-- · Pelo menos 6 meses de experiência prática com LangGraph ou máquinas de estado finitas, structured outputs, tool calling e servidores MCP com contratos tipados.
+- · Uso cotidiano de assistentes de código como Cursor ou Claude Code mantendo rigor técnico para revisar, depurar e sustentar cada linha enviada.
 
-- · Experiência real tratando idempotência, retries com backoff exponencial, timeouts, rate limits e filas assíncronas em integrações REST externas.
+- · Comunicação clara em português, leitura técnica confortável em inglês e disponibilidade para dois dias presenciais por semana no Recife.
 
-- · Pelo menos 1 ano modelando ou escrevendo queries SQL otimizadas em PostgreSQL e usando Git com revisão de pull requests.
+## Diferenciais que ajudam na largada
 
-- · Suíte automatizada de testes em pytest e métricas ou evals de regressão publicadas em repositório autoral no GitHub, sem depender de notebooks de tutorial.
+- · Experiência prévia com LangGraph, FastAPI, Pydantic ou construção de servidores MCP.
 
-- · Clareza para separar regra determinística em código da decisão probabilística do modelo, leitura técnica em inglês e presença de dois dias por semana no Recife.
+- · Vivência integrando sistemas corporativos, ERPs, webhooks ou filas assíncronas.
 
-## Diferenciais valorizados
+- · Prática com observabilidade e avaliações de agentes usando LangSmith, Braintrust ou ferramentas equivalentes.
 
-- · Experiência prévia com LangGraph, LangChain, LangSmith, protocolo MCP, Docker ou frameworks de evals.
+## Formato e processo seletivo
 
-- · Vivência integrando ERPs corporativos ou pipelines de dados sob requisitos de segurança e auditoria.
+- · Contratação PJ em banco contínuo de talentos para projetos da hsnlabs e vagas abertas por clientes parceiros, com atuação híbrida de dois dias presenciais no Recife.
 
-## Como funciona o processo seletivo
-
-- · Não aplicamos testes algorítmicos artificiais nem etapas genéricas de RH. Avaliamos seu código real no GitHub, sua bagagem em backend Python em produção e o sistema mais relevante que você já colocou no ar.
+- · Não aplicamos testes algorítmicos artificiais. Fazemos um alinhamento inicial de perfil, revisão técnica prática sobre um projeto real seu mais desenho de integração com agente e conversa final de escopo.
 
 - · Recomendamos conferir o Top 3 de leitura técnica preparatória abaixo antes de aplicar.
 

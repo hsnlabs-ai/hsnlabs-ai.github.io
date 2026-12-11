@@ -3,7 +3,7 @@ title: "Vagas, Alocação PJ e Talentos · hsnlabs"
 description: "Vagas para projetos de consultoria da hsnlabs e posições que clientes corporativos estão abrindo conosco em Agentic AI, mural curado e banco contínuo de talentos."
 url: "https://hsnlabs.ai/vagas/"
 locale: "pt-BR"
-updatedAt: "2026-12-11T00:23:52Z"
+updatedAt: "2026-12-11T00:37:22Z"
 ---
 
 # Vagas, Alocação PJ e Talentos · hsnlabs
@@ -16,37 +16,37 @@ Posições para atuar nos projetos de consultoria da hsnlabs e em vagas que clie
 
 ## Posições na hsnlabs e em Clientes
 
-As posições abaixo não são apenas para trabalhar na hsnlabs nos nossos projetos de consultoria. Os níveis júnior e pleno ou sênior alimentam nosso banco contínuo de talentos para vagas que clientes estão abrindo e fechando conosco, enquanto o estágio remoto é exclusivo do nosso time interno.
+Os níveis júnior e sênior alimentam nosso banco contínuo para projetos de consultoria da hsnlabs e posições que clientes corporativos estão abrindo conosco, enquanto o estágio remoto integra diretamente nosso time interno de engenharia.
 
 ### AI Engineer Jr. · AI Agents
 
-Construir Headless Agents, servidores MCP privados, conectores com ERPs e suítes de evals com LangGraph junto ao Founder e CPTO para projetos de consultoria da hsnlabs e vagas abertas em clientes.
+Construa agentes em produção com Python, LangGraph e MCP conectados a ERPs, APIs e dados corporativos trabalhando direto com engenharia sênior em entregas da hsnlabs e clientes parceiros.
 
-- · 1 a 2 anos com Python em produção, FastAPI, Pydantic v2 e SQL
+- · Até 2 anos de prática em software, dados ou IA, incluindo estágios
 
-- · 6+ meses com LangGraph, tool calling, MCP ou APIs assíncronas
+- · Base sólida em Python, APIs REST, SQL e código determinístico
 
-- · Suíte pytest e evals no GitHub real e presença 2x por semana no Recife
+- · Projeto próprio com LLM no GitHub para discutir arquitetura e falhas
 
 ### Forward Deployed Engineer
 
-Atuação na linha de frente em projetos de consultoria da hsnlabs e em vagas que clientes corporativos estão abrindo e fechando conosco em São Paulo sobre ERPs e bancos SQL em produção.
+Atue dentro da operação de clientes corporativos em São Paulo junto a CTOs e times de engenharia para tirar agentes de IA da ambiguidade e colocá-los em produção sobre ERPs e sistemas críticos.
 
-- · 3+ anos com Python em produção, filas assíncronas e SQL avançado
+- · 3+ anos em engenharia de produção e atuação direta com clientes
 
-- · 1+ ano operando agentes com LangGraph, MCP, evals e observabilidade
+- · Descoberta técnica sob ambiguidade e entrega até operação real
 
-- · Integração com ERPs legados, travas determinísticas e atuação em SP
+- · Python, integração com ERPs e SQL, LangGraph, MCP e evals
 
 ### Estágio em IA
 
-Atuação exclusiva no time interno de engenharia da hsnlabs na criação de protótipos em sandbox, conectores MCP, pipelines de testes automatizados e ferramentas próprias.
+Construa protótipos, integrações MCP, testes automatizados e automações em Python ao lado de engenheiros seniores. Não é estágio de observação: você coloca código real em uso desde as primeiras semanas.
 
-- · 6+ meses programando em Python 3, Git e APIs REST fora de aula
+- · Graduação em curso em Computação, Engenharia ou exatas
 
-- · 1+ projeto funcional no GitHub com FastAPI, SQL ou tool calling
+- · Base prática em Python e Git fora de notebooks de aula
 
-- · Graduação em Computação ou exatas e escrita de testes em pytest
+- · Ao menos um projeto próprio fora da faculdade para discutir
 
 ## Para Empresas Contratantes
 
