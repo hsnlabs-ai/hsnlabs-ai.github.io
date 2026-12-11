@@ -3,7 +3,7 @@ title: "Vagas para o mercado de engenharia agêntica · hsnlabs"
 description: "Oportunidades na hsnlabs, posições em empresas parceiras e mural selecionado de vagas para profissionais de engenharia agêntica."
 url: "https://hsnlabs.ai/vagas/"
 locale: "pt-BR"
-updatedAt: "2026-12-11T01:02:55Z"
+updatedAt: "2026-12-11T10:07:02Z"
 ---
 
 # Vagas para o mercado de engenharia agêntica · hsnlabs
@@ -20,7 +20,7 @@ Posições em engenharia de agentes de IA abertas na hsnlabs e em empresas parce
 
 ### AI Engineer Jr. · AI Agents
 
-Construa agentes com Python, LangGraph e MCP conectados a ERPs, APIs e bancos de dados, trabalhando ao lado de engenheiros seniores em sistemas reais.
+Construa agentes com Python, LangGraph e MCP conectados a ERPs, APIs e bancos de dados, em modelo híbrido de dois dias no Recife.
 
 - · Até 2 anos de prática em software, dados ou IA, incluindo estágios
 

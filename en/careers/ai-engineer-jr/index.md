@@ -1,14 +1,14 @@
 ---
 title: "AI Engineer Jr. · AI Agents · Recife · hsnlabs"
-description: "Hybrid AI Engineer Jr. contractor role in Recife building AI agents with Python, LangGraph, MCP servers, and evaluation suites."
+description: "Hybrid AI Engineer Jr. role in Recife building AI agents with Python, LangGraph, MCP servers, and evaluation suites."
 url: "https://hsnlabs.ai/en/careers/ai-engineer-jr/"
 locale: "en"
-updatedAt: "2026-12-11T01:02:55Z"
+updatedAt: "2026-12-11T10:07:02Z"
 ---
 
 # AI Engineer Jr. · AI Agents · Recife · hsnlabs
 
-> Hybrid AI Engineer Jr. contractor role in Recife building AI agents with Python, LangGraph, MCP servers, and evaluation suites.
+> Hybrid AI Engineer Jr. role in Recife building AI agents with Python, LangGraph, MCP servers, and evaluation suites.
 
 # AI Engineer Jr. · AI Agents
 
@@ -58,7 +58,7 @@ You will build and maintain production AI agents running inside real client envi
 
 ## Engagement and hiring loop
 
-- · Independent contractor engagement in a hybrid model with two on-site days per week in Recife.
+- · Hybrid model with two on-site days per week in Recife.
 
 - · No artificial algorithm puzzles: an intro alignment call, a deep-dive technical review of your real project plus a practical agent integration exercise, and final scope alignment.
 

@@ -3,7 +3,7 @@ title: "Careers in Agentic Engineering · hsnlabs"
 description: "Open roles at hsnlabs, partner opportunities, and a curated jobs board for builders in agentic engineering."
 url: "https://hsnlabs.ai/en/careers/"
 locale: "en"
-updatedAt: "2026-12-11T01:02:55Z"
+updatedAt: "2026-12-11T10:07:02Z"
 ---
 
 # Careers in Agentic Engineering · hsnlabs
@@ -20,7 +20,7 @@ Open engineering positions in AI agents at hsnlabs and partner companies across 
 
 ### AI Engineer Jr. · AI Agents
 
-Build agents with Python, LangGraph, and MCP wired into ERPs, APIs, and databases alongside senior engineers on live systems.
+Build agents with Python, LangGraph, and MCP wired into ERPs, APIs, and databases in a two-day hybrid cadence in Recife.
 
 - · Up to 2 years hands-on in software, data, or AI, including internships
 
