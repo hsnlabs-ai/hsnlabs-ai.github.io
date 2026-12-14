@@ -331,8 +331,8 @@ def test_gate_s9_footer_consistency():
         assert m, f"ERRO: Tag de rodape ausente em {page}"
         page_footer = re.sub(r'\s+', ' ', m.group(0).strip())
         assert page_footer == canonical_en, f"ERRO: Inconsistencia de rodape EN em {page.name}"
-        assert "[Agentes] x [a Gente]" in m.group(0), f"ERRO: Newsletter ausente em {page}"
-        assert "1,600+" in m.group(0) and "subscribers" in m.group(0), f"ERRO: Contagem de inscritos ausente em {page}"
+        assert "AI Agents Hub" in m.group(0), f"ERRO: Newsletter ausente em {page}"
+        assert "1,700+" in m.group(0) and "subscribers" in m.group(0), f"ERRO: Contagem de inscritos ausente em {page}"
         assert len(re.findall(r'footer-social-icon', m.group(0))) == 8, f"ERRO: Icones sociais incompletos em {page}"
         
     for page in pt_pages:
@@ -342,8 +342,8 @@ def test_gate_s9_footer_consistency():
         assert m, f"ERRO: Tag de rodape ausente em {page}"
         page_footer = re.sub(r'\s+', ' ', m.group(0).strip())
         assert page_footer == canonical_pt, f"ERRO: Inconsistencia de rodape PT em {page.name}"
-        assert "[Agentes] x [a Gente]" in m.group(0), f"ERRO: Newsletter ausente em {page}"
-        assert "1.600+" in m.group(0) and "assinantes" in m.group(0), f"ERRO: Contagem de inscritos ausente em {page}"
+        assert "AI Agents Hub" in m.group(0), f"ERRO: Newsletter ausente em {page}"
+        assert "1.700+" in m.group(0) and "assinantes" in m.group(0), f"ERRO: Contagem de inscritos ausente em {page}"
         assert len(re.findall(r'footer-social-icon', m.group(0))) == 8, f"ERRO: Icones sociais incompletos em {page}"
         assert "Escritório" in m.group(0) and "Navegação" in m.group(0), f"ERRO: Titulos Escritorio/Navegacao sem acentuacao em {page}"
         assert "Parceiros" in m.group(0) and "Siga em Contato" in m.group(0), f"ERRO: Colunas Parceiros/Siga em Contato ausentes em {page}"

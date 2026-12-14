@@ -96,7 +96,7 @@
 
 ## Contact & Channels
 - [GitHub Organization](https://github.com/hsnlabs-ai): Open-source repositories and reference implementations.
-- [LinkedIn Newsletter ([Agentes] x [a Gente])](https://www.linkedin.com/newsletters/agentes-x-gente-7397999984089935872/): Notas executivas sobre Agentic AI e futuro do trabalho.
+- [LinkedIn Newsletter (AI Agents Hub)](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872): Notas técnicas sobre Agentic AI em produção, carreira e desenvolvimento.
 
 
 ## Open Roles & Careers

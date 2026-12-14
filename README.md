@@ -22,7 +22,7 @@ The website is engineered as a zero-dependency, 100/100 Lighthouse bilingual sta
 4. **Services Section (`#services` — "Por que agentes falham"):** 4-card Bento grid with cyan `.post-it-badge` numbers `1` to `4` connected via responsive Example 01 blue dashed arches (`.bp-bento-12`, `.bp-bento-23`, and `.bp-bento-34` anchored inside `.card-bento-wide`), interactive 12-component Enterprise Agentic Architecture blueprint viewport, and localized `.sr-only` accessibility specification.
 5. **Editorial Insights Section (`#editorial` — "Para ler antes de decidir."):** 3 canonical Spoke essay cards (`Falhas Reais`, `Agentic AI`, `Futuro do Trabalho`).
 6. **Contact Section (`#contact`) & Founder Callout:** `.hero-founder-callout` (`max-width: 860px`, fixed `278px` identity column for 10s rotating photo/prompt, `LangChain`, `Snowflake`, and `Databricks` credentials, and `.bp-arrow-header` + `Iniciar Conversa`) positioned directly above the qualification scoping form (`#contactForm` with `.bp-arrow-cta` + `Enviar Mensagem`).
-7. **Canonical Footer (`.site-footer`):** 5-column layout with corporate email capture and `[Agentes] x [a Gente]` LinkedIn newsletter module, managed via `components/footer_pt.html` and `components/footer_en.html`.
+7. **Canonical Footer (`.site-footer`):** 5-column layout with corporate email capture and `AI Agents Hub` LinkedIn newsletter module, managed via `components/footer_pt.html` and `components/footer_en.html`.
 
 ---
 

@@ -58,7 +58,7 @@ Private, zero-trust Model Context Protocol servers connecting deep agents to SAP
 ## Contact & Channels
 - Contact Form: https://hsnlabs.ai/#contact | https://hsnlabs.ai/en/#contact
 - GitHub: https://github.com/hsnlabs-ai
-- LinkedIn Newsletter ([Agentes] x [a Gente]): https://www.linkedin.com/newsletters/agentes-x-gente-7397999984089935872/
+- LinkedIn Newsletter (AI Agents Hub): https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7397999984089935872
 
 
 ---
