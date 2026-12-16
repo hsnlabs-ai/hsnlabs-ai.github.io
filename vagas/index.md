@@ -3,7 +3,7 @@ title: "Vagas para o mercado de engenharia agêntica · hsnlabs"
 description: "Oportunidades na hsnlabs, posições em empresas parceiras e mural selecionado de vagas para profissionais de engenharia agêntica."
 url: "https://hsnlabs.ai/vagas/"
 locale: "pt-BR"
-updatedAt: "2026-12-11T10:07:02Z"
+updatedAt: "2026-12-16T23:10:00Z"
 ---
 
 # Vagas para o mercado de engenharia agêntica · hsnlabs
@@ -64,6 +64,10 @@ Arquitetar sistemas multiagentes para suporte automatizado em escala conectando 
 
 Construir a plataforma corporativa de agentes da assistente Seven conectando LLMs aos sistemas do banco digital.
 
+### Engenheiro de IA III · Trillia Grupo B3
+
+Construir e operar agentes de IA em produção para a empresa da B3 que une Neoway, Neurotech, DataStock e PDtec com RAG, Knowledge Graph e evals.
+
 ### AI Engineer Sênior · SDKs e Agentes
 
 Construir SDKs em Python, memória de curto e longo prazo, templates de servidores MCP e hooks de avaliação em produção.
@@ -83,10 +87,6 @@ Projetar fluxos agênticos com revisão humana, structured outputs e trilha audi
 ### AI Engineer · Agentes e Multimodal
 
 Escalar pipelines conversacionais, agentes e avaliação contínua de qualidade e latência para milhões de usuários.
-
-### Lead Software Engineer · Alti AI
-
-Definir a direção técnica e padrões de avaliação do produto de agentes Alti em plataforma financeira B2B.
 
 ## Banco de Talentos e Comunidade
 

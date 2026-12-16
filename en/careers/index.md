@@ -3,7 +3,7 @@ title: "Careers in Agentic Engineering · hsnlabs"
 description: "Open roles at hsnlabs, partner opportunities, and a curated jobs board for builders in agentic engineering."
 url: "https://hsnlabs.ai/en/careers/"
 locale: "en"
-updatedAt: "2026-12-11T10:07:02Z"
+updatedAt: "2026-12-16T23:10:00Z"
 ---
 
 # Careers in Agentic Engineering · hsnlabs
@@ -64,6 +64,10 @@ Architect multi-agent support workflows at scale connecting LLMs to internal API
 
 Build the generative AI agent platform behind Seven, connecting orchestrated LLMs to digital banking core APIs.
 
+### AI Engineer III · Trillia B3 Group
+
+Build and operate production AI agents for the B3 data and AI company uniting Neoway, Neurotech, DataStock, and PDtec across RAG, Knowledge Graph, and evals.
+
 ### AI Engineer Senior · Agent SDKs & MCP
 
 Build core agent Python SDKs, memory services, MCP server templates, and evaluation hooks for production squads.
@@ -83,10 +87,6 @@ Design multi-step agentic workflows with structured outputs, automated evals, an
 ### AI Engineer · Agents & Multimodal
 
 Build and scale conversational AI agents, RAG pipelines, and latency/quality evals serving millions of users.
-
-### Lead Software Engineer · Alti AI
-
-Set technical direction, RAG pipelines, and LLM evaluation standards for the Alti fintech AI agent product.
 
 ## Talent Pool & Community
 
