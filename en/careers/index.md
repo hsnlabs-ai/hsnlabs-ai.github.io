@@ -68,6 +68,14 @@ Build the generative AI agent platform behind Seven, connecting orchestrated LLM
 
 Build and operate production AI agents for the B3 data and AI company uniting Neoway, Neurotech, DataStock, and PDtec across RAG, Knowledge Graph, and evals.
 
+### Founding Engineer, Agents · Doe
+
+Architect long-running company-native agents with continuous memory and evals across Salesforce, Slack, HubSpot, and Stripe.
+
+### Agent Evaluation & Reliability · Human Delta
+
+Build backend infrastructure, queues, and data models for agent traces, evals, and the Delta Zero control plane serving Disney and ESPN.
+
 ### AI Engineer Senior · Agent SDKs & MCP
 
 Build core agent Python SDKs, memory services, MCP server templates, and evaluation hooks for production squads.

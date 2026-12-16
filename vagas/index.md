@@ -68,6 +68,14 @@ Construir a plataforma corporativa de agentes da assistente Seven conectando LLM
 
 Construir e operar agentes de IA em produção para a empresa da B3 que une Neoway, Neurotech, DataStock e PDtec com RAG, Knowledge Graph e evals.
 
+### Founding Engineer, Agents · Doe
+
+Arquitetar agentes corporativos de longa duração com memória contínua e evals integrados a ferramentas como Salesforce, Slack, HubSpot e Stripe.
+
+### Agent Evaluation e Reliability · Human Delta
+
+Construir infraestrutura, filas e modelagem de traces, datasets e versões para o plano de controle Delta Zero com clientes como Disney e ESPN.
+
 ### AI Engineer Sênior · SDKs e Agentes
 
 Construir SDKs em Python, memória de curto e longo prazo, templates de servidores MCP e hooks de avaliação em produção.
