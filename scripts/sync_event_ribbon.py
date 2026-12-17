@@ -7,6 +7,7 @@ HTML pages in ~/site_hsn_labs (PT-BR and EN routes, including /vagas/ and /canva
 respecting Gate S1-S14 invariants (zero parentheses, zero box-shadow, zero blur).
 """
 
+import argparse
 import re
 from pathlib import Path
 
@@ -181,9 +182,25 @@ def is_target_page(path: Path, text: str) -> bool:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Sync or remove the Meetup #01 top announcement ribbon.")
+    parser.add_argument("--remove", action="store_true", help="Remove the event ribbon styles and markup from all HTML pages.")
+    args = parser.parse_args()
+
     updated = 0
     for html_path in sorted(SITE_DIR.rglob("*.html")):
         txt = html_path.read_text(encoding="utf-8", errors="ignore")
+        if args.remove:
+            rel = str(html_path.relative_to(SITE_DIR))
+            if rel.startswith(("components/", "assets/", "docs/", "scripts/", ".git/")):
+                continue
+            new_txt = OLD_STYLE_RE.sub("", txt)
+            new_txt = OLD_RIBBON_RE.sub("", new_txt)
+            if new_txt != txt:
+                html_path.write_text(new_txt, encoding="utf-8")
+                updated += 1
+                print("Removed:", rel)
+            continue
+
         if not is_target_page(html_path, txt):
             continue
 
@@ -214,7 +231,8 @@ def main() -> None:
             updated += 1
             print("Synced:", rel, "(PT)" if is_pt else "(EN)")
 
-    print(f"Total synced: {updated} files")
+    action_word = "removed" if args.remove else "synced"
+    print(f"Total {action_word}: {updated} files")
 
 
 if __name__ == "__main__":
