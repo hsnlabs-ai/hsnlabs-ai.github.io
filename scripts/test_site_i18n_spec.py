@@ -11,6 +11,7 @@ PAGES = [
     {"id": "assessment", "pt": SITE_DIR / "assessment" / "index.html", "en": SITE_DIR / "en" / "assessment" / "index.html", "path_pt": "/assessment/", "path_en": "/en/assessment/"},
     {"id": "advisory", "pt": SITE_DIR / "advisory" / "index.html", "en": SITE_DIR / "en" / "advisory" / "index.html", "path_pt": "/advisory/", "path_en": "/en/advisory/"},
     {"id": "portfolio", "pt": SITE_DIR / "portfolio" / "index.html", "en": SITE_DIR / "en" / "portfolio" / "index.html", "path_pt": "/portfolio/", "path_en": "/en/portfolio/"},
+    {"id": "leveson", "pt": SITE_DIR / "leveson" / "index.html", "en": SITE_DIR / "en" / "leveson" / "index.html", "path_pt": "/leveson/", "path_en": "/en/leveson/"},
     {"id": "agents_swarm", "pt": SITE_DIR / "produtos" / "agents-swarm" / "index.html", "en": SITE_DIR / "en" / "products" / "agents-swarm" / "index.html", "path_pt": "/produtos/agents-swarm/", "path_en": "/en/products/agents-swarm/"},
     {"id": "agent_analyzer", "pt": SITE_DIR / "produtos" / "agent-analyzer" / "index.html", "en": SITE_DIR / "en" / "products" / "agent-analyzer" / "index.html", "path_pt": "/produtos/agent-analyzer/", "path_en": "/en/products/agent-analyzer/"},
     {"id": "honeycomb_protocol", "pt": SITE_DIR / "produtos" / "honeycomb-protocol" / "index.html", "en": SITE_DIR / "en" / "products" / "honeycomb-protocol" / "index.html", "path_pt": "/produtos/honeycomb-protocol/", "path_en": "/en/products/honeycomb-protocol/"},
@@ -174,6 +175,7 @@ def test_gate_s7_metadata_localization():
             assert og_img and tw_img and og_img.group(1) == tw_img.group(1), f"ERRO: og:image != twitter:image em {file_path}"
 
             expected_og_pt = {
+                "leveson": "og-leveson-pt.png",
                 "agents_swarm": "og-agents-swarm-pt.png",
                 "agents_swarm_landing": "og-agents-swarm-pt.png",
                 "agent_analyzer": "og-agent-analyzer-pt.png",
@@ -183,7 +185,7 @@ def test_gate_s7_metadata_localization():
             }.get(item["id"], "og-image-pt.png")
 
             expected_og_en = {
-                
+                "leveson": "og-leveson.png",
                 "agents_swarm": "og-agents-swarm.png",
                 "agent_analyzer": "og-agent-analyzer.png",
                 "honeycomb_protocol": "og-honeycomb-protocol.png",
@@ -275,6 +277,7 @@ def test_gate_s9_footer_consistency():
         SITE_DIR / "en" / "assessment" / "index.html",
         SITE_DIR / "en" / "advisory" / "index.html",
         SITE_DIR / "en" / "portfolio" / "index.html",
+        SITE_DIR / "en" / "leveson" / "index.html",
         SITE_DIR / "en" / "products" / "agents-swarm" / "index.html",
         SITE_DIR / "en" / "products" / "agent-analyzer" / "index.html",
         SITE_DIR / "en" / "products" / "honeycomb-protocol" / "index.html",
@@ -303,6 +306,7 @@ def test_gate_s9_footer_consistency():
         SITE_DIR / "assessment" / "index.html",
         SITE_DIR / "advisory" / "index.html",
         SITE_DIR / "portfolio" / "index.html",
+        SITE_DIR / "leveson" / "index.html",
         SITE_DIR / "produtos" / "agents-swarm" / "index.html",
         SITE_DIR / "produtos" / "agent-analyzer" / "index.html",
         SITE_DIR / "produtos" / "honeycomb-protocol" / "index.html",
@@ -435,6 +439,8 @@ def test_gate_s14_paper_wireframe_invariant():
         SITE_DIR / "en" / "index.html",
         SITE_DIR / "portfolio" / "index.html",
         SITE_DIR / "en" / "portfolio" / "index.html",
+        SITE_DIR / "leveson" / "index.html",
+        SITE_DIR / "en" / "leveson" / "index.html",
         SITE_DIR / "bootcamp" / "index.html",
         SITE_DIR / "advisory" / "index.html",
         SITE_DIR / "canvas" / "index.html",

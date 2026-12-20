@@ -1,14 +1,14 @@
 ---
 title: "Portfólio · Projetos em Produção · hsnlabs"
-description: "Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People, o plano de homologação Leveson e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing."
+description: "Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People, a suíte de governança e estratégia de IA Leveson e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing."
 url: "https://hsnlabs.ai/portfolio/"
 locale: "pt-BR"
-updatedAt: "2026-12-09T18:55:42Z"
+updatedAt: "2026-12-20T22:15:33Z"
 ---
 
 # Portfólio · Projetos em Produção · hsnlabs
 
-> Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People, o plano de homologação Leveson e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing.
+> Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People, a suíte de governança e estratégia de IA Leveson e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing.
 
 # Portfólio
 
@@ -26,13 +26,13 @@ Plataforma corporativa da hsnlabs para RH e operações internas que já atendeu
 
 ### Leveson
 
-Plano de homologação humana e conformidade contínua para agentes de IA em operações críticas. Detecta deriva silenciosa em regras de negócio no CI, vincula aprovações executivas com CPF mascarado via Magic Link e gera dossiês auditáveis sem custódia externa de dados pessoais.
+Suíte de governança e inteligência para adoção e evolução da estratégia corporativa de IA, ligando cada fluxo agêntico ao seu dono no negócio acima da camada técnica e multiplicando carreiras humanas com pessoas no centro.
 
-- • Trava de Deriva no CI: Separação canônica RFC 8785 entre regras de negócio e código, barrando deploys não aprovados com saída exit 2.
+- • Visualização e Monitoramento Sem Código: Traduz fluxos agênticos, exceções e desvios em linguagem de negócio acima dos sistemas existentes.
 
-- • Homologação com Selo Efêmero: Aprovação formal por diretores ou conselhos via Magic Link com CPF mascarado, validade programada e renovação automática.
+- • Organograma Formal de Donos: Conecta cada fluxo em produção ao especialista responsável na área, com transparência para toda a empresa.
 
-- • Conformidade e Dossiê Sem Dados Pessoais: Cálculo de CSR com separação entre violação crítica e falha técnica, além de pacote JSON com HMAC e relatório executivo em PDF.
+- • Camada de Inteligência Executiva: Unifica a visão contínua de adoção, qualidade e evolução estratégica para CAIO, CIO, CDO ou CTO.
 
 ### Agents Swarm
 

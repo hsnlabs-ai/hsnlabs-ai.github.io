@@ -1,14 +1,14 @@
 ---
 title: "Portfolio · Systems in Production · hsnlabs"
-description: "hsnlabs production portfolio. Explore our enterprise platform Eva People, our human homologation plane Leveson, and open-source systems Agents Swarm, Agent Analyzer, Honeycomb Protocol, Stigmergy Mesh, and Swarm Self-Healing."
+description: "hsnlabs production portfolio. Explore our enterprise platform Eva People, our corporate AI governance suite Leveson, and open-source systems Agents Swarm, Agent Analyzer, Honeycomb Protocol, Stigmergy Mesh, and Swarm Self-Healing."
 url: "https://hsnlabs.ai/en/portfolio/"
 locale: "en"
-updatedAt: "2026-12-09T18:55:42Z"
+updatedAt: "2026-12-20T22:15:33Z"
 ---
 
 # Portfolio · Systems in Production · hsnlabs
 
-> hsnlabs production portfolio. Explore our enterprise platform Eva People, our human homologation plane Leveson, and open-source systems Agents Swarm, Agent Analyzer, Honeycomb Protocol, Stigmergy Mesh, and Swarm Self-Healing.
+> hsnlabs production portfolio. Explore our enterprise platform Eva People, our corporate AI governance suite Leveson, and open-source systems Agents Swarm, Agent Analyzer, Honeycomb Protocol, Stigmergy Mesh, and Swarm Self-Healing.
 
 # Portfolio
 
@@ -26,13 +26,13 @@ Enterprise platform built by hsnlabs for HR and internal operations, serving ove
 
 ### Leveson
 
-Human homologation and continuous compliance plane for mission-critical AI agents. Detects silent business policy drift in CI, binds executive approvals with masked national IDs over Magic Links, and produces verifiable audit dossiers with zero external PII custody.
+Governance and intelligence suite for adopting and evolving corporate AI strategy, tying every agentic workflow to its business owner above the technical layer and multiplying human careers with people at the center.
 
-- • CI Drift Guard: Canonical RFC 8785 separation between business rules and code, blocking unapproved policy drift with exit 2.
+- • No-Code Mapping & Monitoring: Translates agentic workflows, exceptions, and policy drift into plain business language above existing systems.
 
-- • Ephemeral Seal Homologation: Formal accountability from executives or boards via Magic Link with masked IDs, fixed validity windows, and auto-expiry.
+- • Formal Ownership Org Chart: Connects every live workflow to its accountable domain specialist while preserving broad company visibility.
 
-- • Zero-PII Audit Dossiers: CSR scoring that isolates technical outages from critical policy breaches, plus HMAC-signed JSON bundles and executive PDF exports.
+- • Executive Intelligence Layer: Unifies ongoing adoption, quality, and strategic evolution metrics for CAIO, CIO, CDO, or CTO leadership.
 
 ### Agents Swarm
 

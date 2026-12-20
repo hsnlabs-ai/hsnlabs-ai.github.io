@@ -32,6 +32,8 @@ PAGES = [
     ("en/advisory/index.html", "en/advisory/index.md", "https://hsnlabs.ai/en/advisory/", "en"),
     ("portfolio/index.html", "portfolio/index.md", "https://hsnlabs.ai/portfolio/", "pt-BR"),
     ("en/portfolio/index.html", "en/portfolio/index.md", "https://hsnlabs.ai/en/portfolio/", "en"),
+    ("leveson/index.html", "leveson/index.md", "https://hsnlabs.ai/leveson/", "pt-BR"),
+    ("en/leveson/index.html", "en/leveson/index.md", "https://hsnlabs.ai/en/leveson/", "en"),
     ("agents-swarm/index.html", "agents-swarm/index.md", "https://hsnlabs.ai/agents-swarm/", "pt-BR"),
     ("produtos/agents-swarm/index.html", "produtos/agents-swarm/index.md", "https://hsnlabs.ai/produtos/agents-swarm/", "pt-BR"),
     ("en/products/agents-swarm/index.html", "en/products/agents-swarm/index.md", "https://hsnlabs.ai/en/products/agents-swarm/", "en"),

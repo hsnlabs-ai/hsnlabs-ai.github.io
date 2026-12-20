@@ -102,7 +102,15 @@ def build_paper_card_html(
           top: 7px;
           right: 7px;
         """
-        if "carp" not in emblem_rel:
+        if "symbol/" in emblem_rel:
+            emblem_css = """
+              width: 104px;
+              height: 104px;
+              top: 0;
+              left: 0;
+              object-fit: cover;
+            """
+        elif "carp" not in emblem_rel:
             emblem_css = """
               width: 72px;
               height: 72px;
@@ -273,6 +281,8 @@ def main():
         ("og-stigmergy-mesh-pt.png", "pt-BR", "Stigmergy", "Mesh", "Coordenação indireta biomimética e memória imune coletiva para enxames multiagente.", "elements/origami-stigmergy-clean.png", 62),
         ("og-swarm-self-healing.png", "en", "Swarm", "Self-Healing", "Deterministic homeostasis, sub-5s hot failover, and circuit breakers for AI swarms.", "elements/origami-self-healing-clean.png", 58),
         ("og-swarm-self-healing-pt.png", "pt-BR", "Swarm", "Self-Healing", "Homeostase determinística, failover abaixo de 5s e disjuntores para enxames de IA.", "elements/origami-self-healing-clean.png", 58),
+        ("og-leveson.png", "en", "Leve", "son", "Governance and intelligence suite linking every agentic workflow to its business owner.", "symbol/symbol-leveson-square-clean.png", 68),
+        ("og-leveson-pt.png", "pt-BR", "Leve", "son", "Suíte de governança e inteligência ligando cada fluxo agêntico ao seu dono no negócio.", "symbol/symbol-leveson-square-clean.png", 68),
     ]
     for filename, lang, lead, accent, subtitle, emblem, size in secondary_cards:
         html = build_paper_card_html(
@@ -285,6 +295,8 @@ def main():
             height=630,
             title_size=size,
         )
+        if lead == "Leve":
+            html = html.replace("Leve <span class=\"accent\">son</span>", "Leve<span class=\"accent\">son</span>")
         render_png(html, ROOT_DIR / "assets" / "brand" / filename, filename.replace(".png", ""))
 
     # 3. GitHub Repository Banners (1280x640)

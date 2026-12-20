@@ -42,8 +42,17 @@
       "pt_path": "/portfolio/",
       "title_en": "Portfolio · hsnlabs",
       "title_pt": "Portfólio · hsnlabs",
-      "description_en": "hsnlabs production portfolio. Explore our enterprise platform Eva People alongside open-source systems Agents Swarm, Agent Analyzer, Honeycomb Protocol, Stigmergy Mesh, and Swarm Self-Healing.",
-      "description_pt": "Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing."
+      "description_en": "hsnlabs production portfolio. Explore our enterprise platform Eva People alongside our corporate AI governance suite Leveson and open-source systems Agents Swarm, Agent Analyzer, Honeycomb Protocol, Stigmergy Mesh, and Swarm Self-Healing.",
+      "description_pt": "Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People, a suíte de governança e estratégia de IA Leveson e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing."
+    },
+    {
+      "id": "site_leveson",
+      "en_path": "/en/leveson/",
+      "pt_path": "/leveson/",
+      "title_en": "Leveson · Corporate AI Strategy & Governance Suite · hsnlabs",
+      "title_pt": "Leveson · Governança e Estratégia Corporativa de IA · hsnlabs",
+      "description_en": "Governance and intelligence suite for adopting and evolving corporate AI strategy, linking every agentic workflow to its business owner above the technical layer.",
+      "description_pt": "Suíte de governança e inteligência para adoção e evolução da estratégia corporativa de IA, ligando cada fluxo agêntico ao seu dono no negócio acima da camada técnica."
     },
     {
       "id": "site_products_agents_swarm",
