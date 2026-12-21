@@ -10,7 +10,7 @@ updatedAt: "2026-12-20T22:15:33Z"
 
 > Suíte de governança e inteligência para adoção e evolução da estratégia corporativa de IA, ligando cada fluxo agêntico ao seu dono acima da camada técnica.
 
-# Leveson Criar agentes se tornou fácil, mas eles precisam de donos.
+# Leveson Onde harnesses de agentes encontram operadores do negócio.
 
 Suíte de governança e inteligência para adoção e evolução da estratégia corporativa de IA, ligando cada fluxo agêntico ao seu dono acima da camada técnica.
 

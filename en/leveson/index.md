@@ -10,7 +10,7 @@ updatedAt: "2026-12-20T22:15:33Z"
 
 > Governance and intelligence suite for adopting and evolving corporate AI strategy, tying every agentic workflow to its owner above the technical layer.
 
-# Leveson Building agents became easy, yet they still need owners.
+# Leveson Where agent harnesses meet business operators.
 
 Governance and intelligence suite for adopting and evolving corporate AI strategy, tying every agentic workflow to its owner above the technical layer.
 
