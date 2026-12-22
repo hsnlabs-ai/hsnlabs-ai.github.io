@@ -297,11 +297,8 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
       <div class="job-detail-wrap">
         <a href="/vagas/#mural" class="job-back-link">← Voltar para Vagas da Semana: Agentic AI</a>
         <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 16px;">
-          <img src="{job['logo']}" alt="{html.escape(job['company'])}" width="54" height="54" style="width: 54px; height: 54px; border: 1.25px solid #14181F; border-radius: 8px; object-fit: contain; background: #ffffff; flex-shrink: 0;" loading="eager" decoding="async">
-          <div>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em;">{html.escape(job['company'])}</div>
-            <div style="font-size: 0.85rem; color: var(--cyan-text); font-weight: 600;">{html.escape(loc)}</div>
-          </div>
+          <img src="{job['logo']}" alt="{html.escape(job['company_short'])}" width="48" height="48" style="width: 48px; height: 48px; border: 1.25px solid #14181F; border-radius: 8px; object-fit: contain; background: #ffffff; flex-shrink: 0;" loading="eager" decoding="async">
+          <div style="font-family: var(--font-display); font-size: 1.12rem; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; line-height: 1.2;">{html.escape(job['company_short'])}</div>
         </div>
         <h1 class="display-hero" style="font-size: clamp(2rem, 4vw, 3.1rem); margin-bottom: 22px;">{html.escape(title_role)}</h1>
         <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
@@ -392,11 +389,8 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
       <div class="job-detail-wrap">
         <a href="/en/careers/#board" class="job-back-link">← Back to Jobs of the Week: Agentic AI</a>
         <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 16px;">
-          <img src="{job['logo']}" alt="{html.escape(job['company'])}" width="54" height="54" style="width: 54px; height: 54px; border: 1.25px solid #14181F; border-radius: 8px; object-fit: contain; background: #ffffff; flex-shrink: 0;" loading="eager" decoding="async">
-          <div>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em;">{html.escape(job['company'])}</div>
-            <div style="font-size: 0.85rem; color: var(--cyan-text); font-weight: 600;">{html.escape(loc)}</div>
-          </div>
+          <img src="{job['logo']}" alt="{html.escape(job['company_short'])}" width="48" height="48" style="width: 48px; height: 48px; border: 1.25px solid #14181F; border-radius: 8px; object-fit: contain; background: #ffffff; flex-shrink: 0;" loading="eager" decoding="async">
+          <div style="font-family: var(--font-display); font-size: 1.12rem; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; line-height: 1.2;">{html.escape(job['company_short'])}</div>
         </div>
         <h1 class="display-hero" style="font-size: clamp(2rem, 4vw, 3.1rem); margin-bottom: 22px;">{html.escape(title_role)}</h1>
         <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
@@ -1148,9 +1142,9 @@ def update_main_careers_pages(data):
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
               <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
-                <img src="{j['logo']}" alt="{html.escape(j['company'])}" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="eager" decoding="async">
+                <img src="{j['logo']}" alt="{html.escape(j['company_short'])}" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="eager" decoding="async">
                 <div style="min-width: 0;">
-                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">{html.escape(j['company'])}</div>
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">{html.escape(j['company_short'])}</div>
                   <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">{html.escape(j['title_pt'])}</h3>
                 </div>
               </div>
@@ -1311,9 +1305,9 @@ def update_main_careers_pages(data):
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
               <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
-                <img src="{j['logo']}" alt="{html.escape(j['company'])}" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="eager" decoding="async">
+                <img src="{j['logo']}" alt="{html.escape(j['company_short'])}" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="eager" decoding="async">
                 <div style="min-width: 0;">
-                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">{html.escape(j['company'])}</div>
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">{html.escape(j['company_short'])}</div>
                   <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">{html.escape(j['title_en'])}</h3>
                 </div>
               </div>
