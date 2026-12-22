@@ -1086,7 +1086,6 @@ def update_main_careers_pages(data):
           <div style="display: flex; flex-direction: column; gap: 10px;">
             <a href="{GOOGLE_FORM_TALENT}" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center;">Entrar no Banco de Talentos</a>
             <a href="/vagas/banco-de-talentos/" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">Ver critérios e preparo</a>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; margin-top: 2px; text-align: right;">Última vez atualizado em {upd_pt}</div>
           </div>
         </div>
 
@@ -1109,7 +1108,6 @@ def update_main_careers_pages(data):
           <div style="display: flex; flex-direction: column; gap: 10px;">
             <a href="{GOOGLE_FORM_INTERN}" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center;">Entrar no Banco de Estágio</a>
             <a href="/vagas/estagio-engenharia-ia/" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">Ver critérios e preparo</a>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; margin-top: 2px; text-align: right;">Última vez atualizado em {upd_pt}</div>
           </div>
         </div>
       </div>
@@ -1171,9 +1169,17 @@ def update_main_careers_pages(data):
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
             <a href="/vagas/{slug}/" onclick="{click_evt}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; text-align: right;">Última vez atualizado em {upd_pt}</div>
           </div>
         </div>''')
+
+    # Atualiza carimbo único logo abaixo do título Vagas da Semana: Agentic AI
+    pt = re.sub(
+        r'(<h2[^>]*>\s*Vagas da Semana: Agentic AI\s*</h2>\s*)(?:<div class="mural-updated-stamp"[^>]*>.*?</div>\s*)?(<p[^>]*>)',
+        lambda m: m.group(1) + f'<div class="mural-updated-stamp" style="font-family: \'JetBrains Mono\', monospace; font-size: 0.78rem; color: var(--muted); margin-bottom: 12px;">Última vez atualizado em {upd_pt}</div>\n        ' + m.group(2),
+        pt,
+        count=1,
+        flags=re.S,
+    )
 
     pt, n_grid_pt = re.subn(
         r'(<section[^>]*id="mural"[^>]*>.*?<div class="jobs-grid-2">).*?(\n\s*</div>\s*\n\s*<div class="mural-pagination-bar")',
@@ -1183,6 +1189,7 @@ def update_main_careers_pages(data):
         flags=re.S,
     )
     assert n_grid_pt == 1, "Falha ao atualizar grid mural PT"
+    assert pt.count("Última vez atualizado em") == 1, f"PT timestamp count={pt.count('Última vez atualizado em')}, esperado 1!"
     assert 'id="empresas"' in pt and 'id="comunidade"' in pt and 'id="vagas"' in pt, "Secao faltando em vagas/index.html"
     pt_p.write_text(pt, encoding="utf-8")
 
@@ -1250,7 +1257,6 @@ def update_main_careers_pages(data):
           <div style="display: flex; flex-direction: column; gap: 10px;">
             <a href="{GOOGLE_FORM_TALENT}" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center;">Join Talent Pool</a>
             <a href="/en/careers/talent-pool/" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">View criteria &amp; prep</a>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; margin-top: 2px; text-align: right;">Last updated {upd_en}</div>
           </div>
         </div>
 
@@ -1273,7 +1279,6 @@ def update_main_careers_pages(data):
           <div style="display: flex; flex-direction: column; gap: 10px;">
             <a href="{GOOGLE_FORM_INTERN}" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center;">Join Internship Pool</a>
             <a href="/en/careers/ai-engineering-intern/" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">View criteria &amp; prep</a>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; margin-top: 2px; text-align: right;">Last updated {upd_en}</div>
           </div>
         </div>
       </div>
@@ -1334,9 +1339,16 @@ def update_main_careers_pages(data):
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
             <a href="/en/careers/{slug}/" onclick="{click_evt}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">View details &amp; apply →</a>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; text-align: right;">Last updated {upd_en}</div>
           </div>
         </div>''')
+
+    en = re.sub(
+        r'(<h2[^>]*>\s*Jobs of the Week: Agentic AI\s*</h2>\s*)(?:<div class="mural-updated-stamp"[^>]*>.*?</div>\s*)?(<p[^>]*>)',
+        lambda m: m.group(1) + f'<div class="mural-updated-stamp" style="font-family: \'JetBrains Mono\', monospace; font-size: 0.78rem; color: var(--muted); margin-bottom: 12px;">Last updated {upd_en}</div>\n        ' + m.group(2),
+        en,
+        count=1,
+        flags=re.S,
+    )
 
     en, n_grid_en = re.subn(
         r'(<section[^>]*id="board"[^>]*>.*?<div class="jobs-grid-2">).*?(\n\s*</div>\s*\n\s*<div class="mural-pagination-bar")',
@@ -1346,6 +1358,7 @@ def update_main_careers_pages(data):
         flags=re.S,
     )
     assert n_grid_en == 1, "Falha ao atualizar grid mural EN"
+    assert en.count("Last updated") == 1, f"EN timestamp count={en.count('Last updated')}, esperado 1!"
     assert 'id="hiring"' in en and 'id="community"' in en and 'id="roles"' in en, "Secao faltando em en/careers/index.html"
     en_p.write_text(en, encoding="utf-8")
 
