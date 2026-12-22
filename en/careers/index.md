@@ -3,7 +3,7 @@ title: "Careers in Agentic Engineering · hsnlabs"
 description: "Open roles at hsnlabs, partner opportunities, and a curated jobs board for builders in agentic engineering."
 url: "https://hsnlabs.ai/en/careers/"
 locale: "en"
-updatedAt: "2026-12-16T23:10:00Z"
+updatedAt: "2026-12-22T11:00:00Z"
 ---
 
 # Careers in Agentic Engineering · hsnlabs
@@ -52,49 +52,97 @@ Build prototypes, MCP integrations, automated tests, and Python workflows side b
 
 Hiring engineers or specialists building AI agents? Submit your open role link for free editorial review on the public hsnlabs jobs board.
 
-## AI Agent Jobs Board
+## Jobs of the Week: Agentic AI
 
-Curated openings in AI agent engineering and operations across Brazil and abroad. Apply directly on each company's official portal.
+Weekly curation of fresh, off-the-radar roles in AI agent engineering and operations across Brazil and abroad. Apply directly on each company's official portal.
 
-### Machine Learning Engineer · CX Intelligence
+### Generative AI Engineer · Agentic AI Junior · Deloitte · Delivery Center
 
-Architect multi-agent support workflows at scale connecting LLMs to internal APIs via Model Context Protocol.
+Build production AI agents with LangGraph, RAG pipelines, FastAPI APIs, basic MCP integrations, and OpenTelemetry tracing.
 
-### Software Developer Specialist · GenAI & Agents
+- Compensation: Full-time CLT with PLR & benefits
+- Work model: Recife, PE Brazil · Hybrid CLT
+- Stack: Python · FastAPI · Pydantic · LangChain · LangGraph · RAG · MCP · Azure OpenAI · Bedrock · OpenTelemetry
+- Prerequisites: Junior level · No degree required in posting · Python OOP, REST APIs & LLMs · Intermediate English
+- Published: Dec 15, 2026
+- Link: https://deloitte.inhire.app/vagas/42a41b54-ce64-4def-a6cf-f85872e37c7e/engenheiroa-de-ia-generativa-agentic-ai-junior-recife
 
-Build the generative AI agent platform behind Seven, connecting orchestrated LLMs to digital banking core APIs.
+### AI Analyst Junior · Agents & MCP · Binario
 
-### AI Engineer III · Trillia B3 Group
+Build Python MCP servers and tools connecting LLMs to PostgreSQL, REST APIs, n8n, LibreChat, and Microsoft Teams workflows.
 
-Build and operate production AI agents for the B3 data and AI company uniting Neoway, Neurotech, DataStock, and PDtec across RAG, Knowledge Graph, and evals.
+- Compensation: Full-time CLT · Competitive package
+- Work model: São Paulo, SP Brazil · Hybrid
+- Stack: Python · FastMCP · MCP · FastAPI · PostgreSQL · n8n · Docker · LibreChat · LiteLLM · CrewAI · pgvector
+- Prerequisites: Junior level · No degree or minimum years required · Practical Python, SQL, Linux, Docker & Function Calling
+- Published: Dec 07, 2026
+- Link: https://vemserbinario.gupy.io/jobs/12997968
 
-### Founding Engineer, Agents · Doe
+### Staff Engineer · AI Agents · Nubank
 
-Architect long-running company-native agents with continuous memory and evals across Salesforce, Slack, HubSpot, and Stripe.
+Lead production AI agent architecture across multi-step planning, execution harnesses, guardrails, tracing, and evaluation systems.
 
-### Agent Evaluation & Reliability · Human Delta
+- Compensation: Base salary + Bonus & RSUs
+- Work model: São Paulo, Brazil or Buenos Aires · Hybrid 2–3x/week
+- Stack: LangGraph · OpenAI Agents SDK · MCP · Evals · Guardrails · Tracing · Data Pipelines
+- Prerequisites: 8+ years engineering · BS in Computer Science or related field · Shipped agents & evals · Professional English
+- Published: Dec 09, 2026
+- Link: https://jobs.ashbyhq.com/nubank/c9f6c574-2a57-4542-a3cd-85c8929db8da
 
-Build backend infrastructure, queues, and data models for agent traces, evals, and the Delta Zero control plane serving Disney and ESPN.
+### Software Engineer · AI Agents & Runtime · Dreamshift · Open Source MIT
 
-### AI Engineer Senior · Agent SDKs & MCP
+Own server, desktop, and mobile agent runtime features end to end including sessions, schedules, connectors, and approval flows.
 
-Build core agent Python SDKs, memory services, MCP server templates, and evaluation hooks for production squads.
+- Compensation: USD 76k to 98k/year · Local employment + PTO & benefits
+- Work model: 100% Remote Anywhere · Flexible hours
+- Stack: TypeScript · Node.js · Linux · Claude Code · Codex · Electron · React · Swift · Kotlin
+- Prerequisites: 3+ years shipping production software · No degree required · TypeScript, Node.js, Linux & Claude Code/Codex · Written English
+- Published: Dec 10, 2026
+- Link: https://dreamshift.dev/careers-software-engineer
 
-### Sr AI Engineer · Backend & Platform
+### Senior Full Stack Engineer · MCP & Agents · Loadsmart · Opendock
 
-Build and operate production AI agents for logistics and fleet compliance with full CI/CD, MCP, and evals.
+Build Opendock features and AI layer including MCP servers, tool-calling agents, approval harnesses, CI evals, and LLM tracing.
 
-### Senior Fullstack Engineer · Agent Platform
+- Compensation: Contractor + Equity & Unlimited PTO
+- Work model: 100% Remote in Brazil · Independent Contractor
+- Stack: TypeScript · NestJS · Vue 3 · PostgreSQL · MCP · Mastra · Vercel AI SDK · LangGraph · Langfuse · LangSmith · Braintrust
+- Prerequisites: 5+ years frontend & backend · No degree required · Vue 3, NestJS, PostgreSQL & production LLM tool calling · English
+- Published: Dec 21, 2026
+- Link: https://jobs.lever.co/loadsmart/b7445d29-dc0d-4949-9fb1-e64684ae04d5
 
-Own infrastructure, runtime harnesses, permissions, and evaluation frameworks for autonomous healthcare agent fleets.
+### Founding Harness Engineer · Clera
 
-### Senior AI Engineer · End-to-End Workflows
+Design agent runtime safeguards, system prompts, approval gates, multi-tenant boundaries, and regression eval harnesses for an AI coworker.
 
-Design multi-step agentic workflows with structured outputs, automated evals, and audit trails for regulated finance.
+- Compensation: Up to USD 60k/year + Founding Equity
+- Work model: 100% Remote · Latin America preferred or Eastern Europe
+- Stack: LLM Agents · Agent Harness · System Prompts · Tool Use · Approval Gates · Evals & Regression Tests
+- Prerequisites: 4 to 10+ years experience · No degree required · Production tool-using LLM agents & eval harnesses · English
+- Published: Dec 15, 2026
+- Link: https://jobs.ashbyhq.com/Clera/c9ae935e-c31f-4f8e-ab89-9a516418bc0b
 
-### AI Engineer · Agents & Multimodal
+### Senior AI Engineer · Agentic Systems · Félix Pago · Series C
 
-Build and scale conversational AI agents, RAG pipelines, and latency/quality evals serving millions of users.
+Architect stateful production agentic systems for payments and fraud with evals-as-code, tracing, and RAG optimization.
+
+- Compensation: Competitive salary + Stock options & bonus
+- Work model: Remote in São Paulo, Campinas, or Rio de Janeiro · Off-sites
+- Stack: Python · Google ADK · LangGraph · LangChain · LangFuse · Pydantic · FastAPI · RAG · Evals · GCP · Kubernetes
+- Prerequisites: 7+ years software with 2+ years in LLM apps · No degree required · Mandatory Python, RAG & agents · Fluent English
+- Published: Dec 13, 2026
+- Link: https://jobs.gem.com/felix/am9icG9zdDr4gRNuIt0HDJumE4ZuB0y9
+
+### Senior AI Engineer · Agent Workflows · Trust Wallet
+
+Build internal AI tools and production agent workflows with context management, tool calling, human approval, evaluation datasets, tracing, and security.
+
+- Compensation: Competitive global salary + Benefits
+- Work model: 100% Remote Global · Flexible hours
+- Stack: Golang · Python · RAG · MCP · Tool Calling · Structured Outputs · Evals · LLM Gateways · Tracing · Kubernetes
+- Prerequisites: 4+ years backend engineering & 1–2+ years in LLMs/agents · No degree required · Mandatory Golang coding, Python & eval datasets · Fluent English
+- Published: Dec 16, 2026
+- Link: https://jobs.ashbyhq.com/trust-wallet/87c32867-4e32-473c-b818-8eae0306f46a
 
 ## Talent Pool & Community
 

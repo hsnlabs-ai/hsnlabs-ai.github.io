@@ -3,7 +3,7 @@ title: "Vagas para o mercado de engenharia agêntica · hsnlabs"
 description: "Oportunidades na hsnlabs, posições em empresas parceiras e mural selecionado de vagas para profissionais de engenharia agêntica."
 url: "https://hsnlabs.ai/vagas/"
 locale: "pt-BR"
-updatedAt: "2026-12-16T23:10:00Z"
+updatedAt: "2026-12-22T11:00:00Z"
 ---
 
 # Vagas para o mercado de engenharia agêntica · hsnlabs
@@ -52,49 +52,97 @@ Construa protótipos, integrações MCP, testes automatizados e automações em 
 
 Sua empresa contrata engenheiros ou especialistas em agentes de IA? Envie o link da posição aberta para avaliação editorial gratuita no mural da hsnlabs.
 
-## Mural de Vagas em Agentes de IA
+## Vagas da Semana: Agentic AI
 
-Curadoria de vagas abertas em engenharia e operação de agentes de IA no Brasil e exterior. Candidate-se diretamente no portal de cada empresa.
+Curadoria semanal de vagas recentes e fora do radar em engenharia e operação de agentes de IA no Brasil e exterior. Candidate-se diretamente no portal de cada empresa.
 
-### Machine Learning Engineer · CX Intelligence
+### Engenheiro de IA Generativa · Agentic AI Júnior · Deloitte · Delivery Center
 
-Arquitetar sistemas multiagentes para suporte automatizado em escala conectando LLMs a APIs internas via protocolo MCP.
+Desenvolver agentes inteligentes com LangGraph, pipelines RAG, APIs em FastAPI, integrações MCP e telemetria com OpenTelemetry.
 
-### Engenheiro Especialista · GenAI e Agentes
+- Remuneração: CLT com PLR e pacote de benefícios
+- Modelo de trabalho: Recife PE · Modelo Híbrido CLT
+- Stack: Python · FastAPI · Pydantic · LangChain · LangGraph · RAG · MCP · Azure OpenAI · Bedrock · OpenTelemetry
+- Pré-requisitos: Nível júnior · Sem exigência de diploma · Python POO, APIs REST e LLMs · Inglês intermediário
+- Publicação: 15/12/2026
+- Link: https://deloitte.inhire.app/vagas/42a41b54-ce64-4def-a6cf-f85872e37c7e/engenheiroa-de-ia-generativa-agentic-ai-junior-recife
 
-Construir a plataforma corporativa de agentes da assistente Seven conectando LLMs aos sistemas do banco digital.
+### Analista de IA Júnior · Agentes e MCP · Binario
 
-### Engenheiro de IA III · Trillia Grupo B3
+Construir servidores e ferramentas MCP em Python conectando modelos a bancos PostgreSQL, APIs REST, n8n, LibreChat e Microsoft Teams.
 
-Construir e operar agentes de IA em produção para a empresa da B3 que une Neoway, Neurotech, DataStock e PDtec com RAG, Knowledge Graph e evals.
+- Remuneração: CLT efetivo · Faixa a combinar
+- Modelo de trabalho: São Paulo SP · Modelo Híbrido
+- Stack: Python · FastMCP · MCP · FastAPI · PostgreSQL · n8n · Docker · LibreChat · LiteLLM · CrewAI · pgvector
+- Pré-requisitos: Nível júnior · Sem exigência de diploma ou anos mínimos · Python prático, SQL, Linux, Docker e Function Calling
+- Publicação: 07/12/2026
+- Link: https://vemserbinario.gupy.io/jobs/12997968
 
-### Founding Engineer, Agents · Doe
+### Staff Engineer · AI Agents · Nubank
 
-Arquitetar agentes corporativos de longa duração com memória contínua e evals integrados a ferramentas como Salesforce, Slack, HubSpot e Stripe.
+Liderar arquitetura de agentes em produção com planejamento multi-etapas, harnesses de execução, guardrails, tracing e sistemas de avaliação.
 
-### Agent Evaluation e Reliability · Human Delta
+- Remuneração: Salário fixo + Bônus e ações RSU
+- Modelo de trabalho: São Paulo SP ou Buenos Aires · Híbrido 2 a 3 dias
+- Stack: LangGraph · OpenAI Agents SDK · MCP · Evals · Guardrails · Tracing · Pipelines de Dados
+- Pré-requisitos: 8+ anos de experiência · Bacharelado em Computação ou área correlata · Agentes e evals em produção · Inglês profissional
+- Publicação: 09/12/2026
+- Link: https://jobs.ashbyhq.com/nubank/c9f6c574-2a57-4542-a3cd-85c8929db8da
 
-Construir infraestrutura, filas e modelagem de traces, datasets e versões para o plano de controle Delta Zero com clientes como Disney e ESPN.
+### Software Engineer · Agentes e Runtime · Dreamshift · Open Source MIT
 
-### AI Engineer Sênior · SDKs e Agentes
+Construir de ponta a ponta o servidor de execução, apps desktop e mobile e fluxos de sessões, agendamentos e aprovações de agentes.
 
-Construir SDKs em Python, memória de curto e longo prazo, templates de servidores MCP e hooks de avaliação em produção.
+- Remuneração: US$ 76k a US$ 98k por ano · Contrato local com benefícios
+- Modelo de trabalho: 100% Remoto Global · Horário flexível
+- Stack: TypeScript · Node.js · Linux · Claude Code · Codex · Electron · React · Swift · Kotlin
+- Pré-requisitos: 3+ anos em software de produção · Sem exigência de diploma · TypeScript, Node.js, Linux e Claude Code ou Codex · Inglês escrito
+- Publicação: 10/12/2026
+- Link: https://dreamshift.dev/careers-software-engineer
 
-### Sr AI Engineer · Backend e Plataforma
+### Full Stack Engineer Sênior · MCP e Agentes · Loadsmart · Opendock
 
-Construir e operar agentes de IA em produção para logística e compliance com infraestrutura, CI/CD e observabilidade.
+Desenvolver a plataforma Opendock e sua camada de IA com servidores MCP, agentes, fluxos de aprovação, evals em CI e observabilidade.
 
-### Engenheiro Fullstack Sênior · Agent Platform
+- Remuneração: PJ com Equity + PTO ilimitado
+- Modelo de trabalho: 100% Remoto no Brasil · Contrato PJ
+- Stack: TypeScript · NestJS · Vue 3 · PostgreSQL · MCP · Mastra · Vercel AI SDK · LangGraph · Langfuse · LangSmith · Braintrust
+- Pré-requisitos: 5+ anos em frontend e backend · Sem exigência de diploma · Vue 3, NestJS, PostgreSQL e Tool Calling em produção · Inglês
+- Publicação: 21/12/2026
+- Link: https://jobs.lever.co/loadsmart/b7445d29-dc0d-4949-9fb1-e64684ae04d5
 
-Construir a infraestrutura e os harnesses de execução, memória e segurança para frota de agentes autônomos em saúde.
+### Founding Harness Engineer · Clera
 
-### AI Engineer Sênior · Fluxos Ponta a Ponta
+Projetar o runtime e as travas de segurança de um AI coworker corporativo com tool use, approval gates, isolamento multi-tenant e regressão.
 
-Projetar fluxos agênticos com revisão humana, structured outputs e trilha auditável para operação financeira global.
+- Remuneração: Até US$ 60k por ano + Founding Equity
+- Modelo de trabalho: 100% Remoto · América Latina preferencial ou Leste Europeu
+- Stack: LLM Agents · Agent Harness · System Prompts · Tool Use · Approval Gates · Evals e Regressão
+- Pré-requisitos: 4 a 10+ anos de experiência · Sem exigência de diploma · Agentes LLM com tool use e harnesses de evals em produção · Inglês
+- Publicação: 15/12/2026
+- Link: https://jobs.ashbyhq.com/Clera/c9ae935e-c31f-4f8e-ab89-9a516418bc0b
 
-### AI Engineer · Agentes e Multimodal
+### AI Engineer Sênior · Agentic Systems · Félix Pago · Series C
 
-Escalar pipelines conversacionais, agentes e avaliação contínua de qualidade e latência para milhões de usuários.
+Arquitetar sistemas agênticos com estado para pagamentos e fraude em escala, com evals-as-code, tracing e otimização de pipelines RAG.
+
+- Remuneração: Stock options + Bônus anual e benefícios
+- Modelo de trabalho: Remoto em São Paulo, Campinas ou Rio de Janeiro
+- Stack: Python · Google ADK · LangGraph · LangChain · LangFuse · Pydantic · FastAPI · RAG · Evals · GCP · Kubernetes
+- Pré-requisitos: 7+ anos em software e 2+ anos em IA e LLMs · Sem exigência de diploma · Python obrigatório, RAG e agentes · Inglês fluente
+- Publicação: 13/12/2026
+- Link: https://jobs.gem.com/felix/am9icG9zdDr4gRNuIt0HDJumE4ZuB0y9
+
+### AI Engineer Sênior · Agent Workflows · Trust Wallet
+
+Construir ferramentas e fluxos agênticos internos com gerenciamento de contexto, tool calling, aprovação humana, datasets de avaliação, tracing e segurança.
+
+- Remuneração: Salário competitivo global + Benefícios
+- Modelo de trabalho: 100% Remoto Global · Horário flexível
+- Stack: Golang · Python · RAG · MCP · Tool Calling · Structured Outputs · Evals · LLM Gateways · Tracing · Kubernetes
+- Pré-requisitos: 4+ anos em engenharia backend e 1 a 2+ anos em LLMs e agentes · Sem exigência de diploma · Golang obrigatório em produção, Python e datasets de evals · Inglês fluente
+- Publicação: 16/12/2026
+- Link: https://jobs.ashbyhq.com/trust-wallet/87c32867-4e32-473c-b818-8eae0306f46a
 
 ## Banco de Talentos e Comunidade
 

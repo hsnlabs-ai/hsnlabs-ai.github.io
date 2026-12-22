@@ -2150,6 +2150,32 @@
     /* === END PAPER WIREFRAME UI UNIFIED LAYER === */
 
   
+        .job-meta-row {
+      display: grid;
+      grid-template-columns: 128px minmax(0, 1fr);
+      gap: 4px 14px;
+      align-items: baseline;
+    }
+    .job-meta-row + .job-meta-row {
+      border-top: 1px solid #E2E8F0;
+      padding-top: 7px;
+    }
+    .job-meta-label {
+      font-size: 0.79rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .job-meta-val {
+      color: var(--ink);
+      text-align: left;
+      line-height: 1.45;
+    }
+    @media (max-width: 520px) {
+      .job-meta-row {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+    }
     .mural-filters {
       display: flex;
       gap: 10px;
@@ -2735,7 +2761,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
       <div class="hero-actions" style="display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap;">
         <a href="#roles" class="btn btn-primary" style="padding: 15px 30px; font-size: 1rem;">View Open Positions</a>
         <a href="#hiring" class="btn btn-outline" style="padding: 15px 24px; font-size: 1rem;">Post a Role on the Board</a>
-        <a href="#board" class="btn btn-outline" style="padding: 15px 24px; font-size: 1rem;">AI Agent Jobs Board</a>
+        <a href="#board" class="btn btn-outline" style="padding: 15px 24px; font-size: 1rem;">Jobs of the Week: Agentic AI</a>
       </div>
     </div>
   </section>
@@ -2878,228 +2904,70 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
     </div>
   </section>
 
-  <!-- CURATED AI AGENT JOBS BOARD -->
+  <!-- JOBS OF THE WEEK: AGENTIC AI -->
   <section class="section-block section-alt" id="board" style="padding: 76px 0;">
     <div class="container">
       <div style="text-align: center; max-width: 780px; margin: 0 auto 28px auto;">
         <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.65rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 12px;">
-          AI Agent Jobs Board
+          Jobs of the Week: Agentic AI
         </h2>
         <p style="font-size: 1.02rem; color: var(--body); line-height: 1.6;">
-          Curated openings in AI agent engineering and operations across Brazil and abroad. Apply directly on each company's official portal.
+          Weekly curation of fresh, off-the-radar roles in AI agent engineering and operations across Brazil and abroad. Apply directly on each company's official portal.
         </p>
       </div>
 
       <div class="mural-filters" role="group" aria-label="Job board filters">
-        <button type="button" class="mural-filter-btn active" data-filter="all">All · 228</button>
+        <button type="button" class="mural-filter-btn active" data-filter="all">This Week · 8</button>
+        <button type="button" class="mural-filter-btn" data-filter="entrada">Entry &amp; Junior</button>
         <button type="button" class="mural-filter-btn" data-filter="brasil">Brazil</button>
-        <button type="button" class="mural-filter-btn" data-filter="internacional">US Visa &amp; Remote USD</button>
+        <button type="button" class="mural-filter-btn" data-filter="internacional">Remote USD &amp; Global</button>
         <button type="button" class="mural-filter-btn" data-filter="langgraph_mcp">LangGraph &amp; MCP</button>
       </div>
 
       <div class="jobs-grid-2">
-        <div class="card mural-job-card" data-cats="all brasil langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
-          <div>
-            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
-              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
-                <img src="/assets/images/jobs/coinbase.png" alt="Coinbase" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
-                <div style="min-width: 0;">
-                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Coinbase</div>
-                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Machine Learning Engineer · CX Intelligence</h3>
-                </div>
-              </div>
-            </div>
-
-            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
-              Architect multi-agent support workflows at scale connecting LLMs to internal APIs via Model Context Protocol.
-            </p>
-
-            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Compensation</span>
-                <span style="color: var(--ink); font-weight: 600; text-align: right;">Brazil Full-Time + Comprehensive Benefits</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">LOCATION</span>
-                <span style="color: var(--ink); text-align: right;">Remote in Brazil with quarterly offsites</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Stack</span>
-                <span style="color: var(--ink); text-align: right;">Python · LangGraph · Google ADK · MCP · Evals</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">PUBLISHED</span>
-                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600; color: var(--ink); text-align: right;">Dec 4, 2026</span>
-              </div>
-            </div>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="https://www.coinbase.com/careers/positions/8031260?gh_jid=8031260" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; text-align: right;">Last updated Dec 10, 2026</div>
-          </div>
-        </div>
-
-        <div class="card mural-job-card" data-cats="all brasil langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
-          <div>
-            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
-              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
-                <img src="/assets/images/jobs/inter.png" alt="Banco Inter" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
-                <div style="min-width: 0;">
-                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Banco Inter</div>
-                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Software Developer Specialist · GenAI & Agents</h3>
-                </div>
-              </div>
-            </div>
-
-            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
-              Build the generative AI agent platform behind Seven, connecting orchestrated LLMs to digital banking core APIs.
-            </p>
-
-            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Compensation</span>
-                <span style="color: var(--ink); font-weight: 600; text-align: right;">BRL 153k to 208k/year · Full-Time + Inter Benefits</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">LOCATION</span>
-                <span style="color: var(--ink); text-align: right;">Belo Horizonte, Brazil · Hybrid · Seven Assistant</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Stack</span>
-                <span style="color: var(--ink); text-align: right;">Java · Python · FastAPI · LangGraph · pgvector · LiteLLM · MCP · Bedrock</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">PUBLISHED</span>
-                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600; color: var(--ink); text-align: right;">Nov 23, 2026</span>
-              </div>
-            </div>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="https://job-boards.greenhouse.io/inter/jobs/4662330005" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; text-align: right;">Last updated Dec 16, 2026</div>
-          </div>
-        </div>
-
-        <div class="card mural-job-card" data-cats="all brasil" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
-          <div>
-            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
-              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
-                <img src="/assets/images/jobs/trillia.png" alt="Trillia B3 Group" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
-                <div style="min-width: 0;">
-                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Trillia · B3 Group</div>
-                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">AI Engineer III</h3>
-                </div>
-              </div>
-            </div>
-
-            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
-              Build and operate production AI agents for the B3 data and AI company uniting Neoway, Neurotech, DataStock, and PDtec across RAG, Knowledge Graph, and evals.
-            </p>
-
-            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Compensation</span>
-                <span style="color: var(--ink); font-weight: 600; text-align: right;">BRL 137k to 221k/year · Benefits &amp; Profit Sharing</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">LOCATION</span>
-                <span style="color: var(--ink); text-align: right;">100% Remote across Brazil</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Stack</span>
-                <span style="color: var(--ink); text-align: right;">Python · LLM Agents · RAG &amp; Reranking · Knowledge Graph · Harness · Evals</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">PUBLISHED</span>
-                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600; color: var(--ink); text-align: right;">Dec 15, 2026</span>
-              </div>
-            </div>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="https://trillia.inhire.app/vagas/7916f8fd-a9ea-41e9-afd2-cb2952a09d36/engenheiro-de-ia-iii" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; text-align: right;">Last updated Dec 16, 2026</div>
-          </div>
-        </div>
 
         <div class="card mural-job-card" data-cats="all internacional" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
               <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
-                <img src="/assets/images/jobs/doe.png" alt="Doe" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
+                <img src="/assets/images/jobs/clera.png" alt="Clera" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="eager" decoding="async">
                 <div style="min-width: 0;">
-                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Doe · Y Combinator S25</div>
-                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Founding Engineer, Agents</h3>
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Clera</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Founding Harness Engineer</h3>
                 </div>
               </div>
             </div>
 
             <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
-              Architect long-running company-native agents with continuous memory and evals across Salesforce, Slack, HubSpot, and Stripe.
+              Design agent runtime safeguards, system prompts, approval gates, multi-tenant boundaries, and regression eval harnesses for an AI coworker.
             </p>
 
             <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Compensation</span>
-                <span style="color: var(--ink); font-weight: 600; text-align: right;">USD 150k to 300k/year + 0.25% to 2% Equity</span>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Compensation</span>
+                <span class="job-meta-val" style="font-weight: 600;">Up to USD 60k/year + Founding Equity</span>
               </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">LOCATION</span>
-                <span style="color: var(--ink); text-align: right;">San Francisco, US · In-person · H-1B Visa</span>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Work model</span>
+                <span class="job-meta-val">100% Remote · Latin America preferred or Eastern Europe</span>
               </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Stack</span>
-                <span style="color: var(--ink); text-align: right;">Python · Long-Running Agents · Memory · Evals · Tool Use</span>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Stack</span>
+                <span class="job-meta-val">LLM Agents · Agent Harness · System Prompts · Tool Use · Approval Gates · Evals &amp; Regression Tests</span>
               </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">PUBLISHED</span>
-                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600; color: var(--ink); text-align: right;">Dec 15, 2026</span>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Prerequisites</span>
+                <span class="job-meta-val">4 to 10+ years experience · No degree required · Production tool-using LLM agents &amp; eval harnesses · English</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Published</span>
+                <span class="job-meta-val" style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600;">Dec 15, 2026</span>
               </div>
             </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="https://doe.so/careers" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; text-align: right;">Last updated Dec 16, 2026</div>
-          </div>
-        </div>
-
-        <div class="card mural-job-card" data-cats="all internacional" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
-          <div>
-            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
-              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
-                <img src="/assets/images/jobs/humandelta.png" alt="Human Delta" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
-                <div style="min-width: 0;">
-                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Human Delta · Control Plane</div>
-                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Agent Evaluation &amp; Reliability</h3>
-                </div>
-              </div>
-            </div>
-
-            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
-              Build backend infrastructure, queues, and data models for agent traces, evals, and the Delta Zero control plane serving Disney and ESPN.
-            </p>
-
-            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Compensation</span>
-                <span style="color: var(--ink); font-weight: 600; text-align: right;">USD 120k to 180k/year + 0.25% to 1% Equity</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">LOCATION</span>
-                <span style="color: var(--ink); text-align: right;">San Francisco, US · In-person · O-1, OPT &amp; H-1B Visa</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Stack</span>
-                <span style="color: var(--ink); text-align: right;">TypeScript · Node.js &amp; Bun · PostgreSQL · Queues · Evals · Tracing</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">PUBLISHED</span>
-                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600; color: var(--ink); text-align: right;">Dec 15, 2026</span>
-              </div>
-            </div>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="https://humandelta.ai/careers" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; text-align: right;">Last updated Dec 16, 2026</div>
+            <a href="https://jobs.ashbyhq.com/Clera/c9ae935e-c31f-4f8e-ab89-9a516418bc0b" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
+            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; text-align: right;">Last updated Dec 22, 2026</div>
           </div>
         </div>
 
@@ -3107,212 +2975,97 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
               <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
-                <img src="/assets/images/jobs/ciandt.png" alt="CI&T" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
+                <img src="/assets/images/jobs/felix.png" alt="Félix Pago · Series C" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="eager" decoding="async">
                 <div style="min-width: 0;">
-                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">CI&T</div>
-                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">AI Engineer Senior · Agent SDKs & MCP</h3>
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Félix Pago · Series C</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Senior AI Engineer · Agentic Systems</h3>
                 </div>
               </div>
             </div>
 
             <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
-              Build core agent Python SDKs, memory services, MCP server templates, and evaluation hooks for production squads.
+              Architect stateful production agentic systems for payments and fraud with evals-as-code, tracing, and RAG optimization.
             </p>
 
             <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Compensation</span>
-                <span style="color: var(--ink); font-weight: 600; text-align: right;">Brazil Full-Time + Profit Sharing</span>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Compensation</span>
+                <span class="job-meta-val" style="font-weight: 600;">Competitive salary + Stock options &amp; bonus</span>
               </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">LOCATION</span>
-                <span style="color: var(--ink); text-align: right;">Remote across Brazil</span>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Work model</span>
+                <span class="job-meta-val">Remote in São Paulo, Campinas, or Rio de Janeiro · Off-sites</span>
               </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Stack</span>
-                <span style="color: var(--ink); text-align: right;">Python · LangGraph · Claude Agent SDK · MCP · AWS</span>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Stack</span>
+                <span class="job-meta-val">Python · Google ADK · LangGraph · LangChain · LangFuse · Pydantic · FastAPI · RAG · Evals · GCP · Kubernetes</span>
               </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">PUBLISHED</span>
-                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600; color: var(--ink); text-align: right;">Nov 5, 2026</span>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Prerequisites</span>
+                <span class="job-meta-val">7+ years software with 2+ years in LLM apps · No degree required · Mandatory Python, RAG &amp; agents · Fluent English</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Published</span>
+                <span class="job-meta-val" style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600;">Dec 13, 2026</span>
               </div>
             </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="https://jobs.lever.co/ciandt/b4f02ee0-09d6-46fc-b0f0-43d55852869a" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; text-align: right;">Last updated Dec 10, 2026</div>
+            <a href="https://jobs.gem.com/felix/am9icG9zdDr4gRNuIt0HDJumE4ZuB0y9" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
+            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; text-align: right;">Last updated Dec 22, 2026</div>
           </div>
         </div>
+
 
         <div class="card mural-job-card" data-cats="all internacional langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
               <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
-                <img src="/assets/images/jobs/arionkoder.png" alt="Arionkoder" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
+                <img src="/assets/images/jobs/trustwallet.png" alt="Trust Wallet" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="eager" decoding="async">
                 <div style="min-width: 0;">
-                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Arionkoder</div>
-                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Sr AI Engineer · Backend & Platform</h3>
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Trust Wallet</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Senior AI Engineer · Agent Workflows</h3>
                 </div>
               </div>
             </div>
 
             <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
-              Build and operate production AI agents for logistics and fleet compliance with full CI/CD, MCP, and evals.
+              Build internal AI tools and production agent workflows with context management, tool calling, human approval, evaluation datasets, tracing, and security.
             </p>
 
             <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Compensation</span>
-                <span style="color: var(--ink); font-weight: 600; text-align: right;">Monthly USD Fee + 20 Business Days PTO</span>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Compensation</span>
+                <span class="job-meta-val" style="font-weight: 600;">Competitive global salary + Benefits</span>
               </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">LOCATION</span>
-                <span style="color: var(--ink); text-align: right;">Remote LATAM · US Eastern Overlap</span>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Work model</span>
+                <span class="job-meta-val">100% Remote Global · Flexible hours</span>
               </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Stack</span>
-                <span style="color: var(--ink); text-align: right;">Python · TypeScript · MCP · Agent SDKs · Databricks · Evals</span>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Stack</span>
+                <span class="job-meta-val">Golang · Python · RAG · MCP · Tool Calling · Structured Outputs · Evals · LLM Gateways · Tracing · Kubernetes</span>
               </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">PUBLISHED</span>
-                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600; color: var(--ink); text-align: right;">Nov 2, 2026</span>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Prerequisites</span>
+                <span class="job-meta-val">4+ years backend engineering &amp; 1–2+ years in LLMs/agents · No degree required · Mandatory Golang coding, Python &amp; eval datasets · Fluent English</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Published</span>
+                <span class="job-meta-val" style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600;">Dec 16, 2026</span>
               </div>
             </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="https://job-boards.greenhouse.io/arionkoder/jobs/5470073008" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; text-align: right;">Last updated Dec 10, 2026</div>
+            <a href="https://jobs.ashbyhq.com/trust-wallet/87c32867-4e32-473c-b818-8eae0306f46a" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
+            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; text-align: right;">Last updated Dec 22, 2026</div>
           </div>
         </div>
-
-        <div class="card mural-job-card" data-cats="all brasil internacional" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
-          <div>
-            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
-              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
-                <img src="/assets/images/jobs/commure.png" alt="Commure" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
-                <div style="min-width: 0;">
-                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Commure</div>
-                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Senior Fullstack Engineer · Agent Platform</h3>
-                </div>
-              </div>
-            </div>
-
-            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
-              Own infrastructure, runtime harnesses, permissions, and evaluation frameworks for autonomous healthcare agent fleets.
-            </p>
-
-            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Compensation</span>
-                <span style="color: var(--ink); font-weight: 600; text-align: right;">USD 50k to USD 93k/year + Equity</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">LOCATION</span>
-                <span style="color: var(--ink); text-align: right;">Rio de Janeiro · Hybrid</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Stack</span>
-                <span style="color: var(--ink); text-align: right;">Python · Agent Harnesses · Linux · Kubernetes · Evals</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">PUBLISHED</span>
-                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600; color: var(--ink); text-align: right;">Oct 27, 2026</span>
-              </div>
-            </div>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="https://jobs.ashbyhq.com/Commure/145d71a2-94d2-40b8-98c3-ea20525c0521" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; text-align: right;">Last updated Dec 10, 2026</div>
-          </div>
-        </div>
-
-        <div class="card mural-job-card" data-cats="all brasil" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
-          <div>
-            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
-              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
-                <img src="/assets/images/jobs/jeeves.png" alt="Jeeves" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
-                <div style="min-width: 0;">
-                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Jeeves</div>
-                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Senior AI Engineer · End-to-End Workflows</h3>
-                </div>
-              </div>
-            </div>
-
-            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
-              Design multi-step agentic workflows with structured outputs, automated evals, and audit trails for regulated finance.
-            </p>
-
-            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Compensation</span>
-                <span style="color: var(--ink); font-weight: 600; text-align: right;">Competitive Global Package</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">LOCATION</span>
-                <span style="color: var(--ink); text-align: right;">São Paulo · Remote or Hybrid</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Stack</span>
-                <span style="color: var(--ink); text-align: right;">Python · Anthropic e OpenAI · Evals · Tracing · SQL</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">PUBLISHED</span>
-                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600; color: var(--ink); text-align: right;">Oct 10, 2026</span>
-              </div>
-            </div>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="https://jobs.lever.co/tryjeeves/b293a996-baf1-453d-9883-75854c0072d0" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; text-align: right;">Last updated Dec 10, 2026</div>
-          </div>
-        </div>
-
-        <div class="card mural-job-card" data-cats="all brasil langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
-          <div>
-            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
-              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
-                <img src="/assets/images/jobs/arena.png" alt="Arena" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="lazy" decoding="async">
-                <div style="min-width: 0;">
-                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Arena</div>
-                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">AI Engineer · Agents & Multimodal</h3>
-                </div>
-              </div>
-            </div>
-
-            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
-              Build and scale conversational AI agents, RAG pipelines, and latency/quality evals serving millions of users.
-            </p>
-
-            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.84rem;">
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Compensation</span>
-                <span style="color: var(--ink); font-weight: 600; text-align: right;">Competitive Package + 4 Weeks PTO</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">LOCATION</span>
-                <span style="color: var(--ink); text-align: right;">São Paulo, Brazil</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">Stack</span>
-                <span style="color: var(--ink); text-align: right;">Python · LangChain · LangGraph · RAG · Tool Calling · AWS</span>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #E2E8F0; padding-top: 6px;">
-                <span style="font-size: 0.8rem; font-weight: 600; color: var(--muted);">PUBLISHED</span>
-                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600; color: var(--ink); text-align: right;">Oct 6, 2026</span>
-              </div>
-            </div>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="https://job-boards.greenhouse.io/arenaim/jobs/4740889005" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Apply on official portal ↗</a>
-            <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 8px; text-align: right;">Last updated Dec 10, 2026</div>
-          </div>
-        </div>
-
       </div>
 
       <div class="mural-pagination-bar" aria-label="Job board pagination">
         <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600; color: var(--muted);">
-          Showing 10 of 228 roles
+          Showing 8 weekly roles · 228 in catalog
         </div>
         <div class="mural-page-controls">
           <button type="button" class="mural-page-btn is-active" aria-current="page">1</button>
