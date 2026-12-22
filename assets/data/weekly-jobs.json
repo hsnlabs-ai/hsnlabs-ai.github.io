@@ -1,0 +1,672 @@
+{
+  "updated_pt": "22/12/2026",
+  "updated_en": "Dec 22, 2026",
+  "updated_iso": "2026-12-22",
+  "jobs": [
+    {
+      "slug": "deloitte-agentic-ai-junior-recife",
+      "company": "Deloitte · Delivery Center",
+      "company_short": "Deloitte",
+      "logo": "/assets/images/jobs/deloitte.png",
+      "apply_url": "https://deloitte.inhire.app/vagas/42a41b54-ce64-4def-a6cf-f85872e37c7e/engenheiroa-de-ia-generativa-agentic-ai-junior-recife",
+      "filter_cats": "all brasil langgraph_mcp entrada",
+      "published_iso": "2026-12-15",
+      "published_pt": "15/12/2026",
+      "published_en": "Dec 15, 2026",
+      "employment_type": ["FULL_TIME"],
+      "is_remote": false,
+      "location_city": "Recife",
+      "location_region": "PE",
+      "location_country": "BR",
+      "title_pt": "Engenheiro de IA Generativa · Agentic AI Júnior",
+      "title_en": "Generative AI Engineer · Agentic AI Junior",
+      "summary_pt": "Desenvolver agentes inteligentes com LangGraph, pipelines RAG, APIs em FastAPI, integrações MCP e telemetria com OpenTelemetry.",
+      "summary_en": "Build production AI agents with LangGraph, RAG pipelines, FastAPI APIs, basic MCP integrations, and OpenTelemetry tracing.",
+      "comp_pt": "CLT com PLR e pacote de benefícios",
+      "comp_en": "Full-time CLT with PLR & benefits",
+      "loc_pt": "Recife PE · Modelo Híbrido CLT",
+      "loc_en": "Recife, PE Brazil · Hybrid CLT",
+      "stack_short": "Python · FastAPI · LangGraph · MCP · RAG",
+      "stack_full": "Python · FastAPI · Pydantic · LangChain · LangGraph · RAG · MCP · Azure OpenAI · Amazon Bedrock · OpenTelemetry · Docker · SQL",
+      "req_summary_pt": "Nível júnior · Sem exigência de diploma · Python POO, APIs REST e LLMs · Inglês intermediário",
+      "req_summary_en": "Junior level · No degree required in posting · Python OOP, REST APIs & LLMs · Intermediate English",
+      "about_pt": [
+        "Posição júnior no Delivery Center da Deloitte no Recife para atuar no desenvolvimento, testes e manutenção de soluções corporativas baseadas em IA Generativa e agentes inteligentes.",
+        "O time trabalha com arquiteturas de agentes conectadas a sistemas corporativos e dados internos, acompanhado por profissionais mais experientes em engenharia de software e IA."
+      ],
+      "about_en": [
+        "Junior position inside Deloitte's Recife Delivery Center focused on building, testing, and maintaining enterprise Generative AI and intelligent agent solutions.",
+        "You join engineering squads integrating agentic workflows into corporate systems and APIs alongside senior engineers."
+      ],
+      "responsibilities_pt": [
+        "Desenvolver agentes de IA usando LangChain, LangGraph ou frameworks equivalentes seguindo padrões técnicos estabelecidos",
+        "Implementar integrações com provedores de LLMs como Azure OpenAI e Amazon Bedrock",
+        "Construir componentes de agentes com prompts estruturados, ferramentas, function calling e gerenciamento de contexto",
+        "Apoiar soluções de RAG com embeddings e bancos de dados vetoriais",
+        "Desenvolver e consumir APIs REST usando Python, FastAPI e Pydantic",
+        "Implementar integrações básicas utilizando Model Context Protocol · MCP",
+        "Instrumentar logs, métricas e traces com OpenTelemetry além de testes unitários e avaliações básicas"
+      ],
+      "responsibilities_en": [
+        "Build AI agents with LangChain, LangGraph, or equivalent frameworks following established technical architectures",
+        "Integrate Large Language Models via Azure OpenAI, Amazon Bedrock, and compatible providers",
+        "Develop agent components including structured prompts, tools, function calling, and context management",
+        "Support Retrieval-Augmented Generation solutions using embeddings and vector databases",
+        "Build and consume REST APIs with Python, FastAPI, and Pydantic",
+        "Implement foundational Model Context Protocol integrations and state persistence mechanisms",
+        "Set up OpenTelemetry logs, metrics, traces, automated tests, and basic agent evaluations"
+      ],
+      "requirements_pt": [
+        "Nível júnior sem exigência explícita de formação superior ou tempo mínimo de anos no anúncio",
+        "Conhecimento em Python, programação orientada a objetos, manipulação de dados e consumo de APIs",
+        "Conhecimento em desenvolvimento de APIs REST com FastAPI e bibliotecas como Pydantic",
+        "Conhecimento básico em IA Generativa, LLMs, embeddings, RAG, bancos vetoriais e Prompt Engineering",
+        "Familiaridade com LangChain, LangGraph, Git, SQL, testes automatizados, Docker e nuvem AWS ou Azure",
+        "Noções de segurança, autenticação e observabilidade com OpenTelemetry",
+        "Inglês intermediário para leitura de documentação técnica e interações"
+      ],
+      "requirements_en": [
+        "Junior level with no explicit degree or minimum year count mandated in the posting",
+        "Solid foundation in Python, object-oriented programming, data handling, and REST APIs with FastAPI and Pydantic",
+        "Foundational knowledge of LLMs, embeddings, prompt engineering, RAG, and vector databases",
+        "Familiarity with LangChain, LangGraph, Git, SQL, automated testing, Docker, and AWS or Azure",
+        "Basic understanding of security, authentication, and observability with OpenTelemetry",
+        "Intermediate English for technical documentation and collaboration"
+      ],
+      "differentials_pt": [
+        "Projetos acadêmicos, pessoais ou profissionais com LangChain, LangGraph, MCP ou LlamaIndex",
+        "Familiaridade com Azure OpenAI, Amazon Bedrock, Azure AI Search, Databricks e Delta Lake",
+        "Noções de TypeScript e ferramentas de avaliação e observabilidade como Ragas, DeepEval, LangSmith ou Langfuse"
+      ],
+      "differentials_en": [
+        "Personal, academic, or work projects using LangChain, LangGraph, MCP, or LlamaIndex",
+        "Exposure to Azure OpenAI, Amazon Bedrock, Azure AI Search, Databricks, or Delta Lake",
+        "Familiarity with TypeScript and AI evaluation tooling such as Ragas, DeepEval, LangSmith, or Langfuse"
+      ],
+      "benefits_pt": [
+        "Regime CLT híbrido em Recife com participação nos lucros · PLR",
+        "Assistência médica e odontológica, cartão multibenefícios, auxílio-internet e seguro de vida",
+        "Wellhub, dia de folga no mês do aniversário, mentoria com coach e plataforma de cursos e idiomas"
+      ],
+      "benefits_en": [
+        "Hybrid CLT employment in Recife with annual profit sharing",
+        "Medical and dental coverage, flexible benefits card, home internet stipend, and life insurance",
+        "Wellhub wellness benefit, birthday day off, structured coaching, and corporate language/learning platform"
+      ]
+    },
+    {
+      "slug": "binario-analista-ia-agentes-mcp-sp",
+      "company": "Binario",
+      "company_short": "Binario",
+      "logo": "/assets/images/jobs/binario.png",
+      "apply_url": "https://vemserbinario.gupy.io/jobs/12997968",
+      "filter_cats": "all brasil langgraph_mcp entrada",
+      "published_iso": "2026-12-07",
+      "published_pt": "07/12/2026",
+      "published_en": "Dec 07, 2026",
+      "employment_type": ["FULL_TIME"],
+      "is_remote": false,
+      "location_city": "São Paulo",
+      "location_region": "SP",
+      "location_country": "BR",
+      "title_pt": "Analista de IA Júnior · Agentes e MCP",
+      "title_en": "AI Analyst Junior · Agents & MCP",
+      "summary_pt": "Construir servidores e ferramentas MCP em Python conectando modelos a bancos PostgreSQL, APIs REST, n8n, LibreChat e Microsoft Teams.",
+      "summary_en": "Build Python MCP servers and tools connecting LLMs to PostgreSQL, REST APIs, n8n, LibreChat, and Microsoft Teams workflows.",
+      "comp_pt": "CLT efetivo · Faixa a combinar",
+      "comp_en": "Full-time CLT · Competitive package",
+      "loc_pt": "São Paulo SP · Modelo Híbrido",
+      "loc_en": "São Paulo, SP Brazil · Hybrid",
+      "stack_short": "Python · FastMCP · MCP · n8n · PostgreSQL",
+      "stack_full": "Python · FastMCP · MCP · FastAPI · PostgreSQL · n8n · Docker · Docker Compose · Linux · LibreChat · LiteLLM · LangChain · LlamaIndex · CrewAI · pgvector",
+      "req_summary_pt": "Nível júnior · Sem exigência de diploma ou anos mínimos · Python prático, SQL, Linux, Docker e Function Calling",
+      "req_summary_en": "Junior level · No degree or minimum years required · Practical Python, SQL, Linux, Docker & Function Calling",
+      "about_pt": [
+        "Posição técnica voltada à expansão do ecossistema corporativo de agentes de inteligência artificial da Binario em São Paulo.",
+        "O foco principal está na criação de integrações e servidores no protocolo MCP conectando modelos de linguagem a bancos internos, APIs de chamados e fluxos operacionais."
+      ],
+      "about_en": [
+        "Technical junior role expanding Binario's corporate AI agent ecosystem in São Paulo.",
+        "Primary mission centers on building Model Context Protocol tools and servers connecting LLMs to PostgreSQL, internal APIs, and operational workflows."
+      ],
+      "responsibilities_pt": [
+        "Criar servidores e ferramentas MCP em Python para consulta de dados em tempo real no PostgreSQL e APIs REST",
+        "Modelar instruções de sistema, guardrails e habilidades de agentes no LibreChat e Microsoft Teams",
+        "Conectar agentes a fluxos operacionais e webhooks utilizando n8n e APIs internas",
+        "Gerenciar containers de novos agentes e ferramentas com Docker e Docker Compose em ambiente Linux",
+        "Executar baterias práticas de testes validando alucinações, function calling e consumo de tokens",
+        "Documentar esquemas JSON das ferramentas criadas e guias de uso para outros times"
+      ],
+      "responsibilities_en": [
+        "Develop Python MCP servers and tools giving models real-time access to PostgreSQL and REST services",
+        "Design system prompts, guardrails, and agent skills inside LibreChat and Microsoft Teams gateways",
+        "Wire agents to operational workflows and webhooks via n8n and internal APIs",
+        "Deploy and manage containerized agent services using Docker and Docker Compose on Linux",
+        "Run hands-on agent evaluations checking hallucinations, tool-call execution, and token usage",
+        "Document JSON tool schemas and integration guides for internal teams"
+      ],
+      "requirements_pt": [
+        "Nível júnior sem exigência de graduação específica ou tempo mínimo fechado no anúncio",
+        "Python intermediário ou prático para criar scripts, manipular JSON, tratar erros e fazer chamadas HTTP com requests ou httpx",
+        "Noções de frameworks web leves ou assíncronos como FastAPI ou FastMCP",
+        "Fundamentos sólidos de SQL em PostgreSQL ou MySQL com consultas, JOINs e agregações",
+        "Prática em Linux via terminal, Docker, Docker Compose e versionamento com Git",
+        "Compreensão clara de prompts de sistema, tokens, janela de contexto, embeddings e Function Calling"
+      ],
+      "requirements_en": [
+        "Junior level with no specific degree or minimum years requirement listed",
+        "Practical Python scripting skills handling JSON, error handling, HTTP clients, and FastAPI or FastMCP",
+        "Solid SQL fundamentals for PostgreSQL or MySQL including joins, filters, and aggregations",
+        "Hands-on comfort with Linux terminal, Docker, Docker Compose, and Git pull-request workflows",
+        "Clear grasp of system vs user prompts, context windows, embeddings, and LLM function calling"
+      ],
+      "differentials_pt": [
+        "Experiência prévia construindo ou testando servidores MCP da Anthropic ou open-source",
+        "Prática com automação de fluxos no n8n e ecossistemas como LibreChat, LiteLLM, LangChain, LlamaIndex ou CrewAI",
+        "Conhecimento básico de RAG, busca vetorial com pgvector ou OpenSearch e proxy reverso com Nginx ou Caddy"
+      ],
+      "differentials_en": [
+        "Prior experiments building or running open-source MCP servers",
+        "Experience with n8n workflow automation and corporate LLM tooling such as LibreChat, LiteLLM, LangChain, or CrewAI",
+        "Foundational familiarity with RAG, pgvector search, and Nginx or Caddy reverse proxies"
+      ],
+      "benefits_pt": [
+        "Contratação CLT efetiva em modelo híbrido na região da Avenida Nove de Julho, São Paulo SP"
+      ],
+      "benefits_en": [
+        "Full-time CLT employment in a hybrid schedule in São Paulo, Brazil"
+      ]
+    },
+    {
+      "slug": "nubank-staff-engineer-ai-agents",
+      "company": "Nubank",
+      "company_short": "Nubank",
+      "logo": "/assets/images/jobs/nubank.png",
+      "apply_url": "https://jobs.ashbyhq.com/nubank/c9f6c574-2a57-4542-a3cd-85c8929db8da",
+      "filter_cats": "all brasil langgraph_mcp",
+      "published_iso": "2026-12-09",
+      "published_pt": "09/12/2026",
+      "published_en": "Dec 09, 2026",
+      "employment_type": ["FULL_TIME"],
+      "is_remote": false,
+      "location_city": "São Paulo",
+      "location_region": "SP",
+      "location_country": "BR",
+      "title_pt": "Staff Engineer · AI Agents",
+      "title_en": "Staff Engineer · AI Agents",
+      "summary_pt": "Liderar arquitetura de agentes em produção com planejamento multi-etapas, harnesses de execução, guardrails, tracing e sistemas de avaliação.",
+      "summary_en": "Lead production AI agent architecture across multi-step planning, execution harnesses, guardrails, tracing, and evaluation systems.",
+      "comp_pt": "Salário fixo + Bônus e ações RSU",
+      "comp_en": "Base salary + Bonus & RSUs",
+      "loc_pt": "São Paulo SP ou Buenos Aires · Híbrido 2 a 3 dias",
+      "loc_en": "São Paulo, Brazil or Buenos Aires · Hybrid 2–3x/week",
+      "stack_short": "LangGraph · OpenAI Agents SDK · MCP · Evals · Tracing",
+      "stack_full": "LangGraph · OpenAI Agents SDK · MCP · Evals · Guardrails · Tracing · Feature Pipelines · Fine-tuning",
+      "req_summary_pt": "8+ anos de experiência · Bacharelado em Computação ou área correlata · Agentes e evals em produção · Inglês profissional",
+      "req_summary_en": "8+ years engineering · BS in Computer Science or related field · Shipped agents & evals · Professional English",
+      "about_pt": [
+        "Liderança técnica sênior para construir a próxima geração de agentes de IA em produção no Nubank, atuando como engenheiro fundador dentro de um time enxuto e orientado a builders.",
+        "Todos no time escrevem código e atuam junto a especialistas de domínio, transformando objetivos abertos em software confiável com avaliação contínua."
+      ],
+      "about_en": [
+        "Lead the technical architecture and engineering execution of production AI agents at Nubank on a lean, builder-first founding team.",
+        "Engineers, PMs, and designers all ship code together alongside domain experts to take autonomous agents from prototype to reliable scale."
+      ],
+      "responsibilities_pt": [
+        "Projetar, construir e operar agentes de IA em produção com tool use, planejamento multi-etapas e memória",
+        "Desenvolver o harness de execução cobrindo orquestração, guardrails, tracing e controle de custo e latência",
+        "Criar sistemas de avaliação que comprovem objetivamente quando um agente evoluiu antes de ir ao ar",
+        "Tomar decisões de arquitetura e definir padrões técnicos via design docs e code reviews",
+        "Atuar como contraparte técnica da liderança da plataforma e orientar outros engenheiros"
+      ],
+      "responsibilities_en": [
+        "Design, build, and operate production AI agents featuring tool use, multi-step planning, and memory",
+        "Build the execution harness including orchestration, guardrails, tracing, cost control, and latency optimization",
+        "Create automated evaluation systems that gate deployments based on measurable quality gains",
+        "Drive architectural standards through design docs, code reviews, and technical mentorship",
+        "Partner directly with platform leadership, PMs, and designers to turn ambiguous needs into shipped systems"
+      ],
+      "requirements_pt": [
+        "Bacharelado em Ciência da Computação ou área correlata e 8+ anos de experiência profissional em engenharia de software",
+        "Histórico comprovado colocando agentes baseados em LLMs em produção e respondendo por sua confiabilidade",
+        "Experiência construindo suítes de evals para agentes com datasets, avaliadores automatizados e testes de regressão",
+        "Vivência projetando runtimes de agentes com observabilidade, tratamento de falhas e guardrails",
+        "Liderança técnica em times enxutos onde todos programam e mentoria por revisão de design e código",
+        "Inglês profissional para colaboração diária com times no Brasil, Canadá e Estados Unidos"
+      ],
+      "requirements_en": [
+        "Bachelor's degree in Computer Science or related field plus 8+ years of software engineering experience",
+        "Proven record shipping LLM-based agents to production and owning operational reliability",
+        "Experience building evaluation harnesses with curated datasets, automated graders, and regression suites",
+        "Deep runtime engineering background covering observability, error recovery, and guardrails",
+        "Experience setting technical direction for small engineering squads",
+        "Professional English proficiency for daily collaboration across Brazil, Canada, and the US"
+      ],
+      "differentials_pt": [
+        "Base em dados ou ML envolvendo feature pipelines, avaliação de modelos ou fine-tuning",
+        "Experiência com LangGraph, OpenAI Agents SDK ou Model Context Protocol · MCP",
+        "Vivência em times fundadores ou em estágio inicial e uso diário de ferramentas de codificação com IA"
+      ],
+      "differentials_en": [
+        "Data or ML engineering background across feature pipelines, model evals, or fine-tuning",
+        "Hands-on experience with LangGraph, OpenAI Agents SDK, or Model Context Protocol",
+        "Early-stage or founding squad experience and daily fluency with AI coding assistants"
+      ],
+      "benefits_pt": [
+        "Modelo híbrido no escritório de São Paulo de 2 a 3 dias por semana em dias de conexão da equipe",
+        "Pacote corporativo completo compatível com nível Staff em fintech de grande porte"
+      ],
+      "benefits_en": [
+        "Hybrid model 2 to 3 days per week in São Paulo or Buenos Aires",
+        "Staff-level compensation package at a leading LatAm digital financial platform"
+      ]
+    },
+    {
+      "slug": "dreamshift-software-engineer-ai-agents-runtime",
+      "company": "Dreamshift · Open Source MIT",
+      "company_short": "Dreamshift",
+      "logo": "/assets/images/jobs/dreamshift.png",
+      "apply_url": "https://dreamshift.dev/careers-software-engineer",
+      "filter_cats": "all internacional",
+      "published_iso": "2026-12-10",
+      "published_pt": "10/12/2026",
+      "published_en": "Dec 10, 2026",
+      "employment_type": ["FULL_TIME"],
+      "is_remote": true,
+      "location_city": "Remote",
+      "location_region": "Anywhere",
+      "location_country": "GLOBAL",
+      "title_pt": "Software Engineer · Agentes e Runtime",
+      "title_en": "Software Engineer · AI Agents & Runtime",
+      "summary_pt": "Construir de ponta a ponta o servidor de execução, apps desktop e mobile e fluxos de sessões, agendamentos e aprovações de agentes.",
+      "summary_en": "Own server, desktop, and mobile agent runtime features end to end including sessions, schedules, connectors, and approval flows.",
+      "comp_pt": "US$ 76k a US$ 98k por ano · Contrato local com benefícios",
+      "comp_en": "USD 76k to 98k/year · Local employment + PTO & benefits",
+      "loc_pt": "100% Remoto Global · Horário flexível",
+      "loc_en": "100% Remote Anywhere · Flexible hours",
+      "stack_short": "TypeScript · Node.js · Linux · Claude Code · Codex",
+      "stack_full": "TypeScript · Node.js · Linux · Claude Code · Codex · Electron · React · Swift · Kotlin · WireGuard",
+      "req_summary_pt": "3+ anos em software de produção · Sem exigência de diploma · TypeScript, Node.js, Linux e Claude Code ou Codex · Inglês escrito",
+      "req_summary_en": "3+ years shipping production software · No degree required · TypeScript, Node.js, Linux & Claude Code/Codex · Written English",
+      "about_pt": [
+        "Startup de código aberto sob licença MIT construindo um runtime confiável para agentes de codificação e operação como Claude Code e Codex atuarem com contas reais sob aprovações explícitas.",
+        "Time pequeno, decisões rápidas, trabalho aberto no GitHub e contrato de emprego local com benefícios e mesma faixa salarial em dólar em qualquer país."
+      ],
+      "about_en": [
+        "Open-source MIT startup building the execution server, desktop, and mobile clients that let coding and operational agents run safely with real accounts and approvals.",
+        "Small team with public GitHub work, global pay parity, and local employment contracts with paid time off regardless of country."
+      ],
+      "responsibilities_pt": [
+        "Projetar e entregar funcionalidades completas entre servidor, aplicação web, desktop e apps móveis",
+        "Garantir confiabilidade de execução de agentes cobrindo sessões, agendamentos, conectores, logins e aprovações",
+        "Manter o processo de self-hosting simples com instalação, atualização e backup em qualquer servidor Linux",
+        "Revisar pull requests da comunidade open-source e orientar contribuidores até o merge"
+      ],
+      "responsibilities_en": [
+        "Design and ship full features spanning server infrastructure, web client, desktop, and mobile apps",
+        "Ensure rock-solid agent execution across sessions, schedules, connectors, authentication, and approval flows",
+        "Keep self-hosting effortless across installs, upgrades, and backups on any Linux server",
+        "Review community pull requests and guide open-source contributors through merge"
+      ],
+      "requirements_pt": [
+        "3+ anos construindo e colocando software em produção sem exigência de formação acadêmica formal",
+        "Domínio sólido de TypeScript e Node.js com conforto operando servidores Linux",
+        "Experiência cotidiana construindo com Claude Code, Codex ou ferramentas equivalentes de engenharia com agentes",
+        "Forte consciência de segurança já que os agentes operam conectados a contas reais",
+        "Bom inglês escrito para colaboração assíncrona sem horário fixo obrigatório"
+      ],
+      "requirements_en": [
+        "3+ years building and shipping production software without degree requirements",
+        "Strong command of TypeScript and Node.js with hands-on Linux server comfort",
+        "Daily hands-on experience building with Claude Code, Codex, or similar agentic tools",
+        "Strong security mindset for agents operating with real user accounts",
+        "Strong written English for async global teamwork"
+      ],
+      "differentials_pt": [
+        "Experiência com Electron, React, Swift ou Kotlin",
+        "Vivência em engenharia de sistemas como systemd, redes, WireGuard ou VPNs",
+        "Histórico como mantenedor de projetos open-source"
+      ],
+      "differentials_en": [
+        "Experience shipping Electron, React, Swift, or Kotlin clients",
+        "Systems background with systemd, networking, WireGuard, or VPN infrastructure",
+        "Prior experience maintaining open-source repositories"
+      ],
+      "benefits_pt": [
+        "Faixa salarial explícita de US$ 76.000 a US$ 98.000 ao ano paga globalmente conforme experiência",
+        "Contratação local como funcionário com férias remuneradas e benefícios locais no país de residência",
+        "Regime 100% remoto assíncrono em 40h semanais sem exigência de horário fixo"
+      ],
+      "benefits_en": [
+        "Explicit salary band of USD 76,000 to USD 98,000 per year regardless of location",
+        "Local employment contract with paid time off and local statutory benefits",
+        "100% remote async 40h/week schedule with no fixed core hours"
+      ]
+    },
+    {
+      "slug": "loadsmart-senior-full-stack-mcp-agentes",
+      "company": "Loadsmart · Opendock",
+      "company_short": "Loadsmart",
+      "logo": "/assets/images/jobs/loadsmart.png",
+      "apply_url": "https://jobs.lever.co/loadsmart/b7445d29-dc0d-4949-9fb1-e64684ae04d5",
+      "filter_cats": "all brasil langgraph_mcp",
+      "published_iso": "2026-12-21",
+      "published_pt": "21/12/2026",
+      "published_en": "Dec 21, 2026",
+      "employment_type": ["CONTRACTOR"],
+      "is_remote": true,
+      "location_city": "Remote",
+      "location_region": "Brazil",
+      "location_country": "BR",
+      "title_pt": "Full Stack Engineer Sênior · MCP e Agentes",
+      "title_en": "Senior Full Stack Engineer · MCP & Agents",
+      "summary_pt": "Desenvolver a plataforma Opendock e sua camada de IA com servidores MCP, agentes, fluxos de aprovação, evals em CI e observabilidade.",
+      "summary_en": "Build Opendock features and AI layer including MCP servers, tool-calling agents, approval harnesses, CI evals, and LLM tracing.",
+      "comp_pt": "PJ com Equity + PTO ilimitado",
+      "comp_en": "Contractor + Equity & Unlimited PTO",
+      "loc_pt": "100% Remoto no Brasil · Contrato PJ",
+      "loc_en": "100% Remote in Brazil · Independent Contractor",
+      "stack_short": "TypeScript · NestJS · Vue 3 · MCP · LangGraph",
+      "stack_full": "TypeScript · NestJS · Vue 3 · PostgreSQL · MCP · Mastra · Vercel AI SDK · LangGraph · Inngest · Langfuse · LangSmith · Braintrust",
+      "req_summary_pt": "5+ anos em frontend e backend · Sem exigência de diploma · Vue 3, NestJS, PostgreSQL e Tool Calling em produção · Inglês",
+      "req_summary_en": "5+ years frontend & backend · No degree required · Vue 3, NestJS, PostgreSQL & production LLM tool calling · English",
+      "about_pt": [
+        "Posição sênior na Loadsmart, unicórnio de tecnologia logística com sede em Chicago, para atuar no produto Opendock em equipe distribuída e 100% remota a partir do Brasil.",
+        "Além das entregas de produto em Vue 3, NestJS e PostgreSQL, o papel assume diretamente a camada agêntica do Opendock com servidores MCP, guardrails e avaliação contínua."
+      ],
+      "about_en": [
+        "Senior engineering role at logistics unicorn Loadsmart working on Opendock from anywhere remotely in Brazil.",
+        "Combines full-stack product ownership in Vue 3, NestJS, and PostgreSQL with building Opendock's MCP servers, agent harnesses, guardrails, and CI evals."
+      ],
+      "responsibilities_pt": [
+        "Construir e manter servidores MCP e ferramentas que permitem a transportadoras operar o Opendock por assistentes como Claude",
+        "Desenvolver agentes de IA e workflows com harness completo cobrindo tool calling, guardrails, aprovações, evals e tracing",
+        "Desenvolver interfaces em Vue 3 e TypeScript além de APIs NestJS e modelagem de dados em PostgreSQL",
+        "Investigar falhas em produção até a causa raiz e revisar pull requests compartilhados"
+      ],
+      "responsibilities_en": [
+        "Build and maintain MCP servers and tools enabling carriers and warehouses to operate Opendock from AI assistants like Claude",
+        "Ship AI agents and workflows with production harnesses covering tool calling, guardrails, approval steps, evals, and tracing",
+        "Develop Vue 3 and TypeScript interfaces alongside NestJS services and PostgreSQL APIs",
+        "Troubleshoot production issues across the full stack and review engineering PRs"
+      ],
+      "requirements_pt": [
+        "5+ anos construindo software frontend e backend em produção sem exigência formal de diploma",
+        "Sólido domínio de Vue 3, TypeScript, Node.js com NestJS, APIs REST e modelagem em PostgreSQL",
+        "Experiência enviando funcionalidades em produção com APIs da Anthropic ou OpenAI usando tool calling e structured outputs",
+        "Compreensão prática dos modos de falha de LLMs como alucinação, prompt injection, latência e custo",
+        "Uso diário de Claude Code ou Cursor sabendo identificar erros nas saídas geradas e testes com Jest ou Playwright"
+      ],
+      "requirements_en": [
+        "5+ years building production frontend and backend software with no degree requirement",
+        "Deep fluency in Vue 3, TypeScript, NestJS, REST APIs, and PostgreSQL performance",
+        "Shipped production LLM features with tool calling, structured outputs, and mitigation for latency, cost, and hallucinations",
+        "Daily hands-on experience with Claude Code or Cursor paired with strong automated testing in Jest or Playwright"
+      ],
+      "differentials_pt": [
+        "Construção ou operação prévia de servidores MCP",
+        "Experiência com Mastra, Vercel AI SDK, LangGraph ou Inngest",
+        "Execução de evals em CI e observabilidade com Langfuse, LangSmith ou Braintrust",
+        "Autenticação multi-tenant com OAuth e SSO, Elasticsearch e domínio de logística"
+      ],
+      "differentials_en": [
+        "Hands-on experience building or operating MCP servers",
+        "Production exposure to Mastra, Vercel AI SDK, LangGraph, or Inngest",
+        "Running CI evals alongside Langfuse, LangSmith, or Braintrust observability",
+        "Multi-tenant OAuth/SSO, Elasticsearch, and freight scheduling experience"
+      ],
+      "benefits_pt": [
+        "Salário base competitivo em regime de contratação remota PJ no Brasil",
+        "Pacote competitivo de equity tornando o engenheiro acionista da empresa",
+        "Loadie Time Off com férias e dias de descanso remunerados sem limite fixo"
+      ],
+      "benefits_en": [
+        "Competitive contractor compensation package working remotely from Brazil",
+        "Competitive equity grant alongside Loadie Time Off with flexible paid time off"
+      ]
+    },
+    {
+      "slug": "clera-founding-harness-engineer",
+      "company": "Clera",
+      "company_short": "Clera",
+      "logo": "/assets/images/jobs/clera.png",
+      "apply_url": "https://jobs.ashbyhq.com/Clera/c9ae935e-c31f-4f8e-ab89-9a516418bc0b",
+      "filter_cats": "all internacional",
+      "published_iso": "2026-12-15",
+      "published_pt": "15/12/2026",
+      "published_en": "Dec 15, 2026",
+      "employment_type": ["FULL_TIME", "CONTRACTOR"],
+      "is_remote": true,
+      "location_city": "Remote",
+      "location_region": "Latin America",
+      "location_country": "LATAM",
+      "title_pt": "Founding Harness Engineer",
+      "title_en": "Founding Harness Engineer",
+      "summary_pt": "Projetar o runtime e as travas de segurança de um AI coworker corporativo com tool use, approval gates, isolamento multi-tenant e regressão.",
+      "summary_en": "Design agent runtime safeguards, system prompts, approval gates, multi-tenant boundaries, and regression eval harnesses for an AI coworker.",
+      "comp_pt": "Até US$ 60k por ano + Founding Equity",
+      "comp_en": "Up to USD 60k/year + Founding Equity",
+      "loc_pt": "100% Remoto · América Latina preferencial ou Leste Europeu",
+      "loc_en": "100% Remote · Latin America preferred or Eastern Europe",
+      "stack_short": "Agent Harness · Tool Use · Approval Gates · Evals",
+      "stack_full": "LLM Agents · Agent Harness · System Prompts · Tool Use · Approval Gates · Multi-tenant Boundaries · Evals e Testes de Regressão",
+      "req_summary_pt": "4 a 10+ anos de experiência · Sem exigência de diploma · Agentes LLM com tool use e harnesses de evals em produção · Inglês",
+      "req_summary_en": "4 to 10+ years experience · No degree required · Production tool-using LLM agents & eval harnesses · English",
+      "about_pt": [
+        "Posição fundadora em empresa de IA em estágio inicial construindo um AI coworker para times corporativos.",
+        "O foco direto da cadeira é projetar o runtime de execução e as salvaguardas que permitem a agentes tomarem iniciativa útil sem quebrar dados nem executar ações arriscadas."
+      ],
+      "about_en": [
+        "Founding engineering role at an early-stage AI company building an autonomous AI coworker for teams.",
+        "You own the runtime harness, approval safeguards, and regression eval infrastructure that make proactive tool-using agents safe in real work."
+      ],
+      "responsibilities_pt": [
+        "Projetar e construir o runtime do agente definindo uso de contexto, escolha de ferramentas, pedidos de aprovação e conclusão de tarefas",
+        "Escrever e iterar prompts de sistema equilibrando proatividade sem ruído ou imprudência",
+        "Construir testes de avaliação e regressão para tarefas reais, tool use e casos de falha",
+        "Elevar confiabilidade em tarefas longas, interrupções e retentativas",
+        "Implementar fronteiras de segurança incluindo approval gates e separação de dados multi-tenant"
+      ],
+      "responsibilities_en": [
+        "Architect and build the agent runtime governing context loading, tool selection, approval requests, and task completion",
+        "Design and tune system prompts so agents act proactively without reckless behavior",
+        "Build evaluation harnesses and regression tests capturing real tasks, tool calls, and prompt drift",
+        "Improve reliability across long-running executions, interruptions, and retries",
+        "Implement strict safety boundaries including human approval gates and multi-tenant data isolation"
+      ],
+      "requirements_pt": [
+        "Tipicamente de 4 a 10+ anos de experiência relevante sem exigência de diploma no anúncio",
+        "Experiência enviando agentes LLM com uso de ferramentas para produção, além de demos ou wrappers simples",
+        "Prática construindo harnesses de avaliação e testes de regressão para comportamento de agentes",
+        "Domínio de execução segura de ferramentas, approval gates e isolamento de dados entre múltiplos usuários",
+        "Autonomia para conduzir problemas amplos do protótipo até produção e explicar trade-offs técnicos"
+      ],
+      "requirements_en": [
+        "Typically 4 to 10+ years of relevant software engineering experience with no formal degree requirement",
+        "Hands-on record shipping tool-using LLM agents to production beyond thin prompt wrappers",
+        "Proven experience building eval and regression test harnesses for agent behavior",
+        "Deep understanding of safe tool execution, approval gates, and multi-tenant data separation",
+        "Strong technical ownership from prototype to production in close sync with leadership"
+      ],
+      "differentials_pt": [
+        "Residência na América Latina para maximizar sobreposição de fuso horário com a liderança"
+      ],
+      "differentials_en": [
+        "Based in Latin America for optimal time-zone overlap with leadership and early customers"
+      ],
+      "benefits_pt": [
+        "Remuneração fixa de até US$ 60.000 ao ano em dólar",
+        "Participação acionária de fundador · Founding Equity · com termos definidos na contratação",
+        "Regime 100% remoto via contrato local ou B2B internacional"
+      ],
+      "benefits_en": [
+        "Compensation up to USD 60,000/year plus Founding Equity grant",
+        "100% remote flexibility with contractor or local employment setup"
+      ]
+    },
+    {
+      "slug": "felix-pago-senior-ai-engineer-agentic-systems",
+      "company": "Félix Pago · Series C",
+      "company_short": "Félix Pago",
+      "logo": "/assets/images/jobs/felix.png",
+      "apply_url": "https://jobs.gem.com/felix/am9icG9zdDr4gRNuIt0HDJumE4ZuB0y9",
+      "filter_cats": "all brasil langgraph_mcp",
+      "published_iso": "2026-12-13",
+      "published_pt": "13/12/2026",
+      "published_en": "Dec 13, 2026",
+      "employment_type": ["FULL_TIME"],
+      "is_remote": true,
+      "location_city": "São Paulo",
+      "location_region": "SP",
+      "location_country": "BR",
+      "title_pt": "AI Engineer Sênior · Agentic Systems",
+      "title_en": "Senior AI Engineer · Agentic Systems",
+      "summary_pt": "Arquitetar sistemas agênticos com estado para pagamentos e fraude em escala, com evals-as-code, tracing e otimização de pipelines RAG.",
+      "summary_en": "Architect stateful production agentic systems for payments and fraud with evals-as-code, tracing, and RAG optimization.",
+      "comp_pt": "Stock options + Bônus anual e benefícios",
+      "comp_en": "Competitive salary + Stock options & bonus",
+      "loc_pt": "Remoto em São Paulo, Campinas ou Rio de Janeiro",
+      "loc_en": "Remote in São Paulo, Campinas, or Rio de Janeiro · Off-sites",
+      "stack_short": "Python · Google ADK · LangGraph · LangFuse · RAG",
+      "stack_full": "Python · Google ADK · LangGraph · LangChain · LangFuse · Pydantic · FastAPI · Redis · SQL · GCP · GKE · Kubernetes · Terraform",
+      "req_summary_pt": "7+ anos em software e 2+ anos em IA e LLMs · Sem exigência de diploma · Python obrigatório, RAG e agentes · Inglês fluente",
+      "req_summary_en": "7+ years software with 2+ years in LLM apps · No degree required · Mandatory Python, RAG & agents · Fluent English",
+      "about_pt": [
+        "Fintech Series C com mais de US$ 300 milhões captados junto a fundos como Andreessen Horowitz e Monashees, construindo infraestrutura financeira conversacional com IA e trilhos cripto.",
+        "No Brasil, a vaga aceita especificamente engenheiros baseados em São Paulo, Campinas ou Rio de Janeiro em regime remoto com encontros presenciais eventuais."
+      ],
+      "about_en": [
+        "Series C fintech backed by over USD 300M from investors including a16z and Monashees building conversational-first cross-border financial infrastructure.",
+        "Within Brazil, hires specifically in São Paulo, Campinas, or Rio de Janeiro under a remote setup with occasional off-sites and local meetups."
+      ],
+      "responsibilities_pt": [
+        "Arquitetar e manter agentes escaláveis com estado para fluxos centrais de pagamentos e prevenção à fraude em Python com Google ADK ou LangGraph",
+        "Implantar observabilidade e tracing completos com LangFuse, LangSmith, Arize Phoenix ou Weights & Biases",
+        "Projetar pipelines de evals-as-code usando LLM-as-a-judge, similaridade semântica e testes adversariais antes de cada release",
+        "Otimizar pipelines RAG, estratégias de cache e roteamento de modelos equilibrando latência e custo de inferência",
+        "Liderar integração ponta a ponta até Kubernetes e CI/CD e mentorar engenheiros júnior em programação assíncrona e Pydantic"
+      ],
+      "responsibilities_en": [
+        "Architect scalable, stateful AI agents for core payment and fraud workflows using Python, Google ADK, and LangGraph",
+        "Establish production LLMOps tracing and observability via LangFuse, LangSmith, Arize Phoenix, or W&B",
+        "Design automated evals-as-code pipelines using LLM-as-a-judge, semantic checks, and adversarial benchmarks",
+        "Optimize RAG pipelines, caching strategies, prompt compression, and model routing for cost and latency",
+        "Own containerized CI/CD delivery on Kubernetes and mentor engineers on async Python and Pydantic validation"
+      ],
+      "requirements_pt": [
+        "7+ anos de experiência prática em engenharia de software com pelo menos 2 anos dedicados a aplicações de IA e LLMs em produção",
+        "Domínio obrigatório de Python e profunda familiaridade com OpenAI SDK, Google AI SDK ou LangChain",
+        "Experiência comprovada implementando sistemas agênticos com RAG, bancos vetoriais e gerenciamento de estado e memória",
+        "Sólida base em Git, GitHub e CI/CD, com projetos no GitHub considerados grande diferencial",
+        "Inglês avançado ou fluente e residência em São Paulo, Campinas ou Rio de Janeiro"
+      ],
+      "requirements_en": [
+        "7+ years hands-on software engineering experience with 2+ years shipping production LLM and generative AI apps",
+        "Mandatory Python mastery plus deep experience with OpenAI SDK, Google AI SDK, or LangChain",
+        "Proven agentic systems experience covering RAG, vector stores, and state/memory management",
+        "Strong Git and CI/CD fundamentals; public GitHub projects are a strong plus",
+        "Advanced/fluent English and residence in São Paulo, Campinas, or Rio de Janeiro"
+      ],
+      "differentials_pt": [
+        "Experiência prévia com Google ADK, LangFuse, FastAPI, Redis e serviços de nuvem Google Cloud como GKE, Pub/Sub e Firestore",
+        "Vivência com infraestrutura como código em Terraform e monitoramento com NewRelic"
+      ],
+      "differentials_en": [
+        "Experience with Google ADK, LangFuse, FastAPI, Redis, and GCP services including GKE, Pub/Sub, and Firestore",
+        "Familiarity with Terraform infrastructure-as-code and NewRelic monitoring"
+      ],
+      "benefits_pt": [
+        "Salário competitivo, pacote inicial de stock options e bônus anual de performance",
+        "Férias ilimitadas, licença parental remunerada e planos médico, odontológico e de visão",
+        "Trabalho remoto com viagens custeadas para off-sites de squad"
+      ],
+      "benefits_en": [
+        "Competitive salary, initial stock options grant, and annual performance bonus",
+        "Unlimited PTO, paid parental leave, and comprehensive health, dental, and vision plans",
+        "Remote setup with company-sponsored team off-sites"
+      ]
+    },
+    {
+      "slug": "trust-wallet-senior-ai-engineer-agent-workflows",
+      "company": "Trust Wallet",
+      "company_short": "Trust Wallet",
+      "logo": "/assets/images/jobs/trustwallet.png",
+      "apply_url": "https://jobs.ashbyhq.com/trust-wallet/87c32867-4e32-473c-b818-8eae0306f46a",
+      "filter_cats": "all internacional langgraph_mcp",
+      "published_iso": "2026-12-16",
+      "published_pt": "16/12/2026",
+      "published_en": "Dec 16, 2026",
+      "employment_type": ["FULL_TIME"],
+      "is_remote": true,
+      "location_city": "Remote",
+      "location_region": "Global",
+      "location_country": "GLOBAL",
+      "title_pt": "AI Engineer Sênior · Agent Workflows",
+      "title_en": "Senior AI Engineer · Agent Workflows",
+      "summary_pt": "Construir ferramentas e fluxos agênticos internos com gerenciamento de contexto, tool calling, aprovação humana, datasets de avaliação, tracing e segurança.",
+      "summary_en": "Build internal AI tools and production agent workflows with context management, tool calling, human approval, evaluation datasets, tracing, and security.",
+      "comp_pt": "Salário competitivo global + Benefícios",
+      "comp_en": "Competitive global salary + Benefits",
+      "loc_pt": "100% Remoto Global · Horário flexível",
+      "loc_en": "100% Remote Global · Flexible hours",
+      "stack_short": "Golang · Python · MCP · RAG · Evals",
+      "stack_full": "Golang · Python · RAG · MCP · Tool Calling · Structured Outputs · Evals · LLM Gateways · Tracing · Kubernetes",
+      "req_summary_pt": "4+ anos em engenharia backend e 1 a 2+ anos em LLMs e agentes · Sem exigência de diploma · Golang obrigatório em produção, Python e datasets de evals · Inglês fluente",
+      "req_summary_en": "4+ years backend engineering & 1–2+ years in LLMs/agents · No degree required · Mandatory Golang coding, Python & eval datasets · Fluent English",
+      "about_pt": [
+        "Posição sênior 100% remota global na Trust Wallet para transformar demandas operacionais internas em ferramentas e workflows agênticos seguros, observáveis e auditáveis.",
+        "O engenheiro atua todo o ciclo de vida: desenho do fluxo, serviços backend em Golang e Python, integrações internas, datasets de avaliação e melhoria contínua pós-lançamento."
+      ],
+      "about_en": [
+        "Global, fully remote Senior AI Engineer role at Trust Wallet building reliable internal AI tools and agent workflows.",
+        "Full lifecycle ownership from problem discovery and workflow architecture to backend engineering in Golang and Python, quality evals, and post-launch telemetry."
+      ],
+      "responsibilities_pt": [
+        "Projetar fluxos agênticos cobrindo gerenciamento de contexto, tool calling, recuperação de conhecimento, structured outputs, estado e escalonamento humano",
+        "Construir serviços e APIs backend confiáveis integrando sistemas internos e fontes de dados corporativas",
+        "Criar datasets de avaliação e testes de regressão para prompts, modelos, pipelines RAG, ferramentas e fluxos completos",
+        "Implementar tratamento de timeouts, retries, rate limits, jobs assíncronos, logging, tracing e trilhas de auditoria para ações sensíveis"
+      ],
+      "responsibilities_en": [
+        "Design agent workflows spanning context management, tool calling, knowledge retrieval, structured outputs, state management, and human approval",
+        "Build scalable backend services and APIs integrating internal data sources and third-party business systems",
+        "Create evaluation datasets and regression checks across prompts, retrieval pipelines, tools, and end-to-end flows",
+        "Engineer resilience and observability covering timeouts, retries, rate limits, tracing, access controls, and audit trails"
+      ],
+      "requirements_pt": [
+        "4+ anos de experiência em engenharia de software com fundamentos sólidos de backend sem exigência de diploma no anúncio",
+        "1 a 2+ anos de prática construindo aplicações com LLMs, workflows de agentes ou automações de IA entregues a usuários reais",
+        "Proficiência prática obrigatória em Golang em produção incluindo capacidade de concluir desafio de código na linguagem",
+        "Experiência prática em Python para desenvolvimento de aplicações de IA e criação de datasets de avaliação e regressão",
+        "Experiência com tool calling, RAG, structured outputs, orquestração com estado e depuração de ponta a ponta",
+        "Inglês fluente falado e escrito como idioma diário de trabalho e autorização legal de trabalho no país de residência"
+      ],
+      "requirements_en": [
+        "4+ years of software engineering experience with strong backend fundamentals and no degree mandated",
+        "1–2+ years hands-on building LLM applications, agent workflows, or AI automation shipped to real users",
+        "Strong hands-on Golang proficiency including completing the production coding assessment in Golang",
+        "Practical Python experience for AI tooling plus creating evaluation datasets, regression tests, and release validation",
+        "Proven experience with tool calling, RAG, structured outputs, stateful orchestration, and deep debugging",
+        "Fluent spoken and written English plus right to work in your country of residence"
+      ],
+      "differentials_pt": [
+        "Experiência com MCP, frameworks de agentes, LLM gateways, plataformas de tracing ou ferramentas de avaliação",
+        "Vivência com controle de permissões, logs de auditoria, manipulação de dados sensíveis e fluxos human-in-the-loop",
+        "Familiaridade com Kubernetes, containers e ecossistema cripto ou financeiro sensível a segurança"
+      ],
+      "differentials_en": [
+        "Experience with MCP, agent frameworks, LLM gateways, tracing platforms, or eval tooling",
+        "Background in permission systems, audit logs, sensitive data handling, and human-in-the-loop approvals",
+        "Kubernetes and cloud container operations plus security-sensitive fintech or Web3 experience"
+      ],
+      "benefits_pt": [
+        "Salário competitivo global com pacote corporativo de benefícios",
+        "Trabalho 100% remoto de qualquer país com horário flexível e estrutura horizontal"
+      ],
+      "benefits_en": [
+        "Competitive global salary and benefits package",
+        "100% remote global setup with flexible hours and flat international teams"
+      ]
+    }
+  ]
+}

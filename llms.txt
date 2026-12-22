@@ -104,8 +104,15 @@
 
 
 ## Open Roles & Careers
-- [Vagas para o mercado de engenharia agêntica (PT-BR)](https://hsnlabs.ai/vagas/): Oportunidades na hsnlabs, posições em empresas parceiras, estágio remoto e mural selecionado de vagas em engenharia agêntica atualizado em 16/12/2026.
-- [Careers in Agentic Engineering (EN)](https://hsnlabs.ai/en/careers/): Open engineering roles at hsnlabs, partner openings, remote internship, and curated AI agent jobs board updated Dec 16, 2026.
-- [AI Engineer Jr. · AI Agents (Recife Hybrid)](https://hsnlabs.ai/vagas/ai-engineer-jr/): Hybrid 2x/week contractor role in Recife building AI agents with Python, LangGraph, MCP, REST APIs, and SQL.
-- [Forward Deployed Engineer (São Paulo)](https://hsnlabs.ai/vagas/forward-deployed-engineer/): Client-embedded contractor role in São Paulo requiring 3+ years production engineering, 1+ year production LLM/agent systems, technical discovery under ambiguity, and ERP/LangGraph/MCP delivery.
-- [Estágio em IA (100% Remoto)](https://hsnlabs.ai/vagas/estagio-engenharia-ia/): 100% remote internal AI Engineering Internship in Brazil targeting February 2027 onboarding alongside senior engineers.
+- [Vagas para o mercado de engenharia agêntica (PT-BR)](https://hsnlabs.ai/vagas/): Curadoria semanal de vagas técnicas em Agentic AI e Banco de Talentos da hsnlabs atualizado em 22/12/2026.
+- [Careers in Agentic Engineering (EN)](https://hsnlabs.ai/en/careers/): Weekly curated AI agent roles and continuous Talent Pool updated Dec 22, 2026.
+- [Banco de Talentos · Engenharia de IA e Agentes](https://hsnlabs.ai/vagas/banco-de-talentos/): Continuous talent registry from Junior to Senior and Forward Deployed Engineers.
+- [Banco de Talentos · Estágio em Engenharia de IA](https://hsnlabs.ai/vagas/estagio-engenharia-ia/): Continuous undergraduate talent pool for upcoming remote AI engineering internship windows.
+- [Engenheiro de IA Generativa · Agentic AI Júnior (Deloitte)](https://hsnlabs.ai/vagas/deloitte-agentic-ai-junior-recife/): Desenvolver agentes inteligentes com LangGraph, pipelines RAG, APIs em FastAPI, integrações MCP e telemetria com OpenTelemetry.
+- [Analista de IA Júnior · Agentes e MCP (Binario)](https://hsnlabs.ai/vagas/binario-analista-ia-agentes-mcp-sp/): Construir servidores e ferramentas MCP em Python conectando modelos a bancos PostgreSQL, APIs REST, n8n, LibreChat e Microsoft Teams.
+- [Staff Engineer · AI Agents (Nubank)](https://hsnlabs.ai/vagas/nubank-staff-engineer-ai-agents/): Liderar arquitetura de agentes em produção com planejamento multi-etapas, harnesses de execução, guardrails, tracing e sistemas de avaliação.
+- [Software Engineer · Agentes e Runtime (Dreamshift)](https://hsnlabs.ai/vagas/dreamshift-software-engineer-ai-agents-runtime/): Construir de ponta a ponta o servidor de execução, apps desktop e mobile e fluxos de sessões, agendamentos e aprovações de agentes.
+- [Full Stack Engineer Sênior · MCP e Agentes (Loadsmart)](https://hsnlabs.ai/vagas/loadsmart-senior-full-stack-mcp-agentes/): Desenvolver a plataforma Opendock e sua camada de IA com servidores MCP, agentes, fluxos de aprovação, evals em CI e observabilidade.
+- [Founding Harness Engineer (Clera)](https://hsnlabs.ai/vagas/clera-founding-harness-engineer/): Projetar o runtime e as travas de segurança de um AI coworker corporativo com tool use, approval gates, isolamento multi-tenant e regressão.
+- [AI Engineer Sênior · Agentic Systems (Félix Pago)](https://hsnlabs.ai/vagas/felix-pago-senior-ai-engineer-agentic-systems/): Arquitetar sistemas agênticos com estado para pagamentos e fraude em escala, com evals-as-code, tracing e otimização de pipelines RAG.
+- [AI Engineer Sênior · Agent Workflows (Trust Wallet)](https://hsnlabs.ai/vagas/trust-wallet-senior-ai-engineer-agent-workflows/): Construir ferramentas e fluxos agênticos internos com gerenciamento de contexto, tool calling, aprovação humana, datasets de avaliação, tracing e segurança.

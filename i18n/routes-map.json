@@ -78,8 +78,8 @@
       "pt_path": "/vagas/",
       "title_en": "Careers in Agentic Engineering · hsnlabs",
       "title_pt": "Vagas para o mercado de engenharia agêntica · hsnlabs",
-      "description_en": "Open roles at hsnlabs, partner opportunities, and a curated jobs board for builders in agentic engineering.",
-      "description_pt": "Oportunidades na hsnlabs, posições em empresas parceiras e mural selecionado de vagas para profissionais de engenharia agêntica."
+      "description_en": "Weekly off-radar Agentic AI engineering roles and continuous Talent Pool at hsnlabs.",
+      "description_pt": "Vagas da semana em Agentic AI fora do óbvio e Banco de Talentos contínuo para engenheiros e estagiários de IA na rede hsnlabs."
     },
     {
       "id": "site_mcp",
@@ -199,31 +199,94 @@
       "description_pt": "Analisador de diagnóstico estático e dinâmico para arquiteturas de agentes de IA corporativos."
     },
     {
-      "id": "site_careers_ai_engineer_jr",
-      "en_path": "/en/careers/ai-engineer-jr/",
-      "pt_path": "/vagas/ai-engineer-jr/",
-      "title_en": "AI Engineer Jr. · AI Agents · Recife · hsnlabs",
-      "title_pt": "AI Engineer Jr. · AI Agents · Recife · hsnlabs",
-      "description_en": "Hybrid contractor role in Recife for AI Engineer Jr. focused on AI Agents, Python, LangGraph, MCP servers, and February 2027 start at hsnlabs.",
-      "description_pt": "Vaga PJ híbrida no Recife para AI Engineer Jr. com foco em agentes de IA, Python, LangGraph, servidores MCP e início em fevereiro de 2027 na hsnlabs."
-    },
-    {
-      "id": "site_careers_fde",
-      "en_path": "/en/careers/forward-deployed-engineer/",
-      "pt_path": "/vagas/forward-deployed-engineer/",
-      "title_en": "Forward Deployed Engineer · São Paulo · hsnlabs",
-      "title_pt": "Forward Deployed Engineer · São Paulo · hsnlabs",
-      "description_en": "São Paulo contractor role for Forward Deployed Engineer targeting a February 2027 start shipping production AI agents on top of enterprise ERPs and databases at hsnlabs.",
-      "description_pt": "Vaga PJ em São Paulo para Forward Deployed Engineer com início previsto em fevereiro de 2027 construindo agentes autônomos em produção na hsnlabs."
-    },
-    {
       "id": "site_careers_estagio",
       "en_path": "/en/careers/ai-engineering-intern/",
       "pt_path": "/vagas/estagio-engenharia-ia/",
-      "title_en": "AI Engineering Intern · 100% Remote · hsnlabs",
-      "title_pt": "Estágio em Engenharia de IA · 100% Remoto · hsnlabs",
-      "description_en": "100% remote AI Engineering Internship targeting a February 2027 start at hsnlabs building Python sandbox prototypes, MCP servers, and automated agent test pipelines.",
-      "description_pt": "Vaga de estágio 100% remota em Engenharia de IA com início previsto em fevereiro de 2027 na hsnlabs para protótipos em Python, servidores MCP e testes de agentes."
+      "title_en": "Talent Pool · AI Engineering Internship · hsnlabs",
+      "title_pt": "Banco de Talentos · Estágio em Engenharia de IA · hsnlabs",
+      "description_en": "Continuous hsnlabs Internship Talent Pool registry for upcoming remote cohorts in Python, MCP, automated evals, and AI agent engineering.",
+      "description_pt": "Cadastro contínuo no Banco de Talentos de Estágio da hsnlabs para futuras janelas de estágio remoto em Python, MCP, testes automatizados e agentes de IA."
+    },
+    {
+      "id": "site_careers_banco_talentos",
+      "en_path": "/en/careers/talent-pool/",
+      "pt_path": "/vagas/banco-de-talentos/",
+      "title_en": "Talent Pool · AI & Agent Engineering · hsnlabs",
+      "title_pt": "Banco de Talentos · Engenharia de IA e Agentes · hsnlabs",
+      "description_en": "Continuous hsnlabs Talent Pool registry for upcoming agentic AI engineering engagements and partner company referrals.",
+      "description_pt": "Cadastro contínuo no Banco de Talentos da hsnlabs para futuras alocações e indicações em engenharia agêntica, Python, TypeScript, LangGraph, MCP e evals."
+    },
+    {
+      "id": "site_weekly_job_deloitte_agentic_ai_junior_recife",
+      "en_path": "/en/careers/deloitte-agentic-ai-junior-recife/",
+      "pt_path": "/vagas/deloitte-agentic-ai-junior-recife/",
+      "title_en": "Generative AI Engineer · Agentic AI Junior · Deloitte · hsnlabs",
+      "title_pt": "Engenheiro de IA Generativa · Agentic AI Júnior · Deloitte · hsnlabs",
+      "description_en": "Generative AI Engineer · Agentic AI Junior at Deloitte. Recife, PE Brazil · Hybrid CLT. Stack: Python · FastAPI · LangGraph · MCP · RAG.",
+      "description_pt": "Engenheiro de IA Generativa · Agentic AI Júnior na Deloitte. Recife PE · Modelo Híbrido CLT. Stack: Python · FastAPI · LangGraph · MCP · RAG."
+    },
+    {
+      "id": "site_weekly_job_binario_analista_ia_agentes_mcp_sp",
+      "en_path": "/en/careers/binario-analista-ia-agentes-mcp-sp/",
+      "pt_path": "/vagas/binario-analista-ia-agentes-mcp-sp/",
+      "title_en": "AI Analyst Junior · Agents & MCP · Binario · hsnlabs",
+      "title_pt": "Analista de IA Júnior · Agentes e MCP · Binario · hsnlabs",
+      "description_en": "AI Analyst Junior · Agents & MCP at Binario. São Paulo, SP Brazil · Hybrid. Stack: Python · FastMCP · MCP · n8n · PostgreSQL.",
+      "description_pt": "Analista de IA Júnior · Agentes e MCP na Binario. São Paulo SP · Modelo Híbrido. Stack: Python · FastMCP · MCP · n8n · PostgreSQL."
+    },
+    {
+      "id": "site_weekly_job_nubank_staff_engineer_ai_agents",
+      "en_path": "/en/careers/nubank-staff-engineer-ai-agents/",
+      "pt_path": "/vagas/nubank-staff-engineer-ai-agents/",
+      "title_en": "Staff Engineer · AI Agents · Nubank · hsnlabs",
+      "title_pt": "Staff Engineer · AI Agents · Nubank · hsnlabs",
+      "description_en": "Staff Engineer · AI Agents at Nubank. São Paulo, Brazil or Buenos Aires · Hybrid 2–3x/week. Stack: LangGraph · OpenAI Agents SDK · MCP · Evals · Tracing.",
+      "description_pt": "Staff Engineer · AI Agents na Nubank. São Paulo SP ou Buenos Aires · Híbrido 2 a 3 dias. Stack: LangGraph · OpenAI Agents SDK · MCP · Evals · Tracing."
+    },
+    {
+      "id": "site_weekly_job_dreamshift_software_engineer_ai_agents_runtime",
+      "en_path": "/en/careers/dreamshift-software-engineer-ai-agents-runtime/",
+      "pt_path": "/vagas/dreamshift-software-engineer-ai-agents-runtime/",
+      "title_en": "Software Engineer · AI Agents & Runtime · Dreamshift · hsnlabs",
+      "title_pt": "Software Engineer · Agentes e Runtime · Dreamshift · hsnlabs",
+      "description_en": "Software Engineer · AI Agents & Runtime at Dreamshift. 100% Remote Anywhere · Flexible hours. Stack: TypeScript · Node.js · Linux · Claude Code · Codex.",
+      "description_pt": "Software Engineer · Agentes e Runtime na Dreamshift. 100% Remoto Global · Horário flexível. Stack: TypeScript · Node.js · Linux · Claude Code · Codex."
+    },
+    {
+      "id": "site_weekly_job_loadsmart_senior_full_stack_mcp_agentes",
+      "en_path": "/en/careers/loadsmart-senior-full-stack-mcp-agentes/",
+      "pt_path": "/vagas/loadsmart-senior-full-stack-mcp-agentes/",
+      "title_en": "Senior Full Stack Engineer · MCP & Agents · Loadsmart · hsnlabs",
+      "title_pt": "Full Stack Engineer Sênior · MCP e Agentes · Loadsmart · hsnlabs",
+      "description_en": "Senior Full Stack Engineer · MCP & Agents at Loadsmart. 100% Remote in Brazil · Independent Contractor. Stack: TypeScript · NestJS · Vue 3 · MCP · LangGraph.",
+      "description_pt": "Full Stack Engineer Sênior · MCP e Agentes na Loadsmart. 100% Remoto no Brasil · Contrato PJ. Stack: TypeScript · NestJS · Vue 3 · MCP · LangGraph."
+    },
+    {
+      "id": "site_weekly_job_clera_founding_harness_engineer",
+      "en_path": "/en/careers/clera-founding-harness-engineer/",
+      "pt_path": "/vagas/clera-founding-harness-engineer/",
+      "title_en": "Founding Harness Engineer · Clera · hsnlabs",
+      "title_pt": "Founding Harness Engineer · Clera · hsnlabs",
+      "description_en": "Founding Harness Engineer at Clera. 100% Remote · Latin America preferred or Eastern Europe. Stack: Agent Harness · Tool Use · Approval Gates · Evals.",
+      "description_pt": "Founding Harness Engineer na Clera. 100% Remoto · América Latina preferencial ou Leste Europeu. Stack: Agent Harness · Tool Use · Approval Gates · Evals."
+    },
+    {
+      "id": "site_weekly_job_felix_pago_senior_ai_engineer_agentic_systems",
+      "en_path": "/en/careers/felix-pago-senior-ai-engineer-agentic-systems/",
+      "pt_path": "/vagas/felix-pago-senior-ai-engineer-agentic-systems/",
+      "title_en": "Senior AI Engineer · Agentic Systems · Félix Pago · hsnlabs",
+      "title_pt": "AI Engineer Sênior · Agentic Systems · Félix Pago · hsnlabs",
+      "description_en": "Senior AI Engineer · Agentic Systems at Félix Pago. Remote in São Paulo, Campinas, or Rio de Janeiro · Off-sites. Stack: Python · Google ADK · LangGraph · LangFuse · RAG.",
+      "description_pt": "AI Engineer Sênior · Agentic Systems na Félix Pago. Remoto em São Paulo, Campinas ou Rio de Janeiro. Stack: Python · Google ADK · LangGraph · LangFuse · RAG."
+    },
+    {
+      "id": "site_weekly_job_trust_wallet_senior_ai_engineer_agent_workflows",
+      "en_path": "/en/careers/trust-wallet-senior-ai-engineer-agent-workflows/",
+      "pt_path": "/vagas/trust-wallet-senior-ai-engineer-agent-workflows/",
+      "title_en": "Senior AI Engineer · Agent Workflows · Trust Wallet · hsnlabs",
+      "title_pt": "AI Engineer Sênior · Agent Workflows · Trust Wallet · hsnlabs",
+      "description_en": "Senior AI Engineer · Agent Workflows at Trust Wallet. 100% Remote Global · Flexible hours. Stack: Golang · Python · MCP · RAG · Evals.",
+      "description_pt": "AI Engineer Sênior · Agent Workflows na Trust Wallet. 100% Remoto Global · Horário flexível. Stack: Golang · Python · MCP · RAG · Evals."
     }
   ],
   "blog_posts": [
