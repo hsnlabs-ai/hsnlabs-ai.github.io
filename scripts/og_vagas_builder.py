@@ -1,36 +1,54 @@
 #!/usr/bin/env python3
 """
-Gera imagens Open Graph 1200x630 dedicadas no padrão Paper Wireframe UI
-para /vagas/, /en/careers/, Banco de Talentos e cada vaga semanal em
-/assets/images/og/vagas/.
+Gera imagens Open Graph 1200x630 minimalistas de alto contraste (legiveis em 300px no WhatsApp)
+seguindo rigorosamente o BRAND.md da hsnlabs (zero pills, zero chips, zero fake HTML cards,
+simbolo em border-radius: 0) e desacopladas de campos volateis da vaga.
 """
+import hashlib
 import html
+import json
+import subprocess
 import sys
 from pathlib import Path
-import subprocess
+
+try:
+    from PIL import Image
+except ImportError:
+    Image = None
 
 SITE_DIR = Path("/Users/hugosoares/site_hsn_labs")
 OG_VAGAS_DIR = SITE_DIR / "assets" / "images" / "og" / "vagas"
 TEMP_DIR = Path("/Users/hugosoares/.hermes/cache/scratch")
+CACHE_DIR = Path("/Users/hugosoares/.hermes/cache/vagas_semanais")
+OG_CACHE_FILE = CACHE_DIR / "og_render_cache.json"
 TEMP_DIR.mkdir(parents=True, exist_ok=True)
+CACHE_DIR.mkdir(parents=True, exist_ok=True)
 CHROME_BIN = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+TEMPLATE_VERSION = "v2-swiss-editorial-300px"
 
-# Reaproveita cache oficial de fontes embutidas de update_og.py
 sys.path.insert(0, str(SITE_DIR / "scripts"))
 from update_og import get_embedded_font_css  # noqa: E402
 
 
-def _split_accent(title: str):
+def _split_headline_lines(title: str):
+    """Divide manchete curta em linha principal (#14181F) + destaque (#0284c7)."""
     if " · " in title:
         left, right = title.split(" · ", 1)
-        return f"{html.escape(left)} ·", html.escape(right)
+        return left.strip(), right.strip()
     if ": " in title:
         left, right = title.split(": ", 1)
-        return f"{html.escape(left)}:", html.escape(right)
+        return left.strip(), right.strip()
     words = title.split()
     if len(words) >= 3:
-        return html.escape(" ".join(words[:-2])), html.escape(" ".join(words[-2:]))
-    return html.escape(title), ""
+        mid = len(words) // 2
+        return " ".join(words[:mid]), " ".join(words[mid:])
+    return title.strip(), ""
+
+
+def _file_sha256(path: Path) -> str:
+    if not path.exists():
+        return "missing"
+    return hashlib.sha256(path.read_bytes()).hexdigest()[:16]
 
 
 def _render_png(html_str: str, output_path: Path, slug: str):
@@ -44,34 +62,54 @@ def _render_png(html_str: str, output_path: Path, slug: str):
         "--disable-gpu",
         f"--screenshot={output_path}",
         "--window-size=1200,630",
-        "--default-background-color=F3F4F1",
+        "--default-background-color=F8F9F6",
         "--hide-scrollbars",
         f"file://{temp_html}",
     ]
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
+    # Mantem abaixo de ~150 KB (limite seguro para WhatsApp/iMessage < 300 KB) com tipografia nitida
+    if Image is not None and output_path.exists():
+        im = Image.open(output_path).convert("RGB")
+        pal = im.quantize(colors=256, method=Image.Quantize.FASTOCTREE)
+        pal.save(output_path, format="PNG", optimize=True)
 
-def _card_template(
+
+def _editorial_template(
     *,
     lang: str,
     font_css_path: Path,
     left_logo_uri: str,
     left_label: str,
-    right_badge: str,
+    is_hsn_primary: bool,
     hsn_symbol_uri: str,
-    title: str,
-    subtitle: str,
-    chips: list,
-    footer_right: str,
-    left_logo_bg: str = "#FFFFFF",
+    headline: str,
+    context_line: str,
+    footer_domain: str,
 ):
-    lead, accent = _split_accent(title)
-    title_len = len(title)
-    title_px = 58 if title_len <= 28 else (50 if title_len <= 42 else 44)
-    chips_html = "".join(
-        f'<span class="chip">{html.escape(c)}</span>' for c in chips[:4]
+    line1, line2 = _split_headline_lines(headline)
+    longest_line = max(len(line1), len(line2))
+    if longest_line <= 16:
+        title_px = 86
+    elif longest_line <= 22:
+        title_px = 76
+    elif longest_line <= 28:
+        title_px = 68
+    else:
+        title_px = 60
+
+    right_brand_html = (
+        ""
+        if is_hsn_primary
+        else f"""
+      <div class="hsn-mark">
+        <img src="{hsn_symbol_uri}" alt="">
+        <span>hsnlabs</span>
+      </div>"""
     )
-    accent_span = f' <span class="accent">{accent}</span>' if accent else ""
+
+    left_logo_class = "brand-logo hsn-square" if is_hsn_primary else "brand-logo company-square"
+    line2_html = f'<span class="line-accent">{html.escape(line2)}</span>' if line2 else ""
 
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -88,276 +126,303 @@ def _card_template(
   body {{
     width: 1200px;
     height: 630px;
-    background-color: #F3F4F1;
+    background-color: #F8F9F6;
+    color: #14181F;
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    padding: 32px;
-    overflow: hidden;
-  }}
-  .paper-sheet {{
-    width: 100%;
-    height: 100%;
-    background-color: #FFFFFF;
-    background-image: radial-gradient(#CBD5E1 1.25px, transparent 1.25px);
-    background-size: 20px 20px;
-    border: 1.75px solid #14181F;
-    border-radius: 12px;
-    padding: 46px 56px;
+    padding: 76px 92px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    overflow: hidden;
+    border: 1px solid rgba(20, 24, 31, 0.08);
   }}
-  .top-row {{
+  .top-bar {{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
+    gap: 24px;
   }}
-  .company-wrap {{
+  .identity {{
     display: flex;
     align-items: center;
-    gap: 18px;
+    gap: 20px;
   }}
-  .company-logo {{
-    width: 72px;
-    height: 72px;
-    border: 1.5px solid #14181F;
-    border-radius: 10px;
-    background: {left_logo_bg};
+  .brand-logo {{
+    width: 80px;
+    height: 80px;
     object-fit: contain;
     flex-shrink: 0;
   }}
+  .brand-logo.hsn-square {{
+    border-radius: 0;
+    background: #52B4FD;
+    border: 1.5px solid #14181F;
+  }}
+  .brand-logo.company-square {{
+    border-radius: 14px;
+    background: #FFFFFF;
+    border: 1px solid rgba(20, 24, 31, 0.14);
+  }}
   .company-name {{
     font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 30px;
+    font-size: 36px;
     font-weight: 700;
+    letter-spacing: -0.025em;
     color: #14181F;
-    letter-spacing: -0.02em;
   }}
-  .hsn-pill {{
+  .hsn-mark {{
     display: inline-flex;
     align-items: center;
-    gap: 10px;
-    background: #F8F9F6;
-    border: 1.5px solid #14181F;
-    border-radius: 8px;
-    padding: 10px 16px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 16px;
-    font-weight: 600;
+    gap: 12px;
+  }}
+  .hsn-mark img {{
+    width: 38px;
+    height: 38px;
+    border-radius: 0;
+    border: 1.25px solid #14181F;
+  }}
+  .hsn-mark span {{
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
     color: #14181F;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
   }}
-  .hsn-pill img {{
-    width: 24px;
-    height: 24px;
-    border-radius: 4px;
-    border: 1px solid #14181F;
-  }}
-  .center-wrap {{
+  .hero-block {{
     display: flex;
     flex-direction: column;
-    gap: 16px;
-    margin: 8px 0;
+    justify-content: center;
+    margin: 6px 0;
   }}
   h1 {{
     font-family: 'Plus Jakarta Sans', sans-serif;
     font-size: {title_px}px;
     font-weight: 700;
-    line-height: 1.12;
-    letter-spacing: -0.03em;
+    line-height: 1.07;
+    letter-spacing: -0.035em;
+    color: #14181F;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }}
+  .line-main {{
     color: #14181F;
   }}
-  h1 .accent {{
+  .line-accent {{
     color: #0284c7;
   }}
-  .subtitle {{
-    font-family: 'Inter', sans-serif;
-    font-size: 25px;
-    font-weight: 500;
-    line-height: 1.38;
-    color: #334155;
-    max-width: 1000px;
-  }}
-  .bottom-row {{
+  .bottom-bar {{
     display: flex;
-    align-items: center;
+    align-items: baseline;
     justify-content: space-between;
-    gap: 20px;
-    border-top: 1.25px solid #E2E8F0;
-    padding-top: 22px;
+    gap: 24px;
+    border-top: 1.5px solid #CBD5E1;
+    padding-top: 26px;
   }}
-  .chips {{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
+  .context-line {{
+    font-family: 'Inter', sans-serif;
+    font-size: 32px;
+    font-weight: 500;
+    letter-spacing: -0.015em;
+    color: #526071;
   }}
-  .chip {{
+  .domain-stamp {{
     font-family: 'JetBrains Mono', monospace;
-    font-size: 17px;
-    font-weight: 600;
-    color: #14181F;
-    background: #F8F9F6;
-    border: 1.25px solid #14181F;
-    border-radius: 7px;
-    padding: 7px 14px;
-  }}
-  .date-stamp {{
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 17px;
-    font-weight: 600;
-    color: #64748B;
+    font-size: 23px;
+    font-weight: 500;
+    color: #526071;
     white-space: nowrap;
   }}
 </style>
 </head>
 <body>
-  <div class="paper-sheet">
-    <div class="top-row">
-      <div class="company-wrap">
-        <img src="{left_logo_uri}" alt="" class="company-logo">
-        <span class="company-name">{html.escape(left_label)}</span>
-      </div>
-      <div class="hsn-pill">
-        <img src="{hsn_symbol_uri}" alt="">
-        <span>{html.escape(right_badge)}</span>
-      </div>
-    </div>
-    <div class="center-wrap">
-      <h1>{lead}{accent_span}</h1>
-      <p class="subtitle">{html.escape(subtitle)}</p>
-    </div>
-    <div class="bottom-row">
-      <div class="chips">{chips_html}</div>
-      <div class="date-stamp">{html.escape(footer_right)}</div>
-    </div>
+  <div class="top-bar">
+    <div class="identity">
+      <img src="{left_logo_uri}" alt="" class="{left_logo_class}">
+      <span class="company-name">{html.escape(left_label)}</span>
+    </div>{right_brand_html}
+  </div>
+  <div class="hero-block">
+    <h1><span class="line-main">{html.escape(line1)}</span>{line2_html}</h1>
+  </div>
+  <div class="bottom-bar">
+    <span class="context-line">{html.escape(context_line)}</span>
+    <span class="domain-stamp">{html.escape(footer_domain)}</span>
   </div>
 </body>
 </html>"""
 
 
-def build_all_vagas_og_images(data: dict):
+def _default_context(job: dict, lang: str) -> str:
+    if lang == "pt":
+        if job.get("og_context_pt"):
+            return job["og_context_pt"]
+        if job.get("is_remote"):
+            return "Remoto Global · Dólar" if job.get("location_country") == "GLOBAL" else "Brasil · 100% Remoto"
+        return f"{job.get('location_city', 'Brasil')} · Híbrido"
+    if job.get("og_context_en"):
+        return job["og_context_en"]
+    if job.get("is_remote"):
+        return "Remote Global · USD" if job.get("location_country") == "GLOBAL" else "Brazil · 100% Remote"
+    return f"{job.get('location_city', 'Brazil')} · Hybrid"
+
+
+def build_all_vagas_og_images(data: dict, *, force: bool = False):
     OG_VAGAS_DIR.mkdir(parents=True, exist_ok=True)
     font_css = get_embedded_font_css()
-    hsn_symbol_uri = f"file://{SITE_DIR}/assets/brand/symbol/symbol-square-clean.png"
-    upd_pt = data["updated_pt"]
-    upd_en = data["updated_en"]
+    hsn_symbol_path = SITE_DIR / "assets" / "brand" / "symbol" / "symbol-square-clean.png"
+    hsn_symbol_uri = f"file://{hsn_symbol_path}"
+    hsn_symbol_sha = _file_sha256(hsn_symbol_path)
 
-    keep_files = set()
+    prev_cache = {}
+    if OG_CACHE_FILE.exists() and not force:
+        try:
+            prev_cache = json.loads(OG_CACHE_FILE.read_text(encoding="utf-8"))
+        except Exception:
+            prev_cache = {}
+    next_cache = {}
 
-    static_specs = [
+    specs = [
         {
             "filename": "og-vagas-pt.png",
             "lang": "pt-BR",
             "left_logo_uri": hsn_symbol_uri,
-            "left_logo_bg": "#52B4FD",
+            "logo_sha": hsn_symbol_sha,
             "left_label": "hsnlabs",
-            "right_badge": "Curadoria Semanal",
-            "title": "Vagas da Semana: Agentic AI",
-            "subtitle": "Posições técnicas fora do radar no Brasil e em dólar + Banco de Talentos.",
-            "chips": ["Python", "LangGraph", "MCP", "Evals"],
-            "footer_right": f"Atualizado {upd_pt}",
+            "is_hsn_primary": True,
+            "headline": "Vagas da Semana · Agentic AI",
+            "context_line": "Brasil e Remoto em Dólar",
+            "footer_domain": "hsnlabs.ai/vagas",
         },
         {
             "filename": "og-careers-en.png",
             "lang": "en",
             "left_logo_uri": hsn_symbol_uri,
-            "left_logo_bg": "#52B4FD",
+            "logo_sha": hsn_symbol_sha,
             "left_label": "hsnlabs",
-            "right_badge": "Weekly Curation",
-            "title": "Jobs of the Week: Agentic AI",
-            "subtitle": "Off-radar engineering roles in Brazil and USD + continuous Talent Pool.",
-            "chips": ["Python", "LangGraph", "MCP", "Evals"],
-            "footer_right": f"Updated {upd_en}",
+            "is_hsn_primary": True,
+            "headline": "Jobs of the Week · Agentic AI",
+            "context_line": "Brazil & Global USD Remote",
+            "footer_domain": "hsnlabs.ai/en/careers",
         },
         {
             "filename": "og-banco-talentos-pt.png",
             "lang": "pt-BR",
             "left_logo_uri": hsn_symbol_uri,
-            "left_logo_bg": "#52B4FD",
+            "logo_sha": hsn_symbol_sha,
             "left_label": "hsnlabs",
-            "right_badge": "Cadastro Contínuo",
-            "title": "Banco de Talentos · Engenharia de IA",
-            "subtitle": "Rede contínua de engenheiros Júnior a Sênior e FDE para projetos e indicações.",
-            "chips": ["Python", "TypeScript", "LangGraph", "MCP"],
-            "footer_right": "hsnlabs.ai/vagas",
+            "is_hsn_primary": True,
+            "headline": "Banco de Talentos · Engenharia de IA",
+            "context_line": "Cadastro Contínuo · Júnior a Staff",
+            "footer_domain": "hsnlabs.ai/vagas",
         },
         {
             "filename": "og-talent-pool-en.png",
             "lang": "en",
             "left_logo_uri": hsn_symbol_uri,
-            "left_logo_bg": "#52B4FD",
+            "logo_sha": hsn_symbol_sha,
             "left_label": "hsnlabs",
-            "right_badge": "Continuous Registry",
-            "title": "Talent Pool · AI & Agent Engineering",
-            "subtitle": "Ongoing registry for Junior to Senior and FDE engineers building production agents.",
-            "chips": ["Python", "TypeScript", "LangGraph", "MCP"],
-            "footer_right": "hsnlabs.ai/en/careers",
+            "is_hsn_primary": True,
+            "headline": "Talent Pool · AI Engineering",
+            "context_line": "Continuous Registry · Junior to Staff",
+            "footer_domain": "hsnlabs.ai/en/careers",
         },
         {
             "filename": "og-estagio-ia-pt.png",
             "lang": "pt-BR",
             "left_logo_uri": hsn_symbol_uri,
-            "left_logo_bg": "#52B4FD",
+            "logo_sha": hsn_symbol_sha,
             "left_label": "hsnlabs",
-            "right_badge": "Banco de Estágio",
-            "title": "Banco de Talentos · Estágio em IA",
-            "subtitle": "Cadastro contínuo remoto para futuras turmas construindo protótipos e MCP.",
-            "chips": ["Python", "Git", "MCP", "Testes"],
-            "footer_right": "100% Remoto · Brasil",
+            "is_hsn_primary": True,
+            "headline": "Banco de Talentos · Estágio em IA",
+            "context_line": "100% Remoto · Brasil",
+            "footer_domain": "hsnlabs.ai/vagas",
         },
         {
             "filename": "og-intern-pool-en.png",
             "lang": "en",
             "left_logo_uri": hsn_symbol_uri,
-            "left_logo_bg": "#52B4FD",
+            "logo_sha": hsn_symbol_sha,
             "left_label": "hsnlabs",
-            "right_badge": "Internship Pool",
-            "title": "Talent Pool · AI Engineering Intern",
-            "subtitle": "Continuous remote cohort registry building Python prototypes, MCP, and evals.",
-            "chips": ["Python", "Git", "MCP", "Evals"],
-            "footer_right": "100% Remote · Brazil",
+            "is_hsn_primary": True,
+            "headline": "Talent Pool · AI Internship",
+            "context_line": "100% Remote · Brazil",
+            "footer_domain": "hsnlabs.ai/en/careers",
         },
     ]
 
-    for spec in static_specs:
-        fname = spec.pop("filename")
-        keep_files.add(fname)
-        html_str = _card_template(
-            font_css_path=font_css,
-            hsn_symbol_uri=hsn_symbol_uri,
-            **spec,
-        )
-        _render_png(html_str, OG_VAGAS_DIR / fname, fname.replace(".png", ""))
-
     for job in data["jobs"]:
         slug = job["slug"]
-        logo_uri = f"file://{SITE_DIR}{job['logo']}"
-        stack_chips = [s.strip() for s in job["stack_short"].split("·") if s.strip()][:4]
+        logo_path = SITE_DIR / job["logo"].lstrip("/")
+        logo_uri = f"file://{logo_path}"
+        logo_sha = _file_sha256(logo_path)
 
-        for lang_key, fname, badge, pub_label, title_field, loc_field, comp_field, pub_field in [
-            ("pt-BR", f"{slug}-pt.png", "hsnlabs · Vagas da Semana", f"Publicado em {job['published_pt']}", "title_pt", "loc_pt", "comp_pt", "published_pt"),
-            ("en", f"{slug}-en.png", "hsnlabs · Jobs of the Week", f"Published {job['published_en']}", "title_en", "loc_en", "comp_en", "published_en"),
-        ]:
-            keep_files.add(fname)
-            sub = f"{job[loc_field]} · {job[comp_field]}"
-            html_str = _card_template(
-                lang=lang_key,
-                font_css_path=font_css,
-                left_logo_uri=logo_uri,
-                left_label=job["company_short"],
-                right_badge=badge,
-                hsn_symbol_uri=hsn_symbol_uri,
-                title=job[title_field],
-                subtitle=sub,
-                chips=stack_chips,
-                footer_right=pub_label,
-            )
-            _render_png(html_str, OG_VAGAS_DIR / fname, fname.replace(".png", ""))
+        specs.append({
+            "filename": f"{slug}-pt.png",
+            "lang": "pt-BR",
+            "left_logo_uri": logo_uri,
+            "logo_sha": logo_sha,
+            "left_label": job["company_short"],
+            "is_hsn_primary": False,
+            "headline": job.get("og_title_pt") or job["title_pt"],
+            "context_line": _default_context(job, "pt"),
+            "footer_domain": "hsnlabs.ai/vagas",
+        })
+        specs.append({
+            "filename": f"{slug}-en.png",
+            "lang": "en",
+            "left_logo_uri": logo_uri,
+            "logo_sha": logo_sha,
+            "left_label": job["company_short"],
+            "is_hsn_primary": False,
+            "headline": job.get("og_title_en") or job["title_en"],
+            "context_line": _default_context(job, "en"),
+            "footer_domain": "hsnlabs.ai/en/careers",
+        })
 
-    # Remove imagens obsoletas de semanas anteriores
+    rendered_count = 0
+    reused_count = 0
+    keep_files = set()
+
+    for spec in specs:
+        fname = spec["filename"]
+        keep_files.add(fname)
+        out_path = OG_VAGAS_DIR / fname
+        sig_payload = json.dumps({
+            "v": TEMPLATE_VERSION,
+            "lang": spec["lang"],
+            "left_label": spec["left_label"],
+            "logo_sha": spec["logo_sha"],
+            "is_hsn": spec["is_hsn_primary"],
+            "headline": spec["headline"],
+            "context": spec["context_line"],
+            "footer": spec["footer_domain"],
+        }, sort_keys=True)
+        sig = hashlib.sha256(sig_payload.encode()).hexdigest()[:20]
+        next_cache[fname] = sig
+
+        if not force and out_path.exists() and prev_cache.get(fname) == sig:
+            reused_count += 1
+            continue
+
+        html_str = _editorial_template(
+            lang=spec["lang"],
+            font_css_path=font_css,
+            left_logo_uri=spec["left_logo_uri"],
+            left_label=spec["left_label"],
+            is_hsn_primary=spec["is_hsn_primary"],
+            hsn_symbol_uri=hsn_symbol_uri,
+            headline=spec["headline"],
+            context_line=spec["context_line"],
+            footer_domain=spec["footer_domain"],
+        )
+        _render_png(html_str, out_path, fname.replace(".png", ""))
+        rendered_count += 1
+
     for existing in OG_VAGAS_DIR.glob("*.png"):
         if existing.name not in keep_files:
             existing.unlink()
 
-    print(f"OG Builder: {len(keep_files)} imagens 1200x630 geradas em {OG_VAGAS_DIR}")
+    OG_CACHE_FILE.write_text(json.dumps(next_cache, indent=2, sort_keys=True), encoding="utf-8")
+    max_kb = max((p.stat().st_size / 1024.0 for p in OG_VAGAS_DIR.glob("*.png")), default=0.0)
+    print(f"OG Builder: {rendered_count} geradas, {reused_count} reutilizadas (cache), max={max_kb:.1f} KB")

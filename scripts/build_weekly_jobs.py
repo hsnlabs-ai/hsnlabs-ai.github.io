@@ -1816,7 +1816,7 @@ def update_test_spec(data):
 def main():
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     if "--skip-og" not in sys.argv:
-        build_all_vagas_og_images(data)
+        build_all_vagas_og_images(data, force=("--force-og" in sys.argv))
     pt_shell, en_shell, footer_pt, footer_en = load_shell_templates()
 
     # Gera páginas do Banco de Talentos e atualiza Estágio + Redirects
