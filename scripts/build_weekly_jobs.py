@@ -303,14 +303,10 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
             <div style="font-size: 0.85rem; color: var(--cyan-text); font-weight: 600;">{html.escape(loc)}</div>
           </div>
         </div>
-        <h1 class="display-hero" style="font-size: clamp(2rem, 4vw, 3.1rem); margin-bottom: 14px;">{html.escape(title_role)}</h1>
-        <p class="hero-sub" style="margin: 0 0 24px 0; font-size: 1.06rem; color: var(--body); line-height: 1.65;">
-          {html.escape(summary)}
-        </p>
+        <h1 class="display-hero" style="font-size: clamp(2rem, 4vw, 3.1rem); margin-bottom: 22px;">{html.escape(title_role)}</h1>
         <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
           <a href="{job['apply_url']}" target="_blank" rel="noopener" onclick="{apply_onclick}" class="btn btn-primary" style="padding: 15px 30px; font-size: 1rem;">Candidatar-se no site oficial ↗</a>
           <a href="/vagas/banco-de-talentos/" class="btn btn-outline" style="padding: 15px 24px; font-size: 1rem;">Entrar no Banco de Talentos</a>
-          <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--muted);">Publicada em {html.escape(pub)} · Verificada em {html.escape(upd)}</span>
         </div>
       </div>
     </div>
@@ -384,6 +380,7 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
             <li>· <a href="/blog/pt/post/ontologia-vs-schema-banco-dados/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Ontologia vs Schema de Banco de Dados</a> · por que SQL puro quebra agentes em produção</li>
             <li>· <a href="/blog/pt/post/estudo-caso-lu-magalu-whatsapp-agentes-ia/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Lu do Magalu no WhatsApp</a> · estudo de caso brasileiro sobre trava de identidade</li>
           </ul>
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 12px; margin-top: 26px; text-align: right;">Publicada em {html.escape(pub)} · Última vez atualizado em {html.escape(upd)}</div>
         </div>
       </div>
     </div>
@@ -401,14 +398,10 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
             <div style="font-size: 0.85rem; color: var(--cyan-text); font-weight: 600;">{html.escape(loc)}</div>
           </div>
         </div>
-        <h1 class="display-hero" style="font-size: clamp(2rem, 4vw, 3.1rem); margin-bottom: 14px;">{html.escape(title_role)}</h1>
-        <p class="hero-sub" style="margin: 0 0 24px 0; font-size: 1.06rem; color: var(--body); line-height: 1.65;">
-          {html.escape(summary)}
-        </p>
+        <h1 class="display-hero" style="font-size: clamp(2rem, 4vw, 3.1rem); margin-bottom: 22px;">{html.escape(title_role)}</h1>
         <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
           <a href="{job['apply_url']}" target="_blank" rel="noopener" onclick="{apply_onclick}" class="btn btn-primary" style="padding: 15px 30px; font-size: 1rem;">Apply on official portal ↗</a>
           <a href="/en/careers/talent-pool/" class="btn btn-outline" style="padding: 15px 24px; font-size: 1rem;">Join Talent Pool</a>
-          <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--muted);">Published {html.escape(pub)} · Verified {html.escape(upd)}</span>
         </div>
       </div>
     </div>
@@ -482,6 +475,7 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
             <li>· <a href="/blog/post/ontology-vs-database-schema/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Ontology vs. Database Schema</a> · why raw SQL breaks agents in production</li>
             <li>· <a href="/blog/post/lu-magalu-whatsapp-ai-agent-case-study/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Lu do Magalu on WhatsApp</a> · production case study on identity locks</li>
           </ul>
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 12px; margin-top: 26px; text-align: right;">Published {html.escape(pub)} · Last updated {html.escape(upd)}</div>
         </div>
       </div>
     </div>
@@ -624,20 +618,16 @@ def build_talent_pool_pages(pt_shell, en_shell, footer_pt, footer_en, data_meta)
       <div class="job-detail-wrap">
         <a href="/vagas/#vagas" class="job-back-link">← Voltar para Banco de Talentos e Vagas</a>
         <div class="job-meta-pill">Cadastro contínuo · Júnior a Sênior e Forward Deployed Engineer</div>
-        <h1 class="display-hero" style="font-size: clamp(2.1rem, 4.2vw, 3.3rem); margin-bottom: 16px;">Banco de Talentos · Engenharia de IA e Agentes</h1>
-        <p class="hero-sub" style="margin: 0 0 24px 0; font-size: 1.08rem; color: var(--body); line-height: 1.65;">
-          Cadastro contínuo para futuras alocações de engenharia na hsnlabs e indicações diretas em times corporativos parceiros no Brasil.
-        </p>
+        <h1 class="display-hero" style="font-size: clamp(2.1rem, 4.2vw, 3.3rem); margin-bottom: 22px;">Banco de Talentos · Engenharia de IA e Agentes</h1>
         <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
           <a href="{GOOGLE_FORM_TALENT}" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 15px 30px; font-size: 1rem;">Entrar no Banco de Talentos</a>
           <a href="/vagas/#mural" class="btn btn-outline" style="padding: 15px 24px; font-size: 1rem;">Ver Vagas da Semana abertas</a>
-          <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--muted);">Última vez atualizado em {upd_pt}</span>
         </div>
       </div>
     </div>
   </section>'''
 
-    pt_tp_card = '''  <section class="section-block section-alt" style="padding: 52px 0 88px 0;">
+    pt_tp_card = f'''  <section class="section-block section-alt" style="padding: 52px 0 88px 0;">
     <div class="container">
       <div class="job-detail-wrap job-detail-card">
         <h2 class="job-detail-h2" style="margin-top: 0;">Como funciona o Banco de Talentos</h2>
@@ -668,7 +658,7 @@ def build_talent_pool_pages(pt_shell, en_shell, footer_pt, footer_en, data_meta)
           <h2 class="job-detail-h2" style="margin-top: 0;">Registrar perfil no Banco de Talentos</h2>
           <p class="job-detail-p">Deixe seu GitHub, LinkedIn, cidade e principais stacks para futuras chamadas da rede hsnlabs.</p>
           <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px;">
-            <a href="''' + GOOGLE_FORM_TALENT + '''" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 14px 28px;">Preencher cadastro de talentos</a>
+            <a href="{GOOGLE_FORM_TALENT}" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 14px 28px;">Preencher cadastro de talentos</a>
             <a href="/vagas/#mural" class="btn btn-outline" style="padding: 14px 22px;">Ver Vagas da Semana abertas</a>
           </div>
           <h3 id="leitura-preparatoria" class="job-detail-h2" style="margin-top: 26px;">Top 3 de leitura técnica preparatória</h3>
@@ -677,6 +667,7 @@ def build_talent_pool_pages(pt_shell, en_shell, footer_pt, footer_en, data_meta)
             <li>· <a href="/blog/pt/post/ontologia-vs-schema-banco-dados/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Ontologia vs Schema de Banco de Dados</a> · por que SQL puro quebra agentes em produção</li>
             <li>· <a href="/blog/pt/post/estudo-caso-lu-magalu-whatsapp-agentes-ia/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Lu do Magalu no WhatsApp</a> · estudo de caso brasileiro sobre trava de identidade</li>
           </ul>
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 12px; margin-top: 26px; text-align: right;">Última vez atualizado em {upd_pt}</div>
         </div>
       </div>
     </div>
@@ -722,20 +713,16 @@ Cadastro contínuo para futuras alocações de engenharia na hsnlabs e indicaç�
       <div class="job-detail-wrap">
         <a href="/en/careers/#roles" class="job-back-link">← Back to Talent Pool and Careers</a>
         <div class="job-meta-pill">Continuous Registry · Junior to Senior &amp; Forward Deployed Engineers</div>
-        <h1 class="display-hero" style="font-size: clamp(2.1rem, 4.2vw, 3.3rem); margin-bottom: 16px;">Talent Pool · AI &amp; Agent Engineering</h1>
-        <p class="hero-sub" style="margin: 0 0 24px 0; font-size: 1.08rem; color: var(--body); line-height: 1.65;">
-          Continuous talent registry for upcoming hsnlabs engineering projects and direct referrals across partner technical teams.
-        </p>
+        <h1 class="display-hero" style="font-size: clamp(2.1rem, 4.2vw, 3.3rem); margin-bottom: 22px;">Talent Pool · AI &amp; Agent Engineering</h1>
         <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
           <a href="{GOOGLE_FORM_TALENT}" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 15px 30px; font-size: 1rem;">Join Talent Pool</a>
           <a href="/en/careers/#board" class="btn btn-outline" style="padding: 15px 24px; font-size: 1rem;">View Open Weekly Roles</a>
-          <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--muted);">Last updated {upd_en}</span>
         </div>
       </div>
     </div>
   </section>'''
 
-    en_tp_card = '''  <section class="section-block section-alt" style="padding: 52px 0 88px 0;">
+    en_tp_card = f'''  <section class="section-block section-alt" style="padding: 52px 0 88px 0;">
     <div class="container">
       <div class="job-detail-wrap job-detail-card">
         <h2 class="job-detail-h2" style="margin-top: 0;">How the Talent Pool works</h2>
@@ -760,7 +747,7 @@ Cadastro contínuo para futuras alocações de engenharia na hsnlabs e indicaç�
           <h2 class="job-detail-h2" style="margin-top: 0;">Register your profile</h2>
           <p class="job-detail-p">Share your GitHub, LinkedIn, location, and primary agent engineering stack.</p>
           <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px;">
-            <a href="''' + GOOGLE_FORM_TALENT + '''" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 14px 28px;">Submit Talent Profile</a>
+            <a href="{GOOGLE_FORM_TALENT}" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 14px 28px;">Submit Talent Profile</a>
             <a href="/en/careers/#board" class="btn btn-outline" style="padding: 14px 22px;">Browse Open Weekly Roles</a>
           </div>
           <h3 id="preparatory-reading" class="job-detail-h2" style="margin-top: 26px;">Top 3 preparatory technical reads</h3>
@@ -769,6 +756,7 @@ Cadastro contínuo para futuras alocações de engenharia na hsnlabs e indicaç�
             <li>· <a href="/blog/post/ontology-vs-database-schema/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Ontology vs. Database Schema</a> · why raw SQL breaks agents in production</li>
             <li>· <a href="/blog/post/lu-magalu-whatsapp-ai-agent-case-study/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Lu do Magalu on WhatsApp</a> · production case study on identity locks</li>
           </ul>
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 12px; margin-top: 26px; text-align: right;">Last updated {upd_en}</div>
         </div>
       </div>
     </div>
@@ -815,20 +803,16 @@ Continuous registry for upcoming hsnlabs projects and partner company referrals 
       <div class="job-detail-wrap">
         <a href="/vagas/#vagas" class="job-back-link">← Voltar para Banco de Talentos e Vagas</a>
         <div class="job-meta-pill">Banco de Talentos · Cadastro contínuo de Estágio · Remoto no Brasil</div>
-        <h1 class="display-hero" style="font-size: clamp(2.1rem, 4.2vw, 3.3rem); margin-bottom: 16px;">Banco de Talentos · Estágio em Engenharia de IA</h1>
-        <p class="hero-sub" style="margin: 0 0 24px 0; font-size: 1.08rem; color: var(--body); line-height: 1.65;">
-          Cadastro contínuo de estudantes de graduação para futuras janelas e projetos de estágio em engenharia de agentes de IA ao lado de engenheiros seniores.
-        </p>
+        <h1 class="display-hero" style="font-size: clamp(2.1rem, 4.2vw, 3.3rem); margin-bottom: 22px;">Banco de Talentos · Estágio em Engenharia de IA</h1>
         <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
           <a href="{GOOGLE_FORM_INTERN}" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 15px 30px; font-size: 1rem;">Entrar no Banco de Estágio</a>
           <a href="/vagas/#mural" class="btn btn-outline" style="padding: 15px 24px; font-size: 1rem;">Ver Vagas da Semana abertas</a>
-          <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--muted);">Última vez atualizado em {upd_pt}</span>
         </div>
       </div>
     </div>
   </section>'''
 
-    pt_int_card = '''  <section class="section-block section-alt" style="padding: 52px 0 88px 0;">
+    pt_int_card = f'''  <section class="section-block section-alt" style="padding: 52px 0 88px 0;">
     <div class="container">
       <div class="job-detail-wrap job-detail-card">
         <h2 class="job-detail-h2" style="margin-top: 0;">Como funciona o Banco de Estágio</h2>
@@ -854,7 +838,7 @@ Continuous registry for upcoming hsnlabs projects and partner company referrals 
           <h2 class="job-detail-h2" style="margin-top: 0;">Inscrever-se no Banco de Estágio</h2>
           <p class="job-detail-p">Preencha o formulário com seu GitHub, período da graduação e projetos já construídos.</p>
           <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px;">
-            <a href="''' + GOOGLE_FORM_INTERN + '''" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 14px 28px;">Entrar no Banco de Estágio</a>
+            <a href="{GOOGLE_FORM_INTERN}" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 14px 28px;">Entrar no Banco de Estágio</a>
             <a href="/vagas/#mural" class="btn btn-outline" style="padding: 14px 22px;">Ver Vagas da Semana abertas</a>
           </div>
           <h3 id="leitura-preparatoria" class="job-detail-h2" style="margin-top: 26px;">Top 3 de leitura técnica preparatória</h3>
@@ -863,6 +847,7 @@ Continuous registry for upcoming hsnlabs projects and partner company referrals 
             <li>· <a href="/blog/pt/post/ontologia-vs-schema-banco-dados/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Ontologia vs Schema de Banco de Dados</a> · por que SQL puro quebra agentes em produção</li>
             <li>· <a href="/blog/pt/post/estudo-caso-lu-magalu-whatsapp-agentes-ia/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Lu do Magalu no WhatsApp</a> · estudo de caso brasileiro sobre trava de identidade</li>
           </ul>
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 12px; margin-top: 26px; text-align: right;">Última vez atualizado em {upd_pt}</div>
         </div>
       </div>
     </div>
@@ -908,20 +893,16 @@ Cadastro contínuo de estudantes de graduação para futuras janelas e projetos 
       <div class="job-detail-wrap">
         <a href="/en/careers/#roles" class="job-back-link">← Back to Talent Pool and Careers</a>
         <div class="job-meta-pill">Internship Talent Pool · Continuous Registry · Remote in Brazil</div>
-        <h1 class="display-hero" style="font-size: clamp(2.1rem, 4.2vw, 3.3rem); margin-bottom: 16px;">Talent Pool · AI Engineering Internship</h1>
-        <p class="hero-sub" style="margin: 0 0 24px 0; font-size: 1.08rem; color: var(--body); line-height: 1.65;">
-          Continuous undergraduate registry for upcoming AI agent engineering internship cohorts alongside senior engineers.
-        </p>
+        <h1 class="display-hero" style="font-size: clamp(2.1rem, 4.2vw, 3.3rem); margin-bottom: 22px;">Talent Pool · AI Engineering Internship</h1>
         <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
           <a href="{GOOGLE_FORM_INTERN}" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 15px 30px; font-size: 1rem;">Join Internship Pool</a>
           <a href="/en/careers/#board" class="btn btn-outline" style="padding: 15px 24px; font-size: 1rem;">View Open Weekly Roles</a>
-          <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--muted);">Last updated {upd_en}</span>
         </div>
       </div>
     </div>
   </section>'''
 
-    en_int_card = '''  <section class="section-block section-alt" style="padding: 52px 0 88px 0;">
+    en_int_card = f'''  <section class="section-block section-alt" style="padding: 52px 0 88px 0;">
     <div class="container">
       <div class="job-detail-wrap job-detail-card">
         <h2 class="job-detail-h2" style="margin-top: 0;">How the Internship Talent Pool works</h2>
@@ -946,7 +927,7 @@ Cadastro contínuo de estudantes de graduação para futuras janelas e projetos 
           <h2 class="job-detail-h2" style="margin-top: 0;">Register for future cohorts</h2>
           <p class="job-detail-p">Submit your GitHub, expected graduation window, and original projects.</p>
           <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px;">
-            <a href="''' + GOOGLE_FORM_INTERN + '''" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 14px 28px;">Join Internship Pool</a>
+            <a href="{GOOGLE_FORM_INTERN}" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 14px 28px;">Join Internship Pool</a>
             <a href="/en/careers/#board" class="btn btn-outline" style="padding: 14px 22px;">Browse Open Weekly Roles</a>
           </div>
           <h3 id="preparatory-reading" class="job-detail-h2" style="margin-top: 26px;">Top 3 preparatory technical reads</h3>
@@ -955,6 +936,7 @@ Cadastro contínuo de estudantes de graduação para futuras janelas e projetos 
             <li>· <a href="/blog/post/ontology-vs-database-schema/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Ontology vs. Database Schema</a> · why raw SQL breaks agents in production</li>
             <li>· <a href="/blog/post/lu-magalu-whatsapp-ai-agent-case-study/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Lu do Magalu on WhatsApp</a> · production case study on identity locks</li>
           </ul>
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 12px; margin-top: 26px; text-align: right;">Last updated {upd_en}</div>
         </div>
       </div>
     </div>
