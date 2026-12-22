@@ -1053,61 +1053,91 @@ def update_main_careers_pages(data):
         '<meta name="description" content="Vagas da semana em Agentic AI fora do óbvio e Banco de Talentos contínuo para engenheiros e estagiários de IA na rede hsnlabs.">',
     )
 
-    # Substitui seção #vagas inteira pelos 2 cards honestos de Banco de Talentos
-    pt_vagas_section = f'''  <!-- BANCO DE TALENTOS HSNLABS E REDE PARCEIRA -->
+    # Substitui seção #vagas inteira pelos 2 cards enxutos no mesmo padrao do mural
+    pt_vagas_section = '''  <!-- BANCO DE TALENTOS HSNLABS E REDE PARCEIRA -->
   <section class="section-block section-alt" id="vagas" style="padding: 76px 0;">
     <div class="container">
       <div style="text-align: center; max-width: 760px; margin: 0 auto 44px auto;">
         <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.65rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 12px;">
-          Banco de Talentos · hsnlabs e Parceiros
+          Banco de Talentos
         </h2>
         <p style="font-size: 1.02rem; color: var(--body); line-height: 1.6;">
-          Cadastro contínuo para futuras alocações na hsnlabs e indicações diretas em times de engenharia de IA no Brasil.
+          Cadastro contínuo para projetos futuros na hsnlabs e indicações diretas em times parceiros.
         </p>
       </div>
 
       <div class="jobs-grid-2">
         <!-- BANCO DE TALENTOS ENGENHARIA -->
-        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 22px;">
+        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
-            <h3 style="font-family: var(--font-display); font-size: 1.24rem; line-height: 1.25; font-weight: 700; color: var(--ink); margin-bottom: 6px;">
-              Banco de Talentos · Engenharia de IA e Agentes
-            </h3>
-            <div class="job-meta-pill">Cadastro contínuo · Júnior a Sênior e FDE</div>
-            <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6; margin-bottom: 16px;">
-              Mantenha seu perfil, GitHub e stack no radar para futuras alocações em projetos da hsnlabs e indicações para times corporativos parceiros.
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/brand/symbol/symbol-square-clean.png" alt="hsnlabs" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: cover; background: #52B4FD;" loading="eager" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">hsnlabs</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Engenharia de IA e Agentes</h3>
+                </div>
+              </div>
+            </div>
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Cadastro contínuo para futuras alocações de engenharia na hsnlabs e indicações na nossa rede de clientes.
             </p>
-            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.89rem; color: var(--ink);">
-              <li>· Trilhas de engenharia back-end, full stack ou atuação em campo com clientes · FDE</li>
-              <li>· Base sólida em Python ou TypeScript, APIs, SQL, LangGraph, MCP e evals</li>
-              <li>· Projeto próprio com LLM no GitHub para conversa técnica quando surgir demanda</li>
-            </ul>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 11px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem;">
+              <div class="job-meta-row">
+                <span class="job-meta-label">Modelo</span>
+                <span class="job-meta-val">Cadastro contínuo · Remoto ou Híbrido</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Perfis</span>
+                <span class="job-meta-val">Júnior a Sênior e FDE</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Stack</span>
+                <span class="job-meta-val">Python · TypeScript · LangGraph · MCP · Evals</span>
+              </div>
+            </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="{GOOGLE_FORM_TALENT}" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center;">Entrar no Banco de Talentos</a>
-            <a href="/vagas/banco-de-talentos/" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">Ver critérios e preparo</a>
+            <a href="/vagas/banco-de-talentos/" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e entrar no banco →</a>
           </div>
         </div>
 
         <!-- BANCO DE TALENTOS ESTAGIO -->
-        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 22px;">
+        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
-            <h3 style="font-family: var(--font-display); font-size: 1.24rem; line-height: 1.25; font-weight: 700; color: var(--ink); margin-bottom: 6px;">
-              Banco de Talentos · Estágio em Engenharia de IA
-            </h3>
-            <div class="job-meta-pill">Cadastro contínuo · Futuras janelas e projetos</div>
-            <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6; margin-bottom: 16px;">
-              Cadastre-se para futuras oportunidades de estágio remoto construindo protótipos em Python, integrações MCP e testes automatizados ao lado de engenheiros seniores.
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/brand/symbol/symbol-square-clean.png" alt="hsnlabs" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: cover; background: #52B4FD;" loading="eager" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">hsnlabs</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Estágio em Engenharia de IA</h3>
+                </div>
+              </div>
+            </div>
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Cadastro contínuo para futuras janelas de estágio remoto construindo protótipos, MCP e automações em Python.
             </p>
-            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.89rem; color: var(--ink);">
-              <li>· Graduação em curso em Computação, Engenharia ou áreas exatas</li>
-              <li>· Base prática em Python e Git em código estruturado fora de notebooks de aula</li>
-              <li>· Ao menos um projeto autoral fora da faculdade para discutir arquitetura e bugs</li>
-            </ul>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 11px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem;">
+              <div class="job-meta-row">
+                <span class="job-meta-label">Modelo</span>
+                <span class="job-meta-val">Cadastro contínuo · Remoto no Brasil</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Perfis</span>
+                <span class="job-meta-val">Graduação em Computação ou exatas</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Stack</span>
+                <span class="job-meta-val">Python · Git · MCP · Testes · LLMs</span>
+              </div>
+            </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="{GOOGLE_FORM_INTERN}" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center;">Entrar no Banco de Estágio</a>
-            <a href="/vagas/estagio-engenharia-ia/" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">Ver critérios e preparo</a>
+            <a href="/vagas/estagio-engenharia-ia/" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e entrar no banco →</a>
           </div>
         </div>
       </div>
@@ -1225,60 +1255,90 @@ def update_main_careers_pages(data):
         '<meta name="description" content="Weekly off-radar Agentic AI engineering roles and continuous Talent Pool at hsnlabs.">',
     )
 
-    en_roles_section = f'''  <!-- TALENT POOL -->
+    en_roles_section = '''  <!-- TALENT POOL -->
   <section class="section-block section-alt" id="roles" style="padding: 76px 0;">
     <div class="container">
       <div style="text-align: center; max-width: 760px; margin: 0 auto 44px auto;">
         <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.65rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 12px;">
-          Talent Pool · hsnlabs &amp; Partner Network
+          Talent Pool
         </h2>
         <p style="font-size: 1.02rem; color: var(--body); line-height: 1.6;">
-          Continuous talent registry for upcoming hsnlabs engineering projects and partner team referrals across Brazil and Latin America.
+          Continuous registry for upcoming hsnlabs agent engineering projects and partner team referrals.
         </p>
       </div>
 
       <div class="jobs-grid-2">
         <!-- TALENT POOL ENGINEERING -->
-        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 22px;">
+        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
-            <h3 style="font-family: var(--font-display); font-size: 1.24rem; line-height: 1.25; font-weight: 700; color: var(--ink); margin-bottom: 6px;">
-              Talent Pool · AI &amp; Agent Engineering
-            </h3>
-            <div class="job-meta-pill">Continuous Registry · Junior to Senior &amp; FDE</div>
-            <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6; margin-bottom: 16px;">
-              Keep your GitHub and production stack on our radar for upcoming hsnlabs client engagements and direct partner referrals.
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/brand/symbol/symbol-square-clean.png" alt="hsnlabs" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: cover; background: #52B4FD;" loading="eager" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">hsnlabs</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">AI &amp; Agent Engineering</h3>
+                </div>
+              </div>
+            </div>
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Continuous registry for future hsnlabs client engagements and direct engineering referrals across partner teams.
             </p>
-            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.89rem; color: var(--ink);">
-              <li>· Backend, full stack, or client-embedded Forward Deployed Engineer tracks</li>
-              <li>· Solid Python or TypeScript, APIs, SQL, LangGraph, MCP, and automated evals</li>
-              <li>· Original LLM project on GitHub for technical walkthrough when engagements open</li>
-            </ul>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 11px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem;">
+              <div class="job-meta-row">
+                <span class="job-meta-label">Model</span>
+                <span class="job-meta-val">Continuous Registry · Remote or Hybrid</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Tracks</span>
+                <span class="job-meta-val">Junior to Senior &amp; FDE</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Stack</span>
+                <span class="job-meta-val">Python · TypeScript · LangGraph · MCP · Evals</span>
+              </div>
+            </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="{GOOGLE_FORM_TALENT}" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center;">Join Talent Pool</a>
-            <a href="/en/careers/talent-pool/" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">View criteria &amp; prep</a>
+            <a href="/en/careers/talent-pool/" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">View details &amp; join pool →</a>
           </div>
         </div>
 
         <!-- INTERNSHIP TALENT POOL -->
-        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 22px;">
+        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
-            <h3 style="font-family: var(--font-display); font-size: 1.24rem; line-height: 1.25; font-weight: 700; color: var(--ink); margin-bottom: 6px;">
-              Talent Pool · AI Engineering Internship
-            </h3>
-            <div class="job-meta-pill">Continuous Registry · Upcoming Cohorts</div>
-            <p style="font-size: 0.94rem; color: var(--body); line-height: 1.6; margin-bottom: 16px;">
-              Register for upcoming remote internship windows building Python prototypes, MCP integrations, and automated evals alongside senior engineers.
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/brand/symbol/symbol-square-clean.png" alt="hsnlabs" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: cover; background: #52B4FD;" loading="eager" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">hsnlabs</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">AI Engineering Internship</h3>
+                </div>
+              </div>
+            </div>
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Continuous registry for upcoming remote internship cohorts building Python prototypes, MCP tools, and evals.
             </p>
-            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.89rem; color: var(--ink);">
-              <li>· Enrolled undergraduate in CS, Engineering, or quantitative fields</li>
-              <li>· Practical Python and Git skills writing modular code beyond classroom notebooks</li>
-              <li>· At least one original project outside coursework to discuss trade-offs and bugs</li>
-            </ul>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 11px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem;">
+              <div class="job-meta-row">
+                <span class="job-meta-label">Model</span>
+                <span class="job-meta-val">Continuous Registry · Remote in Brazil</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Tracks</span>
+                <span class="job-meta-val">Enrolled CS &amp; STEM Undergrads</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Stack</span>
+                <span class="job-meta-val">Python · Git · MCP · Tests · LLMs</span>
+              </div>
+            </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="{GOOGLE_FORM_INTERN}" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center;">Join Internship Pool</a>
-            <a href="/en/careers/ai-engineering-intern/" class="btn btn-outline" style="width: 100%; text-align: center; justify-content: center;">View criteria &amp; prep</a>
+            <a href="/en/careers/ai-engineering-intern/" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">View details &amp; join pool →</a>
           </div>
         </div>
       </div>
