@@ -189,7 +189,14 @@ def test_gate_s7_metadata_localization():
                 "honeycomb_protocol": "og-honeycomb-protocol-pt.png",
                 "stigmergy_mesh": "og-stigmergy-mesh-pt.png",
                 "swarm_self_healing": "og-swarm-self-healing-pt.png",
-            }.get(item["id"], "og-image-pt.png")
+                "careers": "og-vagas-pt.png",
+                "careers_banco_talentos": "og-banco-talentos-pt.png",
+                "careers_estagio": "og-estagio-ia-pt.png",
+            }.get(item["id"])
+            if not expected_og_pt and item["id"].startswith("weekly_"):
+                expected_og_pt = f"{item['path_pt'].strip('/').split('/')[-1]}-pt.png"
+            if not expected_og_pt:
+                expected_og_pt = "og-image-pt.png"
 
             expected_og_en = {
                 "leveson": "og-leveson.png",
@@ -198,7 +205,17 @@ def test_gate_s7_metadata_localization():
                 "honeycomb_protocol": "og-honeycomb-protocol.png",
                 "stigmergy_mesh": "og-stigmergy-mesh.png",
                 "swarm_self_healing": "og-swarm-self-healing.png",
-            }.get(item["id"], "og-image.png")
+                "careers": "og-careers-en.png",
+                "careers_banco_talentos": "og-talent-pool-en.png",
+                "careers_estagio": "og-intern-pool-en.png",
+            }.get(item["id"])
+            if not expected_og_en and item["id"].startswith("weekly_"):
+                expected_og_en = f"{item['path_en'].strip('/').split('/')[-1]}-en.png"
+            if not expected_og_en:
+                expected_og_en = "og-image.png"
+
+            og_img_rel = og_img.group(1).replace("https://hsnlabs.ai/", "")
+            assert (SITE_DIR / og_img_rel).exists(), f"ERRO: Imagem OG ausente em disco: {SITE_DIR / og_img_rel}"
 
             if lang_key == "pt":
                 assert og_img.group(1).endswith(expected_og_pt), f"ERRO: Pagina PT {file_path} nao aponta para {expected_og_pt} (atual: {og_img.group(1)})"

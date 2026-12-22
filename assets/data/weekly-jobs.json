@@ -282,6 +282,12 @@
       "summary_en": "Own server, desktop, and mobile agent runtime features end to end including sessions, schedules, connectors, and approval flows.",
       "comp_pt": "US$ 76k a US$ 98k por ano · Contrato local com benefícios",
       "comp_en": "USD 76k to 98k/year · Local employment + PTO & benefits",
+      "salary_schema": {
+        "currency": "USD",
+        "min": 76000,
+        "max": 98000,
+        "unit": "YEAR"
+      },
       "loc_pt": "100% Remoto Global · Horário flexível",
       "loc_en": "100% Remote Anywhere · Flexible hours",
       "stack_short": "TypeScript · Node.js · Linux · Claude Code · Codex",
@@ -446,6 +452,11 @@
       "summary_en": "Design agent runtime safeguards, system prompts, approval gates, multi-tenant boundaries, and regression eval harnesses for an AI coworker.",
       "comp_pt": "Até US$ 60k por ano + Founding Equity",
       "comp_en": "Up to USD 60k/year + Founding Equity",
+      "salary_schema": {
+        "currency": "USD",
+        "max": 60000,
+        "unit": "YEAR"
+      },
       "loc_pt": "100% Remoto · América Latina preferencial ou Leste Europeu",
       "loc_en": "100% Remote · Latin America preferred or Eastern Europe",
       "stack_short": "Agent Harness · Tool Use · Approval Gates · Evals",

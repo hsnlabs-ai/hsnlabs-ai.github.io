@@ -18,6 +18,8 @@ from pathlib import Path
 
 SITE_DIR = Path("/Users/hugosoares/site_hsn_labs")
 DATA_FILE = SITE_DIR / "assets" / "data" / "weekly-jobs.json"
+sys.path.insert(0, str(SITE_DIR / "scripts"))
+from og_vagas_builder import build_all_vagas_og_images  # noqa: E402
 
 GOOGLE_FORM_TALENT = (
     "https://docs.google.com/forms/d/e/1FAIpQLSfLyILfF_rqtKnQHAvYUJ8sPvTKtRGuwXv90OBfDk_2ZfQxIA/"
@@ -109,7 +111,56 @@ def load_shell_templates():
     )
 
 
-def apply_head_metadata(raw_html, *, title, desc, url, md_url, en_url, pt_url, og_image, json_ld_extra, lang_switch_href, header_cta_href, header_cta_label, header_cta_external, footer_html):
+def inject_social_and_seo_tags(raw_html: str, *, lang: str, og_image_alt: str) -> str:
+    """Garante robots index, locale, site_name, og:image:type e alts em PT e EN."""
+    out = raw_html
+    alt_esc = html.escape(og_image_alt, quote=True)
+    is_pt = lang == "pt"
+    locale_main = "pt_BR" if is_pt else "en_US"
+    locale_alt = "en_US" if is_pt else "pt_BR"
+
+    # Remove eventuais tags anteriores geradas por este helper para manter idempotencia
+    out = re.sub(r'\s*<!-- HSN SEO Social Pack -->.*?<!-- /HSN SEO Social Pack -->', '', out, flags=re.S)
+
+    pack = (
+        '\n  <!-- HSN SEO Social Pack -->\n'
+        '  <meta name="robots" content="index, follow, max-image-preview:large">\n'
+        '  <meta property="og:site_name" content="hsnlabs">\n'
+        f'  <meta property="og:locale" content="{locale_main}">\n'
+        f'  <meta property="og:locale:alternate" content="{locale_alt}">\n'
+        '  <meta property="og:image:type" content="image/png">\n'
+        f'  <meta property="og:image:alt" content="{alt_esc}">\n'
+        f'  <meta name="twitter:image:alt" content="{alt_esc}">\n'
+        '  <!-- /HSN SEO Social Pack -->'
+    )
+    out = out.replace('  <meta property="og:image:height" content="630">', '  <meta property="og:image:height" content="630">' + pack, 1)
+    return out
+
+
+def build_breadcrumb_ld(items: list) -> str:
+    """Gera Schema.org BreadcrumbList."""
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": idx,
+                "name": name,
+                "item": item_url,
+            }
+            for idx, (name, item_url) in enumerate(items, 1)
+        ],
+    }
+    return (
+        '  <!-- BreadcrumbList Schema.org -->\n'
+        '  <script type="application/ld+json">\n'
+        + json.dumps(ld, ensure_ascii=False, indent=2)
+        + "\n  </script>"
+    )
+
+
+def apply_head_metadata(raw_html, *, lang="pt", title, desc, url, md_url, en_url, pt_url, og_image, og_image_alt=None, json_ld_extra, lang_switch_href, header_cta_href, header_cta_label, header_cta_external, footer_html):
     out = raw_html
     t_esc = html.escape(title, quote=True)
     d_esc = html.escape(desc, quote=True)
@@ -124,6 +175,8 @@ def apply_head_metadata(raw_html, *, title, desc, url, md_url, en_url, pt_url, o
     out = re.sub(r'<meta name="twitter:title" content="[^"]*">', f'<meta name="twitter:title" content="{t_esc}">', out, count=1)
     out = re.sub(r'<meta name="twitter:description" content="[^"]*">', f'<meta name="twitter:description" content="{d_esc}">', out, count=1)
     out = re.sub(r'<meta name="twitter:image" content="[^"]*">', f'<meta name="twitter:image" content="{og_image}">', out, count=1)
+
+    out = inject_social_and_seo_tags(out, lang=lang, og_image_alt=og_image_alt or title)
 
     out = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">', out, count=1)
     out = re.sub(r'<link rel="alternate" type="text/markdown" href="[^"]*">', f'<link rel="alternate" type="text/markdown" href="{md_url}">', out, count=1)
@@ -141,7 +194,10 @@ def apply_head_metadata(raw_html, *, title, desc, url, md_url, en_url, pt_url, o
         flags=re.S,
     )
 
-    # Substitui ou remove bloco JobPosting
+    # Limpa eventuais blocos anteriores BreadcrumbList/CollectionPage
+    out = re.sub(r'\s*<!-- BreadcrumbList Schema\.org -->\s*<script type="application/ld\+json">.*?</script>', '', out, flags=re.S)
+
+    # Substitui ou remove bloco JobPosting / extras
     out = re.sub(
         r'\s*<!-- Google Jobs JobPosting Schema\.org -->\s*<script type="application/ld\+json">.*?</script>',
         ("\n" + json_ld_extra) if json_ld_extra else "",
@@ -149,6 +205,9 @@ def apply_head_metadata(raw_html, *, title, desc, url, md_url, en_url, pt_url, o
         count=1,
         flags=re.S,
     )
+    if json_ld_extra and '<!-- Google Jobs JobPosting Schema.org -->' not in out:
+        # Quando o template original já estava sem JobPosting, injeta logo após Schema principal
+        out = out.replace('  <!-- Apollo Website Visitor Tracking -->', json_ld_extra + '\n\n  <!-- Apollo Website Visitor Tracking -->', 1)
 
     # Injeta CSS .job-meta-row se ainda não existir
     if ".job-meta-row" not in out:
@@ -213,6 +272,7 @@ def build_job_posting_ld(job, lang):
     about = job["about_pt"] if is_pt else job["about_en"]
     reqs = job["requirements_pt"] if is_pt else job["requirements_en"]
     desc_html = "".join(f"<p>{html.escape(p)}</p>" for p in about) + "<ul>" + "".join(f"<li>{html.escape(r)}</li>" for r in reqs) + "</ul>"
+    page_url = f"https://hsnlabs.ai/{'vagas' if is_pt else 'en/careers'}/{job['slug']}/"
 
     ld = {
         "@context": "https://schema.org/",
@@ -225,16 +285,32 @@ def build_job_posting_ld(job, lang):
             "value": f"hsn-weekly-{job['slug']}-{lang}",
         },
         "datePosted": job["published_iso"],
-        "validThrough": "2027-03-31T23:59:59-03:00",
+        "validThrough": "2027-02-28T23:59:59-03:00",
         "employmentType": job["employment_type"],
         "directApply": False,
-        "url": f"https://hsnlabs.ai/{'vagas' if is_pt else 'en/careers'}/{job['slug']}/",
+        "url": page_url,
+        "industry": "Artificial Intelligence & Software Engineering",
+        "occupationalCategory": "15-1252.00",
+        "skills": [s.strip() for s in job["stack_full"].split("·") if s.strip()],
+        "qualifications": job["req_summary_pt"] if is_pt else job["req_summary_en"],
         "hiringOrganization": {
             "@type": "Organization",
             "name": job["company_short"],
             "logo": f"https://hsnlabs.ai{job['logo']}",
         },
     }
+    if job.get("salary_schema"):
+        sal = job["salary_schema"]
+        val = {"@type": "QuantitativeValue", "unitText": sal["unit"]}
+        if "min" in sal:
+            val["minValue"] = sal["min"]
+        if "max" in sal:
+            val["maxValue"] = sal["max"]
+        ld["baseSalary"] = {
+            "@type": "MonetaryAmount",
+            "currency": sal["currency"],
+            "value": val,
+        }
     if job["is_remote"]:
         ld["jobLocationType"] = "TELECOMMUTE"
         if job["location_country"] == "BR":
@@ -252,11 +328,26 @@ def build_job_posting_ld(job, lang):
             },
         }
 
+    bc_items = (
+        [
+            ("hsnlabs", "https://hsnlabs.ai/"),
+            ("Vagas", "https://hsnlabs.ai/vagas/"),
+            (f"{title} · {job['company_short']}", page_url),
+        ]
+        if is_pt
+        else [
+            ("hsnlabs", "https://hsnlabs.ai/en/"),
+            ("Careers", "https://hsnlabs.ai/en/careers/"),
+            (f"{title} · {job['company_short']}", page_url),
+        ]
+    )
+
     return (
         '  <!-- Google Jobs JobPosting Schema.org -->\n'
         '  <script type="application/ld+json">\n'
         + json.dumps(ld, ensure_ascii=False, indent=2)
-        + "\n  </script>"
+        + "\n  </script>\n"
+        + build_breadcrumb_ld(bc_items)
     )
 
 
@@ -269,7 +360,7 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
     md_url = f"{url}index.md"
     en_url = f"https://hsnlabs.ai{en_path}"
     pt_url = f"https://hsnlabs.ai{pt_path}"
-    og_img = "https://hsnlabs.ai/assets/brand/og-image-pt.png" if is_pt else "https://hsnlabs.ai/assets/brand/og-image.png"
+    og_img = f"https://hsnlabs.ai/assets/images/og/vagas/{slug}-{'pt' if is_pt else 'en'}.png"
 
     title_role = job["title_pt"] if is_pt else job["title_en"]
     page_title = f"{title_role} · {job['company_short']} · hsnlabs"
@@ -281,9 +372,14 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
     upd = data_meta["updated_pt"] if is_pt else data_meta["updated_en"]
 
     meta_desc = (
-        f"{title_role} na {job['company_short']}. {loc}. Stack: {job['stack_short']}. Publicada em {pub}."
+        f"Vaga {title_role} na {job['company_short']}. {loc}. {comp}. Stack: {job['stack_short']}."
         if is_pt
-        else f"{title_role} at {job['company_short']}. {loc}. Stack: {job['stack_short']}. Published {pub}."
+        else f"{title_role} at {job['company_short']}. {loc}. {comp}. Stack: {job['stack_short']}."
+    )
+    og_alt = (
+        f"Vaga {title_role} na {job['company_short']} em {loc}"
+        if is_pt
+        else f"{title_role} role at {job['company_short']} in {loc}"
     )
 
     ld_block = build_job_posting_ld(job, lang)
@@ -477,6 +573,7 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
 
     rendered = apply_head_metadata(
         shell_html,
+        lang=lang,
         title=page_title,
         desc=meta_desc,
         url=url,
@@ -484,6 +581,7 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
         en_url=en_url,
         pt_url=pt_url,
         og_image=og_img,
+        og_image_alt=og_alt,
         json_ld_extra=ld_block,
         lang_switch_href=en_path if is_pt else pt_path,
         header_cta_href=job["apply_url"],
@@ -669,14 +767,20 @@ def build_talent_pool_pages(pt_shell, en_shell, footer_pt, footer_en, data_meta)
 
     pt_tp_html = apply_head_metadata(
         pt_shell,
+        lang="pt",
         title="Banco de Talentos · Engenharia de IA e Agentes · hsnlabs",
         desc="Cadastro contínuo no Banco de Talentos da hsnlabs para futuras alocações e indicações em engenharia agêntica, Python, TypeScript, LangGraph, MCP e evals.",
         url="https://hsnlabs.ai/vagas/banco-de-talentos/",
         md_url="https://hsnlabs.ai/vagas/banco-de-talentos/index.md",
         en_url="https://hsnlabs.ai/en/careers/talent-pool/",
         pt_url="https://hsnlabs.ai/vagas/banco-de-talentos/",
-        og_image="https://hsnlabs.ai/assets/brand/og-image-pt.png",
-        json_ld_extra="",
+        og_image="https://hsnlabs.ai/assets/images/og/vagas/og-banco-talentos-pt.png",
+        og_image_alt="Banco de Talentos hsnlabs em Engenharia de IA e Agentes",
+        json_ld_extra=build_breadcrumb_ld([
+            ("hsnlabs", "https://hsnlabs.ai/"),
+            ("Vagas", "https://hsnlabs.ai/vagas/"),
+            ("Banco de Talentos · Engenharia de IA", "https://hsnlabs.ai/vagas/banco-de-talentos/"),
+        ]),
         lang_switch_href="/en/careers/talent-pool/",
         header_cta_href=GOOGLE_FORM_TALENT,
         header_cta_label="Entrar no Banco",
@@ -758,14 +862,20 @@ Cadastro contínuo para futuras alocações de engenharia na hsnlabs e indicaç�
 
     en_tp_html = apply_head_metadata(
         en_shell,
+        lang="en",
         title="Talent Pool · AI & Agent Engineering · hsnlabs",
         desc="Continuous hsnlabs Talent Pool registry for upcoming agentic AI engineering engagements and partner company referrals.",
         url="https://hsnlabs.ai/en/careers/talent-pool/",
         md_url="https://hsnlabs.ai/en/careers/talent-pool/index.md",
         en_url="https://hsnlabs.ai/en/careers/talent-pool/",
         pt_url="https://hsnlabs.ai/vagas/banco-de-talentos/",
-        og_image="https://hsnlabs.ai/assets/brand/og-image.png",
-        json_ld_extra="",
+        og_image="https://hsnlabs.ai/assets/images/og/vagas/og-talent-pool-en.png",
+        og_image_alt="hsnlabs Talent Pool for AI and Agent Engineering",
+        json_ld_extra=build_breadcrumb_ld([
+            ("hsnlabs", "https://hsnlabs.ai/en/"),
+            ("Careers", "https://hsnlabs.ai/en/careers/"),
+            ("Talent Pool · AI Engineering", "https://hsnlabs.ai/en/careers/talent-pool/"),
+        ]),
         lang_switch_href="/vagas/banco-de-talentos/",
         header_cta_href=GOOGLE_FORM_TALENT,
         header_cta_label="Join Pool",
@@ -849,14 +959,20 @@ Continuous registry for upcoming hsnlabs projects and partner company referrals 
 
     pt_int_html = apply_head_metadata(
         pt_shell,
+        lang="pt",
         title="Banco de Talentos · Estágio em Engenharia de IA · hsnlabs",
         desc="Cadastro contínuo no Banco de Talentos de Estágio da hsnlabs para futuras janelas de estágio remoto em Python, MCP, testes automatizados e agentes de IA.",
         url="https://hsnlabs.ai/vagas/estagio-engenharia-ia/",
         md_url="https://hsnlabs.ai/vagas/estagio-engenharia-ia/index.md",
         en_url="https://hsnlabs.ai/en/careers/ai-engineering-intern/",
         pt_url="https://hsnlabs.ai/vagas/estagio-engenharia-ia/",
-        og_image="https://hsnlabs.ai/assets/brand/og-image-pt.png",
-        json_ld_extra="",
+        og_image="https://hsnlabs.ai/assets/images/og/vagas/og-estagio-ia-pt.png",
+        og_image_alt="Banco de Talentos hsnlabs para Estágio em Engenharia de IA",
+        json_ld_extra=build_breadcrumb_ld([
+            ("hsnlabs", "https://hsnlabs.ai/"),
+            ("Vagas", "https://hsnlabs.ai/vagas/"),
+            ("Estágio em Engenharia de IA", "https://hsnlabs.ai/vagas/estagio-engenharia-ia/"),
+        ]),
         lang_switch_href="/en/careers/ai-engineering-intern/",
         header_cta_href=GOOGLE_FORM_INTERN,
         header_cta_label="Banco de Estágio",
@@ -938,14 +1054,20 @@ Cadastro contínuo de estudantes de graduação para futuras janelas e projetos 
 
     en_int_html = apply_head_metadata(
         en_shell,
+        lang="en",
         title="Talent Pool · AI Engineering Internship · hsnlabs",
         desc="Continuous hsnlabs Internship Talent Pool registry for upcoming remote cohorts in Python, MCP, automated evals, and AI agent engineering.",
         url="https://hsnlabs.ai/en/careers/ai-engineering-intern/",
         md_url="https://hsnlabs.ai/en/careers/ai-engineering-intern/index.md",
         en_url="https://hsnlabs.ai/en/careers/ai-engineering-intern/",
         pt_url="https://hsnlabs.ai/vagas/estagio-engenharia-ia/",
-        og_image="https://hsnlabs.ai/assets/brand/og-image.png",
-        json_ld_extra="",
+        og_image="https://hsnlabs.ai/assets/images/og/vagas/og-intern-pool-en.png",
+        og_image_alt="hsnlabs Internship Talent Pool for AI Engineering",
+        json_ld_extra=build_breadcrumb_ld([
+            ("hsnlabs", "https://hsnlabs.ai/en/"),
+            ("Careers", "https://hsnlabs.ai/en/careers/"),
+            ("AI Engineering Internship Pool", "https://hsnlabs.ai/en/careers/ai-engineering-intern/"),
+        ]),
         lang_switch_href="/vagas/estagio-engenharia-ia/",
         header_cta_href=GOOGLE_FORM_INTERN,
         header_cta_label="Join Intern Pool",
@@ -1036,21 +1158,55 @@ def update_main_careers_pages(data):
         flags=re.S,
     )
 
+    pt_title = "Vagas da Semana: Agentic AI e Banco de Talentos · hsnlabs"
+    pt_desc = "Curadoria semanal de vagas técnicas em Agentic AI fora do óbvio no Brasil e em dólar e Banco de Talentos contínuo da hsnlabs."
+    pt_og = "https://hsnlabs.ai/assets/images/og/vagas/og-vagas-pt.png"
+    pt_og_alt = "Vagas da Semana: Agentic AI e Banco de Talentos da hsnlabs"
+    pt = re.sub(r"<title>.*?</title>", f"<title>{pt_title}</title>", pt, count=1, flags=re.S)
+    pt = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{pt_title}">', pt, count=1)
+    pt = re.sub(r'<meta name="twitter:title" content="[^"]*">', f'<meta name="twitter:title" content="{pt_title}">', pt, count=1)
+    pt = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{pt_desc}">', pt, count=1)
+    pt = re.sub(r'<meta name="twitter:description" content="[^"]*">', f'<meta name="twitter:description" content="{pt_desc}">', pt, count=1)
+    pt = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{pt_desc}">', pt, count=1)
+    pt = re.sub(r'<meta property="og:image" content="[^"]*">', f'<meta property="og:image" content="{pt_og}">', pt, count=1)
+    pt = re.sub(r'<meta name="twitter:image" content="[^"]*">', f'<meta name="twitter:image" content="{pt_og}">', pt, count=1)
+    pt = inject_social_and_seo_tags(pt, lang="pt", og_image_alt=pt_og_alt)
+
+    # CollectionPage + ItemList + BreadcrumbList JSON-LD
+    pt_collection_ld = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": pt_title,
+        "description": pt_desc,
+        "url": "https://hsnlabs.ai/vagas/",
+        "inLanguage": "pt-BR",
+        "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": idx,
+                    "url": f"https://hsnlabs.ai/vagas/{j['slug']}/",
+                    "name": f"{j['title_pt']} · {j['company_short']}",
+                }
+                for idx, j in enumerate(jobs, 1)
+            ],
+        },
+    }
+    pt = re.sub(r'\s*<!-- Vagas Collection & Breadcrumb Schema\.org -->.*?<!-- /Vagas Collection & Breadcrumb Schema\.org -->', '', pt, flags=re.S)
+    pt_hub_schemas = (
+        '\n  <!-- Vagas Collection & Breadcrumb Schema.org -->\n'
+        '  <script type="application/ld+json">\n'
+        + json.dumps(pt_collection_ld, ensure_ascii=False, indent=2)
+        + '\n  </script>\n'
+        + build_breadcrumb_ld([("hsnlabs", "https://hsnlabs.ai/"), ("Vagas", "https://hsnlabs.ai/vagas/")])
+        + '\n  <!-- /Vagas Collection & Breadcrumb Schema.org -->'
+    )
+    pt = pt.replace('  <!-- Apollo Website Visitor Tracking -->', pt_hub_schemas + '\n\n  <!-- Apollo Website Visitor Tracking -->', 1)
+
     pt = pt.replace(
         "Oportunidades na hsnlabs, posições abertas em empresas parceiras e um mural independente de vagas selecionadas para quem constrói agentes de IA.",
         "Curadoria semanal de vagas técnicas em engenharia agêntica fora do óbvio e Banco de Talentos contínuo para futuras demandas na hsnlabs e parceiros.",
-    )
-    pt = pt.replace(
-        '<meta property="og:description" content="Oportunidades na hsnlabs, posições em empresas parceiras e mural selecionado de vagas para profissionais de engenharia agêntica.">',
-        '<meta property="og:description" content="Vagas da semana em Agentic AI fora do óbvio e Banco de Talentos contínuo para engenheiros e estagiários de IA na rede hsnlabs.">',
-    )
-    pt = pt.replace(
-        '<meta name="twitter:description" content="Oportunidades na hsnlabs, posições em empresas parceiras e mural selecionado de vagas para profissionais de engenharia agêntica.">',
-        '<meta name="twitter:description" content="Vagas da semana em Agentic AI fora do óbvio e Banco de Talentos contínuo para engenheiros e estagiários de IA na rede hsnlabs.">',
-    )
-    pt = pt.replace(
-        '<meta name="description" content="Oportunidades na hsnlabs, posições em empresas parceiras e mural selecionado de vagas para profissionais de engenharia agêntica.">',
-        '<meta name="description" content="Vagas da semana em Agentic AI fora do óbvio e Banco de Talentos contínuo para engenheiros e estagiários de IA na rede hsnlabs.">',
     )
 
     # Substitui seção #vagas inteira pelos 2 cards enxutos no mesmo padrao do mural
@@ -1238,21 +1394,54 @@ def update_main_careers_pages(data):
         count=1,
         flags=re.S,
     )
+    en_title = "Jobs of the Week: Agentic AI & Talent Pool · hsnlabs"
+    en_desc = "Weekly off-radar Agentic AI engineering roles across Brazil and global USD remote plus continuous Talent Pool at hsnlabs."
+    en_og = "https://hsnlabs.ai/assets/images/og/vagas/og-careers-en.png"
+    en_og_alt = "hsnlabs Jobs of the Week: Agentic AI and Talent Pool"
+    en = re.sub(r"<title>.*?</title>", f"<title>{en_title}</title>", en, count=1, flags=re.S)
+    en = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{en_title}">', en, count=1)
+    en = re.sub(r'<meta name="twitter:title" content="[^"]*">', f'<meta name="twitter:title" content="{en_title}">', en, count=1)
+    en = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{en_desc}">', en, count=1)
+    en = re.sub(r'<meta name="twitter:description" content="[^"]*">', f'<meta name="twitter:description" content="{en_desc}">', en, count=1)
+    en = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{en_desc}">', en, count=1)
+    en = re.sub(r'<meta property="og:image" content="[^"]*">', f'<meta property="og:image" content="{en_og}">', en, count=1)
+    en = re.sub(r'<meta name="twitter:image" content="[^"]*">', f'<meta name="twitter:image" content="{en_og}">', en, count=1)
+    en = inject_social_and_seo_tags(en, lang="en", og_image_alt=en_og_alt)
+
+    en_collection_ld = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": en_title,
+        "description": en_desc,
+        "url": "https://hsnlabs.ai/en/careers/",
+        "inLanguage": "en",
+        "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": idx,
+                    "url": f"https://hsnlabs.ai/en/careers/{j['slug']}/",
+                    "name": f"{j['title_en']} · {j['company_short']}",
+                }
+                for idx, j in enumerate(jobs, 1)
+            ],
+        },
+    }
+    en = re.sub(r'\s*<!-- Vagas Collection & Breadcrumb Schema\.org -->.*?<!-- /Vagas Collection & Breadcrumb Schema\.org -->', '', en, flags=re.S)
+    en_hub_schemas = (
+        '\n  <!-- Vagas Collection & Breadcrumb Schema.org -->\n'
+        '  <script type="application/ld+json">\n'
+        + json.dumps(en_collection_ld, ensure_ascii=False, indent=2)
+        + '\n  </script>\n'
+        + build_breadcrumb_ld([("hsnlabs", "https://hsnlabs.ai/en/"), ("Careers", "https://hsnlabs.ai/en/careers/")])
+        + '\n  <!-- /Vagas Collection & Breadcrumb Schema.org -->'
+    )
+    en = en.replace('  <!-- Apollo Website Visitor Tracking -->', en_hub_schemas + '\n\n  <!-- Apollo Website Visitor Tracking -->', 1)
+
     en = en.replace(
         "Open roles at hsnlabs, partner opportunities, and an independent board of curated positions for engineers building AI agents.",
         "Weekly off-radar technical roles in agentic engineering plus a continuous Talent Pool for upcoming hsnlabs projects and partner referrals.",
-    )
-    en = en.replace(
-        '<meta property="og:description" content="Open roles at hsnlabs, partner opportunities, and an independent curated board for AI agent engineers.">',
-        '<meta property="og:description" content="Weekly off-radar Agentic AI engineering roles and continuous Talent Pool at hsnlabs.">',
-    )
-    en = en.replace(
-        '<meta name="twitter:description" content="Open roles at hsnlabs, partner opportunities, and an independent curated board for AI agent engineers.">',
-        '<meta name="twitter:description" content="Weekly off-radar Agentic AI engineering roles and continuous Talent Pool at hsnlabs.">',
-    )
-    en = en.replace(
-        '<meta name="description" content="Open roles at hsnlabs, partner opportunities, and an independent curated board for AI agent engineers.">',
-        '<meta name="description" content="Weekly off-radar Agentic AI engineering roles and continuous Talent Pool at hsnlabs.">',
     )
 
     en_roles_section = '''  <!-- TALENT POOL -->
@@ -1496,13 +1685,19 @@ def update_routes_map_and_supporting_files(data):
     # Atualiza site_careers e site_careers_estagio
     for r in pages:
         if r.get("id") == "site_careers":
-            r["description_en"] = "Weekly off-radar Agentic AI engineering roles and continuous Talent Pool at hsnlabs."
-            r["description_pt"] = "Vagas da semana em Agentic AI fora do óbvio e Banco de Talentos contínuo para engenheiros e estagiários de IA na rede hsnlabs."
+            r["title_en"] = "Jobs of the Week: Agentic AI & Talent Pool · hsnlabs"
+            r["title_pt"] = "Vagas da Semana: Agentic AI e Banco de Talentos · hsnlabs"
+            r["description_en"] = "Weekly off-radar Agentic AI engineering roles across Brazil and global USD remote plus continuous Talent Pool at hsnlabs."
+            r["description_pt"] = "Curadoria semanal de vagas técnicas em Agentic AI fora do óbvio no Brasil e em dólar e Banco de Talentos contínuo da hsnlabs."
+            r["og_image_en"] = "/assets/images/og/vagas/og-careers-en.png"
+            r["og_image_pt"] = "/assets/images/og/vagas/og-vagas-pt.png"
         if r.get("id") == "site_careers_estagio":
             r["title_en"] = "Talent Pool · AI Engineering Internship · hsnlabs"
             r["title_pt"] = "Banco de Talentos · Estágio em Engenharia de IA · hsnlabs"
             r["description_en"] = "Continuous hsnlabs Internship Talent Pool registry for upcoming remote cohorts in Python, MCP, automated evals, and AI agent engineering."
             r["description_pt"] = "Cadastro contínuo no Banco de Talentos de Estágio da hsnlabs para futuras janelas de estágio remoto em Python, MCP, testes automatizados e agentes de IA."
+            r["og_image_en"] = "/assets/images/og/vagas/og-intern-pool-en.png"
+            r["og_image_pt"] = "/assets/images/og/vagas/og-estagio-ia-pt.png"
 
     # Insere site_careers_banco_talentos + todas as 8 vagas semanais logo após site_careers_estagio
     insert_idx = next((i + 1 for i, r in enumerate(pages) if r.get("id") == "site_careers_estagio"), len(pages))
@@ -1515,6 +1710,8 @@ def update_routes_map_and_supporting_files(data):
             "title_pt": "Banco de Talentos · Engenharia de IA e Agentes · hsnlabs",
             "description_en": "Continuous hsnlabs Talent Pool registry for upcoming agentic AI engineering engagements and partner company referrals.",
             "description_pt": "Cadastro contínuo no Banco de Talentos da hsnlabs para futuras alocações e indicações em engenharia agêntica, Python, TypeScript, LangGraph, MCP e evals.",
+            "og_image_en": "/assets/images/og/vagas/og-talent-pool-en.png",
+            "og_image_pt": "/assets/images/og/vagas/og-banco-talentos-pt.png",
         }
     ]
     for j in jobs:
@@ -1525,8 +1722,10 @@ def update_routes_map_and_supporting_files(data):
             "pt_path": f"/vagas/{slug}/",
             "title_en": f"{j['title_en']} · {j['company_short']} · hsnlabs",
             "title_pt": f"{j['title_pt']} · {j['company_short']} · hsnlabs",
-            "description_en": f"{j['title_en']} at {j['company_short']}. {j['loc_en']}. Stack: {j['stack_short']}.",
-            "description_pt": f"{j['title_pt']} na {j['company_short']}. {j['loc_pt']}. Stack: {j['stack_short']}.",
+            "description_en": f"{j['title_en']} at {j['company_short']}. {j['loc_en']}. {j['comp_en']}. Stack: {j['stack_short']}.",
+            "description_pt": f"Vaga {j['title_pt']} na {j['company_short']}. {j['loc_pt']}. {j['comp_pt']}. Stack: {j['stack_short']}.",
+            "og_image_en": f"/assets/images/og/vagas/{slug}-en.png",
+            "og_image_pt": f"/assets/images/og/vagas/{slug}-pt.png",
         })
 
     rmap["site_pages"] = pages[:insert_idx] + new_entries + pages[insert_idx:]
@@ -1616,6 +1815,8 @@ def update_test_spec(data):
 
 def main():
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+    if "--skip-og" not in sys.argv:
+        build_all_vagas_og_images(data)
     pt_shell, en_shell, footer_pt, footer_en = load_shell_templates()
 
     # Gera páginas do Banco de Talentos e atualiza Estágio + Redirects

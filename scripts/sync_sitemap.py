@@ -1,5 +1,6 @@
 import json
 import xml.etree.ElementTree as ET
+from xml.sax.saxutils import escape as xml_escape
 from pathlib import Path
 from datetime import datetime
 
@@ -94,9 +95,9 @@ def add_url_block(en_url, pt_url, priority="0.8", changefreq="monthly", image_in
     lines.append(f'    <xhtml:link rel="alternate" hreflang="pt-BR" href="{pt_url}" />')
     if image_info:
         lines.append('    <image:image>')
-        lines.append(f'      <image:loc>{image_info["loc"]}</image:loc>')
-        lines.append(f'      <image:title>{image_info["title"]}</image:title>')
-        lines.append(f'      <image:caption>{image_info["caption"]}</image:caption>')
+        lines.append(f'      <image:loc>{xml_escape(image_info["loc"])}</image:loc>')
+        lines.append(f'      <image:title>{xml_escape(image_info["title"])}</image:title>')
+        lines.append(f'      <image:caption>{xml_escape(image_info["caption"])}</image:caption>')
         lines.append('    </image:image>')
     lines.append('  </url>')
 
@@ -112,9 +113,9 @@ def add_url_block(en_url, pt_url, priority="0.8", changefreq="monthly", image_in
     if pt_image_info or image_info:
         info = pt_image_info or image_info
         lines.append('    <image:image>')
-        lines.append(f'      <image:loc>{info["loc"]}</image:loc>')
-        lines.append(f'      <image:title>{info["title"]}</image:title>')
-        lines.append(f'      <image:caption>{info["caption"]}</image:caption>')
+        lines.append(f'      <image:loc>{xml_escape(info["loc"])}</image:loc>')
+        lines.append(f'      <image:title>{xml_escape(info["title"])}</image:title>')
+        lines.append(f'      <image:caption>{xml_escape(info["caption"])}</image:caption>')
         lines.append('    </image:image>')
     lines.append('  </url>')
 
@@ -125,8 +126,9 @@ for page in routes.get("site_pages", []):
     en_url = f"https://hsnlabs.ai{page['en_path']}"
     pt_url = f"https://hsnlabs.ai{page['pt_path']}"
     is_root = page["pt_path"] == "/"
-    prio = "1.0" if is_root else "0.9"
-    freq = "weekly" if is_root else "monthly"
+    is_careers = page["pt_path"].startswith("/vagas/")
+    prio = "1.0" if is_root else ("0.95" if page["id"] == "site_careers" else "0.9")
+    freq = "weekly" if (is_root or is_careers) else "monthly"
     img = None
     pt_img = None
     if is_root:
@@ -140,6 +142,19 @@ for page in routes.get("site_pages", []):
             "title": "hsnlabs | Adoção de Agentic AI",
             "caption": "hsnlabs — Engenharia híbrida, ontologias de negócio e agentes determinísticos em produção."
         }
+    elif page.get("og_image_en") or page.get("og_image_pt"):
+        if page.get("og_image_en"):
+            img = {
+                "loc": f"https://hsnlabs.ai{page['og_image_en']}",
+                "title": page.get("title_en", "hsnlabs"),
+                "caption": page.get("description_en", "hsnlabs")
+            }
+        if page.get("og_image_pt"):
+            pt_img = {
+                "loc": f"https://hsnlabs.ai{page['og_image_pt']}",
+                "title": page.get("title_pt", "hsnlabs"),
+                "caption": page.get("description_pt", "hsnlabs")
+            }
     add_url_block(en_url, pt_url, priority=prio, changefreq=freq, image_info=img, pt_image_info=pt_img)
 
 # Standalone PT-BR Product Surface (Paper Wireframe UI)

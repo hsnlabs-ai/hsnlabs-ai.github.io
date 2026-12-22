@@ -162,20 +162,30 @@
   <url>
     <loc>https://hsnlabs.ai/en/careers/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/og-careers-en.png</image:loc>
+      <image:title>Jobs of the Week: Agentic AI &amp; Talent Pool · hsnlabs</image:title>
+      <image:caption>Weekly off-radar Agentic AI engineering roles across Brazil and global USD remote plus continuous Talent Pool at hsnlabs.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/vagas/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/og-vagas-pt.png</image:loc>
+      <image:title>Vagas da Semana: Agentic AI e Banco de Talentos · hsnlabs</image:title>
+      <image:caption>Curadoria semanal de vagas técnicas em Agentic AI fora do óbvio no Brasil e em dólar e Banco de Talentos contínuo da hsnlabs.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/en/mcp/</loc>
@@ -396,182 +406,282 @@
   <url>
     <loc>https://hsnlabs.ai/en/careers/ai-engineering-intern/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/estagio-engenharia-ia/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/ai-engineering-intern/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/estagio-engenharia-ia/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/og-intern-pool-en.png</image:loc>
+      <image:title>Talent Pool · AI Engineering Internship · hsnlabs</image:title>
+      <image:caption>Continuous hsnlabs Internship Talent Pool registry for upcoming remote cohorts in Python, MCP, automated evals, and AI agent engineering.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/vagas/estagio-engenharia-ia/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/estagio-engenharia-ia/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/ai-engineering-intern/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/estagio-engenharia-ia/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/og-estagio-ia-pt.png</image:loc>
+      <image:title>Banco de Talentos · Estágio em Engenharia de IA · hsnlabs</image:title>
+      <image:caption>Cadastro contínuo no Banco de Talentos de Estágio da hsnlabs para futuras janelas de estágio remoto em Python, MCP, testes automatizados e agentes de IA.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/en/careers/talent-pool/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/banco-de-talentos/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/talent-pool/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/banco-de-talentos/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/og-talent-pool-en.png</image:loc>
+      <image:title>Talent Pool · AI &amp; Agent Engineering · hsnlabs</image:title>
+      <image:caption>Continuous hsnlabs Talent Pool registry for upcoming agentic AI engineering engagements and partner company referrals.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/vagas/banco-de-talentos/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/banco-de-talentos/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/talent-pool/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/banco-de-talentos/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/og-banco-talentos-pt.png</image:loc>
+      <image:title>Banco de Talentos · Engenharia de IA e Agentes · hsnlabs</image:title>
+      <image:caption>Cadastro contínuo no Banco de Talentos da hsnlabs para futuras alocações e indicações em engenharia agêntica, Python, TypeScript, LangGraph, MCP e evals.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/en/careers/deloitte-agentic-ai-junior-recife/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/deloitte-agentic-ai-junior-recife/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/deloitte-agentic-ai-junior-recife/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/deloitte-agentic-ai-junior-recife/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/deloitte-agentic-ai-junior-recife-en.png</image:loc>
+      <image:title>Generative AI Engineer · Agentic AI Junior · Deloitte · hsnlabs</image:title>
+      <image:caption>Generative AI Engineer · Agentic AI Junior at Deloitte. Recife, PE Brazil · Hybrid CLT. Full-time CLT with PLR &amp; benefits. Stack: Python · FastAPI · LangGraph · MCP · RAG.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/vagas/deloitte-agentic-ai-junior-recife/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/deloitte-agentic-ai-junior-recife/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/deloitte-agentic-ai-junior-recife/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/deloitte-agentic-ai-junior-recife/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/deloitte-agentic-ai-junior-recife-pt.png</image:loc>
+      <image:title>Engenheiro de IA Generativa · Agentic AI Júnior · Deloitte · hsnlabs</image:title>
+      <image:caption>Vaga Engenheiro de IA Generativa · Agentic AI Júnior na Deloitte. Recife PE · Modelo Híbrido CLT. CLT com PLR e pacote de benefícios. Stack: Python · FastAPI · LangGraph · MCP · RAG.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/en/careers/binario-analista-ia-agentes-mcp-sp/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/binario-analista-ia-agentes-mcp-sp/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/binario-analista-ia-agentes-mcp-sp/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/binario-analista-ia-agentes-mcp-sp/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/binario-analista-ia-agentes-mcp-sp-en.png</image:loc>
+      <image:title>AI Analyst Junior · Agents &amp; MCP · Binario · hsnlabs</image:title>
+      <image:caption>AI Analyst Junior · Agents &amp; MCP at Binario. São Paulo, SP Brazil · Hybrid. Full-time CLT · Competitive package. Stack: Python · FastMCP · MCP · n8n · PostgreSQL.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/vagas/binario-analista-ia-agentes-mcp-sp/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/binario-analista-ia-agentes-mcp-sp/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/binario-analista-ia-agentes-mcp-sp/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/binario-analista-ia-agentes-mcp-sp/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/binario-analista-ia-agentes-mcp-sp-pt.png</image:loc>
+      <image:title>Analista de IA Júnior · Agentes e MCP · Binario · hsnlabs</image:title>
+      <image:caption>Vaga Analista de IA Júnior · Agentes e MCP na Binario. São Paulo SP · Modelo Híbrido. CLT efetivo · Faixa a combinar. Stack: Python · FastMCP · MCP · n8n · PostgreSQL.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/en/careers/nubank-staff-engineer-ai-agents/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/nubank-staff-engineer-ai-agents/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/nubank-staff-engineer-ai-agents/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/nubank-staff-engineer-ai-agents/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/nubank-staff-engineer-ai-agents-en.png</image:loc>
+      <image:title>Staff Engineer · AI Agents · Nubank · hsnlabs</image:title>
+      <image:caption>Staff Engineer · AI Agents at Nubank. São Paulo, Brazil or Buenos Aires · Hybrid 2–3x/week. Base salary + Bonus &amp; RSUs. Stack: LangGraph · OpenAI Agents SDK · MCP · Evals · Tracing.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/vagas/nubank-staff-engineer-ai-agents/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/nubank-staff-engineer-ai-agents/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/nubank-staff-engineer-ai-agents/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/nubank-staff-engineer-ai-agents/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/nubank-staff-engineer-ai-agents-pt.png</image:loc>
+      <image:title>Staff Engineer · AI Agents · Nubank · hsnlabs</image:title>
+      <image:caption>Vaga Staff Engineer · AI Agents na Nubank. São Paulo SP ou Buenos Aires · Híbrido 2 a 3 dias. Salário fixo + Bônus e ações RSU. Stack: LangGraph · OpenAI Agents SDK · MCP · Evals · Tracing.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/en/careers/dreamshift-software-engineer-ai-agents-runtime/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/dreamshift-software-engineer-ai-agents-runtime/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/dreamshift-software-engineer-ai-agents-runtime/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/dreamshift-software-engineer-ai-agents-runtime/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/dreamshift-software-engineer-ai-agents-runtime-en.png</image:loc>
+      <image:title>Software Engineer · AI Agents &amp; Runtime · Dreamshift · hsnlabs</image:title>
+      <image:caption>Software Engineer · AI Agents &amp; Runtime at Dreamshift. 100% Remote Anywhere · Flexible hours. USD 76k to 98k/year · Local employment + PTO &amp; benefits. Stack: TypeScript · Node.js · Linux · Claude Code · Codex.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/vagas/dreamshift-software-engineer-ai-agents-runtime/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/dreamshift-software-engineer-ai-agents-runtime/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/dreamshift-software-engineer-ai-agents-runtime/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/dreamshift-software-engineer-ai-agents-runtime/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/dreamshift-software-engineer-ai-agents-runtime-pt.png</image:loc>
+      <image:title>Software Engineer · Agentes e Runtime · Dreamshift · hsnlabs</image:title>
+      <image:caption>Vaga Software Engineer · Agentes e Runtime na Dreamshift. 100% Remoto Global · Horário flexível. US$ 76k a US$ 98k por ano · Contrato local com benefícios. Stack: TypeScript · Node.js · Linux · Claude Code · Codex.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/en/careers/loadsmart-senior-full-stack-mcp-agentes/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/loadsmart-senior-full-stack-mcp-agentes/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/loadsmart-senior-full-stack-mcp-agentes/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/loadsmart-senior-full-stack-mcp-agentes/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/loadsmart-senior-full-stack-mcp-agentes-en.png</image:loc>
+      <image:title>Senior Full Stack Engineer · MCP &amp; Agents · Loadsmart · hsnlabs</image:title>
+      <image:caption>Senior Full Stack Engineer · MCP &amp; Agents at Loadsmart. 100% Remote in Brazil · Independent Contractor. Contractor + Equity &amp; Unlimited PTO. Stack: TypeScript · NestJS · Vue 3 · MCP · LangGraph.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/vagas/loadsmart-senior-full-stack-mcp-agentes/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/loadsmart-senior-full-stack-mcp-agentes/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/loadsmart-senior-full-stack-mcp-agentes/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/loadsmart-senior-full-stack-mcp-agentes/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/loadsmart-senior-full-stack-mcp-agentes-pt.png</image:loc>
+      <image:title>Full Stack Engineer Sênior · MCP e Agentes · Loadsmart · hsnlabs</image:title>
+      <image:caption>Vaga Full Stack Engineer Sênior · MCP e Agentes na Loadsmart. 100% Remoto no Brasil · Contrato PJ. PJ com Equity + PTO ilimitado. Stack: TypeScript · NestJS · Vue 3 · MCP · LangGraph.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/en/careers/clera-founding-harness-engineer/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/clera-founding-harness-engineer/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/clera-founding-harness-engineer/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/clera-founding-harness-engineer/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/clera-founding-harness-engineer-en.png</image:loc>
+      <image:title>Founding Harness Engineer · Clera · hsnlabs</image:title>
+      <image:caption>Founding Harness Engineer at Clera. 100% Remote · Latin America preferred or Eastern Europe. Up to USD 60k/year + Founding Equity. Stack: Agent Harness · Tool Use · Approval Gates · Evals.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/vagas/clera-founding-harness-engineer/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/clera-founding-harness-engineer/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/clera-founding-harness-engineer/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/clera-founding-harness-engineer/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/clera-founding-harness-engineer-pt.png</image:loc>
+      <image:title>Founding Harness Engineer · Clera · hsnlabs</image:title>
+      <image:caption>Vaga Founding Harness Engineer na Clera. 100% Remoto · América Latina preferencial ou Leste Europeu. Até US$ 60k por ano + Founding Equity. Stack: Agent Harness · Tool Use · Approval Gates · Evals.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/en/careers/felix-pago-senior-ai-engineer-agentic-systems/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/felix-pago-senior-ai-engineer-agentic-systems/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/felix-pago-senior-ai-engineer-agentic-systems/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/felix-pago-senior-ai-engineer-agentic-systems/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/felix-pago-senior-ai-engineer-agentic-systems-en.png</image:loc>
+      <image:title>Senior AI Engineer · Agentic Systems · Félix Pago · hsnlabs</image:title>
+      <image:caption>Senior AI Engineer · Agentic Systems at Félix Pago. Remote in São Paulo, Campinas, or Rio de Janeiro · Off-sites. Competitive salary + Stock options &amp; bonus. Stack: Python · Google ADK · LangGraph · LangFuse · RAG.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/vagas/felix-pago-senior-ai-engineer-agentic-systems/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/felix-pago-senior-ai-engineer-agentic-systems/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/felix-pago-senior-ai-engineer-agentic-systems/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/felix-pago-senior-ai-engineer-agentic-systems/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/felix-pago-senior-ai-engineer-agentic-systems-pt.png</image:loc>
+      <image:title>AI Engineer Sênior · Agentic Systems · Félix Pago · hsnlabs</image:title>
+      <image:caption>Vaga AI Engineer Sênior · Agentic Systems na Félix Pago. Remoto em São Paulo, Campinas ou Rio de Janeiro. Stock options + Bônus anual e benefícios. Stack: Python · Google ADK · LangGraph · LangFuse · RAG.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/en/careers/trust-wallet-senior-ai-engineer-agent-workflows/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/trust-wallet-senior-ai-engineer-agent-workflows/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/trust-wallet-senior-ai-engineer-agent-workflows/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/trust-wallet-senior-ai-engineer-agent-workflows/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/trust-wallet-senior-ai-engineer-agent-workflows-en.png</image:loc>
+      <image:title>Senior AI Engineer · Agent Workflows · Trust Wallet · hsnlabs</image:title>
+      <image:caption>Senior AI Engineer · Agent Workflows at Trust Wallet. 100% Remote Global · Flexible hours. Competitive global salary + Benefits. Stack: Golang · Python · MCP · RAG · Evals.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/vagas/trust-wallet-senior-ai-engineer-agent-workflows/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hsnlabs.ai/vagas/trust-wallet-senior-ai-engineer-agent-workflows/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hsnlabs.ai/en/careers/trust-wallet-senior-ai-engineer-agent-workflows/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hsnlabs.ai/vagas/trust-wallet-senior-ai-engineer-agent-workflows/" />
+    <image:image>
+      <image:loc>https://hsnlabs.ai/assets/images/og/vagas/trust-wallet-senior-ai-engineer-agent-workflows-pt.png</image:loc>
+      <image:title>AI Engineer Sênior · Agent Workflows · Trust Wallet · hsnlabs</image:title>
+      <image:caption>Vaga AI Engineer Sênior · Agent Workflows na Trust Wallet. 100% Remoto Global · Horário flexível. Salário competitivo global + Benefícios. Stack: Golang · Python · MCP · RAG · Evals.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://hsnlabs.ai/agents-swarm/</loc>
