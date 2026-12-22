@@ -2689,7 +2689,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
             }).catch(function() {});
             var ftype = String(payload.type || '').toLowerCase();
             var allowed = typeof window.__hsnMarketingAllowed !== 'function' || window.__hsnMarketingAllowed();
-            if (allowed && ftype !== 'newsletter') {
+            if (allowed && ftype !== 'newsletter' && ftype !== 'mural_vaga') {
               if (typeof window.gtag === 'function') {
                 if (payload.email) {
                   window.gtag('set', 'user_data', { 'email': String(payload.email).trim().toLowerCase() });
@@ -3328,6 +3328,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
 
 
 
+
       </div>
 
       <div class="mural-pagination-bar" aria-label="Job board pagination">
@@ -3355,7 +3356,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
           </div>
         </div>
         <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSfLyILfF_rqtKnQHAvYUJ8sPvTKtRGuwXv90OBfDk_2ZfQxIA/viewform?usp=pp_url&entry.1303252941=Nenhuma+das+vagas+abertas+%C2%B7+Aplicar+para+o+Banco+de+Talentos" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 10px 18px; font-size: 0.88rem; white-space: nowrap;">
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSfLyILfF_rqtKnQHAvYUJ8sPvTKtRGuwXv90OBfDk_2ZfQxIA/viewform?usp=pp_url&entry.1303252941=Banco+de+Talentos+%C2%B7+Engenharia+de+IA" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 10px 18px; font-size: 0.88rem; white-space: nowrap;">
             Join Talent Pool →
           </a>
           <button type="button" id="muralUnlockClose" aria-label="Close notice" style="background: #F8F9F6; border: 1.25px solid #CBD5E1; border-radius: 8px; width: 34px; height: 34px; font-size: 1rem; color: var(--muted); cursor: pointer;">×</button>
@@ -3379,7 +3380,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
           Join the hsnlabs network of builders to discover opportunities across agentic engineering, AI product, operational ontology, and model evaluation, and follow our technical meetups.
         </p>
         <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 24px;">
-          <a id="googleFormApplyBtn" href="https://docs.google.com/forms/d/e/1FAIpQLSfLyILfF_rqtKnQHAvYUJ8sPvTKtRGuwXv90OBfDk_2ZfQxIA/viewform?usp=pp_url&entry.1303252941=Nenhuma+das+vagas+abertas+%C2%B7+Aplicar+para+o+Banco+de+Talentos" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 14px 28px; font-size: 0.98rem;">
+          <a id="googleFormApplyBtn" href="https://docs.google.com/forms/d/e/1FAIpQLSfLyILfF_rqtKnQHAvYUJ8sPvTKtRGuwXv90OBfDk_2ZfQxIA/viewform?usp=pp_url&entry.1303252941=Banco+de+Talentos+%C2%B7+Engenharia+de+IA" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 14px 28px; font-size: 0.98rem;">
             Join Talent Pool
           </a>
           <a href="https://www.linkedin.com/company/hsnlabs" target="_blank" rel="noopener" class="btn btn-outline" style="padding: 14px 24px; font-size: 0.98rem;">

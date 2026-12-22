@@ -71,6 +71,7 @@ All canonical files reside in `assets/brand/`:
 ## 6. Prohibited Practices (Universal Anti-AI Slop Rules)
 
 * Do not apply generic AI visual tropes such as neon gradients, blurred atmospheric glow orbs, diffuse drop shadows, `backdrop-filter: blur`, thick colored left borders, or purple ribbons.
+* **Banimento Total de Infográficos em Caixas de Texto ("Wall-of-Text Box Diagrams"):** Nunca gerar imagens estáticas baseadas em grades de cartões HTML/CSS cheios de parágrafos explicativos, listas longas, subtítulos dentro de cada bloco, pílulas, faixas laterais ou barras de rodapé — seja para **blog**, **aprendizado e estudo**, **compartilhamento com equipe ou mensagens**, ou **slides e apresentações**. Em todos esses casos, o texto longo pertence ao artigo, mensagem ou roteiro falado, nunca dentro da imagem.
 * **Zero Uppercase Micro-Kickers:** Never place small uppercase monospace eyebrows, column kickers, or category tags above headlines, stats, columns, ads, or diagram sections.
 * **Zero Encapsulated Labels or Pill Traps (Geometry-Agnostic Rule):** Never enclose descriptive text, categories, legends, indices, status labels, or summaries inside bordered boxes, rounded pills, chips, or tinted capsule badges across web surfaces, SaaS headings, blog covers, diagrams, or creatives — regardless of border radius (`0px`, `6px`, `8px`, or `9999px`) or CSS class name. Closed `1.25px solid #14181F` outlines are strictly reserved for clickable HTML controls or functional system/state nodes in technical diagrams.
 * **Zero Website Cloning or Fake UI Controls Outside Web:** Never copy header/footer bars, boxed category badges, numbered footer chip rows, fake clickable CTA buttons, or HTML form wrappers into social media images, paid ads, blog covers, standalone architecture diagrams, or editorial infographics.
@@ -79,20 +80,23 @@ All canonical files reside in `assets/brand/`:
 
 ---
 
-## 7. Surface Profiles
+## 7. Surface Profiles & Visual Resource Selection by Context
+
+Choose the visual medium based on the **presentation or communication purpose**, keeping every generated static image under ~35–45 total words using **real visual storytelling** instead of boxed prose:
 
 1. **Institutional Web & Blog (`hsnlabs.ai` & `/blog/`):**
    * Governed by `DESIGN.md` and `PRODUCT_DESIGN.md` (**Paper Wireframe UI**): `#F3F4F1` / `#F8F9F6` matte canvas, `#FFFFFF` flat sheets, `1.25px` / `1.5px` `#14181F` ink strokes, zero shadows, zero blur, zero orbs, `Plus Jakarta Sans` + `Inter` + `JetBrains Mono`, `8px` controls / `10px` panels (`0px` on square brand mark), `#52B4FD` + `#07090E` primary CTA, `#D6EEFD` active wash, and `Example 01` dashed arrows.
-2. **Blog Covers & Editorial Diagrams (`16:9` Paper Wireframe Media):**
-   * **Covers (`1200x675` WebP):** `#F3F4F1` dotted grid canvas, sharp `0px` `#52B4FD` square + `hsnlabs` on top-left, plain unboxed text category label or blank space on top-right, `Plus Jakarta Sans` bold headline + `Inter` subtitle on the left, clean architectural schematic inside `#FFFFFF` `10px` card on the right, and an open typographic summary strip separated by thin `1px solid #CBD5E1` hairlines (or clean `hsnlabs.ai/blog` bar) at the bottom. Zero category boxes and zero footer chips.
-   * **Comparison & Architecture Diagrams (`16:9` PNG/SVG):** Clean `#F3F4F1` dotted or `#FFFFFF` canvas with unboxed flat swatch legends, open typographic column indices (`01`, `02`, `03` in `JetBrains Mono` + sentence-case label, never colored capsule badges or uppercase kickers), balanced structural cards without fake clickable CTA buttons at column bottoms, and discreet `hsnlabs` lockup in the footer.
-3. **Organic Social Images (LinkedIn / Instagram Feed `1:1`):**
-   * Full-bleed studio sculptural photography or clean editorial visual focus with generous negative space, crisp `Plus Jakarta Sans` bold headline plus one-line `Inter` subcopy, and discreet `hsnlabs` symbol + wordmark lockup in a corner. Zero uppercase kickers, zero HTML cards, zero drawn CTA buttons.
-4. **Paid B2B Ads (Meta / LinkedIn Ads `4:5` / `1:1`):**
-   * Full-bleed authentic documentary photography with dark/clean negative space, one monumental numerical or thesis hook in `Plus Jakarta Sans` (`#52B4FD` + `#FFFFFF`), one concise action line in `Inter`, and discreet `hsnlabs` lockup. Zero drawn HTML buttons, zero bottom filler credibility strips, zero white card overlays.
-5. **Technical Architecture Diagrams (`16:9` Pure Vector Topology):**
-   * Clean `#FFFFFF` canvas with zero webpage header/footer bars, zero HTML Bento card grids, zero numbered dashed zones, zero boxed legends, and zero encapsulated label chips. Use real topological system shapes with 1–2 word `Inter` labels directly on shapes.
-6. **Conceptual Editorial Infographics (`16:9` Illustrated Spreads):**
-   * Fine black ink and `#52B4FD` watercolor illustration across warm cream archival notebook paper (`#FAF8F4`), contrasting failure vs. governed execution visually without web UI chrome.
-7. **SaaS & Product UI (`Leveson`, `Agents Swarm`, `Price Buddy`, Consoles & Internal Apps):**
+2. **Blog Covers (`1200x675` WebP):**
+   * `#F3F4F1` dotted grid canvas, sharp `0px` `#52B4FD` square + `hsnlabs` on top-left, plain unboxed text category label or blank space on top-right, `Plus Jakarta Sans` bold headline + `Inter` subtitle on the left, clean architectural line schematic (never dense text cards) on the right, and a clean bottom strip separated by a thin `1px solid #CBD5E1` hairline. Zero category boxes and zero footer chips.
+3. **Conceptual, Learning, Team-Sharing & Strategic Diagrams (`16:9` Editorial Illustrations or Visual Metaphors):**
+   * **Never render text-box Bento grids or HTML summary cards.** When illustrating strategy, division of responsibilities, workflows, or concepts to learn, share via chat, or embed in articles, use **editorial hand-inked illustration + `#52B4FD` watercolor wash** on warm archival paper (`#FAF8F4`), **sketched whiteboard visual metaphors**, or **visual flywheels/timelines with real icons and illustrations** carrying strictly 1–4 word labels per element (no box subtitles, no pill badges, no explanatory paragraphs inside the figure).
+4. **Quantitative Comparisons & Metrics (Reports, Blog Data & Slides):**
+   * Use real data visualization primitives (**ECharts**, **Vega**, **proportional bars, trend lines, scatter plots, funnels, or 2x2 coordinate planes** with plotted data), never side-by-side HTML prose boxes mimicking a chart.
+5. **Presentation Slides & Stage Visuals (`16:9`):**
+   * One dominant focal point per slide: a **massive hero metric**, a **3-to-5-node visual metaphor**, or a **full-bleed editorial photo with clean negative space** — never multi-card walls of text, never card subtitles, and never pill clutter.
+6. **Technical System Architecture Diagrams (`16:9` Pure Vector Topology):**
+   * Clean `#FFFFFF` canvas with zero webpage header/footer bars, zero HTML Bento card grids, zero numbered dashed column boxes, zero boxed legends, and zero encapsulated label chips. Use real topological system shapes (database cylinders, buffer queues, cyclic agent loops, diamond checkpoints) with 1–3 word `Inter` labels directly on shapes.
+7. **Organic Social Images (`1:1`) & Paid B2B Ads (`4:5` / `1:1`):**
+   * Full-bleed authentic photography or studio sculptural visual focus with generous negative space, crisp `Plus Jakarta Sans` headline + one concise `Inter` line, and discreet `hsnlabs` lockup. Zero uppercase kickers, zero HTML cards, zero drawn CTA buttons, zero bottom filler credibility strips.
+8. **SaaS & Product UI (`Leveson`, `Agents Swarm`, `Price Buddy`, Consoles & Internal Apps):**
    * Governed by `PRODUCT_DESIGN.md` (**Paper Wireframe UI**): matte `#F3F4F1` canvas, `#FFFFFF` surfaces, `1.25px solid #14181F` borders, zero shadows/blur/gradients, `#D6EEFD` active selection, `#52B4FD` with `#07090E` ink primary action, E-Ink semantic washes (`#DCFCE7`, `#FEF3C7`, `#FEE2E2`) framed by `1px solid #14181F` strictly inside interactive live UIs (never exported into static diagrams), and `0px` square `hsnlabs` brand mark in the sidebar.

@@ -1377,6 +1377,10 @@ def update_main_careers_pages(data):
     assert n_grid_pt == 1, "Falha ao atualizar grid mural PT"
     assert pt.count("Última vez atualizado em") == 1, f"PT timestamp count={pt.count('Última vez atualizado em')}, esperado 1!"
     assert 'id="empresas"' in pt and 'id="comunidade"' in pt and 'id="vagas"' in pt, "Secao faltando em vagas/index.html"
+    pt = pt.replace(
+        "entry.1303252941=Nenhuma+das+vagas+abertas+%C2%B7+Aplicar+para+o+Banco+de+Talentos",
+        "entry.1303252941=Banco+de+Talentos+%C2%B7+Engenharia+de+IA",
+    )
     pt_p.write_text(pt, encoding="utf-8")
 
     # --- EN: /en/careers/index.html ---
@@ -1609,6 +1613,10 @@ def update_main_careers_pages(data):
     assert n_grid_en == 1, "Falha ao atualizar grid mural EN"
     assert en.count("Last updated") == 1, f"EN timestamp count={en.count('Last updated')}, esperado 1!"
     assert 'id="hiring"' in en and 'id="community"' in en and 'id="roles"' in en, "Secao faltando em en/careers/index.html"
+    en = en.replace(
+        "entry.1303252941=Nenhuma+das+vagas+abertas+%C2%B7+Aplicar+para+o+Banco+de+Talentos",
+        "entry.1303252941=Banco+de+Talentos+%C2%B7+Engenharia+de+IA",
+    )
     en_p.write_text(en, encoding="utf-8")
 
     # --- Markdown index PT e EN ---
