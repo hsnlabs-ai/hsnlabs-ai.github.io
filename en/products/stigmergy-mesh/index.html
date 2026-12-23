@@ -36,7 +36,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hsnlabs.ai/en/products/stigmergy-mesh/">
   <meta property="og:title" content="Stigmergy Mesh &middot; Biomimetic Pheromone Routing &amp; Collective Immune Memory &middot; hsnlabs">
-  <meta property="og:description" content="Zero-daemon Python library by hsnlabs for multi-agent indirect coordination, continuous lazy exponential pheromone decay, ACO Boltzmann routing, K-Origin Anti-Sybil quorum circuit breaking, and structural antigen fingerprinting over SQLite WAL and Redis Lua.">
+  <meta property="og:description" content="TL;DR: Zero-daemon Python library for indirect swarm coordination via pheromone decay, Boltzmann routing, and anti-Sybil quorums.">
   <meta property="og:image" content="https://hsnlabs.ai/assets/brand/og-stigmergy-mesh.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -45,7 +45,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://hsnlabs.ai/en/products/stigmergy-mesh/">
   <meta name="twitter:title" content="Stigmergy Mesh &middot; Biomimetic Pheromone Routing &amp; Collective Immune Memory &middot; hsnlabs">
-  <meta name="twitter:description" content="Zero-daemon Python library by hsnlabs for multi-agent indirect coordination, continuous lazy exponential pheromone decay, ACO Boltzmann routing, K-Origin Anti-Sybil quorum circuit breaking, and structural antigen fingerprinting over SQLite WAL and Redis Lua.">
+  <meta name="twitter:description" content="TL;DR: Zero-daemon Python library for indirect swarm coordination via pheromone decay, Boltzmann routing, and anti-Sybil quorums.">
   <meta name="twitter:image" content="https://hsnlabs.ai/assets/brand/og-stigmergy-mesh.png">
 
   <link rel="canonical" href="https://hsnlabs.ai/en/products/stigmergy-mesh/">
@@ -1862,6 +1862,55 @@
     }
     /* === END PAPER WIREFRAME UI UNIFIED LAYER === */
 
+  
+    /* TL;DR Paper Wireframe Callout */
+    .page-tldr-wrap {
+      padding: 0 0 22px;
+      position: relative;
+      z-index: 2;
+    }
+    .page-tldr-box {
+      border: 1.25px solid #14181F;
+      border-left: 4px solid #52B4FD;
+      background: #F8F9F6;
+      border-radius: 8px;
+      padding: 15px 19px;
+      max-width: 920px;
+      margin: 0 auto;
+      text-align: left;
+    }
+    .page-tldr-label {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #0284c7;
+      margin-bottom: 5px;
+    }
+    .page-tldr-lead {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.98rem;
+      font-weight: 600;
+      line-height: 1.5;
+      color: #14181F;
+      margin: 0;
+    }
+    .page-tldr-points {
+      margin: 9px 0 0 0;
+      padding-left: 18px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.88rem;
+      line-height: 1.5;
+      color: #334155;
+    }
+    .page-tldr-points li {
+      margin-bottom: 4px;
+    }
+    .page-tldr-points li:last-child {
+      margin-bottom: 0;
+    }
+
   </style>
   <!-- Apollo Website Visitor Tracking -->
   <script>function initApollo(){if(localStorage.getItem('hsn_cookie_consent')!=='accepted')return;var n=Math.random().toString(36).substring(7),o=document.createElement("script");
@@ -2196,6 +2245,21 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
       </div>
     </div>
   </section>
+  <!-- TLDR CALLOUT START -->
+  <div class="page-tldr-wrap">
+    <div class="container">
+      <aside class="page-tldr-box" aria-label="TL;DR">
+          <div class="page-tldr-label">TL;DR</div>
+          <p class="page-tldr-lead">Zero-daemon Python library for indirect swarm coordination via pheromone decay, Boltzmann routing, and anti-Sybil quorums.</p>
+          <ul class="page-tldr-points">
+            <li>Runs directly over SQLite WAL and Redis Lua with zero background brokers or polling loops.</li>
+            <li>Antigen fingerprinting and K-Origin immune quorums quarantine faulty paths automatically.</li>
+          </ul>
+        </aside>
+    </div>
+  </div>
+  <!-- TLDR CALLOUT END -->
+
 
   <!-- FOUR ARCHITECTURAL PILLARS -->
   <section class="section-block section-alt" id="pillars">

@@ -36,7 +36,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hsnlabs.ai/produtos/agent-analyzer/">
   <meta property="og:title" content="Agent Analyzer &middot; Mapeador Topológico e Engenharia Reversa LangGraph &middot; hsnlabs">
-  <meta property="og:description" content="Mapeador topológico em caixa-preta via sonda única para reconstrução de máquinas de estado LangGraph StateGraph no WhatsApp pela hsnlabs.">
+  <meta property="og:description" content="TL;DR: Mapeador em caixa-preta que reconstrói máquinas de estado LangGraph no WhatsApp usando uma única sonda sem acesso ao código.">
   <meta property="og:image" content="https://hsnlabs.ai/assets/brand/og-agent-analyzer-pt.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -45,7 +45,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://hsnlabs.ai/produtos/agent-analyzer/">
   <meta name="twitter:title" content="Agent Analyzer &middot; Mapeador Topológico e Engenharia Reversa LangGraph &middot; hsnlabs">
-  <meta name="twitter:description" content="Mapeador topológico em caixa-preta via sonda única para reconstrução de máquinas de estado LangGraph StateGraph no WhatsApp pela hsnlabs.">
+  <meta name="twitter:description" content="TL;DR: Mapeador em caixa-preta que reconstrói máquinas de estado LangGraph no WhatsApp usando uma única sonda sem acesso ao código.">
   <meta name="twitter:image" content="https://hsnlabs.ai/assets/brand/og-agent-analyzer-pt.png">
 
   <link rel="canonical" href="https://hsnlabs.ai/produtos/agent-analyzer/">
@@ -1862,6 +1862,55 @@
     }
     /* === END PAPER WIREFRAME UI UNIFIED LAYER === */
 
+  
+    /* TL;DR Paper Wireframe Callout */
+    .page-tldr-wrap {
+      padding: 0 0 22px;
+      position: relative;
+      z-index: 2;
+    }
+    .page-tldr-box {
+      border: 1.25px solid #14181F;
+      border-left: 4px solid #52B4FD;
+      background: #F8F9F6;
+      border-radius: 8px;
+      padding: 15px 19px;
+      max-width: 920px;
+      margin: 0 auto;
+      text-align: left;
+    }
+    .page-tldr-label {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #0284c7;
+      margin-bottom: 5px;
+    }
+    .page-tldr-lead {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.98rem;
+      font-weight: 600;
+      line-height: 1.5;
+      color: #14181F;
+      margin: 0;
+    }
+    .page-tldr-points {
+      margin: 9px 0 0 0;
+      padding-left: 18px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.88rem;
+      line-height: 1.5;
+      color: #334155;
+    }
+    .page-tldr-points li {
+      margin-bottom: 4px;
+    }
+    .page-tldr-points li:last-child {
+      margin-bottom: 0;
+    }
+
   </style>
   <!-- Apollo Website Visitor Tracking -->
   <script>function initApollo(){if(localStorage.getItem('hsn_cookie_consent')!=='accepted')return;var n=Math.random().toString(36).substring(7),o=document.createElement("script");
@@ -2194,6 +2243,21 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
       </div>
     </div>
   </section>
+  <!-- TLDR CALLOUT START -->
+  <div class="page-tldr-wrap">
+    <div class="container">
+      <aside class="page-tldr-box" aria-label="TL;DR">
+          <div class="page-tldr-label">TL;DR</div>
+          <p class="page-tldr-lead">Mapeador em caixa-preta que reconstrói máquinas de estado LangGraph no WhatsApp usando uma única sonda sem acesso ao código.</p>
+          <ul class="page-tldr-points">
+            <li>Identifica roteadores condicionais, chamadas de ferramentas ocultas e travas de fluxo de fora para dentro.</li>
+            <li>Gera o mapa topológico completo para auditoria de regressão, latência e segurança conversacional.</li>
+          </ul>
+        </aside>
+    </div>
+  </div>
+  <!-- TLDR CALLOUT END -->
+
 
   <!-- PROTOCOLO DE SEIS ONDAS -->
   <section class="section-block section-alt" id="protocolo">

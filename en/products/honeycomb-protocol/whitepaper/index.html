@@ -36,7 +36,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hsnlabs.ai/en/products/honeycomb-protocol/whitepaper/">
   <meta property="og:title" content="Honeycomb Protocol &middot; Stigmergic Agent Coordination &amp; Atomic Idempotency &middot; hsnlabs">
-  <meta property="og:description" content="Open stigmergic coordination protocol for long-horizon autonomous AI swarms featuring dynamic capability handshakes, typed graph envelopes, and SQLite WAL pre-inference atomic idempotency by hsnlabs.">
+  <meta property="og:description" content="TL;DR: Open stigmergic protocol replacing O(N^2) agent chatter with SQLite WAL atomic locks, cutting coordination tokens 78% to 91%.">
   <meta property="og:image" content="https://hsnlabs.ai/assets/brand/og-honeycomb-protocol.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -45,7 +45,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://hsnlabs.ai/en/products/honeycomb-protocol/whitepaper/">
   <meta name="twitter:title" content="Honeycomb Protocol &middot; Stigmergic Agent Coordination &amp; Atomic Idempotency &middot; hsnlabs">
-  <meta name="twitter:description" content="Open stigmergic coordination protocol for long-horizon autonomous AI swarms featuring dynamic capability handshakes, typed graph envelopes, and SQLite WAL pre-inference atomic idempotency by hsnlabs.">
+  <meta name="twitter:description" content="TL;DR: Open stigmergic protocol replacing O(N^2) agent chatter with SQLite WAL atomic locks, cutting coordination tokens 78% to 91%.">
   <meta name="twitter:image" content="https://hsnlabs.ai/assets/brand/og-honeycomb-protocol.png">
 
   <link rel="canonical" href="https://hsnlabs.ai/en/products/honeycomb-protocol/whitepaper/">
@@ -1836,6 +1836,55 @@
     }
     /* === END PAPER WIREFRAME UI UNIFIED LAYER === */
 
+  
+    /* TL;DR Paper Wireframe Callout */
+    .page-tldr-wrap {
+      padding: 0 0 22px;
+      position: relative;
+      z-index: 2;
+    }
+    .page-tldr-box {
+      border: 1.25px solid #14181F;
+      border-left: 4px solid #52B4FD;
+      background: #F8F9F6;
+      border-radius: 8px;
+      padding: 15px 19px;
+      max-width: 920px;
+      margin: 0 auto;
+      text-align: left;
+    }
+    .page-tldr-label {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #0284c7;
+      margin-bottom: 5px;
+    }
+    .page-tldr-lead {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.98rem;
+      font-weight: 600;
+      line-height: 1.5;
+      color: #14181F;
+      margin: 0;
+    }
+    .page-tldr-points {
+      margin: 9px 0 0 0;
+      padding-left: 18px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.88rem;
+      line-height: 1.5;
+      color: #334155;
+    }
+    .page-tldr-points li {
+      margin-bottom: 4px;
+    }
+    .page-tldr-points li:last-child {
+      margin-bottom: 0;
+    }
+
   </style>
   <!-- Apollo Website Visitor Tracking -->
   <script>function initApollo(){if(localStorage.getItem('hsn_cookie_consent')!=='accepted')return;var n=Math.random().toString(36).substring(7),o=document.createElement("script");
@@ -2159,6 +2208,17 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
 
   <section class="section-block" style="padding-top: 16px;">
     <div class="container">
+      
+      <!-- TLDR CALLOUT START -->
+      <aside class="page-tldr-box" aria-label="TL;DR" style="margin-bottom: 20px;">
+          <div class="page-tldr-label">TL;DR</div>
+          <p class="page-tldr-lead">Open stigmergic protocol replacing O(N^2) agent chatter with SQLite WAL atomic locks, cutting coordination tokens 78% to 91%.</p>
+          <ul class="page-tldr-points">
+            <li>Eliminates duplicate inference collisions and zombie channels using typed graph envelopes and Double-ACK.</li>
+            <li>Validated in production mapping a retail agent surface across 15 waves in 22 minutes with zero collisions.</li>
+          </ul>
+        </aside>
+      <!-- TLDR CALLOUT END -->
       <div class="card" style="padding: 36px; text-align: left; max-width: 920px; margin: 0 auto; overflow-x: auto;">
         <pre style="white-space: pre-wrap; word-wrap: break-word; font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 0.96rem; line-height: 1.72; color: #171615; margin: 0;"># Honeycomb: A Stigmergic Coordination Protocol for Long-Horizon Autonomous Agent Swarms
 

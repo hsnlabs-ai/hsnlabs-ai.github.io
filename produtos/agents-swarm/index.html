@@ -36,7 +36,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hsnlabs.ai/produtos/agents-swarm/">
   <meta property="og:title" content="Agents Swarm &middot; Observabilidade e Diagnóstico de Agentes &middot; hsnlabs">
-  <meta property="og:description" content="Colmeia biomimética de clientes sintéticos para observabilidade externa, diagnóstico de brechas em simulações e atualização de datasets antes da produção.">
+  <meta property="og:description" content="TL;DR: Colmeia de clientes sintéticos sonda agentes no WhatsApp e na Web de fora para dentro e encontra brechas antes do usuário real.">
   <meta property="og:image" content="https://hsnlabs.ai/assets/brand/og-agents-swarm-pt.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -45,7 +45,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://hsnlabs.ai/produtos/agents-swarm/">
   <meta name="twitter:title" content="Agents Swarm &middot; Observabilidade e Diagnóstico de Agentes &middot; hsnlabs">
-  <meta name="twitter:description" content="Colmeia biomimética de clientes sintéticos para observabilidade externa, diagnóstico de brechas em simulações e atualização de datasets antes da produção.">
+  <meta name="twitter:description" content="TL;DR: Colmeia de clientes sintéticos sonda agentes no WhatsApp e na Web de fora para dentro e encontra brechas antes do usuário real.">
   <meta name="twitter:image" content="https://hsnlabs.ai/assets/brand/og-agents-swarm-pt.png">
 
   <link rel="canonical" href="https://hsnlabs.ai/produtos/agents-swarm/">
@@ -1834,6 +1834,55 @@
     }
     /* === END PAPER WIREFRAME UI UNIFIED LAYER === */
 
+  
+    /* TL;DR Paper Wireframe Callout */
+    .page-tldr-wrap {
+      padding: 0 0 22px;
+      position: relative;
+      z-index: 2;
+    }
+    .page-tldr-box {
+      border: 1.25px solid #14181F;
+      border-left: 4px solid #52B4FD;
+      background: #F8F9F6;
+      border-radius: 8px;
+      padding: 15px 19px;
+      max-width: 920px;
+      margin: 0 auto;
+      text-align: left;
+    }
+    .page-tldr-label {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #0284c7;
+      margin-bottom: 5px;
+    }
+    .page-tldr-lead {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.98rem;
+      font-weight: 600;
+      line-height: 1.5;
+      color: #14181F;
+      margin: 0;
+    }
+    .page-tldr-points {
+      margin: 9px 0 0 0;
+      padding-left: 18px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.88rem;
+      line-height: 1.5;
+      color: #334155;
+    }
+    .page-tldr-points li {
+      margin-bottom: 4px;
+    }
+    .page-tldr-points li:last-child {
+      margin-bottom: 0;
+    }
+
   </style>
   <!-- Apollo Website Visitor Tracking -->
   <script>function initApollo(){if(localStorage.getItem('hsn_cookie_consent')!=='accepted')return;var n=Math.random().toString(36).substring(7),o=document.createElement("script");
@@ -2169,6 +2218,21 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
       </div>
     </div>
   </section>
+  <!-- TLDR CALLOUT START -->
+  <div class="page-tldr-wrap">
+    <div class="container">
+      <aside class="page-tldr-box" aria-label="TL;DR">
+          <div class="page-tldr-label">TL;DR</div>
+          <p class="page-tldr-lead">Colmeia de clientes sintéticos sonda agentes no WhatsApp e na Web de fora para dentro e encontra brechas antes do usuário real.</p>
+          <ul class="page-tldr-points">
+            <li>Mede desvio de escopo, falsos positivos abaixo de 600ms e exposição regulatória em Anvisa, CFM, CNJ e Bacen.</li>
+            <li>Infere o grafo real de estados sem precisar ler o código-fonte do sistema avaliado.</li>
+          </ul>
+        </aside>
+    </div>
+  </div>
+  <!-- TLDR CALLOUT END -->
+
 
   <!-- 4 EMPIRICAL DIMENSIONS -->
   <section class="section-block section-alt" id="hazard">

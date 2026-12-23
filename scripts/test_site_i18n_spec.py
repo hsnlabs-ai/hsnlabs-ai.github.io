@@ -172,10 +172,20 @@ def test_gate_s7_metadata_localization():
             tw_img = re.search(r'<meta\s+name="twitter:image"\s+content="([^"]*)"', content)
 
             assert desc and og_desc and tw_desc, f"ERRO: Meta description/OG/Twitter ausente em {file_path}"
-            assert desc.group(1) == og_desc.group(1) == tw_desc.group(1), (
-                f"ERRO: Divergencia entre meta description e og/twitter description em {file_path}:\n"
-                f"  desc: {desc.group(1)}\n  og:desc: {og_desc.group(1)}"
+            assert og_desc.group(1) == tw_desc.group(1), (
+                f"ERRO: Divergencia entre og:description e twitter:description em {file_path}:\n"
+                f"  og:desc: {og_desc.group(1)}\n  tw:desc: {tw_desc.group(1)}"
             )
+            og_text = og_desc.group(1)
+            if og_text != desc.group(1):
+                assert og_text.startswith("TL;DR: "), (
+                    f"ERRO: og:description divergente de meta description sem prefixo 'TL;DR: ' em {file_path}:\n"
+                    f"  desc: {desc.group(1)}\n  og:desc: {og_text}"
+                )
+                assert 60 <= len(og_text) <= 165, f"ERRO: og:description TL;DR fora de 60..165 chars ({len(og_text)}) em {file_path}"
+                assert "—" not in og_text and "–" not in og_text, f"ERRO: travessao em og:description de {file_path}"
+                if lang_key == "pt":
+                    assert "(" not in og_text and ")" not in og_text, f"ERRO: parenteses em og:description PT de {file_path}"
             expected_url = f"https://hsnlabs.ai{item[path_key]}"
             assert og_url and og_url.group(1) == expected_url, f"ERRO: og:url incorreto em {file_path}: {og_url.group(1) if og_url else None} != {expected_url}"
             assert tw_url and tw_url.group(1) == expected_url, f"ERRO: twitter:url incorreto em {file_path}: {tw_url.group(1) if tw_url else None} != {expected_url}"
@@ -234,7 +244,11 @@ def test_gate_s7_metadata_localization():
         og_img = re.search(r'<meta\s+property="og:image"\s+content="([^"]*)"', content)
         tw_img = re.search(r'<meta\s+name="twitter:image"\s+content="([^"]*)"', content)
         assert desc and og_desc and tw_desc, f"ERRO: Meta description/OG/Twitter ausente em {file_path}"
-        assert desc.group(1) == og_desc.group(1) == tw_desc.group(1), f"ERRO: Divergencia description em {file_path}"
+        assert og_desc.group(1) == tw_desc.group(1), f"ERRO: Divergencia og/twitter description em {file_path}"
+        og_text = og_desc.group(1)
+        if og_text != desc.group(1):
+            assert og_text.startswith("TL;DR: ") and 60 <= len(og_text) <= 165, f"ERRO: TL;DR invalido em {file_path}"
+            assert "(" not in og_text and ")" not in og_text, f"ERRO: parenteses em og:description de {file_path}"
         expected_url = f"https://hsnlabs.ai{item['path_pt']}"
         assert og_url and og_url.group(1) == expected_url and tw_url and tw_url.group(1) == expected_url, f"ERRO: og:url/twitter:url invalido em {file_path}"
         assert og_img and tw_img and og_img.group(1) == tw_img.group(1) and og_img.group(1).endswith("og-agents-swarm-pt.png"), f"ERRO: og:image invalida em {file_path}"
