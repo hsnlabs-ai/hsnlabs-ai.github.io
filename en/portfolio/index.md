@@ -3,7 +3,7 @@ title: "Portfolio · Systems in Production · hsnlabs"
 description: "hsnlabs production portfolio. Explore our enterprise platform Eva People, our corporate AI governance suite Leveson, and open-source systems Agents Swarm, Agent Analyzer, Honeycomb Protocol, Stigmergy Mesh, and Swarm Self-Healing."
 url: "https://hsnlabs.ai/en/portfolio/"
 locale: "en"
-updatedAt: "2026-12-20T22:15:33Z"
+updatedAt: "2026-12-23T12:30:34Z"
 ---
 
 # Portfolio · Systems in Production · hsnlabs
@@ -28,11 +28,11 @@ Enterprise platform built by hsnlabs for HR and internal operations, serving ove
 
 Governance and intelligence suite for adopting and evolving corporate AI strategy, tying every agentic workflow to its business owner above the technical layer and multiplying human careers with people at the center.
 
-- • No-Code Mapping & Monitoring: Translates agentic workflows, exceptions, and policy drift into plain business language above existing systems.
+- • Agentic Governance: Every agent tied to a named owner on the org chart, with plain business rules and formal version sign-off.
 
-- • Formal Ownership Org Chart: Connects every live workflow to its accountable domain specialist while preserving broad company visibility.
+- • Quality & Evals: No-code guided evaluations for business owners to measure accuracy, test model updates, and approve production outputs.
 
-- • Executive Intelligence Layer: Unifies ongoing adoption, quality, and strategic evolution metrics for CAIO, CIO, CDO, or CTO leadership.
+- • Adoption & Performance: Continuous team usage visibility separating high-leverage operators from stalled habits that need coaching.
 
 ### Agents Swarm
 

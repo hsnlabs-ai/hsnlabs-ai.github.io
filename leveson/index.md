@@ -3,7 +3,7 @@ title: "Leveson · Governança e Estratégia Corporativa de IA · hsnlabs"
 description: "Suíte de governança e inteligência para adoção e evolução da estratégia corporativa de IA, ligando cada fluxo agêntico ao seu dono acima da camada técnica."
 url: "https://hsnlabs.ai/leveson/"
 locale: "pt-BR"
-updatedAt: "2026-12-20T22:15:33Z"
+updatedAt: "2026-12-23T12:30:34Z"
 ---
 
 # Leveson · Governança e Estratégia Corporativa de IA · hsnlabs
@@ -14,25 +14,21 @@ updatedAt: "2026-12-20T22:15:33Z"
 
 Suíte de governança e inteligência para adoção e evolução da estratégia corporativa de IA, ligando cada fluxo agêntico ao seu dono acima da camada técnica.
 
-## Governança no comando do negócio
+## Três pilares no comando do negócio
 
-Decisões e evolução contínua da estratégia de IA sem depender de fila técnica ou leitura de código.
+Governança, qualidade e adoção visível acima da camada técnica, sem depender de fila de engenharia ou leitura de código.
 
-### Plano Único de Negócio
+### Governança Agêntica
 
-Centraliza a visão executiva acima dos modelos, APIs e orquestradores que a empresa já opera hoje.
+Cada agente ligado a um dono nominal no organograma, com regras legíveis pelo negócio e aprovação formal de versão.
 
-### Visualização Sem Código
+### Qualidade e Evals
 
-Traduz fluxos agênticos, regras vigentes e exceções para linguagem direta entendida por qualquer área.
+Avaliações guiadas e sem código para o dono da área medir acertos, testar mudanças e aprovar respostas com segurança.
 
-### Donos no Organograma
+### Adoção e Performance
 
-Liga formalmente cada fluxo ao especialista responsável em Finanças, RH, Jurídico ou Operações.
-
-### Pessoas no Centro
-
-Retira profissionais da conferência repetitiva e multiplica o alcance de suas carreiras dirigindo a estratégia.
+Chega de pagar IA para todo o time sem saber quem entrega resultado. Veja quem multiplica produtividade, quem parou no básico e quem precisa de cobrança ou treino.
 
 ## A suíte em operação
 

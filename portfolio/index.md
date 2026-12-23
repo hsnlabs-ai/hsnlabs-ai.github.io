@@ -3,7 +3,7 @@ title: "Portfólio · Projetos em Produção · hsnlabs"
 description: "Portfólio de projetos em produção da hsnlabs. Conheça a plataforma corporativa Eva People, a suíte de governança e estratégia de IA Leveson e os sistemas abertos Agents Swarm, Agent Analyzer, Protocolo Honeycomb, Stigmergy Mesh e Swarm Self-Healing."
 url: "https://hsnlabs.ai/portfolio/"
 locale: "pt-BR"
-updatedAt: "2026-12-20T22:15:33Z"
+updatedAt: "2026-12-23T12:30:34Z"
 ---
 
 # Portfólio · Projetos em Produção · hsnlabs
@@ -28,11 +28,11 @@ Plataforma corporativa da hsnlabs para RH e operações internas que já atendeu
 
 Suíte de governança e inteligência para adoção e evolução da estratégia corporativa de IA, ligando cada fluxo agêntico ao seu dono no negócio acima da camada técnica e multiplicando carreiras humanas com pessoas no centro.
 
-- • Visualização e Monitoramento Sem Código: Traduz fluxos agênticos, exceções e desvios em linguagem de negócio acima dos sistemas existentes.
+- • Governança Agêntica: Cada agente ligado a um dono nominal no organograma, com regras legíveis pelo negócio e aprovação formal de versão.
 
-- • Organograma Formal de Donos: Conecta cada fluxo em produção ao especialista responsável na área, com transparência para toda a empresa.
+- • Qualidade e Evals: Avaliações guiadas e sem código para o dono da área medir acertos, testar mudanças e aprovar respostas com segurança.
 
-- • Camada de Inteligência Executiva: Unifica a visão contínua de adoção, qualidade e evolução estratégica para CAIO, CIO, CDO ou CTO.
+- • Adoção e Performance: Visão contínua de uso real por colaborador para distinguir quem multiplica entregas de quem precisa de cobrança ou treino.
 
 ### Agents Swarm
 

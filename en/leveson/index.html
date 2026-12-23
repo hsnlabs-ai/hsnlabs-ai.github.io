@@ -583,6 +583,20 @@
       margin: 0 auto;
     }
 
+    .grid-3-col {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 900px) {
+      .grid-3-col {
+        grid-template-columns: 1fr;
+      }
+    }
+
     @media (max-width: 820px) {
       .grid-2-col {
         grid-template-columns: 1fr;
@@ -2188,44 +2202,36 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
     </div>
   </section>
 
-  <!-- 4 CORE PILLARS -->
+  <!-- 3 CORE PILLARS -->
   <section class="section-block section-alt" id="pillars">
     <div class="container" style="text-align: center;">
-      <h2 class="display-section">Business-led AI governance</h2>
+      <h2 class="display-section">Three pillars under business command</h2>
       <p class="section-lead">
-        Continuous AI strategy decisions and rule evolution without engineering ticket queues or raw code.
+        Governance, quality, and visible adoption above the technical layer, with zero engineering queues or code reading.
       </p>
 
-      <div class="grid-2-col" style="text-align: left;">
+      <div class="grid-3-col" style="text-align: left;">
         <div class="card" style="text-align: center;">
           <div class="post-it-badge"><div class="content">01</div></div>
-          <h3 class="card-title">Unified Business Plane</h3>
+          <h3 class="card-title">Agentic Governance</h3>
           <p class="card-body">
-            Centralizes executive oversight above the models, APIs, and orchestrators already running in production.
+            Every agent tied to a named owner on the org chart, with plain business rules and formal version sign-off.
           </p>
         </div>
 
         <div class="card" style="text-align: center;">
           <div class="post-it-badge"><div class="content">02</div></div>
-          <h3 class="card-title">No-Code Visibility</h3>
+          <h3 class="card-title">Quality &amp; Evals</h3>
           <p class="card-body">
-            Translates agentic workflows, active rules, and exceptions into direct language understood across every team.
+            No-code guided evaluations for business owners to measure accuracy, test model updates, and approve production outputs.
           </p>
         </div>
 
         <div class="card" style="text-align: center;">
           <div class="post-it-badge"><div class="content">03</div></div>
-          <h3 class="card-title">Named Org-Chart Owners</h3>
+          <h3 class="card-title">Adoption &amp; Performance</h3>
           <p class="card-body">
-            Ties every live workflow to its accountable specialist across Finance, HR, Legal, or Operations.
-          </p>
-        </div>
-
-        <div class="card" style="text-align: center;">
-          <div class="post-it-badge"><div class="content">04</div></div>
-          <h3 class="card-title">People at the Center</h3>
-          <p class="card-body">
-            Moves experts out of repetitive checking and multiplies career leverage as they direct AI strategy.
+            Stop paying for AI licenses across teams without knowing who delivers real gains. Spot top performers, stalled habits, and coaching needs fast.
           </p>
         </div>
       </div>

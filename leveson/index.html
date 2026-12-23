@@ -583,6 +583,20 @@
       margin: 0 auto;
     }
 
+    .grid-3-col {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 900px) {
+      .grid-3-col {
+        grid-template-columns: 1fr;
+      }
+    }
+
     @media (max-width: 820px) {
       .grid-2-col {
         grid-template-columns: 1fr;
@@ -2188,44 +2202,36 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
     </div>
   </section>
 
-  <!-- 4 CORE PILLARS -->
+  <!-- 3 CORE PILLARS -->
   <section class="section-block section-alt" id="pillars">
     <div class="container" style="text-align: center;">
-      <h2 class="display-section">Governança no comando do negócio</h2>
+      <h2 class="display-section">Três pilares no comando do negócio</h2>
       <p class="section-lead">
-        Decisões e evolução contínua da estratégia de IA sem depender de fila técnica ou leitura de código.
+        Governança, qualidade e adoção visível acima da camada técnica, sem depender de fila de engenharia ou leitura de código.
       </p>
 
-      <div class="grid-2-col" style="text-align: left;">
+      <div class="grid-3-col" style="text-align: left;">
         <div class="card" style="text-align: center;">
           <div class="post-it-badge"><div class="content">01</div></div>
-          <h3 class="card-title">Plano Único de Negócio</h3>
+          <h3 class="card-title">Governança Agêntica</h3>
           <p class="card-body">
-            Centraliza a visão executiva acima dos modelos, APIs e orquestradores que a empresa já opera hoje.
+            Cada agente ligado a um dono nominal no organograma, com regras legíveis pelo negócio e aprovação formal de versão.
           </p>
         </div>
 
         <div class="card" style="text-align: center;">
           <div class="post-it-badge"><div class="content">02</div></div>
-          <h3 class="card-title">Visualização Sem Código</h3>
+          <h3 class="card-title">Qualidade e Evals</h3>
           <p class="card-body">
-            Traduz fluxos agênticos, regras vigentes e exceções para linguagem direta entendida por qualquer área.
+            Avaliações guiadas e sem código para o dono da área medir acertos, testar mudanças e aprovar respostas com segurança.
           </p>
         </div>
 
         <div class="card" style="text-align: center;">
           <div class="post-it-badge"><div class="content">03</div></div>
-          <h3 class="card-title">Donos no Organograma</h3>
+          <h3 class="card-title">Adoção e Performance</h3>
           <p class="card-body">
-            Liga formalmente cada fluxo ao especialista responsável em Finanças, RH, Jurídico ou Operações.
-          </p>
-        </div>
-
-        <div class="card" style="text-align: center;">
-          <div class="post-it-badge"><div class="content">04</div></div>
-          <h3 class="card-title">Pessoas no Centro</h3>
-          <p class="card-body">
-            Retira profissionais da conferência repetitiva e multiplica o alcance de suas carreiras dirigindo a estratégia.
+            Chega de pagar IA para todo o time sem saber quem entrega resultado. Veja quem multiplica produtividade, quem parou no básico e quem precisa de cobrança ou treino.
           </p>
         </div>
       </div>
