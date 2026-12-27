@@ -24,7 +24,7 @@ OG_CACHE_FILE = CACHE_DIR / "og_render_cache.json"
 TEMP_DIR.mkdir(parents=True, exist_ok=True)
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
 CHROME_BIN = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-TEMPLATE_VERSION = "v2-swiss-editorial-300px"
+TEMPLATE_VERSION = "v3-square-safe-1200x630"
 
 sys.path.insert(0, str(SITE_DIR / "scripts"))
 from update_og import get_embedded_font_css  # noqa: E402
@@ -89,14 +89,14 @@ def _editorial_template(
 ):
     line1, line2 = _split_headline_lines(headline)
     longest_line = max(len(line1), len(line2))
-    if longest_line <= 16:
-        title_px = 86
-    elif longest_line <= 22:
-        title_px = 76
-    elif longest_line <= 28:
-        title_px = 68
+    if longest_line <= 14:
+        title_px = 54
+    elif longest_line <= 19:
+        title_px = 46
+    elif longest_line <= 25:
+        title_px = 39
     else:
-        title_px = 60
+        title_px = 33
 
     right_brand_html = (
         ""
@@ -129,27 +129,36 @@ def _editorial_template(
     background-color: #F8F9F6;
     color: #14181F;
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    padding: 76px 92px;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    overflow: hidden;
+    border: 1px solid rgba(20, 24, 31, 0.08);
+  }}
+  /* Mantem 100% do conteudo dentro do quadrado central 560x630 para nao cortar em miniaturas 1:1 do WhatsApp Desktop */
+  .safe-square {{
+    width: 560px;
+    height: 630px;
+    padding: 52px 0;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    overflow: hidden;
-    border: 1px solid rgba(20, 24, 31, 0.08);
   }}
   .top-bar {{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 24px;
+    gap: 14px;
   }}
   .identity {{
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 14px;
+    min-width: 0;
   }}
   .brand-logo {{
-    width: 80px;
-    height: 80px;
+    width: 56px;
+    height: 56px;
     object-fit: contain;
     flex-shrink: 0;
   }}
@@ -159,31 +168,35 @@ def _editorial_template(
     border: 1.5px solid #14181F;
   }}
   .brand-logo.company-square {{
-    border-radius: 14px;
+    border-radius: 10px;
     background: #FFFFFF;
     border: 1px solid rgba(20, 24, 31, 0.14);
   }}
   .company-name {{
     font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 36px;
+    font-size: 26px;
     font-weight: 700;
     letter-spacing: -0.025em;
     color: #14181F;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }}
   .hsn-mark {{
     display: inline-flex;
     align-items: center;
-    gap: 12px;
+    gap: 8px;
+    flex-shrink: 0;
   }}
   .hsn-mark img {{
-    width: 38px;
-    height: 38px;
+    width: 28px;
+    height: 28px;
     border-radius: 0;
     border: 1.25px solid #14181F;
   }}
   .hsn-mark span {{
     font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 28px;
+    font-size: 20px;
     font-weight: 700;
     letter-spacing: -0.02em;
     color: #14181F;
@@ -192,18 +205,19 @@ def _editorial_template(
     display: flex;
     flex-direction: column;
     justify-content: center;
-    margin: 6px 0;
+    margin: 4px 0;
   }}
   h1 {{
     font-family: 'Plus Jakarta Sans', sans-serif;
     font-size: {title_px}px;
     font-weight: 700;
-    line-height: 1.07;
-    letter-spacing: -0.035em;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
     color: #14181F;
     display: flex;
     flex-direction: column;
-    gap: 4px;
+    gap: 6px;
+    word-wrap: break-word;
   }}
   .line-main {{
     color: #14181F;
@@ -215,20 +229,20 @@ def _editorial_template(
     display: flex;
     align-items: baseline;
     justify-content: space-between;
-    gap: 24px;
+    gap: 14px;
     border-top: 1.5px solid #CBD5E1;
-    padding-top: 26px;
+    padding-top: 20px;
   }}
   .context-line {{
     font-family: 'Inter', sans-serif;
-    font-size: 32px;
+    font-size: 21px;
     font-weight: 500;
-    letter-spacing: -0.015em;
+    letter-spacing: -0.01em;
     color: #526071;
   }}
   .domain-stamp {{
     font-family: 'JetBrains Mono', monospace;
-    font-size: 23px;
+    font-size: 16px;
     font-weight: 500;
     color: #526071;
     white-space: nowrap;
@@ -236,18 +250,20 @@ def _editorial_template(
 </style>
 </head>
 <body>
-  <div class="top-bar">
-    <div class="identity">
-      <img src="{left_logo_uri}" alt="" class="{left_logo_class}">
-      <span class="company-name">{html.escape(left_label)}</span>
-    </div>{right_brand_html}
-  </div>
-  <div class="hero-block">
-    <h1><span class="line-main">{html.escape(line1)}</span>{line2_html}</h1>
-  </div>
-  <div class="bottom-bar">
-    <span class="context-line">{html.escape(context_line)}</span>
-    <span class="domain-stamp">{html.escape(footer_domain)}</span>
+  <div class="safe-square">
+    <div class="top-bar">
+      <div class="identity">
+        <img src="{left_logo_uri}" alt="" class="{left_logo_class}">
+        <span class="company-name">{html.escape(left_label)}</span>
+      </div>{right_brand_html}
+    </div>
+    <div class="hero-block">
+      <h1><span class="line-main">{html.escape(line1)}</span>{line2_html}</h1>
+    </div>
+    <div class="bottom-bar">
+      <span class="context-line">{html.escape(context_line)}</span>
+      <span class="domain-stamp">{html.escape(footer_domain)}</span>
+    </div>
   </div>
 </body>
 </html>"""
