@@ -11,6 +11,7 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 try:
@@ -26,7 +27,7 @@ OG_CACHE_FILE = CACHE_DIR / "og_render_cache.json"
 TEMP_DIR.mkdir(parents=True, exist_ok=True)
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
 CHROME_BIN = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-TEMPLATE_VERSION = "v4-wide-whatsapp-1200x630"
+TEMPLATE_VERSION = "v5-hd-noclip-1200x630"
 
 sys.path.insert(0, str(SITE_DIR / "scripts"))
 from update_og import get_embedded_font_css  # noqa: E402
@@ -58,23 +59,30 @@ def _render_png(html_str: str, output_path: Path, slug: str):
     temp_html.write_text(html_str, encoding="utf-8")
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
-    cmd = [
-        CHROME_BIN,
-        "--headless",
-        "--disable-gpu",
-        f"--screenshot={output_path}",
-        "--window-size=1200,630",
-        "--default-background-color=F8F9F6",
-        "--hide-scrollbars",
-        f"file://{temp_html}",
-    ]
-    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    with tempfile.TemporaryDirectory(dir=TEMP_DIR, prefix="chrome_og_") as udir:
+        cmd = [
+            CHROME_BIN,
+            "--headless",
+            "--disable-gpu",
+            f"--user-data-dir={udir}",
+            f"--screenshot={output_path}",
+            "--window-size=1200,630",
+            "--force-device-scale-factor=2",
+            "--default-background-color=F8F9F6",
+            "--hide-scrollbars",
+            f"file://{temp_html}",
+        ]
+        subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
-    # Mantem abaixo de ~150 KB (limite seguro para WhatsApp/iMessage < 300 KB) com tipografia nitida
+    # Downscale 2x supersampled (2400x1260) para 1200x630 RGB 24-bit nitido (< 140 KB no WhatsApp/iMessage)
     if Image is not None and output_path.exists():
         im = Image.open(output_path).convert("RGB")
-        pal = im.quantize(colors=256, method=Image.Quantize.FASTOCTREE)
-        pal.save(output_path, format="PNG", optimize=True)
+        if im.size != (1200, 630):
+            im = im.resize((1200, 630), Image.Resampling.LANCZOS)
+        im.save(output_path, format="PNG", optimize=True)
+        if output_path.stat().st_size > 140 * 1024:
+            pal = im.quantize(colors=256, method=Image.Quantize.FASTOCTREE)
+            pal.save(output_path, format="PNG", optimize=True)
 
 
 def _editorial_template(
@@ -126,7 +134,7 @@ def _editorial_template(
     background-color: #F8F9F6;
     color: #14181F;
     font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    padding: 52px 64px;
+    padding: 46px 64px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -153,7 +161,7 @@ def _editorial_template(
     border: 2px solid #14181F;
   }}
   .brand-logo.company-square {{
-    border-radius: 16px;
+    border-radius: 18px;
     background: #FFFFFF;
     border: 2px solid #14181F;
   }}
@@ -161,12 +169,11 @@ def _editorial_template(
     font-family: 'Plus Jakarta Sans', sans-serif;
     font-size: {comp_px}px;
     font-weight: 800;
-    letter-spacing: -0.03em;
+    letter-spacing: -0.025em;
     color: #14181F;
-    line-height: 1.05;
+    line-height: 1.3;
+    padding: 4px 0;
     white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
   }}
   .hero-block {{
     display: flex;
@@ -177,12 +184,12 @@ def _editorial_template(
     font-family: 'Plus Jakarta Sans', sans-serif;
     font-size: {title_px}px;
     font-weight: 800;
-    line-height: 1.06;
-    letter-spacing: -0.035em;
+    line-height: 1.16;
+    letter-spacing: -0.03em;
     color: #14181F;
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    gap: 4px;
   }}
   .line-main {{
     color: #14181F;

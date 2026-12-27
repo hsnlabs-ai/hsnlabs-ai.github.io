@@ -391,9 +391,9 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta, *, pag
     en_stamp = f"Published {html.escape(pub)} · Last updated {html.escape(upd)}" if page_num == 1 else f"Published {html.escape(pub)} · Preserved on Page {page_num} · Batch {html.escape(upd)}"
 
     meta_desc = (
-        f"Vaga {title_role} na {job['company_short']}. {loc}. {comp}. Stack: {job['stack_short']}."
+        f"Vaga na {job['company_short']}. {loc}. {comp}."
         if is_pt
-        else f"{title_role} at {job['company_short']}. {loc}. {comp}. Stack: {job['stack_short']}."
+        else f"Role at {job['company_short']}. {loc}. {comp}."
     )
     og_alt = (
         f"Vaga {title_role} na {job['company_short']} em {loc}"
@@ -1592,8 +1592,8 @@ def update_routes_map_and_supporting_files(data):
             "pt_path": f"/vagas/{slug}/",
             "title_en": f"{j['title_en']} · {j['company_short']} · hsnlabs",
             "title_pt": f"{j['title_pt']} · {j['company_short']} · hsnlabs",
-            "description_en": f"{j['title_en']} at {j['company_short']}. {j['loc_en']}. {j['comp_en']}. Stack: {j['stack_short']}.",
-            "description_pt": f"Vaga {j['title_pt']} na {j['company_short']}. {j['loc_pt']}. {j['comp_pt']}. Stack: {j['stack_short']}.",
+            "description_en": f"Role at {j['company_short']}. {j['loc_en']}. {j['comp_en']}.",
+            "description_pt": f"Vaga na {j['company_short']}. {j['loc_pt']}. {j['comp_pt']}.",
             "og_image_en": f"/assets/images/og/vagas/{slug}-en.png",
             "og_image_pt": f"/assets/images/og/vagas/{slug}-pt.png",
         })
