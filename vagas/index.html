@@ -2320,6 +2320,11 @@
       color: #07090E;
       cursor: default;
     }
+    .mural-page-btn:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
     .mural-page-btn.is-selected-locked {
       background: #D6EEFD;
       border-color: #14181F;
@@ -2526,48 +2531,96 @@
       {
         "@type": "ListItem",
         "position": 1,
+        "url": "https://hsnlabs.ai/vagas/lyncas-ai-builder-junior-remoto/",
+        "name": "AI Builder Júnior · Agentes e LLMs · Lyncas"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "url": "https://hsnlabs.ai/vagas/highlightta-engenheiro-software-ai-native-brasil/",
+        "name": "Engenheiro de Software AI-Native · Specs e Agentes · HighlightTA"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "url": "https://hsnlabs.ai/vagas/360dialog-especialista-automacao-ia-claude-brasil/",
+        "name": "Especialista em Automação com Claude · Early-Career · 360dialog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "url": "https://hsnlabs.ai/vagas/hand-talk-senior-ai-application-engineer-remoto/",
+        "name": "Engenheiro Sênior de Aplicações de IA · LangGraph e MCP · Hand Talk"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "url": "https://hsnlabs.ai/vagas/incentivar-tech-lead-ia-agentes-mcp-remoto/",
+        "name": "Tech Lead de IA · Arquitetura de Agentes e MCP · Incentivar"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "url": "https://hsnlabs.ai/vagas/mimica-senior-lead-ai-engineer-latam-remoto/",
+        "name": "Engenheiro de IA Sênior ou Lead · Remote LATAM · Mimica"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "url": "https://hsnlabs.ai/vagas/jotpsych-product-engineer-coding-agents-latam/",
+        "name": "Product Engineer · Coding Agents e Evals LATAM · JotPsych"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "url": "https://hsnlabs.ai/vagas/vida-hermosa-ai-software-engineer-latam-remoto/",
+        "name": "AI Software Engineer · Remote LATAM · Vida Hermosa"
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
         "url": "https://hsnlabs.ai/vagas/deloitte-agentic-ai-junior-recife/",
         "name": "Engenheiro de IA Generativa · Agentic AI Júnior · Deloitte"
       },
       {
         "@type": "ListItem",
-        "position": 2,
+        "position": 10,
         "url": "https://hsnlabs.ai/vagas/binario-analista-ia-agentes-mcp-sp/",
         "name": "Analista de IA Júnior · Agentes e MCP · Binario"
       },
       {
         "@type": "ListItem",
-        "position": 3,
+        "position": 11,
         "url": "https://hsnlabs.ai/vagas/nubank-staff-engineer-ai-agents/",
         "name": "Staff Engineer · AI Agents · Nubank"
       },
       {
         "@type": "ListItem",
-        "position": 4,
+        "position": 12,
         "url": "https://hsnlabs.ai/vagas/dreamshift-software-engineer-ai-agents-runtime/",
         "name": "Software Engineer · Agentes e Runtime · Dreamshift"
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 13,
         "url": "https://hsnlabs.ai/vagas/loadsmart-senior-full-stack-mcp-agentes/",
         "name": "Full Stack Engineer Sênior · MCP e Agentes · Loadsmart"
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 14,
         "url": "https://hsnlabs.ai/vagas/clera-founding-harness-engineer/",
         "name": "Founding Harness Engineer · Clera"
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 15,
         "url": "https://hsnlabs.ai/vagas/felix-pago-senior-ai-engineer-agentic-systems/",
         "name": "AI Engineer Sênior · Agentic Systems · Félix Pago"
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 16,
         "url": "https://hsnlabs.ai/vagas/trust-wallet-senior-ai-engineer-agent-workflows/",
         "name": "AI Engineer Sênior · Agent Workflows · Trust Wallet"
       }
@@ -3079,7 +3132,7 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
         <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.65rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 12px;">
           Vagas da Semana: Agentic AI
         </h2>
-        <div class="mural-updated-stamp" style="font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--muted); margin-bottom: 12px;">Última vez atualizado em 22/12/2026</div>
+        <div class="mural-updated-stamp" style="font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--muted); margin-bottom: 12px;">Última vez atualizado em 27/12/2026</div>
         <p style="font-size: 1.02rem; color: var(--body); line-height: 1.6;">
           Curadoria semanal de vagas recentes e fora do radar em engenharia e operação de agentes de IA no Brasil e exterior. Candidate-se diretamente no portal de cada empresa.
         </p>
@@ -3094,7 +3147,295 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
       </div>
 
       <div class="jobs-grid-2">
-        <div class="card mural-job-card" data-cats="all brasil langgraph_mcp entrada" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+        <div class="card mural-job-card" data-page="1" data-batch-pt="27/12/2026" data-cats="all brasil entrada" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+          <div>
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/images/jobs/lyncas.png" alt="Lyncas" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="eager" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Lyncas</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">AI Builder Júnior · Agentes e LLMs</h3>
+                </div>
+              </div>
+            </div>
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Construir agentes de IA generativa, pipelines RAG e automações em produção usando Python ou TypeScript com revisão e testes de código.
+            </p>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 11px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem;">
+              <div class="job-meta-row">
+                <span class="job-meta-label">Modelo</span>
+                <span class="job-meta-val">100% Remoto no Brasil · Contrato PJ</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Stack</span>
+                <span class="job-meta-val">Python · TypeScript · Claude Code · RAG · n8n</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Publicação</span>
+                <span class="job-meta-val" style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600;">23/12/2026</span>
+              </div>
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <a href="/vagas/lyncas-ai-builder-junior-remoto/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'lyncas-ai-builder-junior-remoto',company:'Lyncas',locale:'pt-BR',mural_page:1});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
+          </div>
+        </div>
+
+        <div class="card mural-job-card" data-page="1" data-batch-pt="27/12/2026" data-cats="all brasil entrada internacional langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+          <div>
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/images/jobs/highlightta.png" alt="HighlightTA" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="eager" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">HighlightTA</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Engenheiro de Software AI-Native · Specs e Agentes</h3>
+                </div>
+              </div>
+            </div>
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Escrever especificações técnicas, dirigir agentes de código em 99% da implementação, revisar código crítico e validar testes em TypeScript e SQL.
+            </p>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 11px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem;">
+              <div class="job-meta-row">
+                <span class="job-meta-label">Modelo</span>
+                <span class="job-meta-val">100% Remoto no Brasil · Tempo Integral</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Stack</span>
+                <span class="job-meta-val">TypeScript · SQL · Claude Code · Codex · MCP · RAG</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Publicação</span>
+                <span class="job-meta-val" style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600;">23/12/2026</span>
+              </div>
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <a href="/vagas/highlightta-engenheiro-software-ai-native-brasil/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'highlightta-engenheiro-software-ai-native-brasil',company:'HighlightTA',locale:'pt-BR',mural_page:1});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
+          </div>
+        </div>
+
+        <div class="card mural-job-card" data-page="1" data-batch-pt="27/12/2026" data-cats="all brasil entrada langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+          <div>
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/images/jobs/360dialog.png" alt="360dialog" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="eager" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">360dialog</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Especialista em Automação com Claude · Early-Career</h3>
+                </div>
+              </div>
+            </div>
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Desenvolver Claude Skills, servidores MCP, fluxos automatizados, evals determinísticos e guardrails para times internos de operação e produto.
+            </p>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 11px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem;">
+              <div class="job-meta-row">
+                <span class="job-meta-label">Modelo</span>
+                <span class="job-meta-val">100% Remoto no Brasil · Contrato Full-time</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Stack</span>
+                <span class="job-meta-val">Claude · Agent Skills · MCP · Evals · Guardrails</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Publicação</span>
+                <span class="job-meta-val" style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600;">21/12/2026</span>
+              </div>
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <a href="/vagas/360dialog-especialista-automacao-ia-claude-brasil/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'360dialog-especialista-automacao-ia-claude-brasil',company:'360dialog',locale:'pt-BR',mural_page:1});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
+          </div>
+        </div>
+
+        <div class="card mural-job-card" data-page="1" data-batch-pt="27/12/2026" data-cats="all brasil langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+          <div>
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/images/jobs/handtalk.png" alt="Hand Talk" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="eager" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Hand Talk</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Engenheiro Sênior de Aplicações de IA · LangGraph e MCP</h3>
+                </div>
+              </div>
+            </div>
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Levar agentes de IA de PoC à produção com LangGraph, Semantic Kernel, MCP, RAG com controle de identidade, proteção contra prompt injection e evals.
+            </p>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 11px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem;">
+              <div class="job-meta-row">
+                <span class="job-meta-label">Modelo</span>
+                <span class="job-meta-val">100% Remoto no Brasil · Contrato CLT</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Stack</span>
+                <span class="job-meta-val">Python · TypeScript · LangGraph · MCP · Evals</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Publicação</span>
+                <span class="job-meta-val" style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600;">23/12/2026</span>
+              </div>
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <a href="/vagas/hand-talk-senior-ai-application-engineer-remoto/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'hand-talk-senior-ai-application-engineer-remoto',company:'Hand Talk',locale:'pt-BR',mural_page:1});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
+          </div>
+        </div>
+
+        <div class="card mural-job-card" data-page="1" data-batch-pt="27/12/2026" data-cats="all brasil langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+          <div>
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/images/jobs/incentivar.png" alt="Incentivar" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="eager" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Incentivar</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Tech Lead de IA · Arquitetura de Agentes e MCP</h3>
+                </div>
+              </div>
+            </div>
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Liderar a arquitetura de agentes, Mastra, LangGraph, MCP, roteamento multimodelo, evals, tracing e guardrails de segurança em produção.
+            </p>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 11px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem;">
+              <div class="job-meta-row">
+                <span class="job-meta-label">Modelo</span>
+                <span class="job-meta-val">100% Remoto no Brasil · Contrato PJ</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Stack</span>
+                <span class="job-meta-val">TypeScript · NestJS · Mastra · LangGraph · MCP · Evals</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Publicação</span>
+                <span class="job-meta-val" style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600;">23/12/2026</span>
+              </div>
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <a href="/vagas/incentivar-tech-lead-ia-agentes-mcp-remoto/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'incentivar-tech-lead-ia-agentes-mcp-remoto',company:'Incentivar',locale:'pt-BR',mural_page:1});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
+          </div>
+        </div>
+
+        <div class="card mural-job-card" data-page="1" data-batch-pt="27/12/2026" data-cats="all internacional" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+          <div>
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/images/jobs/mimica.png" alt="Mimica" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="eager" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Mimica</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Engenheiro de IA Sênior ou Lead · Remote LATAM</h3>
+                </div>
+              </div>
+            </div>
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Desenhar features em produção com LLMs, frameworks de avaliação com rubricas e LLM-as-a-judge e orquestração em Temporal.
+            </p>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 11px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem;">
+              <div class="job-meta-row">
+                <span class="job-meta-label">Modelo</span>
+                <span class="job-meta-val">100% Remoto LATAM e Brasil · Sem visto</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Stack</span>
+                <span class="job-meta-val">Python · LLMs · Evals · LLM-as-a-judge · Temporal</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Publicação</span>
+                <span class="job-meta-val" style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600;">23/12/2026</span>
+              </div>
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <a href="/vagas/mimica-senior-lead-ai-engineer-latam-remoto/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'mimica-senior-lead-ai-engineer-latam-remoto',company:'Mimica',locale:'pt-BR',mural_page:1});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
+          </div>
+        </div>
+
+        <div class="card mural-job-card" data-page="1" data-batch-pt="27/12/2026" data-cats="all internacional" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+          <div>
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/images/jobs/jotpsych.png" alt="JotPsych" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="eager" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">JotPsych</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Product Engineer · Coding Agents e Evals LATAM</h3>
+                </div>
+              </div>
+            </div>
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Construir e enviar features ponta a ponta com Claude Code, loops agênticos, trabalho forward-deployed com clientes nos EUA e evals obrigatórias.
+            </p>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 11px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem;">
+              <div class="job-meta-row">
+                <span class="job-meta-label">Modelo</span>
+                <span class="job-meta-val">100% Remoto LATAM · Sem visto</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Stack</span>
+                <span class="job-meta-val">Claude Code · Coding Agents · Evals · Full Stack</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Publicação</span>
+                <span class="job-meta-val" style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600;">26/12/2026</span>
+              </div>
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <a href="/vagas/jotpsych-product-engineer-coding-agents-latam/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'jotpsych-product-engineer-coding-agents-latam',company:'JotPsych',locale:'pt-BR',mural_page:1});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
+          </div>
+        </div>
+
+        <div class="card mural-job-card" data-page="1" data-batch-pt="27/12/2026" data-cats="all internacional" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+          <div>
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
+                <img src="/assets/images/jobs/vidahermosa.png" alt="Vida Hermosa" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: contain; background: #ffffff;" loading="eager" decoding="async">
+                <div style="min-width: 0;">
+                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">Vida Hermosa</div>
+                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">AI Software Engineer · Remote LATAM</h3>
+                </div>
+              </div>
+            </div>
+
+            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
+              Construir aplicações internas, workflows de IA, pipelines com APIs de LLMs e integrações em Python, JavaScript e SQL direto com o fundador.
+            </p>
+
+            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 11px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem;">
+              <div class="job-meta-row">
+                <span class="job-meta-label">Modelo</span>
+                <span class="job-meta-val">100% Remoto LATAM e Brasil · Horário EUA diurno</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Stack</span>
+                <span class="job-meta-val">Python · JavaScript · SQL · LLM APIs · Claude · Cursor</span>
+              </div>
+              <div class="job-meta-row">
+                <span class="job-meta-label">Publicação</span>
+                <span class="job-meta-val" style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600;">21/12/2026</span>
+              </div>
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <a href="/vagas/vida-hermosa-ai-software-engineer-latam-remoto/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'vida-hermosa-ai-software-engineer-latam-remoto',company:'Vida Hermosa',locale:'pt-BR',mural_page:1});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
+          </div>
+        </div>
+
+        <div class="card mural-job-card" data-page="2" data-batch-pt="22/12/2026" data-cats="all brasil langgraph_mcp entrada" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: none; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
               <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
@@ -3126,11 +3467,11 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
             </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="/vagas/deloitte-agentic-ai-junior-recife/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'deloitte-agentic-ai-junior-recife',company:'Deloitte',locale:'pt-BR'});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
+            <a href="/vagas/deloitte-agentic-ai-junior-recife/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'deloitte-agentic-ai-junior-recife',company:'Deloitte',locale:'pt-BR',mural_page:2});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
           </div>
         </div>
 
-        <div class="card mural-job-card" data-cats="all brasil langgraph_mcp entrada" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+        <div class="card mural-job-card" data-page="2" data-batch-pt="22/12/2026" data-cats="all brasil langgraph_mcp entrada" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: none; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
               <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
@@ -3162,11 +3503,11 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
             </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="/vagas/binario-analista-ia-agentes-mcp-sp/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'binario-analista-ia-agentes-mcp-sp',company:'Binario',locale:'pt-BR'});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
+            <a href="/vagas/binario-analista-ia-agentes-mcp-sp/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'binario-analista-ia-agentes-mcp-sp',company:'Binario',locale:'pt-BR',mural_page:2});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
           </div>
         </div>
 
-        <div class="card mural-job-card" data-cats="all brasil langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+        <div class="card mural-job-card" data-page="2" data-batch-pt="22/12/2026" data-cats="all brasil langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: none; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
               <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
@@ -3198,11 +3539,11 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
             </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="/vagas/nubank-staff-engineer-ai-agents/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'nubank-staff-engineer-ai-agents',company:'Nubank',locale:'pt-BR'});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
+            <a href="/vagas/nubank-staff-engineer-ai-agents/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'nubank-staff-engineer-ai-agents',company:'Nubank',locale:'pt-BR',mural_page:2});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
           </div>
         </div>
 
-        <div class="card mural-job-card" data-cats="all internacional" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+        <div class="card mural-job-card" data-page="2" data-batch-pt="22/12/2026" data-cats="all internacional" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: none; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
               <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
@@ -3234,11 +3575,11 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
             </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="/vagas/dreamshift-software-engineer-ai-agents-runtime/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'dreamshift-software-engineer-ai-agents-runtime',company:'Dreamshift',locale:'pt-BR'});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
+            <a href="/vagas/dreamshift-software-engineer-ai-agents-runtime/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'dreamshift-software-engineer-ai-agents-runtime',company:'Dreamshift',locale:'pt-BR',mural_page:2});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
           </div>
         </div>
 
-        <div class="card mural-job-card" data-cats="all brasil langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+        <div class="card mural-job-card" data-page="2" data-batch-pt="22/12/2026" data-cats="all brasil langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: none; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
               <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
@@ -3270,11 +3611,11 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
             </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="/vagas/loadsmart-senior-full-stack-mcp-agentes/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'loadsmart-senior-full-stack-mcp-agentes',company:'Loadsmart',locale:'pt-BR'});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
+            <a href="/vagas/loadsmart-senior-full-stack-mcp-agentes/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'loadsmart-senior-full-stack-mcp-agentes',company:'Loadsmart',locale:'pt-BR',mural_page:2});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
           </div>
         </div>
 
-        <div class="card mural-job-card" data-cats="all internacional" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+        <div class="card mural-job-card" data-page="2" data-batch-pt="22/12/2026" data-cats="all internacional" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: none; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
               <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
@@ -3306,11 +3647,11 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
             </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="/vagas/clera-founding-harness-engineer/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'clera-founding-harness-engineer',company:'Clera',locale:'pt-BR'});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
+            <a href="/vagas/clera-founding-harness-engineer/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'clera-founding-harness-engineer',company:'Clera',locale:'pt-BR',mural_page:2});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
           </div>
         </div>
 
-        <div class="card mural-job-card" data-cats="all brasil langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+        <div class="card mural-job-card" data-page="2" data-batch-pt="22/12/2026" data-cats="all brasil langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: none; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
               <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
@@ -3342,11 +3683,11 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
             </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="/vagas/felix-pago-senior-ai-engineer-agentic-systems/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'felix-pago-senior-ai-engineer-agentic-systems',company:'Félix Pago',locale:'pt-BR'});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
+            <a href="/vagas/felix-pago-senior-ai-engineer-agentic-systems/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'felix-pago-senior-ai-engineer-agentic-systems',company:'Félix Pago',locale:'pt-BR',mural_page:2});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
           </div>
         </div>
 
-        <div class="card mural-job-card" data-cats="all internacional langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+        <div class="card mural-job-card" data-page="2" data-batch-pt="22/12/2026" data-cats="all internacional langgraph_mcp" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: none; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
               <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
@@ -3378,37 +3719,24 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
             </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="/vagas/trust-wallet-senior-ai-engineer-agent-workflows/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'trust-wallet-senior-ai-engineer-agent-workflows',company:'Trust Wallet',locale:'pt-BR'});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
+            <a href="/vagas/trust-wallet-senior-ai-engineer-agent-workflows/" onclick="if(typeof gtag==='function'){gtag('event','weekly_job_card_click',{job_slug:'trust-wallet-senior-ai-engineer-agent-workflows',company:'Trust Wallet',locale:'pt-BR',mural_page:2});}" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e candidatar-se →</a>
           </div>
         </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
       </div>
 
-      <div class="mural-pagination-bar" aria-label="Paginação do mural de vagas">
-        <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600; color: var(--muted);">
-          Página 1 · Todas as 8 vagas da semana abertas · Páginas 2 a 29 no Banco de Talentos
+      <div class="mural-pagination-bar" aria-label="Paginação do mural de vagas" data-total-open-pages="2" data-p1-date="27/12/2026" data-p2-date="22/12/2026">
+        <div id="muralPaginationStatus" style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600; color: var(--muted);">
+          Página 1 de 2 · 8 vagas de 27/12/2026 abertas · Páginas 3 a 29 no Banco de Talentos
         </div>
         <div class="mural-page-controls">
-          <button type="button" class="mural-page-btn is-active" aria-current="page">1</button>
-          <button type="button" class="mural-page-btn" data-gated="true" title="Inscreva-se no Banco de Talentos para acessar todas as vagas">2</button>
+          <button type="button" id="muralPrevBtn" class="mural-page-btn" disabled style="padding: 0 14px;">← Anterior</button>
+          <button type="button" class="mural-page-btn is-active" data-page-target="1" aria-current="page">1</button>
+          <button type="button" class="mural-page-btn" data-page-target="2" title="Ver 8 vagas da semana de 22/12/2026">2</button>
           <button type="button" class="mural-page-btn" data-gated="true" title="Inscreva-se no Banco de Talentos para acessar todas as vagas">3</button>
           <button type="button" class="mural-page-btn" data-gated="true" title="Inscreva-se no Banco de Talentos para acessar todas as vagas">4</button>
           <span class="mural-page-ellipsis">···</span>
           <button type="button" class="mural-page-btn" data-gated="true" title="Inscreva-se no Banco de Talentos para acessar todas as vagas">29</button>
-          <button type="button" class="mural-page-btn" data-gated="true" title="Inscreva-se no Banco de Talentos para acessar todas as vagas" style="padding: 0 14px;">Próxima →</button>
+          <button type="button" id="muralNextBtn" class="mural-page-btn" style="padding: 0 14px;">Próxima →</button>
         </div>
       </div>
 
@@ -3743,10 +4071,113 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
         trigger(210);
       }, { passive: true });
 
-      // Real Interactive Pagination Gate
+      // Real Interactive Dual-Page Pagination & Talent Pool Gate (Pages 3+)
+      const fBtns = document.querySelectorAll('.mural-filter-btn');
+      const mCards = document.querySelectorAll('.mural-job-card');
+      const pageTargets = document.querySelectorAll('.mural-page-btn[data-page-target]');
       const pageBtns = document.querySelectorAll('.mural-page-btn[data-gated="true"]');
+      const prevBtn = document.getElementById('muralPrevBtn');
+      const nextBtn = document.getElementById('muralNextBtn');
+      const statusEl = document.getElementById('muralPaginationStatus');
+      const pagBar = document.querySelector('.mural-pagination-bar');
       const unlockAlert = document.getElementById('muralUnlockAlert');
       const unlockClose = document.getElementById('muralUnlockClose');
+      const allFilterBtn = document.querySelector('.mural-filter-btn[data-filter="all"]');
+      const muralSection = document.getElementById('mural');
+
+      const totalOpenPages = parseInt((pagBar && pagBar.getAttribute('data-total-open-pages')) || '2', 10);
+      const p1Date = (pagBar && pagBar.getAttribute('data-p1-date')) || '27/12/2026';
+      const p2Date = (pagBar && pagBar.getAttribute('data-p2-date')) || '22/12/2026';
+      let currentFilter = 'all';
+      let currentPage = 1;
+
+      try {
+        const sp = new URLSearchParams(window.location.search);
+        const qp = parseInt(sp.get('page') || sp.get('pagina') || '1', 10);
+        if (qp >= 1 && qp <= totalOpenPages) currentPage = qp;
+      } catch (e) {}
+
+      function renderBoard() {
+        let visibleCount = 0;
+        let pageCount = 0;
+        mCards.forEach(function(card) {
+          const cardPage = parseInt(card.getAttribute('data-page') || '1', 10);
+          const cats = (card.getAttribute('data-cats') || '').split(/\s+/);
+          const onPage = cardPage === currentPage;
+          if (onPage) pageCount++;
+          const matches = onPage && (currentFilter === 'all' || cats.indexOf(currentFilter) !== -1);
+          card.style.display = matches ? 'flex' : 'none';
+          if (matches) visibleCount++;
+        });
+
+        pageTargets.forEach(function(btn) {
+          const tp = parseInt(btn.getAttribute('data-page-target'), 10);
+          const isCurr = tp === currentPage;
+          btn.classList.toggle('is-active', isCurr);
+          if (isCurr) btn.setAttribute('aria-current', 'page');
+          else btn.removeAttribute('aria-current');
+        });
+
+        if (prevBtn) prevBtn.disabled = currentPage <= 1;
+        if (allFilterBtn) {
+          allFilterBtn.textContent = currentPage === 1 ? ('Semana · ' + pageCount) : ('Semana ' + p2Date + ' · ' + pageCount);
+        }
+
+        if (statusEl) {
+          const dt = currentPage === 1 ? p1Date : p2Date;
+          const stateWord = currentPage === 1 ? 'abertas' : 'preservadas';
+          if (currentFilter === 'all') {
+            statusEl.textContent = 'Página ' + currentPage + ' de ' + totalOpenPages + ' · ' + pageCount + ' vagas de ' + dt + ' ' + stateWord + ' · Páginas ' + (totalOpenPages + 1) + ' a 29 no Banco de Talentos';
+          } else {
+            statusEl.textContent = 'Página ' + currentPage + ' de ' + totalOpenPages + ' · ' + visibleCount + ' vagas filtradas de ' + dt + ' · Páginas ' + (totalOpenPages + 1) + ' a 29 no Banco de Talentos';
+          }
+        }
+      }
+
+      function switchPage(targetPage, updateUrl) {
+        currentPage = targetPage;
+        pageBtns.forEach(function(b) { b.classList.remove('is-selected-locked'); });
+        if (unlockAlert) unlockAlert.classList.remove('is-visible');
+        renderBoard();
+
+        if (updateUrl && window.history && window.history.replaceState) {
+          const targetUrl = targetPage === 1 ? (window.location.pathname + '#mural') : (window.location.pathname + '?page=' + targetPage + '#mural');
+          window.history.replaceState(null, '', targetUrl);
+        }
+        if (updateUrl && muralSection) {
+          muralSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        if (updateUrl && typeof gtag === 'function') {
+          gtag('event', 'mural_page_switch', { page_num: targetPage, locale: 'pt-BR' });
+        }
+      }
+
+      if (pageTargets.length) {
+        pageTargets.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            const tp = parseInt(btn.getAttribute('data-page-target'), 10);
+            if (tp && tp !== currentPage) switchPage(tp, true);
+          });
+        });
+      }
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', function() {
+          if (currentPage > 1) switchPage(currentPage - 1, true);
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function() {
+          if (currentPage < totalOpenPages) {
+            switchPage(currentPage + 1, true);
+          } else {
+            const firstLocked = document.querySelector('.mural-page-btn[data-gated="true"]');
+            if (firstLocked) firstLocked.click();
+          }
+        });
+      }
+
       if (pageBtns.length && unlockAlert) {
         pageBtns.forEach(function(btn) {
           btn.addEventListener('click', function() {
@@ -3763,22 +4194,18 @@ document.head.appendChild(o)}if(document.readyState==="complete"){initApollo()}e
         });
       }
 
-      // Mural Filter Handler
-      const fBtns = document.querySelectorAll('.mural-filter-btn');
-      const mCards = document.querySelectorAll('.mural-job-card');
       if (fBtns.length && mCards.length) {
         fBtns.forEach(function(btn) {
           btn.addEventListener('click', function() {
-            const target = btn.getAttribute('data-filter') || 'all';
+            currentFilter = btn.getAttribute('data-filter') || 'all';
             fBtns.forEach(function(b) { b.classList.remove('active'); });
             btn.classList.add('active');
-            mCards.forEach(function(card) {
-              const cats = (card.getAttribute('data-cats') || '').split(' ');
-              card.style.display = (target === 'all' || cats.indexOf(target) !== -1) ? 'flex' : 'none';
-            });
+            renderBoard();
           });
         });
       }
+
+      renderBoard();
 
       // Contact Form Handler
       const cForm = document.getElementById('contactForm');

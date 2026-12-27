@@ -14,7 +14,18 @@ Curadoria semanal de vagas técnicas em Agentic AI e Banco de Talentos contínuo
 - [Banco de Talentos · Engenharia de IA e Agentes](https://hsnlabs.ai/vagas/banco-de-talentos/) · Cadastro contínuo para perfis Júnior a Sênior e FDE
 - [Banco de Talentos · Estágio em Engenharia de IA](https://hsnlabs.ai/vagas/estagio-engenharia-ia/) · Cadastro contínuo para futuras janelas de estágio
 
-## Vagas da Semana: Agentic AI
+## Vagas da Semana: Agentic AI · Página 1 · 27/12/2026
+
+- [AI Builder Júnior · Agentes e LLMs · Lyncas](https://hsnlabs.ai/vagas/lyncas-ai-builder-junior-remoto/) · 100% Remoto no Brasil · Contrato PJ · Python · TypeScript · Claude Code · RAG · n8n · Publicação 23/12/2026
+- [Engenheiro de Software AI-Native · Specs e Agentes · HighlightTA](https://hsnlabs.ai/vagas/highlightta-engenheiro-software-ai-native-brasil/) · 100% Remoto no Brasil · Tempo Integral · TypeScript · SQL · Claude Code · Codex · MCP · RAG · Publicação 23/12/2026
+- [Especialista em Automação com Claude · Early-Career · 360dialog](https://hsnlabs.ai/vagas/360dialog-especialista-automacao-ia-claude-brasil/) · 100% Remoto no Brasil · Contrato Full-time · Claude · Agent Skills · MCP · Evals · Guardrails · Publicação 21/12/2026
+- [Engenheiro Sênior de Aplicações de IA · LangGraph e MCP · Hand Talk](https://hsnlabs.ai/vagas/hand-talk-senior-ai-application-engineer-remoto/) · 100% Remoto no Brasil · Contrato CLT · Python · TypeScript · LangGraph · MCP · Evals · Publicação 23/12/2026
+- [Tech Lead de IA · Arquitetura de Agentes e MCP · Incentivar](https://hsnlabs.ai/vagas/incentivar-tech-lead-ia-agentes-mcp-remoto/) · 100% Remoto no Brasil · Contrato PJ · TypeScript · NestJS · Mastra · LangGraph · MCP · Evals · Publicação 23/12/2026
+- [Engenheiro de IA Sênior ou Lead · Remote LATAM · Mimica](https://hsnlabs.ai/vagas/mimica-senior-lead-ai-engineer-latam-remoto/) · 100% Remoto LATAM e Brasil · Sem visto · Python · LLMs · Evals · LLM-as-a-judge · Temporal · Publicação 23/12/2026
+- [Product Engineer · Coding Agents e Evals LATAM · JotPsych](https://hsnlabs.ai/vagas/jotpsych-product-engineer-coding-agents-latam/) · 100% Remoto LATAM · Sem visto · Claude Code · Coding Agents · Evals · Full Stack · Publicação 26/12/2026
+- [AI Software Engineer · Remote LATAM · Vida Hermosa](https://hsnlabs.ai/vagas/vida-hermosa-ai-software-engineer-latam-remoto/) · 100% Remoto LATAM e Brasil · Horário EUA diurno · Python · JavaScript · SQL · LLM APIs · Claude · Cursor · Publicação 21/12/2026
+
+## Semana Anterior Preservada · Página 2 · 22/12/2026
 
 - [Engenheiro de IA Generativa · Agentic AI Júnior · Deloitte](https://hsnlabs.ai/vagas/deloitte-agentic-ai-junior-recife/) · Recife PE · Modelo Híbrido CLT · Python · FastAPI · LangGraph · MCP · RAG · Publicação 15/12/2026
 - [Analista de IA Júnior · Agentes e MCP · Binario](https://hsnlabs.ai/vagas/binario-analista-ia-agentes-mcp-sp/) · São Paulo SP · Modelo Híbrido · Python · FastMCP · MCP · n8n · PostgreSQL · Publicação 07/12/2026

@@ -351,7 +351,17 @@ def build_job_posting_ld(job, lang):
     )
 
 
-def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
+def iter_all_job_batches(data):
+    """Retorna lista de tuplas (page_num, batch_meta, job) preservando todas as semanas publicadas."""
+    out = [(1, data, j) for j in data["jobs"]]
+    for idx, week in enumerate(data.get("archived_weeks", []), start=2):
+        page_num = week.get("page", idx)
+        for j in week.get("jobs", []):
+            out.append((page_num, week, j))
+    return out
+
+
+def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta, *, page_num=1):
     is_pt = lang == "pt"
     slug = job["slug"]
     pt_path = f"/vagas/{slug}/"
@@ -370,6 +380,15 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
     req_sum = job["req_summary_pt"] if is_pt else job["req_summary_en"]
     pub = job["published_pt"] if is_pt else job["published_en"]
     upd = data_meta["updated_pt"] if is_pt else data_meta["updated_en"]
+
+    pt_board_href = "/vagas/#mural" if page_num == 1 else f"/vagas/?page={page_num}#mural"
+    en_board_href = "/en/careers/#board" if page_num == 1 else f"/en/careers/?page={page_num}#board"
+    pt_back_label = "← Voltar para Vagas da Semana: Agentic AI" if page_num == 1 else f"← Voltar para Vagas da Semana · Página {page_num}"
+    en_back_label = "← Back to Jobs of the Week: Agentic AI" if page_num == 1 else f"← Back to Jobs of the Week · Page {page_num}"
+    pt_all_label = "Ver todas as vagas da semana" if page_num == 1 else f"Ver vagas da semana · Página {page_num}"
+    en_all_label = "Browse all weekly roles" if page_num == 1 else f"Browse weekly roles · Page {page_num}"
+    pt_stamp = f"Publicada em {html.escape(pub)} · Última vez atualizado em {html.escape(upd)}" if page_num == 1 else f"Publicada em {html.escape(pub)} · Preservada na Página {page_num} · Lote de {html.escape(upd)}"
+    en_stamp = f"Published {html.escape(pub)} · Last updated {html.escape(upd)}" if page_num == 1 else f"Published {html.escape(pub)} · Preserved on Page {page_num} · Batch {html.escape(upd)}"
 
     meta_desc = (
         f"Vaga {title_role} na {job['company_short']}. {loc}. {comp}. Stack: {job['stack_short']}."
@@ -391,7 +410,7 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
         hero_html = f'''  <section class="hero-section" style="padding: 130px 0 46px 0;">
     <div class="container">
       <div class="job-detail-wrap">
-        <a href="/vagas/#mural" class="job-back-link">← Voltar para Vagas da Semana: Agentic AI</a>
+        <a href="{pt_board_href}" class="job-back-link">{pt_back_label}</a>
         <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 16px;">
           <img src="{job['logo']}" alt="{html.escape(job['company_short'])}" width="48" height="48" style="width: 48px; height: 48px; border: 1.25px solid #14181F; border-radius: 8px; object-fit: contain; background: #ffffff; flex-shrink: 0;" loading="eager" decoding="async">
           <div style="font-family: var(--font-display); font-size: 1.12rem; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; line-height: 1.2;">{html.escape(job['company_short'])}</div>
@@ -465,7 +484,7 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
           <p class="job-detail-p">A seleção ocorre diretamente no portal oficial da empresa contratante. Também recomendamos manter seu perfil no Banco de Talentos da hsnlabs para indicações diretas na nossa rede de parceiros.</p>
           <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px;">
             <a href="{job['apply_url']}" target="_blank" rel="noopener" onclick="{apply_onclick}" class="btn btn-primary" style="padding: 14px 28px;">Candidatar-se no site oficial ↗</a>
-            <a href="/vagas/#mural" class="btn btn-outline" style="padding: 14px 22px;">Ver todas as vagas da semana</a>
+            <a href="{pt_board_href}" class="btn btn-outline" style="padding: 14px 22px;">{pt_all_label}</a>
           </div>
           <h3 id="leitura-preparatoria" class="job-detail-h2" style="margin-top: 26px;">Top 3 de leitura técnica preparatória</h3>
           <ul class="job-detail-list">
@@ -473,7 +492,7 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
             <li>· <a href="/blog/pt/post/ontologia-vs-schema-banco-dados/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Ontologia vs Schema de Banco de Dados</a> · por que SQL puro quebra agentes em produção</li>
             <li>· <a href="/blog/pt/post/estudo-caso-lu-magalu-whatsapp-agentes-ia/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Lu do Magalu no WhatsApp</a> · estudo de caso brasileiro sobre trava de identidade</li>
           </ul>
-          <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 12px; margin-top: 26px; text-align: right;">Publicada em {html.escape(pub)} · Última vez atualizado em {html.escape(upd)}</div>
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 12px; margin-top: 26px; text-align: right;">{pt_stamp}</div>
         </div>
       </div>
     </div>
@@ -483,7 +502,7 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
         hero_html = f'''  <section class="hero-section" style="padding: 130px 0 46px 0;">
     <div class="container">
       <div class="job-detail-wrap">
-        <a href="/en/careers/#board" class="job-back-link">← Back to Jobs of the Week: Agentic AI</a>
+        <a href="{en_board_href}" class="job-back-link">{en_back_label}</a>
         <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 16px;">
           <img src="{job['logo']}" alt="{html.escape(job['company_short'])}" width="48" height="48" style="width: 48px; height: 48px; border: 1.25px solid #14181F; border-radius: 8px; object-fit: contain; background: #ffffff; flex-shrink: 0;" loading="eager" decoding="async">
           <div style="font-family: var(--font-display); font-size: 1.12rem; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; line-height: 1.2;">{html.escape(job['company_short'])}</div>
@@ -557,7 +576,7 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
           <p class="job-detail-p">Hiring runs directly through the employer's official portal. You can also register your GitHub and stack in the hsnlabs Talent Pool for partner referrals.</p>
           <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px;">
             <a href="{job['apply_url']}" target="_blank" rel="noopener" onclick="{apply_onclick}" class="btn btn-primary" style="padding: 14px 28px;">Apply on official portal ↗</a>
-            <a href="/en/careers/#board" class="btn btn-outline" style="padding: 14px 22px;">Browse all weekly roles</a>
+            <a href="{en_board_href}" class="btn btn-outline" style="padding: 14px 22px;">{en_all_label}</a>
           </div>
           <h3 id="preparatory-reading" class="job-detail-h2" style="margin-top: 26px;">Top 3 preparatory technical reads</h3>
           <ul class="job-detail-list">
@@ -565,7 +584,7 @@ def render_weekly_job_page(job, lang, shell_html, footer_html, data_meta):
             <li>· <a href="/blog/post/ontology-vs-database-schema/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Ontology vs. Database Schema</a> · why raw SQL breaks agents in production</li>
             <li>· <a href="/blog/post/lu-magalu-whatsapp-ai-agent-case-study/" style="color: var(--cyan-text); font-weight: 600; text-decoration: none;">Lu do Magalu on WhatsApp</a> · production case study on identity locks</li>
           </ul>
-          <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 12px; margin-top: 26px; text-align: right;">Published {html.escape(pub)} · Last updated {html.escape(upd)}</div>
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--muted); border-top: 1px solid #E2E8F0; padding-top: 12px; margin-top: 26px; text-align: right;">{en_stamp}</div>
         </div>
       </div>
     </div>
@@ -1137,9 +1156,15 @@ lang: "{lang}"
 
 
 def update_main_careers_pages(data):
+    batches = iter_all_job_batches(data)
+    all_jobs = [j for _, _, j in batches]
     jobs = data["jobs"]
+    archived_weeks = data.get("archived_weeks", [])
+    total_pages = 1 + len(archived_weeks)
     upd_pt = data["updated_pt"]
     upd_en = data["updated_en"]
+    page2_upd_pt = archived_weeks[0]["updated_pt"] if archived_weeks else upd_pt
+    page2_upd_en = archived_weeks[0]["updated_en"] if archived_weeks else upd_en
 
     # --- PT: /vagas/index.html ---
     pt_p = SITE_DIR / "vagas" / "index.html"
@@ -1172,7 +1197,7 @@ def update_main_careers_pages(data):
     pt = re.sub(r'<meta name="twitter:image" content="[^"]*">', f'<meta name="twitter:image" content="{pt_og}">', pt, count=1)
     pt = inject_social_and_seo_tags(pt, lang="pt", og_image_alt=pt_og_alt)
 
-    # CollectionPage + ItemList + BreadcrumbList JSON-LD
+    # CollectionPage + ItemList + BreadcrumbList JSON-LD cobrindo Pagina 1 + Pagina 2
     pt_collection_ld = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
@@ -1189,7 +1214,7 @@ def update_main_careers_pages(data):
                     "url": f"https://hsnlabs.ai/vagas/{j['slug']}/",
                     "name": f"{j['title_pt']} · {j['company_short']}",
                 }
-                for idx, j in enumerate(jobs, 1)
+                for idx, j in enumerate(all_jobs, 1)
             ],
         },
     }
@@ -1209,120 +1234,13 @@ def update_main_careers_pages(data):
         "Curadoria semanal de vagas técnicas em engenharia agêntica fora do óbvio e Banco de Talentos contínuo para futuras demandas na hsnlabs e parceiros.",
     )
 
-    # Substitui seção #vagas inteira pelos 2 cards enxutos no mesmo padrao do mural
-    pt_vagas_section = '''  <!-- BANCO DE TALENTOS HSNLABS E REDE PARCEIRA -->
-  <section class="section-block section-alt" id="vagas" style="padding: 76px 0;">
-    <div class="container">
-      <div style="text-align: center; max-width: 760px; margin: 0 auto 44px auto;">
-        <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.65rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 12px;">
-          Banco de Talentos
-        </h2>
-        <p style="font-size: 1.02rem; color: var(--body); line-height: 1.6;">
-          Cadastro contínuo para projetos futuros na hsnlabs e indicações diretas em times parceiros.
-        </p>
-      </div>
-
-      <div class="jobs-grid-2">
-        <!-- BANCO DE TALENTOS ENGENHARIA -->
-        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
-          <div>
-            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
-              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
-                <img src="/assets/brand/symbol/symbol-square-clean.png" alt="hsnlabs" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: cover; background: #52B4FD;" loading="eager" decoding="async">
-                <div style="min-width: 0;">
-                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">hsnlabs</div>
-                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Engenharia de IA e Agentes</h3>
-                </div>
-              </div>
-            </div>
-
-            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
-              Cadastro contínuo para futuras alocações de engenharia na hsnlabs e indicações na nossa rede de clientes.
-            </p>
-
-            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 11px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem;">
-              <div class="job-meta-row">
-                <span class="job-meta-label">Modelo</span>
-                <span class="job-meta-val">Cadastro contínuo · Remoto ou Híbrido</span>
-              </div>
-              <div class="job-meta-row">
-                <span class="job-meta-label">Perfis</span>
-                <span class="job-meta-val">Júnior a Sênior e FDE</span>
-              </div>
-              <div class="job-meta-row">
-                <span class="job-meta-label">Stack</span>
-                <span class="job-meta-val">Python · TypeScript · LangGraph · MCP · Evals</span>
-              </div>
-            </div>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="/vagas/banco-de-talentos/" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e entrar no banco →</a>
-          </div>
-        </div>
-
-        <!-- BANCO DE TALENTOS ESTAGIO -->
-        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
-          <div>
-            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
-              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
-                <img src="/assets/brand/symbol/symbol-square-clean.png" alt="hsnlabs" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: cover; background: #52B4FD;" loading="eager" decoding="async">
-                <div style="min-width: 0;">
-                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">hsnlabs</div>
-                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">Estágio em Engenharia de IA</h3>
-                </div>
-              </div>
-            </div>
-
-            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
-              Cadastro contínuo para futuras janelas de estágio remoto construindo protótipos, MCP e automações em Python.
-            </p>
-
-            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 11px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem;">
-              <div class="job-meta-row">
-                <span class="job-meta-label">Modelo</span>
-                <span class="job-meta-val">Cadastro contínuo · Remoto no Brasil</span>
-              </div>
-              <div class="job-meta-row">
-                <span class="job-meta-label">Perfis</span>
-                <span class="job-meta-val">Graduação em Computação ou exatas</span>
-              </div>
-              <div class="job-meta-row">
-                <span class="job-meta-label">Stack</span>
-                <span class="job-meta-val">Python · Git · MCP · Testes · LLMs</span>
-              </div>
-            </div>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="/vagas/estagio-engenharia-ia/" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">Ver detalhes e entrar no banco →</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>'''
-
-    pt, n_sec_pt = re.subn(
-        r'  <!-- VAGAS ABERTAS NA HSNLABS.*?<section class="section-block section-alt" id="vagas".*?</section>',
-        pt_vagas_section,
-        pt,
-        count=1,
-        flags=re.S,
-    )
-    if n_sec_pt == 0:
-        pt, n_sec_pt = re.subn(
-            r'  <!-- BANCO DE TALENTOS HSNLABS.*?<section class="section-block section-alt" id="vagas".*?</section>',
-            pt_vagas_section,
-            pt,
-            count=1,
-            flags=re.S,
-        )
-    assert n_sec_pt == 1, "Falha ao atualizar secao #vagas PT"
-
-    # Substitui cards do mural por versões enxutas apontando para /vagas/<slug>/
+    # Substitui cards do mural (Pagina 1 visivel + Pagina 2 preservada)
     pt_cards = []
-    for j in jobs:
+    for page_num, batch_meta, j in batches:
         slug = j["slug"]
-        click_evt = f"if(typeof gtag==='function'){{gtag('event','weekly_job_card_click',{{job_slug:'{slug}',company:'{j['company_short']}',locale:'pt-BR'}});}}"
-        pt_cards.append(f'''        <div class="card mural-job-card" data-cats="{j['filter_cats']}" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+        click_evt = f"if(typeof gtag==='function'){{gtag('event','weekly_job_card_click',{{job_slug:'{slug}',company:'{j['company_short']}',locale:'pt-BR',mural_page:{page_num}}});}}"
+        display_rule = "flex" if page_num == 1 else "none"
+        pt_cards.append(f'''        <div class="card mural-job-card" data-page="{page_num}" data-batch-pt="{batch_meta['updated_pt']}" data-cats="{j['filter_cats']}" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: {display_rule}; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
               <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
@@ -1367,14 +1285,30 @@ def update_main_careers_pages(data):
         flags=re.S,
     )
 
+    pt_pagination_bar = f'''<div class="mural-pagination-bar" aria-label="Paginação do mural de vagas" data-total-open-pages="{total_pages}" data-p1-date="{upd_pt}" data-p2-date="{page2_upd_pt}">
+        <div id="muralPaginationStatus" style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600; color: var(--muted);">
+          Página 1 de {total_pages} · {len(jobs)} vagas de {upd_pt} abertas · Páginas {total_pages + 1} a 29 no Banco de Talentos
+        </div>
+        <div class="mural-page-controls">
+          <button type="button" id="muralPrevBtn" class="mural-page-btn" disabled style="padding: 0 14px;">← Anterior</button>
+          <button type="button" class="mural-page-btn is-active" data-page-target="1" aria-current="page">1</button>
+          <button type="button" class="mural-page-btn" data-page-target="2" title="Ver 8 vagas da semana de {page2_upd_pt}">2</button>
+          <button type="button" class="mural-page-btn" data-gated="true" title="Inscreva-se no Banco de Talentos para acessar todas as vagas">3</button>
+          <button type="button" class="mural-page-btn" data-gated="true" title="Inscreva-se no Banco de Talentos para acessar todas as vagas">4</button>
+          <span class="mural-page-ellipsis">···</span>
+          <button type="button" class="mural-page-btn" data-gated="true" title="Inscreva-se no Banco de Talentos para acessar todas as vagas">29</button>
+          <button type="button" id="muralNextBtn" class="mural-page-btn" style="padding: 0 14px;">Próxima →</button>
+        </div>
+      </div>'''
+
     pt, n_grid_pt = re.subn(
-        r'(<section[^>]*id="mural"[^>]*>.*?<div class="jobs-grid-2">).*?(\n\s*</div>\s*\n\s*<div class="mural-pagination-bar")',
-        lambda m: m.group(1) + "\n" + "\n\n".join(pt_cards) + "\n" + m.group(2),
+        r'(<section[^>]*id="mural"[^>]*>.*?<div class="jobs-grid-2">).*?(\n\s*</div>\s*\n\s*)<div class="mural-pagination-bar"[^>]*>.*?</div>\s*</div>',
+        lambda m: m.group(1) + "\n" + "\n\n".join(pt_cards) + "\n      </div>\n\n      " + pt_pagination_bar,
         pt,
         count=1,
         flags=re.S,
     )
-    assert n_grid_pt == 1, "Falha ao atualizar grid mural PT"
+    assert n_grid_pt == 1, "Falha ao atualizar grid mural + paginação PT"
     assert pt.count("Última vez atualizado em") == 1, f"PT timestamp count={pt.count('Última vez atualizado em')}, esperado 1!"
     assert 'id="empresas"' in pt and 'id="comunidade"' in pt and 'id="vagas"' in pt, "Secao faltando em vagas/index.html"
     pt = pt.replace(
@@ -1428,7 +1362,7 @@ def update_main_careers_pages(data):
                     "url": f"https://hsnlabs.ai/en/careers/{j['slug']}/",
                     "name": f"{j['title_en']} · {j['company_short']}",
                 }
-                for idx, j in enumerate(jobs, 1)
+                for idx, j in enumerate(all_jobs, 1)
             ],
         },
     }
@@ -1448,118 +1382,12 @@ def update_main_careers_pages(data):
         "Weekly off-radar technical roles in agentic engineering plus a continuous Talent Pool for upcoming hsnlabs projects and partner referrals.",
     )
 
-    en_roles_section = '''  <!-- TALENT POOL -->
-  <section class="section-block section-alt" id="roles" style="padding: 76px 0;">
-    <div class="container">
-      <div style="text-align: center; max-width: 760px; margin: 0 auto 44px auto;">
-        <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.65rem); font-weight: 700; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 12px;">
-          Talent Pool
-        </h2>
-        <p style="font-size: 1.02rem; color: var(--body); line-height: 1.6;">
-          Continuous registry for upcoming hsnlabs agent engineering projects and partner team referrals.
-        </p>
-      </div>
-
-      <div class="jobs-grid-2">
-        <!-- TALENT POOL ENGINEERING -->
-        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
-          <div>
-            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
-              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
-                <img src="/assets/brand/symbol/symbol-square-clean.png" alt="hsnlabs" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: cover; background: #52B4FD;" loading="eager" decoding="async">
-                <div style="min-width: 0;">
-                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">hsnlabs</div>
-                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">AI &amp; Agent Engineering</h3>
-                </div>
-              </div>
-            </div>
-
-            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
-              Continuous registry for future hsnlabs client engagements and direct engineering referrals across partner teams.
-            </p>
-
-            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 11px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem;">
-              <div class="job-meta-row">
-                <span class="job-meta-label">Model</span>
-                <span class="job-meta-val">Continuous Registry · Remote or Hybrid</span>
-              </div>
-              <div class="job-meta-row">
-                <span class="job-meta-label">Tracks</span>
-                <span class="job-meta-val">Junior to Senior &amp; FDE</span>
-              </div>
-              <div class="job-meta-row">
-                <span class="job-meta-label">Stack</span>
-                <span class="job-meta-val">Python · TypeScript · LangGraph · MCP · Evals</span>
-              </div>
-            </div>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="/en/careers/talent-pool/" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">View details &amp; join pool →</a>
-          </div>
-        </div>
-
-        <!-- INTERNSHIP TALENT POOL -->
-        <div class="card" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
-          <div>
-            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
-              <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
-                <img src="/assets/brand/symbol/symbol-square-clean.png" alt="hsnlabs" width="44" height="44" style="width: 44px; height: 44px; border: 1px solid #CBD5E1; border-radius: 6px; flex-shrink: 0; object-fit: cover; background: #52B4FD;" loading="eager" decoding="async">
-                <div style="min-width: 0;">
-                  <div style="font-size: 0.82rem; font-weight: 600; color: var(--muted);">hsnlabs</div>
-                  <h3 style="font-family: var(--font-display); font-size: 1.16rem; font-weight: 700; color: var(--ink); line-height: 1.25;">AI Engineering Internship</h3>
-                </div>
-              </div>
-            </div>
-
-            <p style="font-size: 0.91rem; color: var(--body); line-height: 1.55; margin-bottom: 14px;">
-              Continuous registry for upcoming remote internship cohorts building Python prototypes, MCP tools, and evals.
-            </p>
-
-            <div style="background: #F8F9F6; border: 1px solid #E2E8F0; border-radius: 6px; padding: 11px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem;">
-              <div class="job-meta-row">
-                <span class="job-meta-label">Model</span>
-                <span class="job-meta-val">Continuous Registry · Remote in Brazil</span>
-              </div>
-              <div class="job-meta-row">
-                <span class="job-meta-label">Tracks</span>
-                <span class="job-meta-val">Enrolled CS &amp; STEM Undergrads</span>
-              </div>
-              <div class="job-meta-row">
-                <span class="job-meta-label">Stack</span>
-                <span class="job-meta-val">Python · Git · MCP · Tests · LLMs</span>
-              </div>
-            </div>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="/en/careers/ai-engineering-intern/" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; padding: 11px 18px; font-size: 0.9rem;">View details &amp; join pool →</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>'''
-
-    en, n_sec_en = re.subn(
-        r'  <!-- OPEN ROLES -->\s*<section class="section-block section-alt" id="roles".*?</section>',
-        en_roles_section,
-        en,
-        count=1,
-        flags=re.S,
-    )
-    if n_sec_en == 0:
-        en, n_sec_en = re.subn(
-            r'  <!-- TALENT POOL -->\s*<section class="section-block section-alt" id="roles".*?</section>',
-            en_roles_section,
-            en,
-            count=1,
-            flags=re.S,
-        )
-    assert n_sec_en == 1, "Falha ao atualizar secao #roles EN"
-
     en_cards = []
-    for j in jobs:
+    for page_num, batch_meta, j in batches:
         slug = j["slug"]
-        click_evt = f"if(typeof gtag==='function'){{gtag('event','weekly_job_card_click',{{job_slug:'{slug}',company:'{j['company_short']}',locale:'en'}});}}"
-        en_cards.append(f'''        <div class="card mural-job-card" data-cats="{j['filter_cats']}" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+        click_evt = f"if(typeof gtag==='function'){{gtag('event','weekly_job_card_click',{{job_slug:'{slug}',company:'{j['company_short']}',locale:'en',mural_page:{page_num}}});}}"
+        display_rule = "flex" if page_num == 1 else "none"
+        en_cards.append(f'''        <div class="card mural-job-card" data-page="{page_num}" data-batch-en="{batch_meta['updated_en']}" data-cats="{j['filter_cats']}" style="background: #ffffff; border: 1.25px solid #14181F; border-radius: 10px; padding: 24px; display: {display_rule}; flex-direction: column; justify-content: space-between; gap: 16px;">
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px 12px; flex-wrap: wrap; margin-bottom: 14px;">
               <div style="display: flex; align-items: center; gap: 12px; min-width: 210px; flex: 1 1 220px;">
@@ -1603,14 +1431,30 @@ def update_main_careers_pages(data):
         flags=re.S,
     )
 
+    en_pagination_bar = f'''<div class="mural-pagination-bar" aria-label="Job board pagination" data-total-open-pages="{total_pages}" data-p1-date="{upd_en}" data-p2-date="{page2_upd_en}">
+        <div id="muralPaginationStatus" style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; font-weight: 600; color: var(--muted);">
+          Page 1 of {total_pages} · {len(jobs)} roles from {upd_en} open · Pages {total_pages + 1} to 29 in Talent Pool
+        </div>
+        <div class="mural-page-controls">
+          <button type="button" id="muralPrevBtn" class="mural-page-btn" disabled style="padding: 0 14px;">← Prev</button>
+          <button type="button" class="mural-page-btn is-active" data-page-target="1" aria-current="page">1</button>
+          <button type="button" class="mural-page-btn" data-page-target="2" title="View 8 roles from {page2_upd_en}">2</button>
+          <button type="button" class="mural-page-btn" data-gated="true" title="Join Talent Pool to access all openings">3</button>
+          <button type="button" class="mural-page-btn" data-gated="true" title="Join Talent Pool to access all openings">4</button>
+          <span class="mural-page-ellipsis">···</span>
+          <button type="button" class="mural-page-btn" data-gated="true" title="Join Talent Pool to access all openings">29</button>
+          <button type="button" id="muralNextBtn" class="mural-page-btn" style="padding: 0 14px;">Next →</button>
+        </div>
+      </div>'''
+
     en, n_grid_en = re.subn(
-        r'(<section[^>]*id="board"[^>]*>.*?<div class="jobs-grid-2">).*?(\n\s*</div>\s*\n\s*<div class="mural-pagination-bar")',
-        lambda m: m.group(1) + "\n" + "\n\n".join(en_cards) + "\n" + m.group(2),
+        r'(<section[^>]*id="board"[^>]*>.*?<div class="jobs-grid-2">).*?(\n\s*</div>\s*\n\s*)<div class="mural-pagination-bar"[^>]*>.*?</div>\s*</div>',
+        lambda m: m.group(1) + "\n" + "\n\n".join(en_cards) + "\n      </div>\n\n      " + en_pagination_bar,
         en,
         count=1,
         flags=re.S,
     )
-    assert n_grid_en == 1, "Falha ao atualizar grid mural EN"
+    assert n_grid_en == 1, "Falha ao atualizar grid mural + paginação EN"
     assert en.count("Last updated") == 1, f"EN timestamp count={en.count('Last updated')}, esperado 1!"
     assert 'id="hiring"' in en and 'id="community"' in en and 'id="roles"' in en, "Secao faltando em en/careers/index.html"
     en = en.replace(
@@ -1620,9 +1464,14 @@ def update_main_careers_pages(data):
     en_p.write_text(en, encoding="utf-8")
 
     # --- Markdown index PT e EN ---
-    md_pt_jobs = "\n".join(
+    md_pt_p1 = "\n".join(
         f"- [{j['title_pt']} · {j['company_short']}](https://hsnlabs.ai/vagas/{j['slug']}/) · {j['loc_pt']} · {j['stack_short']} · Publicação {j['published_pt']}"
         for j in jobs
+    )
+    md_pt_p2 = "\n".join(
+        f"- [{j['title_pt']} · {j['company_short']}](https://hsnlabs.ai/vagas/{j['slug']}/) · {j['loc_pt']} · {j['stack_short']} · Publicação {j['published_pt']}"
+        for w in archived_weeks
+        for j in w.get("jobs", [])
     )
     (SITE_DIR / "vagas" / "index.md").write_text(
         f"""---
@@ -1641,16 +1490,25 @@ Curadoria semanal de vagas técnicas em Agentic AI e Banco de Talentos contínuo
 - [Banco de Talentos · Engenharia de IA e Agentes](https://hsnlabs.ai/vagas/banco-de-talentos/) · Cadastro contínuo para perfis Júnior a Sênior e FDE
 - [Banco de Talentos · Estágio em Engenharia de IA](https://hsnlabs.ai/vagas/estagio-engenharia-ia/) · Cadastro contínuo para futuras janelas de estágio
 
-## Vagas da Semana: Agentic AI
+## Vagas da Semana: Agentic AI · Página 1 · {upd_pt}
 
-{md_pt_jobs}
+{md_pt_p1}
+
+## Semana Anterior Preservada · Página 2 · {page2_upd_pt}
+
+{md_pt_p2}
 """,
         encoding="utf-8",
     )
 
-    md_en_jobs = "\n".join(
+    md_en_p1 = "\n".join(
         f"- [{j['title_en']} · {j['company_short']}](https://hsnlabs.ai/en/careers/{j['slug']}/) · {j['loc_en']} · {j['stack_short']} · Published {j['published_en']}"
         for j in jobs
+    )
+    md_en_p2 = "\n".join(
+        f"- [{j['title_en']} · {j['company_short']}](https://hsnlabs.ai/en/careers/{j['slug']}/) · {j['loc_en']} · {j['stack_short']} · Published {j['published_en']}"
+        for w in archived_weeks
+        for j in w.get("jobs", [])
     )
     (SITE_DIR / "en" / "careers" / "index.md").write_text(
         f"""---
@@ -1669,20 +1527,24 @@ Weekly off-radar technical roles in Agentic AI and continuous hsnlabs Talent Poo
 - [Talent Pool · AI & Agent Engineering](https://hsnlabs.ai/en/careers/talent-pool/) · Continuous registry from Junior to Senior & FDE
 - [Talent Pool · AI Engineering Internship](https://hsnlabs.ai/en/careers/ai-engineering-intern/) · Continuous registry for upcoming cohorts
 
-## Jobs of the Week: Agentic AI
+## Jobs of the Week: Agentic AI · Page 1 · {upd_en}
 
-{md_en_jobs}
+{md_en_p1}
+
+## Previous Week Preserved · Page 2 · {page2_upd_en}
+
+{md_en_p2}
 """,
         encoding="utf-8",
     )
 
 
 def update_routes_map_and_supporting_files(data):
-    jobs = data["jobs"]
+    all_jobs = [j for _, _, j in iter_all_job_batches(data)]
     routes_path = SITE_DIR / "i18n" / "routes-map.json"
     rmap = json.loads(routes_path.read_text(encoding="utf-8"))
 
-    # Remove rotas fantasmas antigas e entradas weekly antigas
+    # Remove rotas fantasmas antigas e entradas weekly antigas (re-insere todas as ativas + preservadas)
     pages = [
         r for r in rmap["site_pages"]
         if r.get("id") not in {"site_careers_ai_engineer_jr", "site_careers_fde"}
@@ -1707,7 +1569,7 @@ def update_routes_map_and_supporting_files(data):
             r["og_image_en"] = "/assets/images/og/vagas/og-intern-pool-en.png"
             r["og_image_pt"] = "/assets/images/og/vagas/og-estagio-ia-pt.png"
 
-    # Insere site_careers_banco_talentos + todas as 8 vagas semanais logo após site_careers_estagio
+    # Insere site_careers_banco_talentos + todas as vagas semanais (Pagina 1 + Pagina 2) logo após site_careers_estagio
     insert_idx = next((i + 1 for i, r in enumerate(pages) if r.get("id") == "site_careers_estagio"), len(pages))
     new_entries = [
         {
@@ -1722,7 +1584,7 @@ def update_routes_map_and_supporting_files(data):
             "og_image_pt": "/assets/images/og/vagas/og-banco-talentos-pt.png",
         }
     ]
-    for j in jobs:
+    for j in all_jobs:
         slug = j["slug"]
         new_entries.append({
             "id": f"site_weekly_job_{slug.replace('-', '_')}",
@@ -1739,12 +1601,12 @@ def update_routes_map_and_supporting_files(data):
     rmap["site_pages"] = pages[:insert_idx] + new_entries + pages[insert_idx:]
     routes_path.write_text(json.dumps(rmap, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    # Atualiza llms.txt
+    # Atualiza llms.txt mantendo todas as vagas indexadas
     llms_path = SITE_DIR / "llms.txt"
     llms = llms_path.read_text(encoding="utf-8")
     weekly_llms = "\n".join(
-        f"- [{j['title_pt']} ({j['company_short']})](https://hsnlabs.ai/vagas/{j['slug']}/): {j['summary_pt']}"
-        for j in jobs
+        f"- [{j['title_pt']} · {j['company_short']}](https://hsnlabs.ai/vagas/{j['slug']}/): {j['summary_pt']}"
+        for j in all_jobs
     )
     new_careers_block = f"""## Open Roles & Careers
 - [Vagas para o mercado de engenharia agêntica (PT-BR)](https://hsnlabs.ai/vagas/): Curadoria semanal de vagas técnicas em Agentic AI e Banco de Talentos da hsnlabs atualizado em {data['updated_pt']}.
@@ -1767,12 +1629,13 @@ def update_routes_map_and_supporting_files(data):
 
 
 def update_test_spec(data):
+    all_jobs = [j for _, _, j in iter_all_job_batches(data)]
     spec_path = SITE_DIR / "scripts" / "test_site_i18n_spec.py"
     spec = spec_path.read_text(encoding="utf-8")
 
-    # Constrói novas entradas para PAGES, en_pages, pt_pages, target_files
+    # Constrói novas entradas para PAGES, en_pages, pt_pages, target_files (Pagina 1 + Pagina 2)
     job_pages_block = '    {"id": "careers_banco_talentos", "pt": SITE_DIR / "vagas" / "banco-de-talentos" / "index.html", "en": SITE_DIR / "en" / "careers" / "talent-pool" / "index.html", "path_pt": "/vagas/banco-de-talentos/", "path_en": "/en/careers/talent-pool/"},\n'
-    for j in data["jobs"]:
+    for j in all_jobs:
         s = j["slug"]
         sid = "weekly_" + s.replace("-", "_")
         job_pages_block += f'    {{"id": "{sid}", "pt": SITE_DIR / "vagas" / "{s}" / "index.html", "en": SITE_DIR / "en" / "careers" / "{s}" / "index.html", "path_pt": "/vagas/{s}/", "path_en": "/en/careers/{s}/"}},\n'
@@ -1787,7 +1650,7 @@ def update_test_spec(data):
 
     # en_pages footer check
     en_footer_block = '        SITE_DIR / "en" / "careers" / "ai-engineering-intern" / "index.html",\n        SITE_DIR / "en" / "careers" / "talent-pool" / "index.html",\n'
-    for j in data["jobs"]:
+    for j in all_jobs:
         en_footer_block += f'        SITE_DIR / "en" / "careers" / "{j["slug"]}" / "index.html",\n'
     old_en_footer_re = re.compile(
         r'        SITE_DIR / "en" / "careers" / "ai-engineering-intern" / "index\.html",\n(?:        SITE_DIR / "en" / "careers" / [^\n]+\n)+(?=(?:        SITE_DIR / "en" / "privacy-policy"))',
@@ -1798,7 +1661,7 @@ def update_test_spec(data):
 
     # pt_pages footer check
     pt_footer_block = '        SITE_DIR / "vagas" / "estagio-engenharia-ia" / "index.html",\n        SITE_DIR / "vagas" / "banco-de-talentos" / "index.html",\n'
-    for j in data["jobs"]:
+    for j in all_jobs:
         pt_footer_block += f'        SITE_DIR / "vagas" / "{j["slug"]}" / "index.html",\n'
     old_pt_footer_re = re.compile(
         r'        SITE_DIR / "vagas" / "estagio-engenharia-ia" / "index\.html",\n(?:        SITE_DIR / "vagas" / [^\n]+\n)+(?=(?:        SITE_DIR / "privacy-policy"))',
@@ -1809,7 +1672,7 @@ def update_test_spec(data):
 
     # Gate S14 target_files
     s14_block = '        SITE_DIR / "vagas" / "estagio-engenharia-ia" / "index.html",\n        SITE_DIR / "vagas" / "banco-de-talentos" / "index.html",\n'
-    for j in data["jobs"]:
+    for j in all_jobs:
         s14_block += f'        SITE_DIR / "vagas" / "{j["slug"]}" / "index.html",\n'
     old_s14_re = re.compile(
         r'        SITE_DIR / "vagas" / "estagio-engenharia-ia" / "index\.html",\n(?:        SITE_DIR / "vagas" / [^\n]+\n)+(?=(?:        SITE_DIR / "agents-swarm"))',
@@ -1830,19 +1693,18 @@ def main():
     # Gera páginas do Banco de Talentos e atualiza Estágio + Redirects
     build_talent_pool_pages(pt_shell, en_shell, footer_pt, footer_en, data)
 
-    # Gera cada vaga semanal PT e EN
-    active_slugs = set()
-    for job in data["jobs"]:
+    # Gera cada vaga semanal PT e EN (Pagina 1 + Paginas preservadas)
+    batches = iter_all_job_batches(data)
+    for page_num, batch_meta, job in batches:
         slug = job["slug"]
-        active_slugs.add(slug)
         for lang in ("pt", "en"):
             base_dir = (SITE_DIR / "vagas" / slug) if lang == "pt" else (SITE_DIR / "en" / "careers" / slug)
             base_dir.mkdir(parents=True, exist_ok=True)
             shell = pt_shell if lang == "pt" else en_shell
             footer = footer_pt if lang == "pt" else footer_en
-            page_html = render_weekly_job_page(job, lang, shell, footer, data)
+            page_html = render_weekly_job_page(job, lang, shell, footer, batch_meta, page_num=page_num)
             (base_dir / "index.html").write_text(page_html, encoding="utf-8")
-            (base_dir / "index.md").write_text(render_weekly_job_md(job, lang, data), encoding="utf-8")
+            (base_dir / "index.md").write_text(render_weekly_job_md(job, lang, batch_meta), encoding="utf-8")
 
     # Atualiza página principal /vagas/ e /en/careers/
     update_main_careers_pages(data)
@@ -1853,7 +1715,7 @@ def main():
 
     # Roda sync_sitemap.py
     subprocess.run([sys.executable, str(SITE_DIR / "scripts" / "sync_sitemap.py")], check=True, cwd=str(SITE_DIR))
-    print(f"OK: {len(data['jobs'])} weekly job pairs + Talent Pool pages generated & sitemap synced.")
+    print(f"OK: {len(batches)} weekly job pairs (Page 1={len(data['jobs'])}, Archive={len(batches)-len(data['jobs'])}) + Talent Pool pages generated & sitemap synced.")
 
 
 if __name__ == "__main__":

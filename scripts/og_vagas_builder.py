@@ -351,7 +351,11 @@ def build_all_vagas_og_images(data: dict, *, force: bool = False):
         },
     ]
 
-    for job in data["jobs"]:
+    all_jobs = list(data["jobs"])
+    for w in data.get("archived_weeks", []):
+        all_jobs.extend(w.get("jobs", []))
+
+    for job in all_jobs:
         slug = job["slug"]
         logo_path = SITE_DIR / job["logo"].lstrip("/")
         logo_uri = f"file://{logo_path}"

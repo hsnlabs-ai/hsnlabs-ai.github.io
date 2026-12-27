@@ -223,6 +223,94 @@
       "og_image_pt": "/assets/images/og/vagas/og-banco-talentos-pt.png"
     },
     {
+      "id": "site_weekly_job_lyncas_ai_builder_junior_remoto",
+      "en_path": "/en/careers/lyncas-ai-builder-junior-remoto/",
+      "pt_path": "/vagas/lyncas-ai-builder-junior-remoto/",
+      "title_en": "Junior AI Builder · Agents & LLMs · Lyncas · hsnlabs",
+      "title_pt": "AI Builder Júnior · Agentes e LLMs · Lyncas · hsnlabs",
+      "description_en": "Junior AI Builder · Agents & LLMs at Lyncas. 100% Remote in Brazil · Contractor. Contractor · Competitive package. Stack: Python · TypeScript · Claude Code · RAG · n8n.",
+      "description_pt": "Vaga AI Builder Júnior · Agentes e LLMs na Lyncas. 100% Remoto no Brasil · Contrato PJ. Contrato PJ · Faixa a combinar. Stack: Python · TypeScript · Claude Code · RAG · n8n.",
+      "og_image_en": "/assets/images/og/vagas/lyncas-ai-builder-junior-remoto-en.png",
+      "og_image_pt": "/assets/images/og/vagas/lyncas-ai-builder-junior-remoto-pt.png"
+    },
+    {
+      "id": "site_weekly_job_highlightta_engenheiro_software_ai_native_brasil",
+      "en_path": "/en/careers/highlightta-engenheiro-software-ai-native-brasil/",
+      "pt_path": "/vagas/highlightta-engenheiro-software-ai-native-brasil/",
+      "title_en": "AI-Native Software Engineer · Specs & Agents · HighlightTA · hsnlabs",
+      "title_pt": "Engenheiro de Software AI-Native · Specs e Agentes · HighlightTA · hsnlabs",
+      "description_en": "AI-Native Software Engineer · Specs & Agents at HighlightTA. 100% Remote in Brazil · Full-time. $55,000 – $70,000 USD / year. Stack: TypeScript · SQL · Claude Code · Codex · MCP · RAG.",
+      "description_pt": "Vaga Engenheiro de Software AI-Native · Specs e Agentes na HighlightTA. 100% Remoto no Brasil · Tempo Integral. US$ 55 mil a US$ 70 mil por ano. Stack: TypeScript · SQL · Claude Code · Codex · MCP · RAG.",
+      "og_image_en": "/assets/images/og/vagas/highlightta-engenheiro-software-ai-native-brasil-en.png",
+      "og_image_pt": "/assets/images/og/vagas/highlightta-engenheiro-software-ai-native-brasil-pt.png"
+    },
+    {
+      "id": "site_weekly_job_360dialog_especialista_automacao_ia_claude_brasil",
+      "en_path": "/en/careers/360dialog-especialista-automacao-ia-claude-brasil/",
+      "pt_path": "/vagas/360dialog-especialista-automacao-ia-claude-brasil/",
+      "title_en": "Internal AI Automation Specialist · Claude · 360dialog · hsnlabs",
+      "title_pt": "Especialista em Automação com Claude · Early-Career · 360dialog · hsnlabs",
+      "description_en": "Internal AI Automation Specialist · Claude at 360dialog. 100% Remote in Brazil · Full-time Contract. Remote international contractor · Competitive pay. Stack: Claude · Agent Skills · MCP · Evals · Guardrails.",
+      "description_pt": "Vaga Especialista em Automação com Claude · Early-Career na 360dialog. 100% Remoto no Brasil · Contrato Full-time. Contrato internacional · Remuneração em moeda forte. Stack: Claude · Agent Skills · MCP · Evals · Guardrails.",
+      "og_image_en": "/assets/images/og/vagas/360dialog-especialista-automacao-ia-claude-brasil-en.png",
+      "og_image_pt": "/assets/images/og/vagas/360dialog-especialista-automacao-ia-claude-brasil-pt.png"
+    },
+    {
+      "id": "site_weekly_job_hand_talk_senior_ai_application_engineer_remoto",
+      "en_path": "/en/careers/hand-talk-senior-ai-application-engineer-remoto/",
+      "pt_path": "/vagas/hand-talk-senior-ai-application-engineer-remoto/",
+      "title_en": "Senior AI Application Engineer · LangGraph & MCP · Hand Talk · hsnlabs",
+      "title_pt": "Engenheiro Sênior de Aplicações de IA · LangGraph e MCP · Hand Talk · hsnlabs",
+      "description_en": "Senior AI Application Engineer · LangGraph & MCP at Hand Talk. 100% Remote in Brazil · CLT. Remote CLT · Caju R$ 1,160 & health coverage. Stack: Python · TypeScript · LangGraph · MCP · Evals.",
+      "description_pt": "Vaga Engenheiro Sênior de Aplicações de IA · LangGraph e MCP na Hand Talk. 100% Remoto no Brasil · Contrato CLT. CLT remoto · Caju R$ 1.160 e SulAmérica. Stack: Python · TypeScript · LangGraph · MCP · Evals.",
+      "og_image_en": "/assets/images/og/vagas/hand-talk-senior-ai-application-engineer-remoto-en.png",
+      "og_image_pt": "/assets/images/og/vagas/hand-talk-senior-ai-application-engineer-remoto-pt.png"
+    },
+    {
+      "id": "site_weekly_job_incentivar_tech_lead_ia_agentes_mcp_remoto",
+      "en_path": "/en/careers/incentivar-tech-lead-ia-agentes-mcp-remoto/",
+      "pt_path": "/vagas/incentivar-tech-lead-ia-agentes-mcp-remoto/",
+      "title_en": "AI Tech Lead · Agent Architecture & MCP · Incentivar · hsnlabs",
+      "title_pt": "Tech Lead de IA · Arquitetura de Agentes e MCP · Incentivar · hsnlabs",
+      "description_en": "AI Tech Lead · Agent Architecture & MCP at Incentivar. 100% Remote in Brazil · Contractor. Remote contractor · iFood R$ 895 & incentives. Stack: TypeScript · NestJS · Mastra · LangGraph · MCP · Evals.",
+      "description_pt": "Vaga Tech Lead de IA · Arquitetura de Agentes e MCP na Incentivar. 100% Remoto no Brasil · Contrato PJ. Contrato PJ remoto · iFood R$ 895 e incentivos. Stack: TypeScript · NestJS · Mastra · LangGraph · MCP · Evals.",
+      "og_image_en": "/assets/images/og/vagas/incentivar-tech-lead-ia-agentes-mcp-remoto-en.png",
+      "og_image_pt": "/assets/images/og/vagas/incentivar-tech-lead-ia-agentes-mcp-remoto-pt.png"
+    },
+    {
+      "id": "site_weekly_job_mimica_senior_lead_ai_engineer_latam_remoto",
+      "en_path": "/en/careers/mimica-senior-lead-ai-engineer-latam-remoto/",
+      "pt_path": "/vagas/mimica-senior-lead-ai-engineer-latam-remoto/",
+      "title_en": "Senior/Lead AI Engineer · Remote LATAM · Mimica · hsnlabs",
+      "title_pt": "Engenheiro de IA Sênior ou Lead · Remote LATAM · Mimica · hsnlabs",
+      "description_en": "Senior/Lead AI Engineer · Remote LATAM at Mimica. 100% Remote LATAM & Brazil · No visa needed. Competitive USD compensation + stock options. Stack: Python · LLMs · Evals · LLM-as-a-judge · Temporal.",
+      "description_pt": "Vaga Engenheiro de IA Sênior ou Lead · Remote LATAM na Mimica. 100% Remoto LATAM e Brasil · Sem visto. Salário competitivo em dólar e Stock Options. Stack: Python · LLMs · Evals · LLM-as-a-judge · Temporal.",
+      "og_image_en": "/assets/images/og/vagas/mimica-senior-lead-ai-engineer-latam-remoto-en.png",
+      "og_image_pt": "/assets/images/og/vagas/mimica-senior-lead-ai-engineer-latam-remoto-pt.png"
+    },
+    {
+      "id": "site_weekly_job_jotpsych_product_engineer_coding_agents_latam",
+      "en_path": "/en/careers/jotpsych-product-engineer-coding-agents-latam/",
+      "pt_path": "/vagas/jotpsych-product-engineer-coding-agents-latam/",
+      "title_en": "Product Engineer · Coding Agents & Evals LATAM · JotPsych · hsnlabs",
+      "title_pt": "Product Engineer · Coding Agents e Evals LATAM · JotPsych · hsnlabs",
+      "description_en": "Product Engineer · Coding Agents & Evals LATAM at JotPsych. 100% Remote LATAM · No visa needed. $5,000 – $8,000 USD / month · Contractor. Stack: Claude Code · Coding Agents · Evals · Full Stack.",
+      "description_pt": "Vaga Product Engineer · Coding Agents e Evals LATAM na JotPsych. 100% Remoto LATAM · Sem visto. US$ 5 mil a US$ 8 mil por mês · Contrato PJ. Stack: Claude Code · Coding Agents · Evals · Full Stack.",
+      "og_image_en": "/assets/images/og/vagas/jotpsych-product-engineer-coding-agents-latam-en.png",
+      "og_image_pt": "/assets/images/og/vagas/jotpsych-product-engineer-coding-agents-latam-pt.png"
+    },
+    {
+      "id": "site_weekly_job_vida_hermosa_ai_software_engineer_latam_remoto",
+      "en_path": "/en/careers/vida-hermosa-ai-software-engineer-latam-remoto/",
+      "pt_path": "/vagas/vida-hermosa-ai-software-engineer-latam-remoto/",
+      "title_en": "AI Software Engineer · Remote LATAM · Vida Hermosa · hsnlabs",
+      "title_pt": "AI Software Engineer · Remote LATAM · Vida Hermosa · hsnlabs",
+      "description_en": "AI Software Engineer · Remote LATAM at Vida Hermosa. 100% Remote LATAM & Brazil · US Central overlap. $3,800 – $4,500 USD / month + 20% bonus. Stack: Python · JavaScript · SQL · LLM APIs · Claude · Cursor.",
+      "description_pt": "Vaga AI Software Engineer · Remote LATAM na Vida Hermosa. 100% Remoto LATAM e Brasil · Horário EUA diurno. US$ 3,8 mil a US$ 4,5 mil por mês mais bônus de 20%. Stack: Python · JavaScript · SQL · LLM APIs · Claude · Cursor.",
+      "og_image_en": "/assets/images/og/vagas/vida-hermosa-ai-software-engineer-latam-remoto-en.png",
+      "og_image_pt": "/assets/images/og/vagas/vida-hermosa-ai-software-engineer-latam-remoto-pt.png"
+    },
+    {
       "id": "site_weekly_job_deloitte_agentic_ai_junior_recife",
       "en_path": "/en/careers/deloitte-agentic-ai-junior-recife/",
       "pt_path": "/vagas/deloitte-agentic-ai-junior-recife/",
